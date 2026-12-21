@@ -1,0 +1,25 @@
+# Aufbau des Buches: Bereiche und Kapitel in der Reihenfolge des Inhaltsverzeichnisses.
+# Ein Kapitel ohne «ordner» erscheint in der App als «folgt».
+bereiche:
+  - id: teige-massen-cremen
+    titel: Teige, Massen und Cremen
+    kapitel:
+      - titel: Cremen und Ganache
+        ordner: 01-cremen-ganache
+      - titel: Teige
+      - titel: Massen
+  - id: schokolade-konfiserie
+    titel: Schokolade und Konfiserie
+    kapitel:
+      - titel: Schokolade
+      - titel: Konfiserie
+  - id: glace-sorbet
+    titel: Glace und Sorbet
+    kapitel:
+      - titel: Glace
+      - titel: Sorbet
+  - id: dessertteller-torten
+    titel: Dessertteller und Torten
+    kapitel:
+      - titel: Dessertteller
+      - titel: Torten

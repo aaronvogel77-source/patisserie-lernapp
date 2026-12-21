@@ -1,0 +1,14 @@
+titel: Testkapitel
+beschreibung: >-
+  Nur Testdaten: keine Fachaussagen.
+lernziele:
+  - id: ziel-eins
+    stufe: 1
+    text: Ich kann das Testformat lesen.
+  - id: ziel-zwei
+    stufe: 2
+    text: Ich kann eine zweite Stufe anzeigen.
+geraete:
+  - name: Testgerät
+    wozu: nur zur Anzeige
+  - name: Zweites Testgerät

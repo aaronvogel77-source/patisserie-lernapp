@@ -1,0 +1,19 @@
+- id: testpraxis
+  stufe: 1
+  lernziel: ziel-eins
+  titel: Testaufgabe
+  ziel: Die Testaufgabe zeigt alle Felder.
+  rezept: testrezept
+  mise_en_place:
+    - Testgerät bereitstellen
+  zeitplan:
+    - taetigkeit: Kurzer Testschritt
+      minuten: 0.05
+    - taetigkeit: Langer Testschritt
+      minuten: 10
+  checkliste:
+    - Erster Testpunkt
+    - Zweiter Testpunkt
+  kriterien:
+    - Erstes Testkriterium ist sichtbar erfüllt.
+    - Zweites Testkriterium ist sichtbar erfüllt.

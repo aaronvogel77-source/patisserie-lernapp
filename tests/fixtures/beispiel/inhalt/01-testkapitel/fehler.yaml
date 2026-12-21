@@ -1,0 +1,17 @@
+- id: testfehler-eins
+  stufe: 1
+  produkt: Testprodukt A
+  fehlerbild: Testfehlerbild eins
+  ursache: Testursache [Q1].
+  rettbar: ja
+  rettung: Testrettung.
+  vorbeugung: Testvorbeugung.
+  lektionen: [erste-lektion]
+- id: testfehler-zwei
+  stufe: 1
+  produkt: Testprodukt B
+  fehlerbild: Testfehlerbild zwei
+  ursache: Testursache zwei.
+  rettbar: nein
+  rettung: Testprodukt entsorgen.
+  vorbeugung: Testvorbeugung zwei.

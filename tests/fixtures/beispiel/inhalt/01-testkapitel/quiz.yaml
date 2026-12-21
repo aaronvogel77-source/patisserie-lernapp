@@ -1,0 +1,25 @@
+- id: testfrage-eins
+  stufe: 1
+  lernziel: ziel-eins
+  frage: Welche Testantwort ist richtig?
+  antworten:
+    - text: Die richtige Testantwort
+      richtig: ja
+      begruendung: Testbegründung, warum sie stimmt.
+    - text: Die falsche Testantwort
+      richtig: nein
+      begruendung: Testbegründung, warum sie nicht stimmt.
+    - text: Die andere falsche Testantwort
+      richtig: nein
+      begruendung: Weitere Testbegründung.
+- id: testfrage-zwei
+  stufe: 1
+  lernziel: ziel-eins
+  frage: Welche zweite Testantwort ist richtig?
+  antworten:
+    - text: Zweite richtige Testantwort
+      richtig: ja
+      begruendung: Testbegründung.
+    - text: Zweite falsche Testantwort
+      richtig: nein
+      begruendung: Testbegründung.

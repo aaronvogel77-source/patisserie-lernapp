@@ -1,0 +1,54 @@
+titel: Testrezept
+stufe: 1
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Testdaten: Dieses Rezept nicht zubereiten.
+ergibt:
+  uebung: 2 Testportionen
+  produktion: 20 Testportionen
+zutaten:
+  - name: Testzutat A
+    uebung: 100
+    produktion: 1000
+  - name: Testzutat B
+    uebung: 12.5
+    produktion: 125
+    hinweis: zimmerwarm
+  - name: Testzutat C
+    gruppe: Testgruppe
+    uebung: 0.5
+    produktion: 5
+summe:
+  uebung: 113
+  produktion: 1130
+geraete:
+  - Testgerät
+schritte:
+  - titel: Erster Testschritt
+    text: >-
+      Testanweisung: alles anschauen [Q1].
+    warum: >-
+      Testbegründung zum ersten Schritt.
+  - titel: Zweiter Testschritt
+    text: Noch eine Testanweisung.
+    warum: Testbegründung zum zweiten Schritt.
+unterschiede_produktion:
+  - Testunterschied bei grosser Menge.
+profitipp: Testtipp aus der Profiküche.
+haltbarkeit:
+  status: offen
+resteverwertung: Testtext zur Resteverwertung.
+anrichten: Testtext zum Anrichten.
+geschmack:
+  saeure: Testsäure
+  suesse: Testsüsse
+  salz: Testsalz
+  bitterkeit: Testbitterkeit
+  umami: Testumami
+  schaerfe: Testschärfe
+  textur: Testtextur
+allergene:
+  - Milch
+  - Hartschalenobst (Testnuss)
+quellen: [Q1]

@@ -1,0 +1,10 @@
+- id: testkarte-eins
+  stufe: 1
+  lernziel: ziel-eins
+  vorderseite: Testvorderseite eins
+  rueckseite: Testrückseite eins [Q1].
+- id: testkarte-zwei
+  stufe: 1
+  lernziel: ziel-eins
+  vorderseite: Testvorderseite zwei
+  rueckseite: Testrückseite zwei.

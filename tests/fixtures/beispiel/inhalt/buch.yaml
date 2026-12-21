@@ -1,0 +1,12 @@
+bereiche:
+  - id: test-bereich-a
+    titel: Testbereich A
+    kapitel:
+      - titel: Testkapitel
+        ordner: 01-testkapitel
+      - titel: Leeres Testkapitel
+        ordner: 02-leer
+  - id: test-bereich-b
+    titel: Testbereich B
+    kapitel:
+      - titel: Geplantes Testkapitel
