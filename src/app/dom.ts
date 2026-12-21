@@ -1,3 +1,5 @@
+import { t } from '../sprache/index.ts';
+
 export type Kind = Node | string | number | null | undefined | false | Kind[];
 type Attribute = Record<string, string | number | boolean | null | undefined | ((e: Event) => void)>;
 
@@ -30,7 +32,7 @@ export function ausHtml(html: string): DocumentFragment {
 export function quellenVerweis(ids: string[], kapitel: string): Kind {
   if (!ids.length) return null;
   return h('span', { class: 'quellen-verweis' }, '[',
-    ids.map((id, i) => [i ? ', ' : '', h('a', { href: `#/kapitel/${kapitel}/quellen/${id}`, 'aria-label': `Quelle ${id}` }, id)]), ']');
+    ids.map((id, i) => [i ? ', ' : '', h('a', { href: `#/kapitel/${kapitel}/quellen/${id}`, 'aria-label': `${t.quelle} ${id}` }, id)]), ']');
 }
 
 /** Text aus YAML mit **fett**, *kursiv* und [Q1]. */

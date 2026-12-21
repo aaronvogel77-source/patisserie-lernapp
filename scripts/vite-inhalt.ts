@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { cpSync, existsSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative, resolve, sep } from 'node:path';
 import type { Plugin } from 'vite';
-import { bereiteAuf, leseBestand } from '../src/inhalt/lesen.ts';
+import { bereiteAlleAuf, leseBestand } from '../src/inhalt/lesen.ts';
 import { pruefeBestand } from '../src/inhalt/pruefen.ts';
 
 const MODUL = 'virtual:inhalt';
@@ -24,7 +24,7 @@ export function inhaltPlugin(wurzel: string): Plugin {
       const bestand = leseBestand(wurzel);
       const maengel = pruefeBestand(bestand).filter((b) => b.art === 'fehler').length;
       if (maengel) this.warn(`Inhaltsprüfung: ${maengel} Fehler. Einzelheiten: npm run pruefe-inhalt`);
-      return `export default ${JSON.stringify(bereiteAuf(bestand))}`;
+      return `export default ${JSON.stringify(bereiteAlleAuf(bestand))}`;
     },
     configureServer(server) {
       const ordner = [join(wurzel, 'inhalt'), join(wurzel, 'docs')];

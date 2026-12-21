@@ -1,9 +1,10 @@
 import type { TimerStand } from '../fortschritt/speicher.ts';
-import { knopf, speicher } from './bausteine.ts';
-import { h } from './dom.ts';
+import { inhalt, knopf, speicher } from './bausteine.ts';
+import { t } from '../sprache/index.ts';
+import { h, ohneFormat } from './dom.ts';
 
 /** Laufende Timer. Sie rechnen mit der Endzeit und stimmen darum auch nach Neuladen oder gesperrtem Bildschirm. */
-export const leiste = h('aside', { class: 'timer-leiste', 'aria-label': 'Timer', hidden: true });
+export const leiste = h('aside', { class: 'timer-leiste', hidden: true });
 let ton: AudioContext | null = null;
 const gemeldet = new Set<string>();
 
@@ -18,7 +19,7 @@ export function starteTimer(stand: Omit<TimerStand, 'ende'>, minuten: number) {
   try { ton ??= new AudioContext(); void ton.resume(); } catch { /* Anzeige genügt */ }
   gemeldet.delete(stand.id);
   void speicher.setzeTimer({ ...stand, ende: Date.now() + minuten * 60_000 });
-  zeichne();
+  zeichneTimer();
 }
 
 function piepse() {
@@ -34,28 +35,36 @@ function piepse() {
   }
 }
 
-function zeichne() {
+/** Name in der aktuellen Sprache; der gespeicherte Name gilt, wenn es die Aufgabe nicht mehr gibt. */
+function nameVon(stand: TimerStand) {
+  const [kapitel, aufgabe, i] = stand.id.split('/');
+  const text = inhalt.kapitel.find((k) => k.id === kapitel)?.praxis.find((p) => p.id === aufgabe)?.zeitplan[Number(i)]?.taetigkeit;
+  return text ? ohneFormat(text) : stand.name;
+}
+
+export function zeichneTimer() {
+  leiste.setAttribute('aria-label', t.timer);
   leiste.hidden = speicher.timer.size === 0;
-  leiste.replaceChildren(...[...speicher.timer.values()].map((t) =>
-    h('div', { class: 'timer', 'data-id': t.id },
-      h('a', { href: t.pfad }, t.name),
-      h('span', { role: 'timer' }, zeigeZeit(t.ende - Date.now())),
+  leiste.replaceChildren(...[...speicher.timer.values()].map((stand) =>
+    h('div', { class: 'timer', 'data-id': stand.id },
+      h('a', { href: stand.pfad }, nameVon(stand)),
+      h('span', { role: 'timer' }, zeigeZeit(stand.ende - Date.now())),
       h('span', { role: 'alert' }),
-      knopf('Beenden', () => { void speicher.entferneTimer(t.id); zeichne(); }))));
+      knopf(t.timerBeenden, () => { void speicher.entferneTimer(stand.id); zeichneTimer(); }))));
   ticke();
 }
 
 function ticke() {
   for (const el of leiste.querySelectorAll<HTMLElement>('.timer')) {
-    const t = speicher.timer.get(el.dataset.id!);
-    if (!t) continue;
-    const rest = t.ende - Date.now();
+    const stand = speicher.timer.get(el.dataset.id!);
+    if (!stand) continue;
+    const rest = stand.ende - Date.now();
     el.querySelector('[role="timer"]')!.textContent = zeigeZeit(rest);
     if (rest <= 0) {
       const meldung = el.querySelector('[role="alert"]')!;
-      if (!meldung.textContent) meldung.textContent = 'Zeit abgelaufen';
-      if (!gemeldet.has(t.id)) {
-        gemeldet.add(t.id);
+      if (!meldung.textContent) meldung.textContent = t.zeitAbgelaufen;
+      if (!gemeldet.has(stand.id)) {
+        gemeldet.add(stand.id);
         piepse();
         navigator.vibrate?.([300, 150, 300]);
       }
@@ -64,6 +73,6 @@ function ticke() {
 }
 
 export function starteTimerAnzeige() {
-  zeichne();
+  zeichneTimer();
   window.setInterval(ticke, 500);
 }

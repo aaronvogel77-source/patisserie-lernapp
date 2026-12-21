@@ -154,6 +154,104 @@ test('Suche findet ohne Akzent, «Zurück» führt wieder zu den Treffern', asyn
   await seite.getByText('1 Treffer').waitFor();
 });
 
+const schalte = (s) => seite.locator('.sprach-wahl button', { hasText: s }).click();
+
+test('Umschalten im Rezept: Menge, Stelle und Zahlenformat', async () => {
+  // Ab Tabletbreite bleibt der Kopf beim Scrollen stehen, der Schalter ist also mitten im Rezept erreichbar.
+  await seite.setViewportSize({ width: 820, height: 900 });
+  await gehe(`${KAP}/rezept/testrezept`);
+  await seite.getByRole('button', { name: 'Produktion' }).click();
+  const schritt = seite.locator('.rezept-schritt').nth(1);
+  // Der Schritt steht als oberstes sichtbares Element direkt unter dem Kopf.
+  await schritt.evaluate((el) => window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - document.querySelector('.timer-leiste').getBoundingClientRect().bottom - 2));
+  await schritt.evaluate((el) => window.scrollBy(0, el.getBoundingClientRect().top - document.querySelector('.timer-leiste').getBoundingClientRect().bottom - 2));
+  const vorher = (await schritt.boundingBox()).y;
+  await seite.evaluate(() => { window.nichtNeuGeladen = true; });
+  // Echter Mausklick, weil locator.click() die Seite vorher selbst verschiebt.
+  const taste = await seite.locator('.sprach-wahl button', { hasText: 'EN' }).boundingBox();
+  await seite.mouse.click(taste.x + taste.width / 2, taste.y + taste.height / 2);
+  await seite.getByText('Second test step').waitFor();
+  const nachher = (await schritt.boundingBox()).y;
+  assert.ok(Math.abs(nachher - vorher) < 3, `die Leseposition bleibt (${vorher} zu ${nachher})`);
+  assert.equal(await seite.evaluate(() => window.nichtNeuGeladen), true);
+  assert.equal(await seite.getByRole('button', { name: 'Production' }).getAttribute('aria-pressed'), 'true');
+  assert.match(await seite.locator('tfoot').innerText(), /1,130\sg/);
+  assert.match(await seite.locator('.rezept').innerText(), /Allergens: Milk, Tree nuts \(test nut\)/);
+  assert.equal(await seite.locator('html').getAttribute('lang'), 'en-GB');
+  assert.equal(await seite.title(), 'Test recipe – Pastry Learning App');
+  assert.equal(await seite.evaluate(() => document.activeElement.textContent), 'EN');
+  await bild('rezept-en');
+  await seite.setViewportSize({ width: 390, height: 844 });
+});
+
+test('Umschalten im Quiz: gegebene Antwort und Reihenfolge bleiben', async () => {
+  await gehe(`${KAP}/quiz/1`);
+  const frage = seite.locator('.quiz-frage').first();
+  await frage.getByRole('button', { name: 'The wrong test answer' }).click();
+  const richtigAn = () => frage.locator('.antwort').evaluateAll((a) => a.map((x) => x.dataset.ergebnis ?? ''));
+  const vorher = await richtigAn();
+  await schalte('DE');
+  await frage.getByText('Falsch. Die richtige Antwort ist markiert.').waitFor();
+  assert.deepEqual(await richtigAn(), vorher);
+  await seite.getByRole('button', { name: 'Zweite richtige Testantwort' }).click();
+  await schalte('EN');
+  await seite.getByText('1 of 2 correct.').waitFor();
+  await bild('quiz-en');
+});
+
+test('Umschalten bei Lektion, Karte, Fehlerdiagnose und Praxis', async () => {
+  await gehe(`${KAP}/lektion/erste-lektion`);
+  await seite.locator('summary', { hasText: 'Explanation' }).click();
+  assert.match(await seite.locator('.schema-bild img').getAttribute('src'), /test-schema\.en\.svg/);
+  await schalte('DE');
+  await seite.getByText('Testpunkt zwei').waitFor();
+  assert.equal(await seite.locator('details[open]').count(), 1);
+  assert.match(await seite.locator('.schema-bild img').getAttribute('src'), /test-schema\.svg/);
+
+  await gehe(`${KAP}/karten/1`);
+  await seite.getByRole('button', { name: 'Trotzdem alle üben' }).click();
+  await seite.locator('button.karteikarte').click();
+  await schalte('EN');
+  await seite.getByText(/^Test back (one|two)/).waitFor();
+
+  await gehe(`${KAP}/fehler/1`);
+  await seite.getByLabel('Product').selectOption('Test product B');
+  await schalte('DE');
+  await seite.getByText('Testfehlerbild zwei').waitFor();
+  assert.equal(await seite.locator('.fehler-karte').count(), 1);
+
+  await schalte('EN');
+  await gehe(`${KAP}/praxis/testpraxis`);
+  assert.equal(await seite.getByLabel('First test item').isChecked(), true, 'deutsch gesetztes Häkchen gilt auch englisch');
+  await seite.getByLabel('Second test item').check();
+  await seite.locator('.timer', { hasText: 'Long test step' }).waitFor();
+  await schalte('DE');
+  assert.equal(await seite.getByLabel('Zweiter Testpunkt').isChecked(), true);
+  await seite.locator('.timer', { hasText: 'Langer Testschritt' }).waitFor();
+});
+
+test('Fehlende Übersetzung: deutscher Text mit Hinweis', async () => {
+  await schalte('EN');
+  await gehe(`${KAP}/lektion/zweite-lektion`);
+  await seite.getByText('Not yet translated', { exact: true }).waitFor();
+  await seite.getByText('Zweiter Testmerksatz.').waitFor();
+  await bild('unuebersetzt');
+  await gehe(`${KAP}/lektion/erste-lektion`);
+  await h1('First test lesson');
+  assert.equal(await seite.locator('.uebersetzung-fehlt').count(), 0);
+});
+
+test('Suche je Sprache', async () => {
+  await gehe('#/suche');
+  await seite.getByLabel('Search the book').fill('buttertest');
+  await seite.getByText('1 result').waitFor();
+  await schalte('DE');
+  await seite.getByText('Keine Treffer.').waitFor();
+  assert.equal(await seite.getByLabel('Suche im Buch').inputValue(), 'buttertest');
+  await seite.getByLabel('Suche im Buch').fill('cremetest');
+  await seite.getByText('1 Treffer').waitFor();
+});
+
 const pruefeStand = async () => {
   await gehe(KAP);
   await h1('Testkapitel');
@@ -188,6 +286,17 @@ test('Offline-Start: Server aus, neues Fenster, Kapitel und Bild da', async () =
   await pruefeStand();
 });
 
+test('Sprachwahl gilt offline und nach neuem Start', async () => {
+  await schalte('EN');
+  await gehe(`${KAP}/lektion/erste-lektion`);
+  await seite.reload();
+  await h1('First test lesson');
+  await seite.locator('summary', { hasText: 'Explanation' }).click();
+  await seite.waitForFunction(() => document.querySelector('.schema-bild img')?.naturalWidth > 0);
+  await schalte('DE');
+  await h1('Erste Testlektion');
+});
+
 test('Neue Version: wird gemeldet, Fortschritt bleibt', async () => {
   // Neuer Stand auf dem Server: anderer Titel in index.html und andere Version im Service Worker.
   const html = join(ordner, 'index.html');
@@ -211,7 +320,7 @@ test('Export, Import auf leerem Gerät, Ablehnung falscher Dateien', async () =>
   await download.saveAs(datei);
   await bild('fortschritt');
 
-  const zweites = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+  const zweites = await browser.newContext({ viewport: { width: 1440, height: 900 }, locale: 'de-CH' });
   seite = await zweites.newPage();
   seite.setDefaultTimeout(5000);
   beobachte(seite);
@@ -229,17 +338,39 @@ test('Export, Import auf leerem Gerät, Ablehnung falscher Dateien', async () =>
 });
 
 test('Kein waagrechtes Scrollen bei 390, 820 und 1440 px', async () => {
-  for (const width of [390, 820, 1440]) {
+  for (const [width, sprache] of [[390, 'DE'], [390, 'EN'], [820, 'DE'], [820, 'EN'], [1440, 'DE'], [1440, 'EN']]) {
     await seite.setViewportSize({ width, height: 900 });
+    await schalte(sprache);
     for (const hash of ['#/', KAP, `${KAP}/lektion/erste-lektion`, `${KAP}/rezept/testrezept`, `${KAP}/praxis/testpraxis`, `${KAP}/quiz/1`, '#/suche', '#/fortschritt', '#/karten']) {
       await gehe(hash);
       const breite = await seite.evaluate(() => document.documentElement.scrollWidth);
-      assert.ok(breite <= width, `${hash} ist bei ${width} px ${breite} px breit`);
+      assert.ok(breite <= width, `${hash} ist bei ${width} px (${sprache}) ${breite} px breit`);
     }
   }
 });
 
+test('Erster Start mit fremdsprachigem Browser zeigt Englisch', async () => {
+  const drittes = await browser.newContext({ locale: 'fr-CH' });
+  const s = await drittes.newPage();
+  beobachte(s);
+  await s.goto(adresse());
+  await s.getByRole('heading', { level: 1, name: 'Table of contents' }).waitFor();
+  // Kein deutscher Oberflächentext darf stehen bleiben.
+  for (const hash of ['#/', KAP, `${KAP}/lektion/erste-lektion`, `${KAP}/rezept/testrezept`, `${KAP}/fehler/1`, `${KAP}/praxis/testpraxis`, `${KAP}/quiz/1`, `${KAP}/karten/1`, `${KAP}/quellen`, '#/suche', '#/fortschritt', '#/karten', '#/weg']) {
+    await s.evaluate((x) => { location.hash = x; }, hash);
+    await s.waitForTimeout(50);
+    const text = await s.evaluate(() => {
+      const kopie = document.body.cloneNode(true);
+      kopie.querySelectorAll('[lang="de"], .quellen-liste, script').forEach((x) => x.remove());
+      return [kopie.textContent, ...[...kopie.querySelectorAll('[aria-label], [placeholder]')].map((x) => `${x.getAttribute('aria-label')} ${x.getAttribute('placeholder')}`)].join(' ').replace('DE, Deutsch', '').replace(/Zweite Testlektion/g, '');
+    });
+    assert.doesNotMatch(text, /[äöüÄÖÜ]|\b(und|der|die|das|nicht|ist|Lektion|Rezept|Inhalt|Suche|Stufe|Quelle)\b/, hash);
+  }
+  await drittes.close();
+});
+
 test('Unbekannte Adresse zeigt eine verständliche Seite', async () => {
+  await schalte('DE');
   await gehe('#/kapitel/gibt-es-nicht');
   await h1('Nicht gefunden');
 });

@@ -4,6 +4,8 @@ Anleitung für alle, die Dateien unter `inhalt/` schreiben. Vollständige, gepr�
 
 Nach jeder Änderung: `npm run pruefe-inhalt`. Fehler müssen weg, Warnungen sind zu lesen und zu entscheiden. Ansehen: `npm run dev`.
 
+Deutsch ist die Hauptfassung. Die englische Fassung liegt in eigenen Dateien daneben, siehe «Englische Übersetzung».
+
 ## Dateien
 ```
 inhalt/
@@ -24,7 +26,7 @@ inhalt/
 
 ## Regeln für alle Texte
 - ss statt ß. Mengen nur in Gramm. Verboten sind TL, EL, Prise, Tasse, ml, dl, Liter, kg, Stück und Angaben wie «2 Eier». Auch Formen nicht in ml beschreiben.
-- Quelle im Text: `[Q1]` oder `[Q1, Q5a]`, direkt nach der Aussage. Jede ID braucht in `docs/QUELLEN.md` eine eigene Zeile mit Status `freigegeben`.
+- Quelle im Text: `[Q1]` oder `[Q1, Q5a]`, direkt nach der Aussage. Jede ID braucht in `docs/QUELLEN.md` eine eigene Zeile mit Status `freigegeben`. Gibt es Unter-IDs wie Q5a, ist die blosse Angabe `Q5` nicht erlaubt.
 - Hervorheben: `**fett**` und `*kursiv*`.
 - In YAML längere Texte immer mit `>-` auf neuer, eingerückter Zeile schreiben. Dann stören Doppelpunkte, `[Q1]` und `#` nicht. Eine Leerzeile beginnt einen neuen Absatz.
 - Zahlenfelder: nur die Zahl, mit Dezimalpunkt (`2.5`), ohne Einheit und ohne Tausenderzeichen.
@@ -109,11 +111,61 @@ Jede Datei ist eine Liste. Jeder Eintrag hat eine einmalige `id` und eine `stufe
 
 `lektionen` und `rezept` verweisen auf Kennungen, also Dateinamen ohne Ziffern und Endung.
 
+## Englische Übersetzung
+Zu jeder deutschen Datei gehört eine mit `.en` vor der Endung im selben Ordner: `buch.en.yaml`, `kapitel.en.yaml`, `lektionen/01-name.en.md`, `rezepte/01-name.en.yaml`, `fehler.en.yaml`, `praxis.en.yaml`, `quiz.en.yaml`, `karten.en.yaml`. Vorlagen: `tests/fixtures/beispiel/inhalt/`.
+
+**Nur Texte übersetzen.** Die Feldnamen bleiben deutsch. Alles andere kommt aus der deutschen Datei und steht nicht in der englischen: Mengen, Summen, Minuten, `stufe`, `art`, `status`, `quellen`, `videos`, `bilder` im Rezept, `lernziel`, `lektionen`, `rezept`, `ordner`, `richtig`, `rettbar`.
+
+Zuordnung:
+- Listen mit `id` (Lernziele, Fehler, Praxis, Quiz, Karten, Bereiche): Die `id` steht auch in der englischen Datei, die Reihenfolge ist frei. Bilder in `kapitel.yaml` werden über `datei` zugeordnet und brauchen nur `alt`.
+- Alle anderen Listen (Zutaten, Schritte, Geräte, Antworten, Checkliste, Zeitplan, Kapitel eines Bereichs usw.): gleich viele Einträge in derselben Reihenfolge.
+
+```yaml
+# rezepte/01-name.en.yaml (Auszug)
+titel: Title
+zutaten:
+  - name: Ingredient
+    hinweis: only if the German entry has one
+schritte:
+  - titel: Step
+    text: Instruction [Q1].
+    warum: Reason.
+allergene:
+  - Milk
+```
+```yaml
+# quiz.en.yaml (Auszug)
+- id: dieselbe-kennung
+  frage: Question?
+  antworten:
+    - text: Answer in the same position as in German
+      begruendung: Reason.
+```
+```markdown
+---
+titel: Lesson title
+---
+## Key point
+## Explanation
+## Professional knowledge
+```
+- Lektion: Im Kopf steht nur `titel`. Die drei Überschriften heissen genau so wie oben. Hinweisboxen beginnen mit `> Tip:`, `> Caution:` oder `> Hygiene:`.
+- Zahlen und Quellen-IDs müssen je Feld oder Abschnitt gleich sein. Ziffern bleiben Ziffern («2 Minuten» wird «2 minutes», nicht «two minutes»). Schreibweise: `2.5` und `1,000`.
+- Nur Gramm und °C. Verboten sind zusätzlich tsp, tbsp, cup, pinch, ounce, fl oz, pound, pint und °F.
+- Allergene heissen: Gluten, Crustaceans, Eggs, Fish, Peanuts, Soya, Milk, Tree nuts, Celery, Mustard, Sesame, Sulphites, Lupin, Molluscs.
+- Fehlt etwas, zeigt die App den deutschen Text mit dem Hinweis «Not yet translated», bei teilweise übersetzten Einträgen «Not yet fully translated».
+
+**Schemas:** `name.svg` ist die deutsche Fassung, `name.en.svg` daneben die englische. In beiden Lektionstexten steht `name.svg`; die App wählt selbst. Ohne englische Fassung erscheint die deutsche. Schemas ohne Beschriftung brauchen nur `name.svg`.
+
+**Prüfen:** `npm run pruefe-inhalt` meldet fehlende Übersetzungen als Warnung. Für die Abnahme macht `npm run pruefe-inhalt -- --vollstaendig` Fehler daraus. Überzählige Einträge, ungleich lange Listen und abweichende Zahlen oder Quellen-IDs sind immer Fehler.
+
+**Nach einer Änderung am deutschen Text** die englische Datei mitprüfen. Das Prüfskript erkennt geänderte Zahlen und Quellen, aber keine geänderten Aussagen.
+
 ## Empfohlener Weg
 Die App bildet ihn selbst, je Stufe: Lektionen, Rezepte, Fehlerdiagnose, Praxis, Quiz, Karteikarten. Nichts ist gesperrt.
 
 ## Klassen
-Vereinbart mit der Gestaltung (`docs/GESTALTUNG.md`): `app-kopf`, `app-nav`, `inhaltsverzeichnis`, `bereich`, `kapitel-karte`, `kapitel`, `lektion`, `stufe`, `merksatz`, `tiefe`, `rezept`, `zutaten-tabelle`, `rezept-schritt`, `warum`, `hinweis`, `geschmack`, `schema-bild`, `video-rahmen`, `quiz-frage`, `antwort`, `karteikarte`, `fehler-karte`, `praxis`, `checkliste`, `timer`, `suche`, `fortschritt`, `knopf`, `knopf-reihe`, `quellen-liste`.
+Vereinbart mit der Gestaltung (`docs/GESTALTUNG.md`): `app-kopf`, `app-nav`, `inhaltsverzeichnis`, `bereich`, `kapitel-karte`, `kapitel`, `lektion`, `stufe`, `merksatz`, `tiefe`, `rezept`, `zutaten-tabelle`, `rezept-schritt`, `warum`, `hinweis`, `geschmack`, `schema-bild`, `video-rahmen`, `quiz-frage`, `antwort`, `karteikarte`, `fehler-karte`, `praxis`, `checkliste`, `timer`, `suche`, `fortschritt`, `knopf`, `knopf-reihe`, `quellen-liste`, `sprach-wahl`.
 
 Zusätzlich verwendet:
 
@@ -129,9 +181,12 @@ Zusätzlich verwendet:
 | `tabelle-rahmen` | `<div>` um Tabellen im Lehrtext, waagrecht scrollbar |
 | `timer-leiste` | `<aside>` unter dem Kopf mit laufenden `timer`, auf jeder Seite sichtbar |
 | `erledigt` | Wort «Erledigt» hinter einem Eintrag im Inhaltsverzeichnis |
+| `uebersetzung-fehlt` | `<p>` unter dem Titel oder `<span>` im Inhaltsverzeichnis: «Not yet translated» |
 | `folgt` | Wort «folgt» bei nicht ausgearbeiteten Kapiteln |
 
 ## Technik für Entwickler
 - Schema: `src/inhalt/schema.ts`, Datentypen: `src/inhalt/typen.ts`, Regeln: `src/inhalt/pruefen.ts`. Prüfskript und App lesen dieselbe Beschreibung.
 - `docs/QUELLEN.md` und `docs/VIDEOS.md` werden über die Spalten «ID» und «Status» gelesen. Tabellen ohne beide Spalten zählen nicht. Widersprechen sich zwei Zeilen, gilt die strengere.
+- Oberflächentexte: `src/sprache/de.ts` legt die Schlüssel fest, `src/sprache/en.ts` muss dieselben haben, sonst bricht die Typprüfung ab. Keine sichtbaren Texte direkt in die Ansichten schreiben.
+- Zustand, der einen Sprachwechsel überstehen soll, liegt in `merke()` (`src/app/bausteine.ts`). Der Fortschritt benutzt immer Kennungen oder deutsche Texte als Schlüssel.
 - Beispielinhalt ansehen: `npm run dev:beispiel`.

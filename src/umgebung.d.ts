@@ -1,4 +1,4 @@
 declare module 'virtual:inhalt' {
-  const inhalt: import('./inhalt/typen.ts').Inhalt;
-  export default inhalt;
+  const inhalte: import('./inhalt/typen.ts').Inhalte;
+  export default inhalte;
 }

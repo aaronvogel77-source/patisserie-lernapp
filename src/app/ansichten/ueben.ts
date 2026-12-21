@@ -1,37 +1,41 @@
-import { lies, type Bewertung, type PraxisStand } from '../../fortschritt/modell.ts';
+import { lies, type PraxisStand } from '../../fortschritt/modell.ts';
 import { bewerteKarte, istFaellig } from '../../fortschritt/wiederholung.ts';
-import { STUFEN } from '../../fortschritt/weg.ts';
 import type { Kapitel, Karte, Praxisaufgabe, Stufe } from '../../inhalt/typen.ts';
-import { blaettern, brotkrumen, erledigtKnopf, hinweis, inhalt, knopf, mische, speicher, stufe, type Ansicht } from '../bausteine.ts';
+import { formatDatum, formatZahl, t } from '../../sprache/index.ts';
+import { blaettern, brotkrumen, erledigtKnopf, haupt, hinweis, inhalt, knopf, merke, mische, speicher, stufe, unuebersetzt, type Ansicht } from '../bausteine.ts';
 import { absaetze, h, ohneFormat, quellenVerweis, zeile, type Kind } from '../dom.ts';
 import { starteTimer } from '../timer.ts';
 
 export function fehlerAnsicht(k: Kapitel, s: Stufe): Ansicht {
   const eintraege = k.fehler.filter((f) => f.stufe === s);
-  const produkte = [...new Set(eintraege.map((f) => f.produkt))];
+  // Die Auswahl merkt sich den deutschen Namen, damit sie den Sprachwechsel übersteht.
+  const auswahl = merke('produkt', () => ({ wert: '' }));
+  const schluessel = (id: string) => haupt(k).fehler.find((f) => f.id === id)?.produkt ?? '';
+  const produkte = new Map(eintraege.map((f) => [schluessel(f.id), f.produkt]));
   const liste = h('div', {});
-  const zeige = (produkt: string) => liste.replaceChildren(...eintraege.filter((f) => !produkt || f.produkt === produkt).map((f) =>
+  const zeige = () => liste.replaceChildren(...eintraege.filter((f) => !auswahl.wert || schluessel(f.id) === auswahl.wert).map((f) =>
     h('article', { class: 'fehler-karte' },
       h('h2', {}, zeile(f.fehlerbild, k.id)),
+      unuebersetzt(f),
       h('p', {}, f.produkt),
       h('dl', {},
-        h('dt', {}, 'Ursache'), h('dd', {}, zeile(f.ursache, k.id)),
-        h('dt', {}, 'Rettung'), h('dd', {}, !f.rettbar && h('strong', {}, 'Nicht zu retten. '), zeile(f.rettung, k.id)),
-        h('dt', {}, 'Vorbeugung'), h('dd', {}, zeile(f.vorbeugung, k.id), f.quellen.length > 0 && [' ', quellenVerweis(f.quellen, k.id)])),
-      f.lektionen.length > 0 && h('p', {}, 'Nachlesen: ', f.lektionen.map((id, i) => {
+        h('dt', {}, t.ursache), h('dd', {}, zeile(f.ursache, k.id)),
+        h('dt', {}, t.rettung), h('dd', {}, !f.rettbar && h('strong', {}, `${t.nichtZuRetten} `), zeile(f.rettung, k.id)),
+        h('dt', {}, t.vorbeugung), h('dd', {}, zeile(f.vorbeugung, k.id), f.quellen.length > 0 && [' ', quellenVerweis(f.quellen, k.id)])),
+      f.lektionen.length > 0 && h('p', {}, `${t.nachlesen}: `, f.lektionen.map((id, i) => {
         const l = k.lektionen.find((x) => x.id === id);
         return l && [i ? ', ' : '', h('a', { href: `#/kapitel/${k.id}/lektion/${l.id}` }, l.titel)];
       })))));
-  zeige('');
-  const wahl = h('select', { id: 'produkt', onchange: () => zeige(wahl.value) },
-    h('option', { value: '' }, 'Alle Produkte'), produkte.map((p) => h('option', { value: p }, p)));
+  zeige();
+  const wahl = h('select', { id: 'produkt', onchange: () => { auswahl.wert = wahl.value; zeige(); } },
+    h('option', { value: '' }, t.alleProdukte), [...produkte].map(([wert, name]) => h('option', { value: wert, selected: wert === auswahl.wert }, name)));
   return {
-    titel: 'Fehlerdiagnose',
+    titel: t.fehlerdiagnose,
     elemente: [
       h('article', { class: 'kapitel' }, brotkrumen(k),
-        stufe(s), h('h1', {}, 'Fehlerdiagnose'),
-        h('p', {}, 'Wähle das Produkt und suche das Fehlerbild, das du siehst.'),
-        h('p', {}, h('label', { for: 'produkt' }, 'Produkt '), wahl),
+        stufe(s), h('h1', {}, t.fehlerdiagnose),
+        h('p', {}, t.fehlerAnleitung),
+        h('p', {}, h('label', { for: 'produkt' }, `${t.produkt} `), wahl),
         liste,
         h('p', {}, erledigtKnopf(k, `fehler/${s}`)),
         blaettern(k, `#/kapitel/${k.id}/fehler/${s}`)),
@@ -39,14 +43,13 @@ export function fehlerAnsicht(k: Kapitel, s: Stufe): Ansicht {
   };
 }
 
-const BEWERTUNG: Record<Bewertung, string> = { 0: 'Noch nicht', 1: 'Teilweise', 2: 'Sicher' };
-
 export function praxisAnsicht(k: Kapitel, p: Praxisaufgabe): Ansicht {
   const pfad = `#/kapitel/${k.id}/praxis/${p.id}`;
+  const de = haupt(k).praxis.find((x) => x.id === p.id) ?? p;
   const stand = (): PraxisStand => lies(speicher.eintraege, 'praxis', k.id, p.id) ?? { am: '', haken: [], bewertung: {} };
   const sichere = (neu: Partial<PraxisStand>) => void speicher.setze('praxis', k.id, p.id, { ...stand(), ...neu, am: new Date().toISOString() });
-  const hakenListe = (teil: string, punkte: string[]) => h('ul', { class: 'checkliste' }, punkte.map((punkt) => {
-    const name = `${teil}: ${punkt}`;
+  const hakenListe = (teil: string, punkte: string[], schluessel: string[]) => h('ul', { class: 'checkliste' }, punkte.map((punkt, i) => {
+    const name = `${teil}: ${schluessel[i]}`;
     return h('li', {}, h('label', {},
       h('input', {
         type: 'checkbox', checked: stand().haken.includes(name),
@@ -60,82 +63,107 @@ export function praxisAnsicht(k: Kapitel, p: Praxisaufgabe): Ansicht {
     titel: p.titel,
     elemente: [
       h('article', { class: 'praxis' }, brotkrumen(k),
-        stufe(p.stufe), h('h1', {}, p.titel),
+        stufe(p.stufe), h('h1', {}, p.titel), unuebersetzt(p),
         absaetze(p.ziel, k.id),
-        rezept && h('p', {}, 'Rezept: ', h('a', { href: `#/kapitel/${k.id}/rezept/${rezept.id}` }, rezept.titel)),
-        rezept && rezept.status !== 'freigegeben' && hinweis('entwurf', h('p', {}, 'Das Rezept zu dieser Aufgabe ist noch nicht nachgekocht und freigegeben.')),
-        h('h2', {}, 'Mise en Place'), hakenListe('mise', p.mise_en_place),
-        h('h2', {}, `Zeitplan (total ${total} min)`),
+        rezept && h('p', {}, `${t.arten.rezept}: `, h('a', { href: `#/kapitel/${k.id}/rezept/${rezept.id}` }, rezept.titel)),
+        rezept && rezept.status !== 'freigegeben' && hinweis('entwurf', h('p', {}, t.praxisEntwurf)),
+        h('h2', {}, t.miseEnPlace), hakenListe('mise', p.mise_en_place, de.mise_en_place),
+        h('h2', {}, t.zeitplan(formatZahl(total))),
         h('ol', {}, p.zeitplan.map((z, i) => h('li', {}, h('p', {}, zeile(z.taetigkeit, k.id)),
-          z.minuten !== null && knopf(`Timer ${z.minuten} min starten`, () => starteTimer({ id: `${k.id}/${p.id}/${i}`, name: ohneFormat(z.taetigkeit), pfad }, z.minuten!))))),
-        h('h2', {}, 'Checkliste'), hakenListe('check', p.checkliste),
-        h('p', {}, knopf('Alle Häkchen entfernen', () => {
+          z.minuten !== null && knopf(t.timerStarten(formatZahl(z.minuten)), () => starteTimer({ id: `${k.id}/${p.id}/${i}`, name: ohneFormat(z.taetigkeit), pfad }, z.minuten!))))),
+        h('h2', {}, t.checkliste), hakenListe('check', p.checkliste, de.checkliste),
+        h('p', {}, knopf(t.haekchenEntfernen, () => {
           sichere({ haken: [] });
           document.querySelectorAll<HTMLInputElement>('.checkliste input').forEach((x) => { x.checked = false; });
         })),
-        h('h2', {}, 'Selbstbewertung'),
+        h('h2', {}, t.selbstbewertung),
         p.kriterien.map((kriterium, i) => h('fieldset', { class: 'bewertung' },
           h('legend', {}, zeile(kriterium, k.id)),
           ([0, 1, 2] as const).map((wert) => h('label', {},
             h('input', {
-              type: 'radio', name: `kriterium-${i}`, value: wert, checked: stand().bewertung[kriterium] === wert,
-              onchange: () => sichere({ bewertung: { ...stand().bewertung, [kriterium]: wert } }),
-            }), ` ${BEWERTUNG[wert]} `)))),
+              type: 'radio', name: `kriterium-${i}`, value: wert, checked: stand().bewertung[de.kriterien[i]!] === wert,
+              onchange: () => sichere({ bewertung: { ...stand().bewertung, [de.kriterien[i]!]: wert } }),
+            }), ` ${t.bewertungen[wert]} `)))),
         p.quellen.length > 0 && h('p', {}, quellenVerweis(p.quellen, k.id)),
         blaettern(k, pfad)),
     ],
   };
 }
 
-export function quizAnsicht(k: Kapitel, s: Stufe): Ansicht {
-  const fragen = k.quiz.filter((q) => q.stufe === s);
-  const bereich = h('div', {});
-  const vorher = fragen.map((q) => lies(speicher.eintraege, 'quiz', k.id, q.id)).filter((x) => x !== undefined);
+interface QuizLauf {
+  fragen: string[];
+  /** Gemischte Reihenfolge der Antworten je Frage */
+  folge: Record<string, number[]>;
+  gewaehlt: Record<string, number>;
+}
 
-  const starte = (auswahl: typeof fragen) => {
-    const offen = new Set(auswahl.map((q) => q.id));
-    const falsche = new Set<string>();
+export function quizAnsicht(k: Kapitel, s: Stufe): Ansicht {
+  const alle = k.quiz.filter((q) => q.stufe === s);
+  const neu = (fragen: typeof alle): QuizLauf => ({
+    fragen: fragen.map((q) => q.id), gewaehlt: {}, folge: Object.fromEntries(fragen.map((q) => [q.id, mische(q.antworten.map((_, i) => i))])),
+  });
+  const zustand = merke('quiz', () => {
+    const vorher = alle.map((q) => lies(speicher.eintraege, 'quiz', k.id, q.id)).filter((x) => x !== undefined);
+    return { lauf: neu(alle), vorher: vorher.length ? vorher.filter((x) => x.richtig).length : null };
+  });
+  const bereich = h('div', {});
+
+  const zeichne = () => {
+    const { lauf } = zustand;
+    const fragen = lauf.fragen.map((id) => alle.find((q) => q.id === id)!);
+    const richtig = (q: (typeof alle)[number]) => q.antworten[lauf.gewaehlt[q.id]!]?.richtig === true;
     const ergebnis = h('div', { role: 'status' });
-    bereich.replaceChildren(...auswahl.map((q) => {
-      const zeilen = mische(q.antworten).map((a) => ({
-        a,
-        taste: h('button', { type: 'button', class: 'antwort', onclick: () => antworte(a) }, h('span', {}, ohneFormat(a.text))),
-        grund: h('p', { class: 'begruendung', hidden: true }, zeile(a.begruendung, k.id)),
+    const werteAus = () => {
+      if (fragen.some((q) => lauf.gewaehlt[q.id] === undefined)) return;
+      const falsche = fragen.filter((q) => !richtig(q));
+      const starte = (auswahl: typeof alle) => { zustand.lauf = neu(auswahl); zeichne(); bereich.querySelector<HTMLElement>('.antwort')?.focus(); };
+      ergebnis.replaceChildren(
+        h('p', {}, h('strong', {}, t.quizErgebnis(fragen.length - falsche.length, fragen.length))),
+        h('p', { class: 'knopf-reihe' },
+          falsche.length > 0 && knopf(t.falscheUeben, () => starte(falsche)),
+          knopf(t.alleNochmals, () => starte(alle))));
+    };
+    bereich.replaceChildren(...fragen.map((q) => {
+      const zeilen = lauf.folge[q.id]!.map((i) => ({
+        i, a: q.antworten[i]!,
+        taste: h('button', {
+          type: 'button', class: 'antwort',
+          onclick: () => {
+            lauf.gewaehlt[q.id] = i;
+            void speicher.setze('quiz', k.id, q.id, { am: new Date().toISOString(), richtig: richtig(q) });
+            loeseAuf();
+            werteAus();
+          },
+        }, h('span', {}, ohneFormat(q.antworten[i]!.text))),
+        grund: h('p', { class: 'begruendung', hidden: true }, zeile(q.antworten[i]!.begruendung, k.id)),
       }));
-      const antworte = (gewaehlt: (typeof q.antworten)[number]) => {
+      const ansage = h('p', { role: 'status' });
+      const loeseAuf = () => {
         for (const z of zeilen) {
+          const gewaehlt = z.i === lauf.gewaehlt[q.id];
           z.taste.disabled = true;
           z.grund.hidden = false;
-          if (z.a.richtig || z.a === gewaehlt) {
+          if (z.a.richtig || gewaehlt) {
             z.taste.dataset.ergebnis = z.a.richtig ? 'richtig' : 'falsch';
-            z.taste.append(h('strong', {}, z.a.richtig ? 'Richtig' : 'Falsch'));
+            z.taste.append(h('strong', {}, z.a.richtig ? t.richtig : t.falsch));
           }
-          if (z.a === gewaehlt) z.taste.append(h('span', {}, '(deine Antwort)'));
+          if (gewaehlt) z.taste.append(h('span', {}, t.deineAntwort));
         }
-        ansage.textContent = gewaehlt.richtig ? 'Richtig.' : 'Falsch. Die richtige Antwort ist markiert.';
-        void speicher.setze('quiz', k.id, q.id, { am: new Date().toISOString(), richtig: gewaehlt.richtig });
-        offen.delete(q.id);
-        if (!gewaehlt.richtig) falsche.add(q.id);
-        if (!offen.size) {
-          ergebnis.replaceChildren(
-            h('p', {}, h('strong', {}, `${auswahl.length - falsche.size} von ${auswahl.length} richtig.`)),
-            h('p', { class: 'knopf-reihe' },
-              ...(falsche.size ? [knopf('Falsche nochmals üben', () => starte(fragen.filter((x) => falsche.has(x.id))))] : []),
-              knopf('Alle nochmals', () => starte(fragen))));
-        }
+        ansage.textContent = richtig(q) ? t.antwortRichtig : t.antwortFalsch;
       };
-      const ansage = h('p', { role: 'status' });
-      return h('fieldset', { class: 'quiz-frage' }, h('legend', {}, zeile(q.frage, k.id)),
+      if (lauf.gewaehlt[q.id] !== undefined) loeseAuf();
+      return h('fieldset', { class: 'quiz-frage' }, h('legend', {}, zeile(q.frage, k.id)), unuebersetzt(q),
         zeilen.map((z) => [z.taste, z.grund]), ansage, q.quellen.length > 0 && h('p', {}, quellenVerweis(q.quellen, k.id)));
     }), ergebnis);
+    werteAus();
   };
-  starte(fragen);
+  zeichne();
   return {
-    titel: `Quiz ${STUFEN[s]}`,
+    titel: `${t.quiz} ${t.stufen[s]}`,
     elemente: [
       h('article', { class: 'kapitel' }, brotkrumen(k),
-        stufe(s), h('h1', {}, 'Quiz'),
-        vorher.length > 0 && h('p', { class: 'fortschritt' }, `Letzter Stand: ${vorher.filter((x) => x.richtig).length} von ${fragen.length} richtig`),
+        stufe(s), h('h1', {}, t.quiz),
+        zustand.vorher !== null && h('p', { class: 'fortschritt' }, t.quizStand(zustand.vorher, alle.length)),
         bereich,
         blaettern(k, `#/kapitel/${k.id}/quiz/${s}`)),
     ],
@@ -146,42 +174,44 @@ interface KarteImStapel { kapitel: Kapitel; karte: Karte }
 
 function lernstapel(alle: KarteImStapel[], abschluss: Kind): Kind[] {
   const standVon = (x: KarteImStapel) => lies(speicher.eintraege, 'karte', x.kapitel.id, x.karte.id);
-  const datum = new Intl.DateTimeFormat('de-CH', { day: 'numeric', month: 'long' });
+  const kennung = (x: KarteImStapel) => `${x.kapitel.id}/${x.karte.id}`;
   // Zuerst fällige Wiederholungen, danach neue Karten in der Reihenfolge des Kapitels.
-  const faellig = (auswahl: KarteImStapel[]) => {
-    const f = auswahl.filter((x) => istFaellig(standVon(x)));
-    return [...f.filter(standVon), ...f.filter((x) => !standVon(x))];
+  const faellige = () => {
+    const f = alle.filter((x) => istFaellig(standVon(x)));
+    return [...f.filter(standVon), ...f.filter((x) => !standVon(x))].map(kennung);
   };
-  let stapel = faellig(alle);
+  const zustand = merke('karten', () => ({ stapel: faellige(), offen: false }));
   const rahmen = h('div', {});
   const zeige = (fokus = true) => {
-    const x = stapel[0];
+    const x = alle.find((y) => kennung(y) === zustand.stapel[0]);
     if (!x) {
-      const naechste = alle.map((y) => standVon(y)?.faellig).filter((t) => t !== undefined).sort()[0];
+      const naechste = alle.map((y) => standVon(y)?.faellig).filter((z) => z !== undefined).sort()[0];
       rahmen.replaceChildren(h('p', { tabindex: -1 }, alle.length
-        ? `Für heute ist alles gelernt.${naechste ? ` Nächste Wiederholung: ${datum.format(new Date(naechste))}.` : ''}`
-        : 'Es sind noch keine Karteikarten vorhanden.'),
-      ...(alle.length ? [knopf('Trotzdem alle üben', () => { stapel = mische(alle); zeige(); })] : []),
+        ? `${t.allesGelernt}${naechste ? ` ${t.naechsteWiederholung(formatDatum(new Date(naechste)))}` : ''}` : t.keineKarten),
+      ...(alle.length ? [knopf(t.trotzdemUeben, () => { zustand.stapel = mische(alle.map(kennung)); zeige(); })] : []),
       h('div', {}, abschluss));
     } else {
-      const rest = h('p', { class: 'fortschritt' }, `${stapel.length} ${stapel.length === 1 ? 'Karte' : 'Karten'} übrig`);
+      const { karte, kapitel } = x;
+      const rest = h('p', { class: 'fortschritt' }, t.kartenUebrig(zustand.stapel.length));
+      const hinweisText = unuebersetzt(karte) || '';
       const werte = (gewusst: boolean) => {
-        void speicher.setze('karte', x.kapitel.id, x.karte.id, bewerteKarte(standVon(x), gewusst));
-        stapel = gewusst ? stapel.slice(1) : [...stapel.slice(1), x];
+        void speicher.setze('karte', kapitel.id, karte.id, bewerteKarte(standVon(x), gewusst));
+        const [oben, ...uebrige] = zustand.stapel;
+        zustand.stapel = gewusst ? uebrige : [...uebrige, oben!];
+        zustand.offen = false;
         zeige();
       };
-      const vorne = h('button', {
-        type: 'button', class: 'karteikarte',
-        onclick: () => {
-          rahmen.replaceChildren(rest,
-            h('div', { class: 'karteikarte', 'data-seite': 'hinten', tabindex: -1 },
-              h('p', {}, zeile(x.karte.vorderseite, x.kapitel.id)), h('hr'), h('div', {}, absaetze(x.karte.rueckseite, x.kapitel.id)),
-              x.karte.quellen.length > 0 && h('p', {}, quellenVerweis(x.karte.quellen, x.kapitel.id))),
-            h('p', { class: 'knopf-reihe' }, knopf('Nicht gewusst', () => werte(false)), knopf('Gewusst', () => werte(true), 'primaer')));
-          rahmen.querySelector<HTMLElement>('.karteikarte')!.focus();
-        },
-      }, h('span', {}, ohneFormat(x.karte.vorderseite)), h('small', {}, 'Antippen für die Antwort'));
-      rahmen.replaceChildren(rest, vorne);
+      if (zustand.offen) {
+        rahmen.replaceChildren(rest, hinweisText as Node | string,
+          h('div', { class: 'karteikarte', 'data-seite': 'hinten', tabindex: -1 },
+            h('p', {}, zeile(karte.vorderseite, kapitel.id)), h('hr'), h('div', {}, absaetze(karte.rueckseite, kapitel.id)),
+            karte.quellen.length > 0 && h('p', {}, quellenVerweis(karte.quellen, kapitel.id))),
+          h('p', { class: 'knopf-reihe' }, knopf(t.nichtGewusst, () => werte(false)), knopf(t.gewusst, () => werte(true), 'primaer')));
+      } else {
+        rahmen.replaceChildren(rest, hinweisText as Node | string,
+          h('button', { type: 'button', class: 'karteikarte', onclick: () => { zustand.offen = true; zeige(); } },
+            h('span', {}, ohneFormat(karte.vorderseite)), h('small', {}, t.karteAntippen)));
+      }
     }
     if (fokus) rahmen.querySelector<HTMLElement>('.karteikarte, [tabindex]')?.focus();
   };
@@ -191,8 +221,8 @@ function lernstapel(alle: KarteImStapel[], abschluss: Kind): Kind[] {
 
 export function kartenAnsicht(k: Kapitel, s: Stufe): Ansicht {
   return {
-    titel: `Karteikarten ${STUFEN[s]}`,
-    elemente: [h('article', { class: 'kapitel' }, brotkrumen(k), stufe(s), h('h1', {}, 'Karteikarten'),
+    titel: `${t.karteikarten} ${t.stufen[s]}`,
+    elemente: [h('article', { class: 'kapitel' }, brotkrumen(k), stufe(s), h('h1', {}, t.karteikarten),
       lernstapel(k.karten.filter((c) => c.stufe === s).map((karte) => ({ kapitel: k, karte })), blaettern(k, `#/kapitel/${k.id}/karten/${s}`)))],
   };
 }
@@ -202,9 +232,9 @@ export function wiederholenAnsicht(): Ansicht {
   const gelernt = inhalt.kapitel.flatMap((kapitel) => kapitel.karten
     .filter((c) => lies(speicher.eintraege, 'karte', kapitel.id, c.id)).map((karte) => ({ kapitel, karte })));
   return {
-    titel: 'Karteikarten',
-    elemente: [h('article', { class: 'kapitel' }, h('h1', {}, 'Karteikarten wiederholen'),
-      h('p', {}, 'Hier erscheinen alle Karten, die du in einem Kapitel begonnen hast, in wachsenden Abständen.'),
-      gelernt.length ? lernstapel(gelernt, null) : h('p', {}, 'Du hast noch keine Karten begonnen. Du findest sie am Ende jeder Stufe eines Kapitels.'))],
+    titel: t.karteikarten,
+    elemente: [h('article', { class: 'kapitel' }, h('h1', {}, t.wiederholen),
+      h('p', {}, t.wiederholenText),
+      gelernt.length ? lernstapel(gelernt, null) : h('p', {}, t.keineBegonnen))],
   };
 }

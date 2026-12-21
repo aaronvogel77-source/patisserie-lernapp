@@ -1,43 +1,67 @@
-import inhalt from 'virtual:inhalt';
-import { lernweg, STUFEN } from '../fortschritt/weg.ts';
+import inhalte from 'virtual:inhalt';
 import { lies } from '../fortschritt/modell.ts';
 import { Speicher } from '../fortschritt/speicher.ts';
-import type { Kapitel, Quelle, Stufe } from '../inhalt/typen.ts';
+import { lernweg } from '../fortschritt/weg.ts';
+import { ALLERGENE, ALLERGENE_EN } from '../inhalt/schema.ts';
+import type { Kapitel, Quelle, Stufe, Uebersetzbar } from '../inhalt/typen.ts';
+import { setzeSprache, sprache, t, type Sprache } from '../sprache/index.ts';
 import { absaetze, h, type Kind } from './dom.ts';
 
-export { inhalt };
+/** Inhalt in der aktuellen Sprache */
+export let inhalt = inhalte.de;
+export function wechsleSprache(neu: Sprache) {
+  setzeSprache(neu);
+  inhalt = inhalte[neu];
+}
+/** Deutsche Fassung des Kapitels. Nach ihr richten sich Schlüssel, die aus Texten bestehen. */
+export const haupt = (k: Kapitel) => inhalte.de.kapitel.find((x) => x.id === k.id) ?? k;
+
 export const speicher = new Speicher();
+export const wegVon = (k: Kapitel) => lernweg(k, speicher.eintraege, haupt(k));
+
+let seite = new Map<string, unknown>();
+/** Zustand der offenen Seite, etwa gegebene Antworten. Er bleibt beim Sprachwechsel und endet mit neueSeite(). */
+export function merke<T>(name: string, start: () => T): T {
+  if (!seite.has(name)) seite.set(name, start());
+  return seite.get(name) as T;
+}
+export const neueSeite = () => { seite = new Map(); };
 
 /** Eine Ansicht liefert Titel und Elemente; nachher() läuft, sobald sie im Dokument steht. */
-export interface Ansicht { titel: string; elemente: Kind[]; nachher?: () => void }
+export interface Ansicht { titel: string; elemente: Kind[]; nachher?: (sprachwechsel: boolean) => void }
 
-export const stufe = (s: Stufe) => h('span', { class: 'stufe', 'data-stufe': s }, STUFEN[s]);
+export const stufe = (s: Stufe) => h('span', { class: 'stufe', 'data-stufe': s }, t.stufen[s]);
 
-const HINWEIS_WORT = { tipp: 'Tipp', warnung: 'Achtung', hygiene: 'Hygiene', entwurf: 'Entwurf' };
-export const hinweis = (art: keyof typeof HINWEIS_WORT, ...kinder: Kind[]) =>
-  h('div', { class: 'hinweis', 'data-art': art }, h('strong', {}, HINWEIS_WORT[art]), kinder);
+/** Hinweis, dass hier noch deutscher Text steht */
+export const unuebersetzt = (x: Uebersetzbar): Kind =>
+  x.unuebersetzt && h('p', { class: 'uebersetzung-fehlt' }, x.unuebersetzt === 'alles' ? t.nichtUebersetzt : t.teilweiseUebersetzt);
+/** Sprachangabe für Vorleseprogramme und Silbentrennung, solange nur der deutsche Text da ist */
+export const textSprache = (x: Uebersetzbar) => (x.unuebersetzt === 'alles' ? 'de' : null);
+
+export const hinweis = (art: 'tipp' | 'warnung' | 'hygiene' | 'entwurf', ...kinder: Kind[]) =>
+  h('div', { class: 'hinweis', 'data-art': art }, h('strong', {}, t.hinweise[art]), kinder);
 
 export const knopf = (text: string, onclick: (e: Event) => void, variante: 'primaer' | 'sekundaer' = 'sekundaer') =>
   h('button', { type: 'button', class: 'knopf', 'data-variante': variante, onclick }, text);
 
 export const brotkrumen = (k?: Kapitel) =>
-  h('nav', { class: 'brotkrumen', 'aria-label': 'Pfad' }, h('ol', {},
-    h('li', {}, h('a', { href: '#/' }, 'Inhalt')), k && h('li', {}, h('a', { href: `#/kapitel/${k.id}` }, k.titel))));
+  h('nav', { class: 'brotkrumen', 'aria-label': t.pfad }, h('ol', {},
+    h('li', {}, h('a', { href: '#/' }, t.navigation.inhalt)), k && h('li', {}, h('a', { href: `#/kapitel/${k.id}` }, k.titel))));
 
 export const fortschritt = (fertig: number, total: number) =>
   h('div', { class: 'fortschritt' },
-    h('progress', { value: fertig, max: Math.max(total, 1), 'aria-label': 'Fortschritt' }),
-    fertig === 0 ? 'Noch nicht begonnen' : `${fertig} von ${total} Schritten erledigt`);
+    h('progress', { value: fertig, max: Math.max(total, 1), 'aria-label': t.fortschritt }),
+    fertig === 0 ? t.nichtBegonnen : t.schritteErledigt(fertig, total));
 
 /** «Weiter» zum Schritt, der im empfohlenen Weg auf die aktuelle Seite folgt. */
 export function blaettern(k: Kapitel, pfad: string): Kind {
-  const weg = lernweg(k, speicher.eintraege);
+  const weg = wegVon(k);
   const hier = weg.findIndex((s) => s.pfad === pfad);
   const naechster = hier >= 0 ? weg[hier + 1] : undefined;
-  return h('nav', { class: 'blaettern knopf-reihe', 'aria-label': 'Empfohlener Weg' },
+  return h('nav', { class: 'blaettern knopf-reihe', 'aria-label': t.empfohlenerWeg },
     naechster
-      ? h('a', { class: 'knopf', 'data-variante': 'primaer', href: naechster.pfad }, `Weiter: ${naechster.titel}`)
-      : h('a', { class: 'knopf', 'data-variante': 'primaer', href: `#/kapitel/${k.id}` }, 'Zur Kapitelübersicht'));
+      ? h('a', { class: 'knopf', 'data-variante': 'primaer', href: naechster.pfad }, t.weiter(naechster.titel))
+      : h('a', { class: 'knopf', 'data-variante': 'primaer', href: `#/kapitel/${k.id}` }, t.zurUebersicht));
 }
 
 export function erledigtKnopf(k: Kapitel, id: string): HTMLElement {
@@ -48,7 +72,7 @@ export function erledigtKnopf(k: Kapitel, id: string): HTMLElement {
   });
   const zeichne = () => {
     el.setAttribute('aria-pressed', String(ist()));
-    el.textContent = ist() ? 'Erledigt ✓' : 'Als erledigt markieren';
+    el.textContent = ist() ? `${t.erledigt} ✓` : t.alsErledigt;
   };
   zeichne();
   return el;
@@ -57,35 +81,38 @@ export function erledigtKnopf(k: Kapitel, id: string): HTMLElement {
 export function video(id: string): Kind {
   const v = inhalt.videos[id];
   if (!v) return null;
-  const angaben = [v.kanal, v.sprache, v.dauer].filter(Boolean).join(', ');
-  const hinweisText = h('p', { role: 'status' }, `${angaben ? `${angaben}. ` : ''}Das Video kommt von YouTube und braucht Internet.`);
+  const geladen = merke('videos', () => new Set<string>());
+  const angaben = [v.kanal, t.videosprachen[v.sprache] ?? v.sprache, v.dauer].filter(Boolean).join(', ');
+  const hinweisText = h('p', { role: 'status' }, `${angaben ? `${angaben}. ` : ''}${t.videoHinweis}`);
+  const einbettung = () => h('iframe', {
+    src: `https://www.youtube-nocookie.com/embed/${v.youtube}?rel=0`,
+    title: v.titel,
+    allow: 'encrypted-media; picture-in-picture; fullscreen',
+    allowfullscreen: true,
+    referrerpolicy: 'strict-origin-when-cross-origin',
+  });
   const rahmen = h('div', { class: 'video-rahmen' },
-    h('button', {
+    geladen.has(id) ? einbettung() : h('button', {
       type: 'button',
       onclick: () => {
         if (!navigator.onLine) {
-          hinweisText.textContent = 'Kein Internet. Das Video lässt sich erst mit Verbindung laden.';
+          hinweisText.textContent = t.videoOffline;
           return;
         }
-        rahmen.firstElementChild!.replaceWith(h('iframe', {
-          src: `https://www.youtube-nocookie.com/embed/${v.youtube}?rel=0`,
-          title: v.titel,
-          allow: 'encrypted-media; picture-in-picture; fullscreen',
-          allowfullscreen: true,
-          referrerpolicy: 'strict-origin-when-cross-origin',
-        }));
+        geladen.add(id);
+        rahmen.firstElementChild!.replaceWith(einbettung());
       },
-    }, `Video laden: ${v.titel}`),
+    }, t.videoLaden(v.titel)),
     hinweisText);
   return rahmen;
 }
 
 const quelleText = (id: string, q: Quelle | undefined): Kind[] => [
   h('strong', {}, id), ' ',
-  q ? q.text || 'Ohne Titel' : 'Nicht in der Quellenliste.',
-  q && !q.freigegeben && ' (nicht freigegeben)',
-  q?.links[0] && ['. ', h('a', { href: q.links[0], target: '_blank', rel: 'noopener' }, 'Quelle öffnen')],
-  q?.rechte && h('p', {}, `Rechte: ${q.rechte}`),
+  q ? q.text || t.quelleOhneTitel : t.quelleFehlt,
+  q && !q.freigegeben && ` (${t.quelleNichtFrei})`,
+  q?.links[0] && ['. ', h('a', { href: q.links[0], target: '_blank', rel: 'noopener' }, t.quelleOeffnen)],
+  q?.rechte && h('p', {}, `${t.rechte}: `, h('span', { lang: 'de' }, q.rechte)),
 ];
 export const quellenListe = (ids: string[]) =>
   h('ul', { class: 'quellen-liste' }, ids.map((id) => h('li', { id: `quelle-${id}`, tabindex: -1 }, quelleText(id, inhalt.quellen[id]))));
@@ -94,9 +121,13 @@ export const quellenListe = (ids: string[]) =>
 export const quellenVon = (teil: unknown): string[] => {
   const text = JSON.stringify(teil);
   const ids = [...text.matchAll(/"quellen":\[([^\]]*)\]|\/quellen\/(Q\d+[a-z]*)|\[(Q\d+[a-z]*(?:\s*,\s*Q\d+[a-z]*)*)\]/g)]
-    .flatMap((t) => (t[1] ?? t[2] ?? t[3] ?? '').match(/Q\d+[a-z]*/g) ?? []);
+    .flatMap((x) => (x[1] ?? x[2] ?? x[3] ?? '').match(/Q\d+[a-z]*/g) ?? []);
   return [...new Set(ids)].sort((a, b) => a.localeCompare(b, 'de', { numeric: true }));
 };
+
+/** Allergengruppen stehen immer in der gewählten Sprache da, auch wenn die Übersetzung des Rezepts fehlt. */
+export const allergen = (name: string) =>
+  sprache === 'de' ? name : ALLERGENE.reduce<string>((s, gruppe, i) => (s === gruppe || s.startsWith(`${gruppe} (`) ? s.replace(gruppe, ALLERGENE_EN[i]!) : s), name);
 
 export const abschnitt = (titel: string, text: string, kapitel: string): Kind[] =>
   text ? [h('h3', {}, titel), ...absaetze(text, kapitel)] : [];

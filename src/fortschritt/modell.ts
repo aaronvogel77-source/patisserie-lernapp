@@ -1,7 +1,10 @@
 /** Datenmodell des Fortschritts samt Export und Import, ohne Zugriff auf den Browser. */
+import { t } from '../sprache/index.ts';
+
 export interface Erledigt { am: string; ja: boolean }
 export interface QuizErgebnis { am: string; richtig: boolean }
 export interface KartenStand { am: string; fach: number; faellig: string }
+/** haken und bewertung benutzen immer den deutschen Text, damit der Stand in beiden Sprachen gilt. */
 export interface PraxisStand { am: string; haken: string[]; bewertung: Record<string, Bewertung> }
 export type Bewertung = 0 | 1 | 2;
 export interface EintragNachArt { erledigt: Erledigt; quiz: QuizErgebnis; karte: KartenStand; praxis: PraxisStand }
@@ -34,13 +37,13 @@ const PRUEFUNG: Record<EintragArt, (e: Record<string, unknown>) => boolean> = {
 export function leseExport(text: string): Eintraege {
   let daten: unknown;
   try { daten = JSON.parse(text); }
-  catch { throw new Error('Die Datei ist beschädigt oder keine Fortschrittsdatei.'); }
-  if (!istObjekt(daten) || daten.art !== KENNUNG || !istObjekt(daten.eintraege)) throw new Error('Das ist keine Fortschrittsdatei dieser App.');
-  if (typeof daten.version !== 'number' || daten.version > VERSION) throw new Error('Die Datei stammt aus einer neueren Version der App. Bitte zuerst die App aktualisieren.');
+  catch { throw new Error(t.importBeschaedigt); }
+  if (!istObjekt(daten) || daten.art !== KENNUNG || !istObjekt(daten.eintraege)) throw new Error(t.importFremd);
+  if (typeof daten.version !== 'number' || daten.version > VERSION) throw new Error(t.importNeuer);
   const ergebnis: Eintraege = {};
   for (const [name, e] of Object.entries(daten.eintraege)) {
     const art = name.match(/^(erledigt|quiz|karte|praxis):[^/]+\/.+$/)?.[1] as EintragArt | undefined;
-    if (!art || !istObjekt(e) || !istZeit(e.am) || !PRUEFUNG[art](e)) throw new Error(`Die Datei enthält einen ungültigen Eintrag («${name}»). Es wurde nichts übernommen.`);
+    if (!art || !istObjekt(e) || !istZeit(e.am) || !PRUEFUNG[art](e)) throw new Error(t.importUngueltig(name));
     ergebnis[name] = e as unknown as Eintrag;
   }
   return ergebnis;

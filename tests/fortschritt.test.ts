@@ -6,6 +6,7 @@ import { exportiere, leseExport, neuere, type Eintraege } from '../src/fortschri
 import { ABSTAENDE, bewerteKarte, istFaellig } from '../src/fortschritt/wiederholung.ts';
 import { lernweg } from '../src/fortschritt/weg.ts';
 import { bereiteAuf, leseBestand } from '../src/inhalt/lesen.ts';
+import { ersteSprache, formatZahl, setzeSprache } from '../src/sprache/index.ts';
 
 const JETZT = new Date(2026, 0, 10, 15, 30);
 const TAG = 86_400_000;
@@ -72,4 +73,22 @@ test('Suche: Akzente und Gross/Klein egal, alle Wörter nötig, Titel zuerst', (
   assert.deepEqual(suche(liste, 'CREME').map((t) => t.titel), ['Crème', 'Anderes']);
   assert.deepEqual(suche(liste, 'creme hier').map((t) => t.titel), ['Anderes']);
   assert.deepEqual(suche(liste, '  '), []);
+});
+
+test('Erster Start: Deutsch bei deutschem Browser, sonst Englisch; die Wahl geht vor', () => {
+  assert.deepEqual(['de', 'de-CH', 'DE-at', 'en-US', 'fr-CH', undefined].map((b) => ersteSprache(null, b)), ['de', 'de', 'de', 'en', 'en', 'en']);
+  assert.equal(ersteSprache('en', 'de-CH'), 'en');
+  assert.equal(ersteSprache('de', 'fr'), 'de');
+  assert.equal(ersteSprache('xx', 'de'), 'de');
+});
+test('Fortschritt gilt in beiden Sprachen, Zahlen folgen der Sprache', () => {
+  const en = bereiteAuf(leseBestand(join(import.meta.dirname, 'fixtures/beispiel')), 'en').kapitel[0]!;
+  const am = '2026-01-02T00:00:00.000Z';
+  const stand = { 'praxis:01-testkapitel/testpraxis': { am, haken: [], bewertung: { 'Erstes Testkriterium ist sichtbar erfüllt.': 0 as const, 'Zweites Testkriterium ist sichtbar erfüllt.': 2 as const } } };
+  setzeSprache('en');
+  try {
+    assert.deepEqual(lernweg(en, stand, kapitel).filter((s) => s.fertig).map((s) => s.titel), ['Test task']);
+    assert.equal(formatZahl(1130.5), '1,130.5');
+  } finally { setzeSprache('de'); }
+  assert.match(formatZahl(1130.5), /^1[’']130\.5$/);
 });

@@ -1,0 +1,12 @@
+- id: testfehler-eins
+  produkt: Test product A
+  fehlerbild: Test fault one
+  ursache: Test cause [Q1].
+  rettung: Test rescue.
+  vorbeugung: Test prevention.
+- id: testfehler-zwei
+  produkt: Test product B
+  fehlerbild: Test fault two
+  ursache: Test cause two.
+  rettung: Discard the test product.
+  vorbeugung: Test prevention two.

@@ -1,0 +1,12 @@
+titel: Test chapter
+beschreibung: >-
+  Test data only: no technical statements.
+lernziele:
+  - id: ziel-eins
+    text: I can read the test format.
+  - id: ziel-zwei
+    text: I can display a second level.
+geraete:
+  - name: Test device
+    wozu: for display only
+  - name: Second test device

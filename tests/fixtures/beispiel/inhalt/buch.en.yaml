@@ -1,0 +1,10 @@
+bereiche:
+  - id: test-bereich-a
+    titel: Test area A
+    kapitel:
+      - titel: Test chapter
+      - titel: Empty test chapter
+  - id: test-bereich-b
+    titel: Test area B
+    kapitel:
+      - titel: Planned test chapter

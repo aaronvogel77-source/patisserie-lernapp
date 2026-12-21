@@ -1,0 +1,14 @@
+- id: testpraxis
+  titel: Test task
+  ziel: The test task shows all fields.
+  mise_en_place:
+    - Prepare the test device
+  zeitplan:
+    - taetigkeit: Short test step
+    - taetigkeit: Long test step
+  checkliste:
+    - First test item
+    - Second test item
+  kriterien:
+    - First test criterion is visibly met.
+    - Second test criterion is visibly met.

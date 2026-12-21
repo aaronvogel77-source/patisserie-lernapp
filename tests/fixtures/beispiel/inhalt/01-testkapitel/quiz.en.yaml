@@ -1,0 +1,16 @@
+- id: testfrage-eins
+  frage: Which test answer is correct?
+  antworten:
+    - text: The correct test answer
+      begruendung: Test reason why it is right.
+    - text: The wrong test answer
+      begruendung: Test reason why it is not right.
+    - text: The other wrong test answer
+      begruendung: Another test reason.
+- id: testfrage-zwei
+  frage: Which second test answer is correct?
+  antworten:
+    - text: Second correct test answer
+      begruendung: Test reason.
+    - text: Second wrong test answer
+      begruendung: Test reason.

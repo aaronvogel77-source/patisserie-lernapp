@@ -3,13 +3,16 @@ export type Stufe = 1 | 2 | 3;
 /** Gramm; null bedeutet: in der Inhaltsdatei fehlt eine gültige Zahl. */
 export type Gramm = number | null;
 
+/** In der englischen Fassung gesetzt, solange deutsche Texte durchscheinen. */
+export interface Uebersetzbar { unuebersetzt?: 'alles' | 'teile' }
+
 export interface Mengen { uebung: Gramm; produktion: Gramm }
 
 export interface Lernziel { id: string; stufe: Stufe; text: string }
 export interface Geraet { name: string; wozu: string }
 export interface Bild { datei: string; alt: string; urheber: string; lizenz: string; link: string }
 
-export interface Lektion {
+export interface Lektion extends Uebersetzbar {
   id: string;
   titel: string;
   stufe: Stufe;
@@ -28,7 +31,7 @@ export interface RezeptSchritt { titel: string; text: string; warum: string }
 export interface Geschmack {
   saeure: string; suesse: string; salz: string; bitterkeit: string; umami: string; schaerfe: string; textur: string;
 }
-export interface Rezept {
+export interface Rezept extends Uebersetzbar {
   id: string;
   titel: string;
   stufe: Stufe;
@@ -52,22 +55,22 @@ export interface Rezept {
   quellen: string[];
 }
 
-export interface Fehlerbild {
+export interface Fehlerbild extends Uebersetzbar {
   id: string; stufe: Stufe; produkt: string; fehlerbild: string; ursache: string;
   rettbar: boolean; rettung: string; vorbeugung: string; lektionen: string[]; quellen: string[];
 }
-export interface Praxisaufgabe {
+export interface Praxisaufgabe extends Uebersetzbar {
   id: string; stufe: Stufe; lernziel: string; titel: string; ziel: string; rezept: string;
   mise_en_place: string[]; zeitplan: { taetigkeit: string; minuten: number | null }[];
   checkliste: string[]; kriterien: string[]; quellen: string[];
 }
-export interface Quizfrage {
+export interface Quizfrage extends Uebersetzbar {
   id: string; stufe: Stufe; lernziel: string; frage: string;
   antworten: { text: string; richtig: boolean; begruendung: string }[]; quellen: string[];
 }
-export interface Karte { id: string; stufe: Stufe; lernziel: string; vorderseite: string; rueckseite: string; quellen: string[] }
+export interface Karte extends Uebersetzbar { id: string; stufe: Stufe; lernziel: string; vorderseite: string; rueckseite: string; quellen: string[] }
 
-export interface Kapitel {
+export interface Kapitel extends Uebersetzbar {
   id: string; titel: string; beschreibung: string;
   lernziele: Lernziel[]; geraete: Geraet[]; bilder: Bild[];
   lektionen: Lektion[]; rezepte: Rezept[]; fehler: Fehlerbild[]; praxis: Praxisaufgabe[]; quiz: Quizfrage[]; karten: Karte[];
@@ -86,3 +89,6 @@ export interface Inhalt {
   /** Nur freigegebene Videos */
   videos: Record<string, Video>;
 }
+
+/** Dieselben Kennungen, Mengen und Verweise in jeder Sprache; nur Texte unterscheiden sich. */
+export type Inhalte = Record<'de' | 'en', Inhalt>;

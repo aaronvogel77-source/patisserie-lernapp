@@ -3,7 +3,8 @@
  * pruefe() meldet Mängel, ergaenze() füllt Fehlendes auf, damit die App auch mit unfertigen Dateien läuft.
  */
 export type Feld = (
-  | { art: 'text'; leerErlaubt?: boolean }
+  /** fest: kein übersetzbarer Text, gilt für alle Sprachen */
+  | { art: 'text'; fest?: boolean }
   | { art: 'kennung' }
   | { art: 'gramm' }
   | { art: 'minuten' }
@@ -18,6 +19,7 @@ export type Melder = (pfad: Pfad, text: string) => void;
 
 const text: Feld = { art: 'text' };
 const textOptional: Feld = { art: 'text', optional: true };
+const fest: Feld = { art: 'text', fest: true };
 const kennung: Feld = { art: 'kennung' };
 const stufe: Feld = { art: 'wahl', werte: [1, 2, 3] };
 const liste = (von: Feld, min = 1): Feld => ({ art: 'liste', von, min });
@@ -29,6 +31,11 @@ const mengen = { uebung: { art: 'gramm' }, produktion: { art: 'gramm' } } satisf
 export const ALLERGENE = [
   'Gluten', 'Krebstiere', 'Eier', 'Fische', 'Erdnüsse', 'Soja', 'Milch', 'Hartschalenobst',
   'Sellerie', 'Senf', 'Sesam', 'Sulfite', 'Lupinen', 'Weichtiere',
+] as const;
+/** Englische Schreibweisen in derselben Reihenfolge. */
+export const ALLERGENE_EN = [
+  'Gluten', 'Crustaceans', 'Eggs', 'Fish', 'Peanuts', 'Soya', 'Milk', 'Tree nuts',
+  'Celery', 'Mustard', 'Sesame', 'Sulphites', 'Lupin', 'Molluscs',
 ] as const;
 
 export const BUCH = objekt({
@@ -44,7 +51,7 @@ export const KAPITEL = objekt({
   beschreibung: text,
   lernziele: liste(objekt({ id: kennung, stufe, text })),
   geraete: liste(objekt({ name: text, wozu: textOptional })),
-  bilder: listeOptional(objekt({ datei: text, alt: text, urheber: text, lizenz: text, link: text })),
+  bilder: listeOptional(objekt({ datei: fest, alt: text, urheber: fest, lizenz: fest, link: fest })),
 });
 
 export const LEKTION = objekt({
@@ -82,7 +89,7 @@ export const REZEPT = objekt({
   }),
   allergene: liste(text, 0),
   videos: listeOptional(kennung),
-  bilder: listeOptional(text),
+  bilder: listeOptional(fest),
   quellen: liste(kennung),
 });
 
@@ -198,4 +205,100 @@ export function pruefe(feld: Feld, wert: unknown, melde: Melder, pfad: Pfad = []
       }
     }
   }
+}
+
+/**
+ * Schema der Übersetzungsdatei zu einem Feld: nur übersetzbare Texte, dazu die Kennung, die einen Listeneintrag zuordnet.
+ * null: Das Feld enthält nichts Übersetzbares.
+ */
+export function uebersetzungsSchema(feld: Feld): Feld | null {
+  switch (feld.art) {
+    case 'text': return feld.fest ? null : { art: 'text', optional: true };
+    case 'liste': {
+      const von = uebersetzungsSchema(feld.von);
+      return von && { art: 'liste', von, optional: true };
+    }
+    case 'objekt': {
+      const felder = Object.entries(feld.felder).flatMap(([name, f]) => {
+        const u = uebersetzungsSchema(f);
+        return u ? [[name, u] as const] : [];
+      });
+      if (!felder.length) return null;
+      const schluessel = schluesselVon(feld);
+      return { art: 'objekt', optional: true, felder: { ...(schluessel && { [schluessel]: { ...feld.felder[schluessel]!, optional: false } }), ...Object.fromEntries(felder) } };
+    }
+    default: return null;
+  }
+}
+
+/** Feld, das Listeneinträge beider Sprachen verbindet. Ohne ein solches Feld zählt die Reihenfolge. */
+const schluesselVon = (feld: Feld): 'id' | 'datei' | null =>
+  feld.art !== 'objekt' ? null : Object.hasOwn(feld.felder, 'id') ? 'id' : Object.hasOwn(feld.felder, 'datei') ? 'datei' : null;
+
+const hatText = (feld: Feld, wert: unknown): boolean => {
+  if (istLeer(wert)) return false;
+  switch (feld.art) {
+    case 'text': return !feld.fest;
+    case 'liste': return Array.isArray(wert) && wert.some((w) => hatText(feld.von, w));
+    case 'objekt': return istObjekt(wert) && Object.entries(feld.felder).some(([name, f]) => hatText(f, wert[name]));
+    default: return false;
+  }
+};
+
+export interface Abgleich {
+  /** Deutscher Text ohne Übersetzung. Der Pfad zeigt auf die deutsche Datei. */
+  fehlt: (pfadDe: Pfad) => void;
+  /** Übersetzung, die sich keinem deutschen Text zuordnen lässt. Der Pfad zeigt auf die englische Datei. */
+  verwaist: (pfadEn: Pfad, text: string) => void;
+  /** Zugeordnetes Textpaar */
+  paar?: (pfadEn: Pfad, de: string, en: string) => void;
+}
+
+/** Setzt die englischen Texte in die deutschen Daten ein. Alles andere bleibt aus der deutschen Datei. */
+export function uebertrage(feld: Feld, de: unknown, en: unknown, a: Abgleich, pfadDe: Pfad = [], pfadEn: Pfad = []): unknown {
+  if (!uebersetzungsSchema(feld)) return de;
+  if (!hatText(feld, de)) {
+    if (hatText(feld, en)) a.verwaist(pfadEn, 'Dazu gibt es in der deutschen Datei keinen Text.');
+    return de;
+  }
+  if (!hatText(feld, en)) {
+    a.fehlt(pfadDe);
+    return de;
+  }
+  if (feld.art === 'text') {
+    const [deText, enText] = [String(de).trim(), String(en).trim()];
+    a.paar?.(pfadEn, deText, enText);
+    return enText;
+  }
+  if (feld.art === 'objekt' && istObjekt(de) && istObjekt(en)) {
+    return Object.fromEntries(Object.entries(de).map(([name, wert]) => {
+      const f = feld.felder[name];
+      return [name, f ? uebertrage(f, wert, en[name], a, [...pfadDe, name], [...pfadEn, name]) : wert];
+    }).concat(Object.entries(feld.felder).flatMap(([name, f]) => {
+      if (!Object.hasOwn(de, name) && hatText(f, en[name])) a.verwaist([...pfadEn, name], 'Dazu gibt es in der deutschen Datei keinen Text.');
+      return [];
+    })));
+  }
+  if (feld.art === 'liste' && Array.isArray(de) && Array.isArray(en)) {
+    const schluessel = schluesselVon(feld.von);
+    if (!schluessel) {
+      // Bei ungleicher Länge ist die Zuordnung unsicher; dann bleibt der deutsche Text stehen.
+      if (de.length !== en.length) {
+        a.verwaist(pfadEn, `Die Liste hat ${en.length} Einträge, die deutsche hat ${de.length}. Beide müssen gleich viele in derselben Reihenfolge haben.`);
+        a.fehlt(pfadDe);
+        return de;
+      }
+      return de.map((w, i) => uebertrage(feld.von, w, en[i], a, [...pfadDe, i], [...pfadEn, i]));
+    }
+    const kennung = (w: unknown) => (istObjekt(w) ? w[schluessel] : undefined);
+    en.forEach((w, i) => {
+      if (!de.some((d) => kennung(d) === kennung(w))) a.verwaist([...pfadEn, i], `«${String(kennung(w))}» gibt es in der deutschen Datei nicht (mehr).`);
+    });
+    return de.map((w, i) => {
+      const j = en.findIndex((x) => kennung(x) === kennung(w));
+      return uebertrage(feld.von, w, en[j], a, [...pfadDe, i], [...pfadEn, j]);
+    });
+  }
+  a.fehlt(pfadDe);
+  return de;
 }

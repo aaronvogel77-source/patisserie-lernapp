@@ -44,7 +44,7 @@ export function leseFreigaben(markdown: string): Map<string, Freigabe> {
 
 const spalte = (f: Freigabe, ...namen: string[]) => {
   for (const name of namen) {
-    const treffer = Object.entries(f.zellen).find(([kopf]) => kopf.startsWith(name));
+    const treffer = Object.entries(f.zellen).find(([kopf]) => kopf.split(/\s+/).some((wort) => wort.startsWith(name)));
     if (treffer?.[1]) return ohneFormat(treffer[1].replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g, '$1 $2'));
   }
   return '';

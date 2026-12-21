@@ -1,0 +1,39 @@
+titel: Test recipe
+beschreibung: >-
+  Test data: do not prepare this recipe.
+ergibt:
+  uebung: 2 test portions
+  produktion: 20 test portions
+zutaten:
+  - name: Test ingredient A
+  - name: Test ingredient B
+    hinweis: at room temperature
+  - name: Test ingredient C
+    gruppe: Test group
+geraete:
+  - Test device
+schritte:
+  - titel: First test step
+    text: >-
+      Test instruction: look at everything [Q1].
+    warum: >-
+      Test reason for the first step.
+  - titel: Second test step
+    text: Another test instruction.
+    warum: Test reason for the second step.
+unterschiede_produktion:
+  - Test difference for a large quantity.
+profitipp: Test tip from the professional kitchen.
+resteverwertung: Test text on using leftovers.
+anrichten: Test text on plating.
+geschmack:
+  saeure: Test acidity
+  suesse: Test sweetness
+  salz: Test salt
+  bitterkeit: Test bitterness
+  umami: Test umami
+  schaerfe: Test heat
+  textur: Test texture
+allergene:
+  - Milk
+  - Tree nuts (test nut)

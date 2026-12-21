@@ -4,8 +4,9 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { test } from 'node:test';
-import { bereiteAuf, leseBestand } from '../src/inhalt/lesen.ts';
-import { pruefeBestand, verboteneAngaben } from '../src/inhalt/pruefen.ts';
+import { alsQuelle, leseFreigaben } from '../src/inhalt/freigaben.ts';
+import { bereiteAlleAuf, bereiteAuf, leseBestand } from '../src/inhalt/lesen.ts';
+import { pruefeBestand, unterschiede, verboteneAngaben } from '../src/inhalt/pruefen.ts';
 
 const BEISPIEL = join(import.meta.dirname, 'fixtures/beispiel');
 const K = 'inhalt/01-testkapitel';
@@ -22,7 +23,7 @@ function mitAenderung(datei: string, alt: string | RegExp, neu: string, art = 'f
     assert.notEqual(nachher, vorher, 'Die Änderung im Test greift nicht');
     writeFileSync(join(wurzel, datei), nachher);
     const bestand = leseBestand(wurzel);
-    bereiteAuf(bestand); // darf auch bei fehlerhaftem Inhalt nie abbrechen
+    bereiteAlleAuf(bestand); // darf auch bei fehlerhaftem Inhalt nie abbrechen
     return pruefeBestand(bestand).filter((b) => b.art === art);
   } finally { rmSync(wurzel, { recursive: true }); }
 }
@@ -80,6 +81,10 @@ test('Videos nur mit Freigabe', () => {
   erwarte(mitAenderung(LEKTION, '[V1]', '[V2]'), /«V2» ist nicht freigegeben/);
   erwarte(mitAenderung(LEKTION, '[V1]', '[V9]'), /«V9» steht nicht in docs\/VIDEOS/);
   assert.deepEqual(Object.keys(bereiteAuf(leseBestand(BEISPIEL)).videos), ['V1']);
+});
+test('Lizenz wird auch unter «Gelesene Lizenz» gefunden', () => {
+  const quelle = leseFreigaben('| ID | Quelle | Gelesene Lizenz | Status |\n|---|---|---|---|\n| Q5a | Artikel: https://example.org | CC BY 4.0 | freigegeben |').get('Q5a')!;
+  assert.equal(alsQuelle(quelle).rechte, 'CC BY 4.0');
 });
 test('ß wird gemeldet', () => { erwarte(mitAenderung(LEKTION, 'wichtigste', 'größte'), /«ß» ist nicht erlaubt/, LEKTION); });
 test('Bilder: Datei fehlt, Beschreibung fehlt, Nachweis fehlt', () => {
@@ -153,4 +158,78 @@ test('Prüfskript: Rückgabewert und Meldung', () => {
   assert.equal(fehler.status, 1);
   assert.match(fehler.stdout, /Fehler: inhalt\/Falsch/);
   rmSync(wurzel, { recursive: true });
+});
+
+const REZEPT_EN = REZEPT.replace('.yaml', '.en.yaml');
+const LEKTION_EN = LEKTION.replace('.md', '.en.md');
+
+test('Quelle ohne Unter-ID wird abgelehnt, wenn es Unter-IDs gibt', () => {
+  erwarte(mitAenderung(REZEPT, 'quellen: [Q1]', 'quellen: [Q5]'), /«Q5» ist zu ungenau\. Den Artikel nennen: Q5a, Q5b/);
+  erwarte(mitAenderung(LEKTION, 'Quelle [Q1]. Such', 'Quelle [Q5]. Such'), /«Q5» ist zu ungenau/);
+});
+
+test('Übersetzung: fehlende Datei ist Warnung, mit Schalter Fehler', () => {
+  const bestand = leseBestand(BEISPIEL);
+  const fehlend = (b: ReturnType<typeof pruefeBestand>) => b.filter((x) => /Übersetzung fehlt/.test(x.text)).map((x) => `${x.art} ${x.datei}`);
+  assert.deepEqual(fehlend(pruefeBestand(bestand)), [`warnung ${K}/lektionen/02-zweite-lektion.md`]);
+  assert.deepEqual(fehlend(pruefeBestand(bestand, { vollstaendig: true })), [`fehler ${K}/lektionen/02-zweite-lektion.md`]);
+});
+test('Übersetzung: fehlendes Feld, fehlender Eintrag, fehlender Abschnitt', () => {
+  const feld = erwarte(mitAenderung(REZEPT_EN, /profitipp: .*\n/, '', 'warnung'), /Übersetzung fehlt/, REZEPT_EN);
+  assert.equal(feld.stelle, 'profitipp');
+  erwarte(mitAenderung(`${K}/karten.en.yaml`, /- id: testkarte-zwei[\s\S]*/, '', 'warnung'), /Übersetzung fehlt für «testkarte-zwei»/);
+  erwarte(mitAenderung(LEKTION_EN, /## Professional knowledge[\s\S]*/, '', 'warnung'), /Übersetzung fehlt: Abschnitt «## Professional knowledge»/);
+});
+test('Übersetzung: verwaiste Dateien, Einträge und ungleiche Listen', () => {
+  erwarte(mitAenderung(`${K}/quiz.en.yaml`, 'testfrage-zwei', 'testfrage-drei'), /«testfrage-drei» gibt es in der deutschen Datei nicht/);
+  erwarte(mitAenderung(REZEPT_EN, '  - name: Test ingredient A\n', ''), /Liste hat 2 Einträge, die deutsche hat 3/);
+  erwarte(mitAenderung(`${K}/fehler.en.yaml`, /$/, '- id: neu\n  ursache: Text\n'), /«neu» gibt es in der deutschen Datei nicht/);
+  const wurzel = mkdtempSync(join(tmpdir(), 'lernapp-'));
+  cpSync(BEISPIEL, wurzel, { recursive: true });
+  writeFileSync(join(wurzel, K, 'lektionen/09-weg.en.md'), '---\ntitel: Gone\n---\n');
+  erwarte(pruefeBestand(leseBestand(wurzel)).filter((b) => b.art === 'fehler'), /keine deutsche Datei/, `${K}/lektionen/09-weg.en.md`);
+  rmSync(wurzel, { recursive: true });
+});
+test('Übersetzung: Mengen und Kennzeichen gehören nicht in die englische Datei', () => {
+  erwarte(mitAenderung(REZEPT_EN, '  - name: Test ingredient A', '  - name: Test ingredient A\n    uebung: 100'), /gehört nicht in die englische Datei/, REZEPT_EN);
+  erwarte(mitAenderung(`${K}/quiz.en.yaml`, 'begruendung: Test reason why it is right.', 'begruendung: Test reason why it is right.\n      richtig: ja'), /gehört nicht/);
+});
+test('Übersetzung: Zahlen, Quellen, Bilder und Allergene werden verglichen', () => {
+  erwarte(mitAenderung(LEKTION_EN, '12 °C', '21 °C'), /Zahlen weichen ab \(nur im Deutschen: 12; nur im Englischen: 21\)/, LEKTION_EN);
+  erwarte(mitAenderung(LEKTION_EN, 'meaning [Q1, Q5a]', 'meaning [Q1]'), /Quellen-IDs weichen ab \(nur im Deutschen: Q5a\)/);
+  erwarte(mitAenderung(`${K}/karten.en.yaml`, ' [Q1]', ''), /Quellen-IDs weichen ab/);
+  erwarte(mitAenderung(LEKTION_EN, '(test-schema.svg', '(test-schema.en.svg'), /Dieselben Dateinamen/);
+  erwarte(mitAenderung(REZEPT_EN, '- Milk', '- Eggs'), /«Milch» heisst.*«Milk»/);
+  erwarte(mitAenderung('public/schemas/test-schema.en.svg', 'Test data', 'Test data 5'), /nur im Englischen: 5/);
+});
+test('Zahlenvergleich kennt beide Schreibweisen', () => {
+  assert.deepEqual(unterschiede('2,5 % bei 1’000 g, 82–85 °C', 'at 1,000 g 2.5% and 82 to 85 °C'), []);
+  assert.deepEqual(unterschiede('1. Eins\n2. Zwei, H2O [Q5a]', '- One\n- Two, H2O [Q5a]'), []);
+  assert.equal(unterschiede('85 °C', '185 °C').length, 1);
+  assert.equal(unterschiede('2 mal 3 und 3', '2 times 3').length, 1);
+});
+test('verbotene Angaben im Englischen', () => {
+  for (const x of ['1 tsp salt', '2 tbsp', 'two tablespoons', 'half a cup', 'a cup of flour', '3 cups', 'a pinch of salt', '4 ounces', '8 oz', '2 fl oz', '2 fl. oz.', '3 egg yolks', '185 °F', '1 lb butter', '250 ml', '2 kg']) {
+    assert.equal(verboteneAngaben(x, false, 'en').length, 1, x);
+  }
+  for (const x of ['Serve in a cup', 'Pinch the edges', 'Pound the nuts', '200 g milk at 85 °C', 'An egg sets', 'cupcake', 'the bounce', '3 layers', 'a litter']) {
+    assert.deepEqual(verboteneAngaben(x, false, 'en'), [], x);
+  }
+  assert.equal(verboteneAngaben('to taste', true, 'en').length, 1);
+});
+test('Englischer Inhalt: Texte übersetzt, alles andere aus der deutschen Datei', () => {
+  const bestand = leseBestand(BEISPIEL);
+  const [de, en] = [bereiteAuf(bestand).kapitel[0]!, bereiteAuf(bestand, 'en').kapitel[0]!];
+  const [r, s] = [de.rezepte[0]!, en.rezepte[0]!];
+  assert.equal(s.titel, 'Test recipe');
+  assert.deepEqual(s.zutaten.map((z) => [z.uebung, z.produktion]), r.zutaten.map((z) => [z.uebung, z.produktion]));
+  assert.deepEqual([s.status, s.quellen, s.summe, s.stufe, s.id], [r.status, r.quellen, r.summe, r.stufe, r.id]);
+  assert.deepEqual(en.quiz.map((q) => q.antworten.map((a) => a.richtig)), de.quiz.map((q) => q.antworten.map((a) => a.richtig)));
+  assert.equal(s.unuebersetzt, undefined);
+  assert.equal(en.lektionen[1]!.unuebersetzt, 'alles');
+  assert.equal(en.lektionen[1]!.merksatz, de.lektionen[1]!.merksatz);
+  assert.match(en.lektionen[0]!.erklaerung, /schemas\/test-schema\.en\.svg/);
+  assert.match(de.lektionen[0]!.erklaerung, /schemas\/test-schema\.svg/);
+  assert.match(en.lektionen[0]!.erklaerung, /data-art="warnung"><strong>Caution/);
+  assert.equal(JSON.stringify(de).includes('unuebersetzt'), false);
 });

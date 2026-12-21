@@ -1,0 +1,23 @@
+# Englische Titel zu buch.yaml, gleiche Reihenfolge.
+bereiche:
+  - id: teige-massen-cremen
+    titel: Doughs, sponges and creams
+    kapitel:
+      - titel: Creams and ganache
+      - titel: Doughs
+      - titel: Batters and sponges
+  - id: schokolade-konfiserie
+    titel: Chocolate and confectionery
+    kapitel:
+      - titel: Chocolate
+      - titel: Confectionery
+  - id: glace-sorbet
+    titel: Ice cream and sorbet
+    kapitel:
+      - titel: Ice cream
+      - titel: Sorbet
+  - id: dessertteller-torten
+    titel: Plated desserts and gateaux
+    kapitel:
+      - titel: Plated desserts
+      - titel: Gateaux

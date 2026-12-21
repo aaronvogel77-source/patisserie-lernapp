@@ -1,27 +1,30 @@
 import { exportiere, leseExport } from '../../fortschritt/modell.ts';
-import { lernweg, STUFEN } from '../../fortschritt/weg.ts';
-import { fortschritt, inhalt, knopf, speicher, type Ansicht } from '../bausteine.ts';
+import { sprache, t, type Sprache } from '../../sprache/index.ts';
+import { allergen, fortschritt, inhalt, knopf, merke, speicher, wegVon, type Ansicht } from '../bausteine.ts';
 import { ausHtml, h, ohneFormat, type Kind } from '../dom.ts';
 import { suche, suchwoerter, vereinfache, type SuchEintrag } from '../suche.ts';
 
-let index: SuchEintrag[] | null = null;
+const verzeichnisse = new Map<Sprache, SuchEintrag[]>();
 function suchIndex(): SuchEintrag[] {
+  const vorhanden = verzeichnisse.get(sprache);
+  if (vorhanden) return vorhanden;
   const ausText = (...teile: string[]) => ohneFormat(teile.join(' ')).replace(/\s*\[Q\d[^\]]*\]/g, '').replace(/\s+/g, ' ').trim();
   const ausLektion = (html: string) => (ausHtml(html.replace(/<(p|li|t[dh]|h\d|strong|figcaption|\/strong)\b/g, ' <$1')).textContent ?? '');
-  index ??= inhalt.kapitel.flatMap((k) => {
+  const index = inhalt.kapitel.flatMap((k) => {
     const basis = `#/kapitel/${k.id}`;
     return [
-      { titel: k.titel, ort: 'Kapitel', pfad: basis, text: ausText(k.beschreibung, ...k.lernziele.map((z) => z.text), ...k.geraete.map((g) => `${g.name} ${g.wozu}`)) },
-      ...k.lektionen.map((l) => ({ titel: l.titel, ort: `Lektion, ${STUFEN[l.stufe]}`, pfad: `${basis}/lektion/${l.id}`, text: ausText(...[l.merksatz, l.erklaerung, l.profiwissen].map(ausLektion)) })),
+      { titel: k.titel, ort: t.kapitel, pfad: basis, text: ausText(k.beschreibung, ...k.lernziele.map((z) => z.text), ...k.geraete.map((g) => `${g.name} ${g.wozu}`)) },
+      ...k.lektionen.map((l) => ({ titel: l.titel, ort: `${t.arten.lektion}, ${t.stufen[l.stufe]}`, pfad: `${basis}/lektion/${l.id}`, text: ausText(...[l.merksatz, l.erklaerung, l.profiwissen].map(ausLektion)) })),
       ...k.rezepte.map((r) => ({
-        titel: r.titel, ort: `Rezept, ${STUFEN[r.stufe]}`, pfad: `${basis}/rezept/${r.id}`,
+        titel: r.titel, ort: `${t.arten.rezept}, ${t.stufen[r.stufe]}`, pfad: `${basis}/rezept/${r.id}`,
         text: ausText(r.beschreibung, ...r.zutaten.map((z) => z.name), ...r.schritte.flatMap((s) => [s.titel, s.text, s.warum]), ...r.unterschiede_produktion,
-          r.profitipp, r.haltbarkeit.dauer, r.haltbarkeit.kuehlung, r.resteverwertung, r.anrichten, ...Object.values(r.geschmack), ...r.allergene, ...r.geraete),
+          r.profitipp, r.haltbarkeit.dauer, r.haltbarkeit.kuehlung, r.resteverwertung, r.anrichten, ...Object.values(r.geschmack), ...r.allergene.map(allergen), ...r.geraete),
       })),
-      ...k.fehler.map((f) => ({ titel: ohneFormat(f.fehlerbild), ort: `Fehlerdiagnose, ${f.produkt}`, pfad: `${basis}/fehler/${f.stufe}`, text: ausText(f.ursache, f.rettung, f.vorbeugung) })),
-      ...k.praxis.map((p) => ({ titel: p.titel, ort: `Praxis, ${STUFEN[p.stufe]}`, pfad: `${basis}/praxis/${p.id}`, text: ausText(p.ziel, ...p.checkliste, ...p.kriterien) })),
+      ...k.fehler.map((f) => ({ titel: ohneFormat(f.fehlerbild), ort: `${t.fehlerdiagnose}, ${f.produkt}`, pfad: `${basis}/fehler/${f.stufe}`, text: ausText(f.ursache, f.rettung, f.vorbeugung) })),
+      ...k.praxis.map((p) => ({ titel: p.titel, ort: `${t.arten.praxis}, ${t.stufen[p.stufe]}`, pfad: `${basis}/praxis/${p.id}`, text: ausText(p.ziel, ...p.checkliste, ...p.kriterien) })),
     ];
   });
+  verzeichnisse.set(sprache, index);
   return index;
 }
 
@@ -51,25 +54,27 @@ export function suchAnsicht(anfrage: string): Ansicht {
     const wert = feld.value;
     const liste = suche(suchIndex(), wert);
     const woerter = suchwoerter(wert);
-    anzahl.textContent = !woerter.length ? '' : liste.length ? `${liste.length} Treffer` : 'Keine Treffer. Versuche ein kürzeres Wort.';
+    anzahl.textContent = !woerter.length ? '' : liste.length ? t.treffer(liste.length) : t.keineTreffer;
     treffer.hidden = !liste.length;
-    treffer.replaceChildren(...liste.map((t) => h('li', {}, h('a', { href: t.pfad }, markiere(t.titel, woerter)), h('p', {}, h('small', {}, `${t.ort}. `, markiere(t.auszug, woerter))))));
+    treffer.replaceChildren(...liste.map((x) => h('li', {}, h('a', { href: x.pfad }, markiere(x.titel, woerter)), h('p', {}, h('small', {}, `${x.ort}. `, markiere(x.auszug, woerter))))));
     // Die Anfrage steht in der Adresse, damit «Zurück» wieder zu den Treffern führt.
     history.replaceState(history.state, '', woerter.length ? `#/suche?q=${encodeURIComponent(wert)}` : '#/suche');
   };
-  const feld = h('input', { id: 'suchfeld', type: 'search', value: anfrage, placeholder: 'Begriff eingeben', autocomplete: 'off', oninput: () => zeige() });
+  const feld = h('input', { id: 'suchfeld', type: 'search', value: anfrage, placeholder: t.sucheEingabe, autocomplete: 'off', oninput: () => zeige() });
   return {
-    titel: 'Suche',
-    elemente: [h('h1', {}, 'Suche'), h('div', { class: 'suche', role: 'search' }, h('label', { for: 'suchfeld' }, 'Suche im Buch'), feld, anzahl, treffer)],
-    nachher: () => { zeige(); feld.focus({ preventScroll: true }); },
+    titel: t.suche,
+    elemente: [h('h1', {}, t.suche), h('div', { class: 'suche', role: 'search' }, h('label', { for: 'suchfeld' }, t.sucheImBuch), feld, anzahl, treffer)],
+    nachher: (sprachwechsel) => { zeige(); if (!sprachwechsel) feld.focus({ preventScroll: true }); },
   };
 }
 
 export function fortschrittAnsicht(): Ansicht {
-  const meldung = h('p', { role: 'status' });
+  const text = merke('meldung', (): { lies: () => string } => ({ lies: () => '' }));
+  const meldung = h('p', { role: 'status' }, text.lies());
+  const melde = (neu: () => string) => { text.lies = neu; meldung.textContent = neu(); };
   const uebersicht = h('div', {});
   const zeichne = () => uebersicht.replaceChildren(...inhalt.kapitel.map((k) => {
-    const weg = lernweg(k, speicher.eintraege);
+    const weg = wegVon(k);
     return h('section', {}, h('h2', {}, h('a', { href: `#/kapitel/${k.id}` }, k.titel)), fortschritt(weg.filter((s) => s.fertig).length, weg.length));
   }));
   zeichne();
@@ -81,28 +86,29 @@ export function fortschrittAnsicht(): Ansicht {
       if (!gewaehlt) return;
       try {
         const neu = await speicher.uebernehme(leseExport(await gewaehlt.text()));
-        meldung.textContent = neu ? `Import fertig: ${neu} ${neu === 1 ? 'Eintrag' : 'Einträge'} übernommen.` : 'Import fertig: Dieser Stand war schon vorhanden.';
+        melde(() => (neu ? t.eingelesen(neu) : t.schonVorhanden));
         zeichne();
       } catch (e) {
-        meldung.textContent = `Import nicht möglich. ${(e as Error).message}`;
+        melde(() => t.importFehler((e as Error).message));
       }
     },
   });
   return {
-    titel: 'Fortschritt',
+    titel: t.fortschritt,
     elemente: [h('article', { class: 'kapitel' },
-      h('h1', {}, 'Fortschritt'),
+      h('h1', {}, t.fortschritt),
       uebersicht,
-      h('h2', {}, 'Sichern und übertragen'),
-      h('p', {}, 'Der Fortschritt liegt nur auf diesem Gerät. Sichere ihn als Datei, um ihn zu behalten oder auf ein anderes Gerät zu übertragen. Beim Einlesen gilt je Eintrag der neuere Stand.'),
+      h('h2', {}, t.sichernTitel),
+      h('p', {}, t.sichernText),
       h('p', { class: 'knopf-reihe' },
-        knopf('Als Datei sichern', () => {
+        knopf(t.sichern, () => {
           const url = URL.createObjectURL(new Blob([exportiere(speicher.eintraege)], { type: 'application/json' }));
           h('a', { href: url, download: `patisserie-fortschritt-${new Date().toISOString().slice(0, 10)}.json` }).click();
           window.setTimeout(() => URL.revokeObjectURL(url), 10_000);
-          meldung.textContent = `${Object.keys(speicher.eintraege).length} Einträge gesichert.`;
+          const anzahl = Object.keys(speicher.eintraege).length;
+          melde(() => t.gesichert(anzahl));
         }, 'primaer'),
-        knopf('Aus Datei einlesen', () => datei.click()), datei),
+        knopf(t.einlesen, () => datei.click()), datei),
       meldung)],
   };
 }
