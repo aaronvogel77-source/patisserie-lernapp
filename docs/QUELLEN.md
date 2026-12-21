@@ -20,8 +20,8 @@ Q1 bis Q9 am 21.12.2026 vom Auftraggeber freigegeben. Ergebnis der Prüfung: Abs
 
 | ID | Erreichbarkeit | Urheber | Gelesener Rechtehinweis | Nutzen für Kapitel 1 |
 |---|---|---|---|---|
-| Q1 | Website lehnt automatisierte Abrufe ab (403) | nicht gelesen | nicht gelesen | Offen. Zu lesen: https://opentextbc.ca/modernpastryandplateddesserts/open/download?type=xhtml und https://opentextbc.ca/modernpastryandplateddesserts/chapter/gelatinization/ |
-| Q2 | Website lehnt automatisierte Abrufe ab (403) | nicht gelesen | nicht gelesen | Offen. Zu lesen: https://opentextbc.ca/ingredients/chapter/types-of-thickening-agents/, https://opentextbc.ca/ingredients/chapter/milk-products/, https://opentextbc.ca/ingredients/chapter/composition-and-nutrition/ und https://opentextbc.ca/ingredients/chapter/viscosity/ |
+| Q1 | PDF vom Auftraggeber geliefert (73 Seiten, Fassung vom 13.6.2019), ganz gelesen; die Website lehnt automatisierte Abrufe ab (403) | The BC Cook Articulation Committee, BCcampus, Victoria B.C., 2015; © 2015 go2HR | CC BY 4.0, «except where otherwise noted» (PDF-S. 3). Nennung: «Modern Pastry and Plated Dessert Techniques by The BC Cook Articulation Committee is used under a CC BY 4.0 International Licence.» Bilder sind ausgenommen: viele Fotos stehen unter CC BY-SA, BY-ND, BY-NC oder BY-NC-ND, die Tellerschemas «© Ken Harper» | Gerinnung von Eiermilch, Stärke, Gelatine, Crème anglaise; keine Mengen für Cremen, keine Ganache |
+| Q2 | PDF vom Auftraggeber geliefert (203 Seiten, Fassung vom 13.6.2019); gelesen: Zucker, Fette, Enzyme, Eier, Milchprodukte, Schokolade, Verdickungsmittel. Die Website lehnt automatisierte Abrufe ab (403) | The BC Cook Articulation Committee, BCcampus, Victoria B.C., 2015; © 2015 go2HR | CC BY 4.0, «except where otherwise noted» (PDF-S. 3). Nennung: «Understanding Ingredients for the Canadian Baker by the BC Cook Articulation Committee is used under a CC BY 4.0 Licence.» Ausnahmen: Tabelle 7 CC BY-SA 3.0, einzelne Bilder mit eigener Lizenz | Stärke, Rahmsorten, Eier, Butter, Zuckerarten, Couverture. Produkte und Vorschriften sind kanadisch; kein Ganacheverhältnis |
 | Q3 | Website lehnt automatisierte Abrufe ab (403) | nicht gelesen | nicht gelesen | Für Kapitel 1 nicht nötig |
 | Q4 | gelesen (Startseite) | Harvard John A. Paulson School of Engineering and Applied Sciences | © President and Fellows of Harvard College | Nur Vorträge und Termine, keine Fakten im Text; siehe V7 in `docs/VIDEOS.md` |
 | Q5 | PMC lesbar; mdpi.com lehnt automatisierte Abrufe ab (403) | je Artikel | je Artikel, siehe unten | Theorie zu Stärke, Eigelb, Rahm, Gelatine und Ganache |
@@ -29,6 +29,10 @@ Q1 bis Q9 am 21.12.2026 vom Auftraggeber freigegeben. Ergebnis der Prüfung: Abs
 | Q7 | gelesen, 10 Seiten | Pastry Arts Company, LLC; Rezepte von namentlich genannten Patissiers | «© Copyright 2026 Pastry Arts Company, LLC» | Emulsion, Rahm, Ganache-Bilanz, Rezepte in Gramm |
 | Q8 | gelesen (Seite, nicht die PDF-Dateien) | Verband OBC | kein Hinweis zur Nachnutzung gesehen | Listet Wegleitungen QV 2026 für EBA und EFZ; keine Fakten für das Kapitel |
 | Q9 | gelesen, nur die freigegebene Seite | Callebaut | «© 2021 - 2026 Callebaut. all rights reserved» | Zielbereiche für Rahmenganache |
+| Q10 | **nicht lesbar:** Der Kanton Aargau sperrt den Zugriff (HTTP 473, «Kein Zugriff», «über die Feiertage nicht erreichbar»); Übersicht und Merkblätter 10, 12 und 15 betroffen | nicht gelesen | nicht gelesen | Offen. Nach den Feiertagen erneut abrufen |
+| Q11 | gelesen: Leitfaden (52 PDF-Seiten, November 2021; Kapitel 2, 3.1, 3.2 und zu Milch, Eiern und Süsswaren) auf https://digitalcollection.zhaw.ch/bitstream/11475/23508/3/2021_Spielmann-Prada-etal_BLV-Datierungsleitfaden.pdf, DOI 10.21256/zhaw-23508; dazu die verweisende BLV-Seite https://www.blv.admin.ch/de/lebensmitteletikette | G. Spielmann-Prada et al., ZHAW Wädenswil, im Auftrag des BLV | keine Lizenz: im Archiv steht «Not specified», im Dokument kein Hinweis gesehen; auf der BLV-Seite «© BLV». Nur Fakten und Link | Cremen: 5 °C und Verbrauchsdatum, aw-Grenzen, Allergene; keine Fristen in Tagen. Rechtsstand 1.7.2020 |
+| Q12 | gelesen | Callebaut | wie Q9 | Rechenbeispiel zur Bilanz |
+| Q13 | gelesen | Callebaut | wie Q9 | Freies und gebundenes Wasser |
 
 ### Benutzte Fachartikel (Q5)
 Der Status folgt aus der Freigabe von Q5 für offene Fachartikel auf PMC. Lizenz je Artikel auf der PMC-Seite gelesen.
@@ -48,14 +52,15 @@ Der Status folgt aus der Freigabe von Q5 für offene Fachartikel auf PMC. Lizenz
 Geprüft und nicht benutzt: PMC10326237 (Rahm mit Monoacylglycerinen; keine offene Lizenz, Rechte beim Verlag). PMC13633557 (Gelier- und Schaummittel; Abruf durch Captcha gesperrt, nicht umgangen). «Whipping Creams: Advances in Molecular Composition» (nur auf mdpi.com gefunden, dort gesperrt).
 
 ## Neu vorgeschlagen
-Q10 und Q11 schliessen die Lücke Hygiene und Haltbarkeit in der Schweiz, Q12 und Q13 ergänzen Q9. Per Suche gefunden, nicht geöffnet, nicht als Beleg benutzt.
+Q10 und Q11 schliessen die Lücke Hygiene und Haltbarkeit in der Schweiz, Q12 und Q13 ergänzen Q9. Q10 bis Q13 hat der Auftraggeber am 21.12.2026 freigegeben; Stand der Prüfung unter «Detailprüfung». Q14 ist geöffnet, aber nicht als Beleg benutzt.
 
 | ID | Quelle | Art | Nutzen | Rechte | Status |
 |---|---|---|---|---|---|
 | Q10 | Kanton Aargau, Amt für Verbraucherschutz, Merkblätter zur Lebensmittelsicherheit: https://www.ag.ch/de/themen/gesundheit/lebensmittel-und-umweltsicherheit/lebensmittelsicherheit/merkblaetter-lebensmittelsicherheit, besonders Nr. 10 Kühllagerung, Nr. 12 Lagerung und Haltbarkeitsfristen, Nr. 15 Hygiene bei geschlagenem Rahm | Behörde (nicht in den gewählten Quellenarten) | Kühltemperaturen, Fristen, Rahm | nicht geprüft | freigegeben |
 | Q11 | BLV, Leitfaden zur Reduktion von Lebensmittelverlusten bei der Datierung von Lebensmitteln: über https://www.blv.admin.ch | Behörde (nicht in den gewählten Quellenarten) | Einordnung und Datierung von Cremen | nicht geprüft | freigegeben |
-| Q12 | Callebaut, Ideal Formulation and Balancing Example: https://www.callebaut.com/en/ideal-formulation-and-balancing-example | Hersteller | Rechenbeispiel zur Ganache-Bilanz | nicht geöffnet | freigegeben |
-| Q13 | Callebaut, Extending Shelf Life, Controlling Moisture: https://www.callebaut.com/en/extending-shelf-life-controlling-moisture | Hersteller | Wasseraktivität und Haltbarkeit | nicht geöffnet | freigegeben |
+| Q12 | Callebaut, Ideal Formulation and Balancing Example: https://www.callebaut.com/en/ideal-formulation-and-balancing-example | Hersteller | Rechenbeispiel zur Ganache-Bilanz | gelesen, nur Fakten und Link | freigegeben |
+| Q13 | Callebaut, Extending Shelf Life, Controlling Moisture: https://www.callebaut.com/en/extending-shelf-life-controlling-moisture | Hersteller | Wasseraktivität und Haltbarkeit | gelesen, nur Fakten und Link | freigegeben |
+| Q14 | BLV, Informationsschreiben 2025/4.1 (Abgabe nach MHD, Einfrieren vor Ablauf des Verbrauchsdatums): https://www.blv.admin.ch/dam/de/sd-web/IUieIfx28tcn/informationsschreiben-2025-4-1-de.pdf, 2019/3.4 (offen verkaufte Lebensmittel, Allergene): https://www.blv.admin.ch/dam/de/sd-web/cNAn86ge8ELh/d%20Informationsschreiben%202019_3.4_%20Offen%20in%20Verkehr%20gebrachte%20Lebensmittel%20-%20Interpretation%20und%20Informationsvorgabe.pdf und Seite Hygiene im Umgang mit Lebensmitteln: https://www.blv.admin.ch/de/hygiene-im-umgang-mit-lebensmitteln | Behörde | Einfrieren mit Verbrauchsdatum, Allergenauskunft im Offenverkauf, allgemeine Küchenhygiene; keine Fristen für Cremen | «© BLV» auf der Hygieneseite | vorgeschlagen |
 
 ## Lücken
 - Frei zugängliche Rezepte von Richemont oder vom Schweizerischen Bäcker-Confiseurmeister-Verband wurden nicht gefunden.

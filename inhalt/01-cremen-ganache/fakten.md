@@ -1,9 +1,21 @@
 # Fakten zu Kapitel 1: Cremen und Ganache
 
+## Neu am 21.12.2026
+Nur diese Punkte sind nach der ersten Fassung dazugekommen:
+1. **Thema 14, Hygiene und Haltbarkeit:** Patisseriewaren nennt das BLV als Beispiel für Lebensmittel mit Verbrauchsdatum; Allergenpflicht. **Weiterhin keine Fristen in Tagen und keine Kühltemperatur für Cremen.** `haltbarkeit` bleibt «offen».
+2. **Thema 15, Ganache bilanzieren:** vollständiges Rechenbeispiel aus Q12 mit Korrektur, Wasseraktivität aus Q13.
+3. **Widerspruch 5 (Zucker) weitgehend geklärt:** 30 % ist ein Mindestwert. Betrifft Thema 11 und Lektion 12.
+4. **Neue Widersprüche 9 bis 11:** Kakaobutter bis 26 oder 33 %, Schokoladenmenge und Milchfettzeile in Q12.
+5. **Lücken:** Einträge zu Hygiene (Stufe 1) und Ganache-Zielbereichen (Stufe 3) nachgeführt.
+6. **Themen 16 bis 21, Q1 und Q2:** Beide Bücher liegen jetzt als PDF vor. Neu belegt sind Gerinnungsbereich der Eiermilch, Klumpen und Stärkegeschmack, Rahmsorten, Überschlagen, Gelatinedosierung, Enzyme, Lecithin, Buttertemperatur, Zuckerarten.
+7. **Thema 22, Leitfaden Q11 gelesen:** Cremen sind bei 5 °C mit Verbrauchsdatum eingeordnet. **Weiterhin keine Frist in Tagen**; `haltbarkeit` bleibt «offen».
+8. **Widersprüche:** 1 und 2 geklärt, 3 teilweise; 12 bis 18 neu.
+9. **Lücken:** gelöste Punkte sind mit «Gelöst» oder «Teilweise gelöst» gekennzeichnet.
+
 Stand 21.12.2026. Jede Aussage stammt aus einer geöffneten Seite. Lizenzen und Links der Artikel Q5a bis Q5i stehen in `docs/QUELLEN.md`.
 - «Berechnet» heisst: von quellen-scout aus den Mengen der Quelle umgerechnet und gerundet.
 - Zahlen aus einem einzelnen Rezept zeigen, wie ein Profi arbeitet. Sie sind keine allgemeine Regel.
-- Q1 und Q2 waren nicht lesbar. Hygiene und Haltbarkeit der Cremen sind nicht belegt (siehe «Lücken»).
+- Q1 und Q2 waren nicht lesbar. Hygiene und Haltbarkeit der Cremen sind nicht belegt (siehe Thema 14 und «Lücken»). **Überholt am 21.12.2026:** Q1 und Q2 sind gelesen (Themen 16 bis 21), ebenso der Leitfaden Q11 (Thema 22). Fristen in Tagen fehlen weiterhin.
 
 ## Fundstellen der Seiten aus Q6 und Q7
 | Kürzel | Seite |
@@ -176,38 +188,210 @@ Diese Angaben ersetzen keine Haltbarkeitsprüfung im eigenen Betrieb.
 | Riss in der gefüllten Praline | hohe Wasseraktivität, Feuchte wandert | aw der Füllung senken | [Q5a] Abschnitt 4.1.1 |
 | Fettreif auf der Praline | Öl der Füllung wandert in die Hülle | Kakaobutter stabil in Beta-V kristallisieren | [Q5a] Abschnitt 4.1.2 |
 
+## 14. Hygiene und Haltbarkeit (neu)
+Fundstelle für alle Punkte: BLV, «Informationen auf der Lebensmitteletikette», https://www.blv.admin.ch/de/lebensmitteletikette, gelesen am 21.12.2026, auf der Seite kein Stand gesehen. Das ist die BLV-Seite, die auf den Leitfaden Q11 verweist; der Leitfaden selbst ist nicht gelesen. Sie beschreibt Regeln für die Kennzeichnung durch Betriebe, nicht für Haushalte.
+
+| Aussage | Art | Fundstelle |
+|---|---|---|
+| Ein Verbrauchsdatum ist bei besonders empfindlichen Lebensmitteln nötig, in denen sich krankmachende Keime vermehren können. Diese müssen zusätzlich gekühlt gelagert werden. [Q11] | Vorschrift, vom BLV zusammengefasst | Abschnitt 3, «Verbrauchsdatum» |
+| Patisseriewaren stehen in der Liste der Beispiele für Lebensmittel mit Verbrauchsdatum. Cremen sind nicht einzeln genannt. [Q11] | Beispiel | Abschnitt 3, «Verbrauchsdatum» |
+| Nach Ablauf des Verbrauchsdatums darf das Produkt weder abgegeben noch verarbeitet werden, auch wenn Geruch, Aussehen und Geschmack unauffällig sind. [Q11] | Vorschrift, vom BLV zusammengefasst | Abschnitt 3, «Verbrauchsdatum» |
+| Welche Datierung passt, hängt von Rezeptur, Herstellverfahren und Haltbarkeitsrisiko ab. Eine allgemeingültige Regel gibt es nicht. [Q11] | Erläuterung | Abschnitt 3 |
+| Eier sind ein Beispiel für Lebensmittel mit Mindesthaltbarkeitsdatum. Zu rohen oder schwach erhitzten Eiern in Cremen sagt die Seite nichts. [Q11] | Beispiel | Abschnitt 3, «Mindesthaltbarkeitsdatum» |
+| Kennzeichnungspflichtige Allergene, die in diesem Kapitel vorkommen können: Eier, Milch einschliesslich Laktose, Hartschalenobst mit Namen der Art (z. B. Haselnuss), glutenhaltiges Getreide, Sojabohnen (z. B. Sojalecithin), Erdnüsse, Sulfite über 10 mg/kg. [Q11] | Vorschrift; Auswahl für das Kapitel durch quellen-scout | Abschnitt 2, «Informationen für Allergikerinnen und Allergiker» |
+| Allergene müssen in der Zutatenliste hervorgehoben sein, z. B. fett. Die Herkunft ist zu nennen: «Sojalecithin», nicht nur «Lecithin». [Q11] | Vorschrift | Abschnitt 2 |
+
+Nicht belegt: Kühltemperatur für Cremen, Abkühlzeit, Fristen in Tagen, Hygiene bei geschlagenem Rahm, rohe Eier. Q10 war nicht lesbar, der Leitfaden Q11 liegt auf einem gesperrten Host. **Nachgeführt 21.12.2026:** Der Leitfaden Q11 ist jetzt gelesen, siehe Thema 22. Er nennt eine Lagertemperatur, aber keine Frist in Tagen.
+
+## 15. Ganache bilanzieren: Rechenbeispiel und Wasseraktivität (neu)
+**Ausgangsrezept Rahmenganache dunkel, 1300 g** [Q12] («Sample Recipe» bis «Recipe Analysis»): 500 g Rahm mit 36 % Fett, 50 g Glucosesirup DE 40, 650 g Schokolade 66 %, 100 g Butter.
+
+Rechenweg: Anteil der Zutat im Rezept mal Gehalt der Zutat, dann zusammenzählen. Beispiel Wasser aus Rahm: 38.4 % x 0.58 = 22.3 %. [Q12]
+
+Verwendete Gehalte [Q12]:
+
+| Zutat | Wasser | Zucker | Kakaobutter | Milchfett |
+|---|---|---|---|---|
+| Rahm | 58 % | 0 % | 0 % | 36 % |
+| Glucosesirup DE 40 | 22 % | 78 % | 0 % | 0 % |
+| Schokolade 66 % | 0 % | 30 % | 40 % | 0 % |
+| Butter | 18 % | 0 % | 0 % | 82 % |
+
+| Bestandteil | Ausgangsrezept [Q12] | Verbessert [Q12] | Ziel laut Q12 |
+|---|---|---|---|
+| Wasser | 24.5 % | 19.8 % | höchstens 20 % |
+| Zucker | 18 % | 29.8 % | mindestens 30 % |
+| Kakaobutter | 20 % | 20.8 % | 10 bis 26 % |
+| Milchfett | 20.1 % | 14.1 % | höchstens 15 % |
+| Gesamtfett | 40.1 % | 34.8 % | 40 % |
+
+- Deutung der Quelle: Das Ausgangsrezept schmeckt wegen des tiefen Zuckergehalts eher bitter, wegen des Milchfetts buttrig, und hält wegen viel Wasser und wenig Zucker nur kurz. [Q12] («Recipe Analysis»)
+- **Verbessertes Rezept:** 350 g Rahm, 115 g Glucosesirup, 115 g Invertzucker, 3 g Salz, 50 g geklärte Butter, 20 g Kakaobutter und Schokolade. Die Quelle druckt 650 g Schokolade, ihre Prozente ergeben aber 600 g (berechnet, Summe 1253 g). Siehe Widerspruch 10. [Q12] («Side-by-Side Comparison»)
+- Hebel im verbesserten Rezept: weniger Rahm, geklärte statt frische Butter, mehr Zuckerarten, etwas Kakaobutter. [Q12]
+- Entscheidend für den Verderb ist das freie Wasser, nicht der gesamte Wassergehalt. Zwei Massen mit je 20 % Wasser können aw 0.750 und 0.900 haben (Beispiel der Quelle). [Q13] («Extending Shelf Life: Binding Moisture»)
+- Zucker binden Wasser. Die Quelle empfiehlt Glucose, Sorbit und Glycerin, weil sie wenig süssen. [Q13] («Ingredients That Bind Moisture»; Glycerin ist chemisch kein Zucker, die Quelle ordnet es dort ein)
+- Auch Salz, Alkohol, Säuren, Fasern und Proteine binden Wasser. [Q13]
+- Zielbereiche in Q13: wie in Q9, beim Zucker aber «35 -30% Minimum». [Q13] («Ideal Dark Chocolate Framed Ganache Formulation»)
+- Q12 und Q13 behandeln nur dunkle Rahmenganache. Zu Milch-, weisser, Spritz- oder Giessganache enthalten sie keine Zielwerte.
+
+## 16. Eiermilch und Eier (neu, Q1 und Q2)
+Fundstellen in den Themen 16 bis 21: Kapitelnummer des Buchs und PDF-Seite. «S.» meint immer die PDF-Seite, nicht die gedruckte Zahl.
+
+- Gerinnung heisst: Flüssiges Eiweiss wird fest. Der Vorgang lässt sich nicht rückgängig machen. [Q1] (Kap. 1, S. 11)
+- Getrennt erhitzt gerinnt Eiweiss bei 60 bis 65 °C, Eigelb bei 62 bis 70 °C. [Q1] (Kap. 1, S. 11)
+- In andere Flüssigkeiten gemischt, gerinnen Eier erst bei höherer Temperatur. [Q1] (Kap. 1, S. 11)
+- **Eine Mischung aus Ei, Milch und Zucker dickt bei 80 bis 85 °C. Bei 88 bis 90 °C beginnt sie zu gerinnen.** [Q1] (Kap. 1, S. 11)
+- Crème anglaise unter Rühren erhitzen und nicht über 85 °C bringen. Zu viel Hitze macht daraus Rührei. [Q1] (Kap. 9, S. 45)
+- Im Wasserbad (Sous-vide) genügen 82 °C: Wärmer wird die Masse nicht, sie kann also nicht überhitzen. [Q1] (Kap. 5, S. 33)
+- Crème anglaise ist eine giessbare Sauce aus Eiern, Zucker und Milch **oder** Rahm, warm oder kalt serviert. Klassisch ist Vanille. Mengen nennt die Quelle nicht. [Q1] (Kap. 9, S. 45)
+- Mit mehr Eigelb und Rahm wird sie zur Basis für Glace, mit mehr Eigelb, Gelatine und geschlagenem Rahm zur Bavaroise. [Q1] (Kap. 9, S. 45)
+- Angleichen: heisse Flüssigkeit langsam zum Eigelb geben, damit es nicht zu schnell gart. [Q1] (Key Terms, «tempering», S. 67)
+- Aufgaben der Eier: binden, dicken, emulgieren, lockern, Geschmack und Farbe geben. [Q2] (Kap. 43, S. 110)
+- Zusammensetzung in Prozent: Vollei 73 Wasser, 13.3 Protein, 11.5 Fett. Eigelb 49 Wasser, 16.7 Protein, 31.6 Fett. Eiweiss 86 Wasser, 11.6 Protein, 0.2 Fett. [Q2] (Kap. 41, Tabelle 13, S. 106)
+- Das Buch rechnet beim Trennen eines kanadischen «Large»-Eis (mindestens 56 g mit Schale) mit rund 30 g Eiweiss und 20 g Eigelb. **Kanadische Grösse**; in Rezepten wägen. [Q2] (Kap. 40 und 41, S. 104 und 107)
+- Tiefgekühltes Eigelb enthält dort 10 % Zucker. Schweizer Produkt am Etikett prüfen, sonst stimmt der Zucker im Rezept nicht. [Q2] (Kap. 42, S. 108; kanadisches Produkt)
+
+## 17. Stärke: Klumpen, Stärkegeschmack, Dosierung (neu, Q1 und Q2)
+- **Klumpen:** Bindemittel nehmen Wasser nicht sofort auf, sondern quellen und verkleben dabei leicht. Darum zuerst verteilen. [Q1] (Kap. 2, S. 13)
+- **Vorbeugen:** Stärke mit einem Teil der kalten Flüssigkeit anrühren oder trocken mit Zucker mischen. Auch ein Mixer hilft beim Verteilen. [Q1] (Kap. 2, S. 13)
+- Die angerührte Stärke unter Rühren mit dem Schwingbesen in die leicht kochende Flüssigkeit geben, dann köcheln, bis kein Stärkegeschmack mehr da ist. [Q1] (Kap. 2, Tabelle 1, S. 15)
+- Maisstärke löst sich in kaltem Wasser nicht und setzt sich ab. [Q2] (Kap. 66, S. 155)
+- Verkleisterung von Maisstärke: Beginn bei etwa 60 °C, abgeschlossen beim Siedepunkt. [Q2] (Kap. 66, S. 155)
+- **Zu viel Zucker beim Kochen:** Die Körner quellen nicht fertig. Folge: dünn, matt, Getreidegeschmack. Abhilfe: einen Teil des Zuckers erst nach dem Verkleistern zugeben. [Q2] (Kap. 66, S. 155)
+- Richtwert der Quelle für Füllungen: rund 1500 g Zucker je 500 g Stärke mitkochen, also höchstens etwa 3:1. [Q2] (Kap. 66, S. 155). Zum Vergleich, berechnet aus Thema 5: Rouzaud 2.0, Druskin 2.5, Nemechek 3.2.
+- Ei, Fett und Milchpulver bremsen das Quellen ebenfalls. [Q2] (Kap. 66, S. 155)
+- Säure schwächt die Bindung. Bei sauren Früchten zuerst die Stärke kochen, die Früchte danach zugeben. [Q2] (Kap. 66, S. 155)
+- **Zu lange heiss gehalten, wird eine Maisstärkecreme wieder dünn.** [Q1] (Kap. 2, Tabelle 1, S. 15)
+- Gekochte Maisstärke dickt beim Abkühlen nach und bildet ein schnittfestes Gel, das beim Erwärmen nicht schmilzt. [Q1] (Kap. 2, S. 13 und 15)
+- Wachsmaisstärke bleibt klar, dickt beim Abkühlen nicht nach, geliert kalt nicht und verträgt Hitze und Tiefkühlen. [Q1] (Kap. 2, Tabelle 1, S. 15)
+- Vorverkleisterte Stärke bindet ohne Kochen. Zuerst mit Zucker mischen, sonst klumpt sie sofort. [Q2] (Kap. 66, S. 155)
+- Dosierung je 1000 g Flüssigkeit: 20 bis 40 g Stärke zum Dicken von Saucen [Q1] (Kap. 2, Tabelle 1, S. 15), rund 100 g für Wasser oder Fruchtsaft in Füllungen [Q2] (Kap. 66, S. 155). Siehe Widerspruch 13.
+
+## 18. Rahm: Sorten und Schlagen (neu, Q1 und Q2)
+**Kanadische Sorten, nicht auf die Schweiz übertragen.** Massgebend ist der Fettgehalt auf der Packung.
+
+| Kanadische Bezeichnung | Milchfett | Verwendung laut Quelle |
+|---|---|---|
+| Whipping cream | ab 32 % (Text: 32 bis 36 %) | schlagen, dressieren, Cremen, Konfiserie |
+| Heavy cream | ab 36 % | wie oben |
+| Table cream | 18 % | Kaffee, Saucen |
+| Half-and-half | 10 bis 12 % | Kaffee, Custards, Glacemix |
+| Light cream | 5 bis 10 % (Text: 5 bis 6 %) | Kaffee |
+
+Fundstelle der Tabelle: [Q2] (Kap. 47, Tabelle 16, S. 117).
+- Liegt der Fettgehalt deutlich unter 32 bis 36 %, lässt sich der Rahm nicht schlagen. [Q2] (Kap. 47, S. 117)
+- Am besten schlägt kalter Rahm, der 48 bis 60 Stunden alt ist. Eine Temperatur nennt die Quelle nicht. [Q2] (Kap. 47, S. 117)
+- Zucker, Aroma und Rahmfestiger kommen während des Schlagens dazu. Vorher die Zutatenliste lesen: Manche Rahme enthalten schon Carrageen. [Q2] (Kap. 47, S. 117)
+- Crème Chantilly ist geschlagener Rahm mit Zucker und Vanille. Mengen nennt die Quelle nicht. [Q1] (Kap. 9, S. 46)
+- **Überschlagen:** Wird Rahm zu lange geschlagen, trennen sich die Fettteilchen von der Buttermilch. So entsteht Butter. [Q2] (Kap. 27, «Butter», S. 75)
+- Zu langes Schlagen kann einen Schaum zerstören, vor allem ohne Festiger. [Q1] (Kap. 4, «Foam», S. 22)
+- Gelatine dient auch als Festiger für Schlagrahm und Mousse. [Q1] (Kap. 2, S. 16)
+- Mascarpone ist mit Säure und Hitze (85 °C) gedickter Rahm. [Q2] (Kap. 51, S. 127). Die Fettangabe der Quelle (60 bis 75 %, Tabelle 18) nicht übernehmen, sondern das Etikett lesen.
+
+## 19. Gelatine, Enzyme und andere Geliermittel (neu, Q1 und Q2)
+- **Dosierung:** 15 bis 30 g Gelatine festigen 1 Liter Flüssigkeit zu einem klaren, festen Gel. [Q1] (Kap. 2, Tabelle 1, S. 16). Q2 nennt 1 %, also rund 10 g je 1000 g. [Q2] (Kap. 66, S. 156). Beide nennen keinen Bloom-Wert; siehe Widerspruch 14.
+- Pulver oder Blätter in kaltem Wasser quellen lassen, dann mit Wärme auflösen. Fest wird die Gelatine in der Kälte. [Q1] (Kap. 2, Tabelle 1, S. 16)
+- Gelatinegele schmelzen beim Erwärmen und werden beim Kühlen wieder fest. [Q1] (Kap. 2, S. 13 und 16)
+- Säure schwächt die Gelierkraft. [Q2] (Kap. 66, S. 156)
+- Viele Betriebe bevorzugen Blattgelatine, weil ihre Stärke verlässlicher ist. [Q2] (Kap. 66, S. 157)
+- Gelatine stammt von Tieren (Knochen, Bindegewebe, Haut). [Q2] (Kap. 66, S. 156)
+- Agar-Agar geliert bei rund 40 °C und schmilzt erst bei 85 °C. [Q1] (Kap. 2, S. 17). Q2 empfiehlt 1 % für ein festes Gel. [Q2] (Kap. 66, S. 156)
+- **Enzyme** lösen je eine bestimmte chemische Veränderung aus. Papain aus der Papaya macht Fleisch zart. [Q2] (Kap. 33, S. 92). Dass Papain auch Gelatine abbaut, sagt die Quelle nicht.
+- Amylase (Diastase) baut Stärke ab und wird im Teig bei 77 °C zerstört. [Q2] (Kap. 33, S. 92). Das gilt für Getreideamylase im Brot; Eigelb nennt die Quelle nicht.
+- Enzyme roher Früchte können eine Bindung aus vorverkleisterter Stärke wieder abbauen. Für längere Lagerung gekochte Stärke verwenden. [Q2] (Kap. 66, S. 156)
+
+## 20. Emulgatoren, Butter und Zuckerarten (neu, Q1 und Q2)
+- Ein Emulgator hilft, Stoffe stabil zu verbinden, die sich sonst nicht mischen, etwa Öl und Wasser. Lecithin im Eigelb ist ein natürlicher Emulgator. [Q2] (Kap. 25, S. 70; Kap. 43, S. 110)
+- Sojalecithin löst sich schlecht in Wasser und lässt sich direkt in die Flüssigkeit rühren. Es stabilisiert auch Schäume. [Q1] (Kap. 4, «Soy lecithin», S. 30)
+- Homogenisierte Milch ist eine stabile Emulsion: Eine Hülle aus Milchproteinen und Emulgatoren hält die Fetttröpfchen getrennt. [Q2] (Kap. 46, S. 116)
+- Butter lässt sich bei 18 bis 20 °C gut verarbeiten. Bei 10 °C ist sie fast zu hart, bei 27 °C zu weich. [Q2] (Kap. 27, S. 75; Kap. 28, S. 81)
+- Zum Aufschlagen soll Butter 65 °F haben, das sind 18 °C, bei mittlerer Geschwindigkeit. Als Arbeitstemperatur gelten rund 20 °C. [Q7] (Q7-Fette; auf Hinweis des fachpruefers nachgetragen)
+- Kokosfett festigt Buttercremen. [Q2] (Kap. 27, S. 79)
+- Invertzucker besteht aus 38 % Dextrose, 38 % Fructose und 24 % Wasser. [Q2] (Kap. 16, S. 51; Tabelle 2 nennt 23 % Wasser, S. 52)
+- Honig: im Mittel 40 % Fructose, 35 % Dextrose, 15 % Wasser. [Q2] (Kap. 20, S. 59)
+- Glucosesirup (Corn syrup) hat rund 80 % Trockenmasse. [Q2] (Kap. 19, Tabelle 4, S. 57)
+- Süsskraft, Saccharose gleich 1.00: Fructose 1.73, Invertzucker 1.30, Dextrose 0.74 bis 0.80, Sorbit 0.60, Lactose 0.16. [Q2] (Kap. 16, Tabelle 3, S. 53)
+- Glucose bremst das Kristallisieren von Zucker und hält Feuchtigkeit. [Q2] (Kap. 19, S. 57). Auch Säure und Fett bremsen es. [Q1] (Kap. 3, S. 18)
+- Staubzucker enthält in Kanada 3 bis 5 % Stärke, teils Weizenstärke, und ist dann nicht glutenfrei. Schweizer Produkt am Etikett prüfen. [Q2] (Kap. 16, S. 51)
+
+## 21. Schokolade für Cremen und Ganache (neu, Q1 und Q2)
+- Couverture enthält mehr Kakaobutter. Laut Quelle verlangt die EU mindestens 35 % Kakaotrockenmasse, davon 31 % Kakaobutter und 2.5 % fettfreie Kakaotrockenmasse. Das ist eine Wiedergabe aus zweiter Hand. [Q2] (Kap. 56, S. 135)
+- Zwei Schokoladen mit gleicher Prozentzahl können verschieden viel Kakaobutter enthalten. Ein Tausch kann das Rezept stören; Datenblatt vergleichen. [Q2] (Kap. 56, S. 135)
+- Die Fliessfähigkeit hängt vor allem von der Kakaobutter ab. Lecithin macht Schokolade dünnflüssiger. [Q2] (Kap. 59, S. 139)
+- Für Ganache empfiehlt die Quelle eher dickflüssige, für Hohlkörper und Überzüge dünnflüssige Schokolade. [Q2] (Kap. 59, S. 139)
+- Milchschokolade enthält Milchpulver und schmilzt etwas tiefer. Weisse Schokolade enthält Kakaobutter, aber keine Kakaomasse. [Q2] (Kap. 54, S. 133)
+- Fettglasur (Compound) enthält meist Palmkernfett statt Kakaobutter und braucht kein Temperieren. Sie wird weniger fest und taugt nicht für Hohlkörper. [Q2] (Kap. 55, S. 134)
+- Lagern bei 18 bis 20 °C und 60 % Luftfeuchtigkeit, geschützt vor Gerüchen, nicht im Kühlschrank. So hält sie bis zu einem Jahr. [Q2] (Kap. 60, S. 140)
+- Schokoladensauce besteht aus Rahm oder Milch, Butter und Schokolade; das Verhältnis bestimmt die Dicke. Ein Zahlenwert fehlt. [Q1] (Kap. 9, S. 45)
+- **Ein Ganacheverhältnis nennen weder Q1 noch Q2.**
+
+## 22. Hygiene und Haltbarkeit: Leitfaden Q11 und Buch Q2 (neu)
+**Schweiz.** Leitfaden der ZHAW im Auftrag des BLV, November 2021, Rechtsstand 1.7.2020 (S. 13). Für den Inhalt ist laut S. 2 allein die ZHAW verantwortlich. Er behandelt vor allem vorverpackte Lebensmittel für Hersteller. Vor der Verwendung im Betrieb den heutigen Rechtsstand prüfen. «S.» ist die PDF-Seite.
+
+| Aussage | Art | Fundstelle |
+|---|---|---|
+| Cremen und Puddings: Lagerung bei 5 °C, Verbrauchsdatum, mit Ausnahmen beim Mindesthaltbarkeitsdatum. [Q11] | Empfehlung und Marktanalyse | Tabelle 9, S. 34 |
+| Gefüllte Patisseriewaren, meist mit Creme oder Rahm und nicht durchgebacken: 5 °C, Verbrauchsdatum. [Q11] | Empfehlung und Marktanalyse | Tabelle 9, S. 34 |
+| Beide Gruppen sind «kurz- bis ultrakurz-haltbar» und müssen gekühlt lagern. Grund: Sie werden mild oder gar nicht erhitzt und haben weder tiefen pH noch tiefen aw-Wert. **Eine Zahl in Tagen steht nicht da.** [Q11] | Beurteilung der ZHAW | Kap. 3.3.11, S. 43 |
+| Schokolade mit Cremefüllung: Zimmertemperatur, Mindesthaltbarkeitsdatum. [Q11] | Marktanalyse | Tabelle 9, S. 34 |
+| Die Kühlkette darf nicht unterbrochen werden; Abweichungen sind nur kurz und begründet erlaubt, etwa bei der Zubereitung. [Q11] | Vorschrift (Art. 24 HyV), wiedergegeben | Kap. 2.2, S. 15 |
+| Der Hersteller belegt die Haltbarkeit mit einer Validierungsstudie, auch nach einer Rezeptänderung. [Q11] | Pflicht laut Leitfaden | Kap. 3.1, S. 18 |
+| 4 bis 5 °C hemmen Vermehrung und Giftbildung der meisten Erreger sicher, töten sie aber nicht ab. Einzelne wachsen auch unter 5 °C, etwa Listeria monocytogenes ab rund -0.4 °C. [Q11] | Fachwissen | Kap. 3.1.1, S. 26 |
+| Tiefkühlen bei -18 °C hemmt Keime, tötet sie aber nicht zuverlässig ab. [Q11] | Fachwissen | Kap. 3.1.1, S. 26 |
+| Schaleneier: Mindesthaltbarkeitsdatum, mindestens 1 Monat haltbar. Rohe Eier in Cremen behandelt der Leitfaden nicht. [Q11] | Marktanalyse | Kap. 3.3.7, S. 41 |
+
+- **Untere aw-Grenzen für das Wachstum**, in der Regel: gramnegative Bakterien 0.95, grampositive 0.90, Hefen 0.85, Schimmel 0.80. Staphylococcus aureus wächst bis 0.83 und bildet bis 0.86 Gift. [Q11] (Kap. 3.1.1, S. 23)
+- Folgerung (von quellen-scout): Die Beispiele aus Thema 11 mit aw 0.84 und 0.85 liegen knapp über der Wachstumsgrenze von Staphylococcus aureus. Der aw-Wert allein macht sie nicht sicher.
+- Bei tiefem aw werden Salmonellen viel hitzebeständiger: Für eine Verminderung auf ein Zehntel bei 71 °C nennt der Leitfaden 0.025 min in wässriger Umgebung (aw ab 0.99), in Schokolade (aw 0.5) aber 720 min. [Q11] (Kap. 3.1.1, S. 23). Daraus keine Sicherheit für eine Creme ableiten.
+
+**Kanada, nicht als Schweizer Regel verwenden** [Q2] (Teil V, Eier):
+- Alle Eiprodukte ausser Schaleneiern sind dort von Gesetzes wegen pasteurisiert, wegen Salmonellen. (Kap. 42, S. 108)
+- Tiefgekühlte Eiprodukte im Kühlschrank oder unter kaltem Wasser auftauen, nie bei Raumtemperatur oder mit Wärme. Reste kühlen und innert 24 Stunden verbrauchen. (Kap. 42, S. 108)
+- Flüssige oder aufgeschlagene Eier immer kühlen. (Kap. 44, S. 112)
+- Eigelbreste zudecken und kühlen, mit etwas Wasser bedecken oder 10 % Zucker einrühren, damit keine Haut entsteht. (Kap. 43, S. 111)
+
 ## Widersprüche
 Nicht entschieden; der fachautor nennt beide Werte oder fragt nach.
-1. **Endtemperatur Crème anglaise:** 80 °C (Q6-Duytsche), 82 °C (Q7-Patel), 85 °C (Q7-Decaix). Bei Q6-Bachour passen 82 °C und 185 °F nicht zusammen.
-2. **Eigelb wird ab 75 °C körnig** (Q5d), die Rezepte erhitzen aber auf 80 bis 85 °C. Q5d untersuchte reines Eigelb ohne Milch und Zucker; die Erklärung durch Verdünnung ist naheliegend, aber nicht belegt.
-3. **Crème pâtissière:** nochmals aufkochen (Q6-Rouzaud) oder nur 85 °C (Q7-Nemechek).
+1. **Endtemperatur Crème anglaise:** 80 °C (Q6-Duytsche), 82 °C (Q7-Patel), 85 °C (Q7-Decaix). Bei Q6-Bachour passen 82 °C und 185 °F nicht zusammen. **Geklärt 21.12.2026:** Alle drei Werte liegen im Bereich, den Q1 für Eiermilch nennt: Dicken bei 80 bis 85 °C, nicht über 85 °C, Gerinnen ab 88 °C (Thema 16).
+2. **Eigelb wird ab 75 °C körnig** (Q5d), die Rezepte erhitzen aber auf 80 bis 85 °C. Q5d untersuchte reines Eigelb ohne Milch und Zucker; die Erklärung durch Verdünnung ist naheliegend, aber nicht belegt. **Geklärt 21.12.2026:** Q1 bestätigt, dass Eier in Mischung mit anderen Flüssigkeiten erst bei höherer Temperatur gerinnen (Kap. 1, S. 11).
+3. **Crème pâtissière:** nochmals aufkochen (Q6-Rouzaud) oder nur 85 °C (Q7-Nemechek). **Teilweise geklärt 21.12.2026:** Q2 sieht die Verkleisterung erst beim Siedepunkt abgeschlossen, Q1 lässt köcheln, bis der Stärkegeschmack weg ist. Das spricht fürs Aufkochen. Eine Kochdauer nennt keine der beiden.
 4. **Mousseline:** Butter 40 % (Q6-Rouzaud) oder rund 27 % (Q7-Nemechek) der Creme.
-5. **Zucker in der Ganache:** Q7 nennt 30 % als Mindestwert. Q9 schreibt «35 - 30 % maximum», was in sich unklar ist.
+5. **Zucker in der Ganache:** Q7 nennt 30 % als Mindestwert. Q9 schreibt «35 - 30 % maximum», was in sich unklar ist. **Korrigiert 21.12.2026, weitgehend geklärt:** Q12 («30% minimum») und Q13 («35 -30% Minimum»), beide wie Q9 von Callebaut, nennen einen Mindestwert. «Maximum» in Q9 ist daher vermutlich ein Fehler der Quelle. Verwendbar: mindestens 30 %. Eine Obergrenze ist nicht belegt.
 6. **Kakaobutter und Kakaotrockenmasse:** Q7 verlangt mindestens 21 % und 14 %. Die Beispiele auf derselben Seite haben rund 18.3 % und 13.5 %, das zweite zudem 15.87 % statt höchstens 15 % Milchfett.
 7. **Haltbarkeit bei aw um 0.85:** Q7 gibt 38 Tage an. Q5a nennt Proben über 0.85 mit weniger als 2 Wochen und andere, die nach 4 Wochen mikrobiologisch in Ordnung waren.
 8. **Gelatinemasse bei Q7-Decaix:** 90 g verlangt, die genannten 12 g Pulver und 72 g Wasser ergeben 84 g.
+9. **Kakaobutter, Obergrenze (neu):** Q12 nennt 10 bis 26 %, Q9 und Q13 nennen 10 bis 33 % je nach Format.
+10. **Schokoladenmenge in Q12 (neu):** 650 g gedruckt, 47.9 % angegeben. Zu den Prozenten aller Zutaten passen nur 600 g. Mit 650 g wären es 49.9 % von 1303 g.
+11. **Tabelle Milchfett in Q12 (neu):** Die Zeile Schokolade zeigt 15 %, obwohl 50 x 0 = 0 ist. Die Summe von 20 % stimmt nur mit 0 %.
+12. **Gerinnung von Eiweiss (neu):** Q1 nennt 60 bis 65 °C (Kap. 1, S. 11), Q2 70 °C (Kap. 43, S. 111).
+13. **Stärkemenge (neu):** 20 bis 40 g je Liter bei Q1, rund 100 g bei Q2. Q1 meint Saucen, Q2 Füllungen aus Wasser oder Saft. Die drei Rezepte für Crème pâtissière brauchen 79 bis 98 g je 1000 g Milch.
+14. **Gelatinemenge (neu):** 15 bis 30 g je Liter bei Q1, 1 % bei Q2. Die gelesenen Rezepte liegen bei 0.5 bis 1.2 % (Thema 7), also eher bei Q2. Q1 beschreibt ein festes Gel, die Rezepte weiche Cremen mit Fett oder Schokolade. Für Cremen die Rezeptwerte verwenden.
+15. **Agar-Agar (neu):** Q1 nennt 15 bis 30 g je Liter, gleich viel wie bei Gelatine. Q2 nennt 1 % und die achtfache Gelierkraft von Gelatine. Zudem gilt Agar bei Q1 einmal als schmelzbar (S. 13 und 17), in der Tabelle aber als beim Erwärmen nicht dünner werdend (S. 16). Vor Gebrauch die Herstellerangabe lesen.
+16. **Beginn der Verkleisterung von Maisstärke (neu):** etwa 60 °C (Q2) oder 66.2 °C (Q5b, gemessen).
+17. **Schmelzpunkt der Butter (neu):** 38 °C bei Q2 (Tabelle 8, S. 79), 32 °C bei Q7-Fette.
+18. **Rahm schlagen (neu):** Q5f nennt mindestens 30 % Fett, Q2 32 bis 36 %. Q7 hält 20 % für schlagbar, aber ungeeignet; laut Q2 schlägt Rahm deutlich unter 32 % gar nicht.
 
 ## Lücken
 **Stufe 1**
-- Hygiene, Kühltemperatur und Haltbarkeit von Crème pâtissière, Crème anglaise, Schlagrahm und Bavaroise sowie rohe oder schwach erhitzte Eier: keine freigegebene Quelle. Q10 und Q11 sind vorgeschlagen. Bis dahin «offen» setzen.
-- Schlagrahm: kein Rezept mit Zuckeranteil, keine belegte Zieltemperatur ausser einem Einzelwert (4.4 °C), Schlagstufen nicht beschrieben.
-- Überschlagener Rahm: kein lizenzierter Beleg für Ursache und Rettung.
-- Klassische Crème anglaise als Sauce, nur mit Milch: kein Grundrezept gefunden.
-- Einfache Ganache nach Verwendung (Glasur, Füllung, Trüffel): Q5a nennt nur ein Verhältnis je Schokoladenart.
-- Klumpen und angebrannte Crème pâtissière sowie Amylase im Eigelb: kein Beleg.
+- Hygiene, Kühltemperatur und Haltbarkeit von Crème pâtissière, Crème anglaise, Schlagrahm und Bavaroise sowie rohe oder schwach erhitzte Eier: keine freigegebene Quelle. **Nachgeführt 21.12.2026:** Q10 und Q11 sind freigegeben, aber nicht lesbar (Q10: Kanton sperrt den Zugriff über die Feiertage; Q11: Leitfaden liegt auf digitalcollection.zhaw.ch, Host gesperrt). Weiterhin «offen» setzen. **Teilweise gelöst (Thema 22):** Lagerung bei 5 °C und Verbrauchsdatum für Cremen sind durch den Leitfaden Q11 belegt. **Offen bleiben:** Frist in Tagen, Abkühlzeit, sichere Kerntemperatur, rohe Eier, geschlagener Rahm. Q10 ist weiter gesperrt.
+- Schlagrahm: kein Rezept mit Zuckeranteil, keine belegte Zieltemperatur ausser einem Einzelwert (4.4 °C), Schlagstufen nicht beschrieben. **Teilweise gelöst (Thema 18):** Rahm kalt und 48 bis 60 Stunden alt, Zugabe von Zucker beim Schlagen, Festiger. **Offen bleiben:** Zuckeranteil, Zieltemperatur, Schlagstufen, Schweizer Rahmsorten.
+- Überschlagener Rahm: kein lizenzierter Beleg für Ursache und Rettung. **Teilweise gelöst (Thema 18):** Ursache belegt. **Offen bleibt:** Rettung.
+- Klassische Crème anglaise als Sauce, nur mit Milch: kein Grundrezept gefunden. **Teilweise gelöst (Thema 16):** Zutaten, Temperaturbereich und Gerinnungspunkt belegt, Milch allein ist zulässig. **Offen bleibt:** Mengen für Eigelb und Zucker nur mit Milch.
+- Einfache Ganache nach Verwendung (Glasur, Füllung, Trüffel): Q5a nennt nur ein Verhältnis je Schokoladenart. **Weiterhin offen:** Q1 und Q2 nennen kein Verhältnis.
+- Klumpen und angebrannte Crème pâtissière sowie Amylase im Eigelb: kein Beleg. **Teilweise gelöst (Themen 17 und 19):** Klumpen, Stärkegeschmack und Dünnwerden durch langes Heisshalten belegt. **Offen bleiben:** Anbrennen und Amylase im Eigelb; belegt ist nur Getreideamylase im Teig (77 °C).
 
 **Stufe 2**
 - Umrechnung zwischen Bloom-Werten und Bloom-Zahl von Blattgelatine Silber: kein Beleg.
-- Temperatur, die Enzyme in Ananas oder Kiwi inaktiviert, sowie Papaya, Feige und Ingwer in Gelatinedesserts: kein Beleg.
+- Temperatur, die Enzyme in Ananas oder Kiwi inaktiviert, sowie Papaya, Feige und Ingwer in Gelatinedesserts: kein Beleg. **Weiterhin offen:** Q2 nennt Papain in Papaya nur als Enzym, das Fleisch zart macht.
 - Pâte à bombe als Mousse-Basis und dunkle aufgeschlagene Ganache: kein gelesenes Rezept.
-- Mousseline: genaue Temperatur von Creme und Butter nicht genannt, Rettung bei Gerinnen nicht belegt.
+- Mousseline: genaue Temperatur von Creme und Butter nicht genannt, Rettung bei Gerinnen nicht belegt. **Teilweise gelöst (Thema 20):** Butter 18 bis 20 °C. **Offen bleiben:** Temperatur der Creme und Rettung.
 
 **Stufe 3**
-- Einfluss von Zucker und Verdünnung auf die Eigerinnung: keine Messwerte für gesüsste Eiermilch gefunden.
+- Einfluss von Zucker und Verdünnung auf die Eigerinnung: keine Messwerte für gesüsste Eiermilch gefunden. **Teilweise gelöst (Thema 16):** Temperaturbereich für Ei, Milch und Zucker belegt. **Offen bleibt:** der Einfluss einzelner Mengen.
 - Wasseraktivität selbst berechnen: keine Formel in den gelesenen Quellen; messen bleibt nötig.
-- Zielbereiche für Milch- und weisse Ganache sowie für Spritz-, Giess- und Tortenganache: Q9 deckt nur dunkle Rahmenganache ab. Q12 und Q13 sind vorgeschlagen.
+- Zielbereiche für Milch- und weisse Ganache sowie für Spritz-, Giess- und Tortenganache: Q9 deckt nur dunkle Rahmenganache ab. **Nachgeführt 21.12.2026:** Q12 und Q13 sind gelesen und schliessen diese Lücke nicht.
 
-**Nur über Q1 oder Q2 zu klären (Website lehnt automatisierte Abrufe ab)**
+**Nur über Q1 oder Q2 zu klären (Website lehnt automatisierte Abrufe ab)** **Gelöst 21.12.2026:** Beide Bücher sind als PDF geliefert und ausgewertet. Die Liste bleibt nur als Verweis stehen.
 - Gelatine, Dosierung und Geliermittel im Vergleich: https://opentextbc.ca/modernpastryandplateddesserts/chapter/gelatinization/
 - Custards, Bavaroise, Mousse: https://opentextbc.ca/modernpastryandplateddesserts/open/download?type=xhtml
 - Stärke und Gelatine, Dosierung: https://opentextbc.ca/ingredients/chapter/types-of-thickening-agents/
@@ -215,4 +399,4 @@ Nicht entschieden; der fachautor nennt beide Werte oder fragt nach.
 - Zusammensetzung der Eier: https://opentextbc.ca/ingredients/chapter/composition-and-nutrition/
 - Schokolade und Viskosität: https://opentextbc.ca/ingredients/chapter/viscosity/
 
-Eine Person kann diese Seiten im Browser öffnen und die Texte als Datei bereitstellen.
+Eine Person kann diese Seiten im Browser öffnen und die Texte als Datei bereitstellen. (erledigt)
