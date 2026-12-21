@@ -408,3 +408,27 @@ Eine Person kann diese Seiten im Browser öffnen und die Texte als Datei bereits
 - Typische Bloom-Werte der Blattgelatine: Titan 120, Bronze 140, Silber 160, Gold 200, Platin 250. Handelsübliche Werte können abweichen; massgebend ist die Packung. [Q15]
 - Pulver nimmt das Fünf- bis Sechsfache seines Gewichts an Wasser auf. Ausgedrückte Blätter bringen laut Quelle fast kein zusätzliches Wasser mit. [Q15]
 - Einordnung: Faustformel eines Herstellers, keine Norm. Andere Seiten rechnen mit dem einfachen Verhältnis. Deshalb immer ein Probeansatz.
+
+## 24. Hygiene und Haltbarkeit: Merkblätter Kanton Aargau (Q10)
+Vom Auftraggeber am 21.12.2026 als PDF geliefert, von der Leitung vollständig gelesen. Gilt für Betriebe. Ersetzt frühere Einträge «Q10 gesperrt» und «Haltbarkeit offen», soweit hier beantwortet.
+
+| Aussage | Art | Fundstelle |
+|---|---|---|
+| Leicht verderbliche Desserts und Süssspeisen sind Tagesprodukte. [Q10] | Empfehlung, Höchstfrist | Merkblatt 12, Stand 26.03.2026 |
+| Vorgekochte und leicht verderbliche Lebensmittel bei maximal 5 °C, in geeigneten Behältern, zugedeckt oder vakuumverpackt. [Q10] | im Merkblatt als «müssen» | Merkblatt 12 |
+| Patisseriewaren, zu kühlende Milchprodukte und gekühlte Eier höchstens 5 °C. [Q10] | Empfehlung, wo keine Höchsttemperatur vorgeschrieben ist | Merkblatt 10, Stand 25.09.2025 |
+| Zu kühlende Eiprodukte, zum Beispiel pasteurisiertes Eigelb: höchstens 4 °C. [Q10] | Vorschrift | Merkblatt 10 |
+| Kühltemperaturen gelten im Produkt, nicht nur im Gerät. [Q10] | im Merkblatt als Regel | Merkblatt 10 |
+| Leicht verderbliche Ware, die bis 3 Stunden ungekühlt stand, danach entsorgen, auch Mise en place und Reste vom Buffet. [Q10] | im Merkblatt als «müssen» | Merkblätter 10 und 12 |
+| Den Bereich von 50 bis 10 °C in höchstens 2 Stunden durchlaufen. Flache Schicht, höchstens 6 cm; grössere Betriebe mit Schockkühler. Verlauf messen und in die Rezeptur aufnehmen. [Q10] | Massnahme im HACCP-Konzept | Merkblatt 15, Stand 26.03.2026 |
+| Kerntemperatur beim Erhitzen mindestens 70 °C, besonders bei Eiergerichten. [Q10] | Massnahme im HACCP-Konzept | Merkblatt 15 |
+| Warmhalten bei mindestens 65 °C. [Q10] | Massnahme im HACCP-Konzept | Merkblatt 15 |
+| Was nicht am Herstellungstag verbraucht wird, mit dem Produktionsdatum kennzeichnen. [Q10] | im Merkblatt als «müssen» | Merkblatt 12 |
+| Nur frisch tiefkühlen, mit Einfrierdatum. Nach dem Auftauen mit dem Auftaudatum beschriften und nach denselben Fristen verbrauchen. [Q10] | im Merkblatt als Regel | Merkblatt 12 |
+| Gebäck wie Berliner oder Plunder mit Creme muss nicht gekühlt werden, ist aber Tagesprodukt. [Q10] | Regel mit Ausnahme durch Selbstkontrolle | Merkblätter 10 und 12 |
+
+Einordnung:
+- Die Merkblätter nennen Crème pâtissière, Mousse oder Bavaroise nicht einzeln. Die Zuordnung zu «Dessert / Süssspeisen (leicht verderblich)» ist unsere vorsichtige Auslegung.
+- Pralinen und Schnittganache nennen sie nicht. Deren Haltbarkeit bleibt offen.
+- Längere Fristen nur mit eigener, schriftlich dokumentierter Selbstkontrolle. In anderen Kantonen gibt die dortige Lebensmittelkontrolle Auskunft.
+- Folge für Rezepte mit Ruhezeit über Nacht: Das Produkt ist am Folgetag kein Tagesprodukt im Sinn der Empfehlung.
