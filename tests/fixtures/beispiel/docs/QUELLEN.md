@@ -4,6 +4,7 @@
 |---|---|---|---|
 | Q1 | Testquelle Eins, Testverlag: https://example.org/eins | Testlizenz | freigegeben |
 | Q5 | Testquelle Fünf: https://example.org/fuenf | je Artikel | freigegeben |
+| Q15 | Testquelle Gelatine: https://example.org/gelatine | Testlizenz | freigegeben |
 
 ## Andere Spaltenfolge
 | Status | Titel | Lizenz | ID |

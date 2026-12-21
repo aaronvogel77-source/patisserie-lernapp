@@ -26,7 +26,13 @@ export interface Lektion extends Uebersetzbar {
   profiwissen: string;
 }
 
-export interface Zutat extends Mengen { name: string; gruppe: string; hinweis: string }
+export interface Zutat extends Mengen {
+  name: string; gruppe: string; hinweis: string;
+  /** Nur bei Gelatine, die sich umrechnen lässt */
+  bloom: number | null;
+  /** Einweichwasser, das im gleichen Verhältnis mitgerechnet wird */
+  gelatinewasser: boolean;
+}
 export interface RezeptSchritt { titel: string; text: string; warum: string }
 export interface Geschmack {
   saeure: string; suesse: string; salz: string; bitterkeit: string; umami: string; schaerfe: string; textur: string;

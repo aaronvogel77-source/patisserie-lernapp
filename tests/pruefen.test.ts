@@ -64,6 +64,20 @@ test('Summe wird nachgerechnet', () => {
   erwarte(mitAenderung(REZEPT, 'uebung: 113', 'uebung: 120'), /angegeben 120 g, die Zutaten ergeben 113 g/);
   erwarte(mitAenderung(REZEPT, 'produktion: 1130', 'produktion: 1100'), /ergeben 1130 g/);
 });
+const GELATINE = `${K}/rezepte/02-testgelatine.yaml`;
+test('Gelatine: feste Menge im Text ergibt eine Warnung', () => {
+  const schritt = 'Testgelatine im Testwasser anschauen.';
+  erwarte(mitAenderung(GELATINE, schritt, 'Die 10 g Gelatine quellen lassen.', 'warnung'), /Feste Gelatinemenge/, GELATINE);
+  assert.equal(mitAenderung(GELATINE, schritt, 'Gelatine quellen lassen. Dann 30 g Testzutat D dazugeben.', 'warnung').filter((b) => /Feste Gelatinemenge/.test(b.text)).length, 0);
+  assert.equal(mitAenderung(REZEPT, 'Noch eine Testanweisung.', 'Die 10 g Gelatine quellen lassen.', 'warnung').filter((b) => /Feste Gelatinemenge/.test(b.text)).length, 0, 'ohne Feld bloom keine Warnung');
+});
+test('Gelatine: Bloom-Wert, Wasser und Quelle passen zusammen', () => {
+  erwarte(mitAenderung(GELATINE, 'bloom: 225', 'bloom: 500'), /von 50 bis 300/);
+  erwarte(mitAenderung(GELATINE, 'bloom: 225', 'bloom: 200'), /Name nennt 225 Bloom, das Feld 200/);
+  erwarte(mitAenderung(GELATINE, /    bloom: 225\n/, ''), /keine Zutat das Feld «bloom»/);
+  erwarte(mitAenderung(GELATINE, /    gelatinewasser: true\n/, '', 'warnung'), /Wasser wird nicht mitgerechnet/);
+  erwarte(mitAenderung('docs/QUELLEN.md', /\| Q15 .*\n/, ''), /beruht auf Q15/);
+});
 test('Abweichender Mengenfaktor ergibt eine Warnung', () => {
   erwarte(mitAenderung(REZEPT, /produktion: 125\n([\s\S]*)produktion: 1130/, 'produktion: 1250\n$1produktion: 2255', 'warnung'), /Testzutat B.*Faktor/);
 });

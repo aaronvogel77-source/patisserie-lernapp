@@ -1,11 +1,12 @@
 import type { Kapitel, Lektion, Mengen, Rezept } from '../../inhalt/typen.ts';
+import { BLOOM_GRENZEN, BLOOM_SORTEN, GELATINE_QUELLE, leseBloom, rechneUm } from '../../inhalt/gelatine.ts';
 import { formatZahl, sprache, t } from '../../sprache/index.ts';
 import {
   abschnitt, allergen, blaettern, brotkrumen, erledigtKnopf, fortschritt, hinweis, inhalt, knopf, merke, quellenListe, quellenVon, stufe,
   textSprache, unuebersetzt, video, wegVon,
   type Ansicht,
 } from '../bausteine.ts';
-import { absaetze, ausHtml, h, quellenVerweis, zeile, type Kind } from '../dom.ts';
+import { absaetze, ausHtml, h, quellenVerweis, zeile } from '../dom.ts';
 
 const gramm = (n: number | null) => (n === null ? '–' : `${formatZahl(n)}\u00a0g`);
 
@@ -94,36 +95,86 @@ export function lektionAnsicht(k: Kapitel, l: Lektion): Ansicht {
 /** Gilt für alle Rezepte, bis die App geschlossen wird. */
 let menge: keyof Mengen = 'uebung';
 
-function zutatenTeil(r: Rezept, k: Kapitel): HTMLElement {
-  const zeichne = (): Kind[] => {
-    const gruppen = [...new Set(r.zutaten.map((z) => z.gruppe))];
-    const fehlt = r.zutaten.some((z) => z[menge] === null);
-    const summe = r.zutaten.reduce((n, z) => n + (z[menge] ?? 0), 0);
-    return [
-      h('div', { class: 'mengen-wahl knopf-reihe', role: 'group', 'aria-label': t.mengeWaehlen },
-        (['uebung', 'produktion'] as const).map((m) => {
-          const b = knopf(t.mengen[m], () => {
-            menge = m;
-            rahmen.replaceChildren();
-            rahmen.append(...zeichneNeu());
-            rahmen.querySelector<HTMLElement>('[aria-pressed="true"]')?.focus();
-          });
-          b.setAttribute('aria-pressed', String(m === menge));
-          return b;
-        })),
-      r.ergibt[menge] && h('p', {}, `${t.ergibt}: ${r.ergibt[menge]}`),
-      h('table', { class: 'zutaten-tabelle' },
-        h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, t.zutat), h('th', { scope: 'col' }, t.mengen[menge]))),
-        gruppen.map((g) => h('tbody', {},
-          g && h('tr', {}, h('th', { colspan: 2, scope: 'rowgroup' }, h('strong', {}, g))),
-          r.zutaten.filter((z) => z.gruppe === g).map((z) => h('tr', {},
-            h('th', { scope: 'row' }, z.name, z.hinweis && h('div', {}, h('small', {}, zeile(z.hinweis, k.id)))), h('td', {}, gramm(z[menge])))))),
-        h('tfoot', {}, h('tr', {}, h('th', { scope: 'row' }, t.total), h('td', {}, gramm(fehlt ? null : summe))))),
-    ];
+const GELATINE_SCHLUESSEL = 'patisserie-lernapp-gelatine';
+type GelatineWahl = 'rezept' | keyof typeof BLOOM_SORTEN | 'anderer';
+/** Gilt für alle Rezepte und bleibt auf dem Gerät gespeichert. */
+const gelatine: { wahl: GelatineWahl; wert: string } = { wahl: 'rezept', wert: '' };
+try {
+  const alt: unknown = JSON.parse(localStorage.getItem(GELATINE_SCHLUESSEL) ?? 'null');
+  if (alt && typeof alt === 'object' && 'wahl' in alt && 'wert' in alt && typeof alt.wert === 'string'
+    && ['rezept', 'anderer', ...Object.keys(BLOOM_SORTEN)].includes(alt.wahl as string)) Object.assign(gelatine, { wahl: alt.wahl, wert: alt.wert });
+} catch { /* Vorgabe «wie im Rezept» */ }
+const eigenerBloom = () =>
+  gelatine.wahl === 'rezept' ? null : gelatine.wahl === 'anderer' ? leseBloom(gelatine.wert) : BLOOM_SORTEN[gelatine.wahl];
+
+function gelatineWahl(k: Kapitel, zeichneNeu: () => void): HTMLElement {
+  const g = t.gelatine;
+  const meldung = h('p', { role: 'status' });
+  const feld = h('input', {
+    id: 'bloom-wert', type: 'number', inputmode: 'numeric', min: BLOOM_GRENZEN.min, max: BLOOM_GRENZEN.max, value: gelatine.wert,
+    oninput: () => { gelatine.wert = feld.value; aktualisiere(); },
+  });
+  const eingabe = h('p', {}, h('label', { for: 'bloom-wert' }, `${g.bloomWert} `), feld);
+  const option = (wert: GelatineWahl, text: string) => h('option', { value: wert, selected: wert === gelatine.wahl }, text);
+  const auswahl = h('select', {
+    id: 'gelatine', onchange: () => { gelatine.wahl = auswahl.value as GelatineWahl; aktualisiere(); if (gelatine.wahl === 'anderer') feld.focus(); },
+  }, option('rezept', g.wieImRezept),
+  (Object.keys(BLOOM_SORTEN) as (keyof typeof BLOOM_SORTEN)[]).map((s) => option(s, `${g.sorten[s]} ${BLOOM_SORTEN[s]}`)),
+  option('anderer', g.anderer));
+  const zeichneStand = () => {
+    const ungueltig = gelatine.wahl === 'anderer' && eigenerBloom() === null;
+    eingabe.hidden = gelatine.wahl !== 'anderer';
+    feld.setAttribute('aria-invalid', String(ungueltig));
+    meldung.textContent = ungueltig ? g.ungueltig(BLOOM_GRENZEN.min, BLOOM_GRENZEN.max) : '';
+    meldung.hidden = !ungueltig;
   };
-  const zeichneNeu = () => [...h('div', {}, zeichne()).childNodes];
-  const rahmen = h('div', {});
-  rahmen.append(...zeichneNeu());
+  const aktualisiere = () => {
+    try { localStorage.setItem(GELATINE_SCHLUESSEL, JSON.stringify(gelatine)); } catch { /* gilt dann bis zum Schliessen */ }
+    zeichneStand();
+    zeichneNeu();
+  };
+  zeichneStand();
+  return h('div', { class: 'gelatine-wahl' },
+    h('p', {}, h('label', { for: 'gelatine' }, `${g.deine} `), auswahl), eingabe, meldung,
+    h('p', {}, h('small', {}, `${g.hinweis} `, quellenVerweis([GELATINE_QUELLE], k.id))));
+}
+
+function zutatenTeil(r: Rezept, k: Kapitel): HTMLElement {
+  const summeVon = (werte: (number | null)[]) => (werte.includes(null) ? null : werte.reduce<number>((n, w) => n + (w ?? 0), 0));
+  const zelle = (neu: number | null, alt: number | null, umgerechnet: boolean) => h('td', { class: umgerechnet && 'umgerechnet' }, gramm(neu),
+    umgerechnet && h('div', {}, h('small', {}, `${t.gelatine.imRezept}: ${gramm(alt)}`)));
+  const vermerk = (text: string) => h('div', { class: 'umrechnung' }, h('small', {}, text));
+
+  const tabelle = () => {
+    const eigen = eigenerBloom();
+    const zeilen = rechneUm(r.zutaten, menge, eigen);
+    return h('table', { class: 'zutaten-tabelle' },
+      h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, t.zutat), h('th', { scope: 'col' }, t.mengen[menge]))),
+      [...new Set(r.zutaten.map((z) => z.gruppe))].map((g) => h('tbody', {},
+        g && h('tr', {}, h('th', { colspan: 2, scope: 'rowgroup' }, h('strong', {}, g))),
+        zeilen.filter((z) => z.zutat.gruppe === g).map(({ zutat, menge: neu, von }) => h('tr', {},
+          h('th', { scope: 'row' }, zutat.name,
+            von !== null && vermerk(t.gelatine.umgerechnet(formatZahl(von), formatZahl(eigen!))),
+            zutat.hinweis && h('div', {}, h('small', {}, zeile(zutat.hinweis, k.id)))),
+          zelle(neu, zutat[menge], von !== null))))),
+      h('tfoot', {}, h('tr', {},
+        h('th', { scope: 'row' }, t.total, zeilen.some((z) => z.von !== null) && vermerk(t.gelatine.totalUmgerechnet)),
+        zelle(summeVon(zeilen.map((z) => z.menge)), summeVon(r.zutaten.map((z) => z[menge])), zeilen.some((z) => z.von !== null)))));
+  };
+  const ergibt = h('p', {});
+  const zeichne = () => {
+    for (const [m, b] of tasten) b.setAttribute('aria-pressed', String(m === menge));
+    ergibt.textContent = `${t.ergibt}: ${r.ergibt[menge]}`;
+    ergibt.hidden = !r.ergibt[menge];
+    rahmen.querySelector('table')?.replaceWith(tabelle());
+  };
+  const tasten = (['uebung', 'produktion'] as const).map((m) => [m, knopf(t.mengen[m], () => { menge = m; zeichne(); })] as const);
+  const rahmen = h('div', {},
+    h('div', { class: 'mengen-wahl knopf-reihe', role: 'group', 'aria-label': t.mengeWaehlen }, tasten.map(([, b]) => b)),
+    ergibt,
+    r.zutaten.some((z) => z.bloom !== null) && gelatineWahl(k, () => zeichne()),
+    h('table'));
+  zeichne();
   return rahmen;
 }
 
@@ -165,7 +216,7 @@ export function rezeptAnsicht(k: Kapitel, r: Rezept): Ansicht {
         }),
         geschmack.length > 0 && [h('h3', {}, t.geschmack), h('dl', { class: 'geschmack' }, geschmack.map((name) => [h('dt', {}, t.geschmacksarten[name]), h('dd', {}, zeile(g[name], k.id))]))],
         r.videos.map(video),
-        r.quellen.length > 0 && [h('h3', {}, t.quellen), quellenListe(r.quellen)],
+        r.quellen.length > 0 && [h('h3', {}, t.quellen), quellenListe(r.zutaten.some((z) => z.bloom !== null) ? [...new Set([...r.quellen, GELATINE_QUELLE])] : r.quellen)],
         h('p', {}, erledigtKnopf(k, `rezept/${r.id}`)),
         blaettern(k, pfad)),
     ],

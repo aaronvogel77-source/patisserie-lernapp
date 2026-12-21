@@ -77,7 +77,7 @@ test('Lektion: Tiefen, Schema, Video erst nach Antippen, erledigt', async () => 
   assert.equal(anfragen.length, 0);
   await seite.getByRole('button', { name: /Video laden/ }).click();
   await seite.locator('iframe').waitFor();
-  assert.match(await seite.locator('iframe').getAttribute('src'), /^https:\/\/www\.youtube-nocookie\.com\/embed\/TESTVIDEO01/);
+  assert.match(await seite.locator('iframe').getAttribute('src'), /^https:\/\/www\.youtube-nocookie\.com\/embed\/TESTVIDEO01\?(?=.*cc_load_policy=1)(?=.*cc_lang_pref=en)/);
   await seite.getByRole('button', { name: 'Als erledigt markieren' }).click();
   await seite.getByRole('link', { name: 'Weiter: Testrezept' }).click();
   await h1('Testrezept');
@@ -90,6 +90,46 @@ test('Rezept: Entwurf sichtbar, Umschalter Übung und Produktion', async () => {
   await seite.getByRole('button', { name: 'Produktion' }).click();
   assert.match((await seite.locator('tfoot').innerText()).replace(/[’']/, ''), /1130\sg/);
   assert.equal(await seite.getByRole('button', { name: 'Produktion' }).getAttribute('aria-pressed'), 'true');
+});
+
+test('Gelatine umrechnen: Sorte, eigener Wert, beide Mengen, gemerkt, Ausdruck', async () => {
+  const text = async (wo) => (await seite.locator(wo).innerText()).replace(/\s+/g, ' ').replace(/[’']/g, '');
+  const wahl = seite.locator('#gelatine');
+  assert.equal(await wahl.count(), 0, 'Rezept ohne Feld bloom hat keine Umrechnung');
+  await gehe(`${KAP}/rezept/testgelatine`);
+  await h1('Testrezept mit Gelatine');
+  assert.equal(await wahl.inputValue(), 'rezept');
+  assert.match(await text('.gelatine-wahl'), /Faustformel: zuerst einen Probeansatz machen\. Massgebend ist der Bloom-Wert auf der Packung\..*Q15/);
+  await seite.getByRole('button', { name: 'Übung' }).click();
+  assert.equal(await text('tfoot'), 'Total 100 g');
+  await wahl.selectOption('silber');
+  assert.match(await text('.zutaten-tabelle'), /Umgerechnet von 225 auf 160 Bloom 11\.9 g im Rezept: 10 g.*71\.2 g im Rezept: 60 g.*Testzutat D 30 g/);
+  assert.match(await text('tfoot'), /113\.1 g im Rezept: 100 g/);
+  await seite.getByRole('button', { name: 'Produktion' }).click();
+  assert.match(await text('tfoot'), /1130\.1 g im Rezept: 1000 g/);
+  await bild('gelatine');
+
+  await seite.emulateMedia({ media: 'print' });
+  assert.equal(await seite.locator('.umrechnung').first().isVisible(), true);
+  assert.equal(await seite.getByText('Faustformel').isVisible(), true);
+  await bild('gelatine-druck');
+  await seite.emulateMedia({ media: 'screen' });
+
+  await wahl.selectOption('anderer');
+  await seite.getByText('Gib einen Bloom-Wert von 50 bis 300 ein.').waitFor();
+  assert.equal(await seite.locator('.umgerechnet').count(), 0, 'ohne gültigen Wert gelten die Mengen im Rezept');
+  await seite.getByLabel('Bloom-Wert').pressSequentially('100');
+  assert.match(await text('tfoot'), /1350 g im Rezept: 1000 g/);
+  await bild('gelatine-eigener-wert');
+  await schalte('EN');
+  await seite.getByText('Converted from 225 to 100 Bloom').first().waitFor();
+  assert.equal(await seite.getByLabel('Your gelatine').inputValue(), 'anderer');
+  await bild('gelatine-en');
+  await schalte('DE');
+  await seite.reload();
+  await h1('Testrezept mit Gelatine');
+  assert.equal(await seite.getByLabel('Bloom-Wert').inputValue(), '100');
+  assert.equal(await seite.locator('.umgerechnet').count(), 3);
 });
 
 test('Fehlerdiagnose: Auswahl nach Produkt', async () => {
@@ -255,7 +295,7 @@ test('Suche je Sprache', async () => {
 const pruefeStand = async () => {
   await gehe(KAP);
   await h1('Testkapitel');
-  assert.match(await seite.locator('.fortschritt').first().innerText(), /4 von 7/);
+  assert.match(await seite.locator('.fortschritt').first().innerText(), /4 von 8/);
   await gehe(`${KAP}/praxis/testpraxis`);
   assert.equal(await seite.getByLabel('Erster Testpunkt').isChecked(), true);
   assert.equal(await seite.getByRole('group', { name: /Erstes Testkriterium/ }).getByLabel('Sicher').isChecked(), true);
@@ -341,7 +381,7 @@ test('Kein waagrechtes Scrollen bei 390, 820 und 1440 px', async () => {
   for (const [width, sprache] of [[390, 'DE'], [390, 'EN'], [820, 'DE'], [820, 'EN'], [1440, 'DE'], [1440, 'EN']]) {
     await seite.setViewportSize({ width, height: 900 });
     await schalte(sprache);
-    for (const hash of ['#/', KAP, `${KAP}/lektion/erste-lektion`, `${KAP}/rezept/testrezept`, `${KAP}/praxis/testpraxis`, `${KAP}/quiz/1`, '#/suche', '#/fortschritt', '#/karten']) {
+    for (const hash of ['#/', KAP, `${KAP}/lektion/erste-lektion`, `${KAP}/rezept/testrezept`, `${KAP}/rezept/testgelatine`, `${KAP}/praxis/testpraxis`, `${KAP}/quiz/1`, '#/suche', '#/fortschritt', '#/karten']) {
       await gehe(hash);
       const breite = await seite.evaluate(() => document.documentElement.scrollWidth);
       assert.ok(breite <= width, `${hash} ist bei ${width} px (${sprache}) ${breite} px breit`);
@@ -356,7 +396,7 @@ test('Erster Start mit fremdsprachigem Browser zeigt Englisch', async () => {
   await s.goto(adresse());
   await s.getByRole('heading', { level: 1, name: 'Table of contents' }).waitFor();
   // Kein deutscher Oberflächentext darf stehen bleiben.
-  for (const hash of ['#/', KAP, `${KAP}/lektion/erste-lektion`, `${KAP}/rezept/testrezept`, `${KAP}/fehler/1`, `${KAP}/praxis/testpraxis`, `${KAP}/quiz/1`, `${KAP}/karten/1`, `${KAP}/quellen`, '#/suche', '#/fortschritt', '#/karten', '#/weg']) {
+  for (const hash of ['#/', KAP, `${KAP}/lektion/erste-lektion`, `${KAP}/rezept/testrezept`, `${KAP}/rezept/testgelatine`, `${KAP}/fehler/1`, `${KAP}/praxis/testpraxis`, `${KAP}/quiz/1`, `${KAP}/karten/1`, `${KAP}/quellen`, '#/suche', '#/fortschritt', '#/karten', '#/weg']) {
     await s.evaluate((x) => { location.hash = x; }, hash);
     await s.waitForTimeout(50);
     const text = await s.evaluate(() => {

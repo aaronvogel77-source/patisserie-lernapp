@@ -1,3 +1,5 @@
+import { BLOOM_GRENZEN } from './gelatine.ts';
+
 /**
  * Schema der Inhaltsdateien. Das Prüfskript und die App benutzen dieselbe Beschreibung:
  * pruefe() meldet Mängel, ergaenze() füllt Fehlendes auf, damit die App auch mit unfertigen Dateien läuft.
@@ -8,6 +10,7 @@ export type Feld = (
   | { art: 'kennung' }
   | { art: 'gramm' }
   | { art: 'minuten' }
+  | { art: 'bloom' }
   | { art: 'wahl'; werte: readonly (string | number)[] }
   | { art: 'jaNein' }
   | { art: 'liste'; von: Feld; min?: number }
@@ -70,7 +73,10 @@ export const REZEPT = objekt({
   status: { art: 'wahl', werte: ['entwurf', 'freigegeben'] },
   beschreibung: text,
   ergibt: objekt({ uebung: text, produktion: text }),
-  zutaten: liste(objekt({ name: text, ...mengen, gruppe: textOptional, hinweis: textOptional })),
+  zutaten: liste(objekt({
+    name: text, ...mengen, gruppe: textOptional, hinweis: textOptional,
+    bloom: { art: 'bloom', optional: true }, gelatinewasser: { art: 'jaNein', optional: true },
+  })),
   summe: objekt(mengen),
   geraete: liste(text),
   schritte: liste(objekt({ titel: text, text, warum: text })),
@@ -131,6 +137,7 @@ export function ergaenze(feld: Feld, wert: unknown): unknown {
     case 'kennung': return typeof wert === 'string' ? wert : '';
     case 'gramm':
     case 'minuten': return typeof wert === 'number' && Number.isFinite(wert) && wert >= 0 ? wert : null;
+    case 'bloom': return typeof wert === 'number' && wert >= BLOOM_GRENZEN.min && wert <= BLOOM_GRENZEN.max ? wert : null;
     case 'wahl': return feld.werte.includes(wert as string | number) ? wert : feld.werte[0];
     case 'jaNein': return JA.includes(wert as string);
     case 'liste': return Array.isArray(wert) ? wert.filter((w) => !istLeer(w)).map((w) => ergaenze(feld.von, w)) : [];
@@ -172,6 +179,11 @@ export function pruefe(feld: Feld, wert: unknown, melde: Melder, pfad: Pfad = []
     case 'minuten':
       if (typeof wert !== 'number' || !Number.isFinite(wert) || wert <= 0) {
         melde(pfad, `«${String(wert)}»: hier steht nur eine Zahl grösser als 0 (Minuten).`);
+      }
+      return;
+    case 'bloom':
+      if (typeof wert !== 'number' || !(wert >= BLOOM_GRENZEN.min && wert <= BLOOM_GRENZEN.max)) {
+        melde(pfad, `«${String(wert)}»: hier steht nur der Bloom-Wert als Zahl von ${BLOOM_GRENZEN.min} bis ${BLOOM_GRENZEN.max}.`);
       }
       return;
     case 'wahl':

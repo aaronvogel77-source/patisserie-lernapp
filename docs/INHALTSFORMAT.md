@@ -86,6 +86,8 @@ Zahlen und Hintergründe. [Q1]
 | `status` | `entwurf`; `freigegeben` nur auf Entscheid des Auftraggebers |
 | `ergibt` | `uebung` und `produktion` als Text, z. B. Zahl der Portionen |
 | `zutaten` | Liste mit `name`, `uebung`, `produktion` (Gramm); freiwillig `gruppe` (z. B. «Boden») und `hinweis` |
+| `zutaten` › `bloom` | Freiwillig, nur bei Gelatine: Bloom-Wert als Zahl von 50 bis 300. Schaltet «Deine Gelatine» frei, siehe unten |
+| `zutaten` › `gelatinewasser` | Freiwillig: `true` beim Einweichwasser dieser Gelatine |
 | `summe` | `uebung` und `produktion`: Total aller Zutaten in Gramm, wird nachgerechnet |
 | `geraete` | Liste |
 | `schritte` | Liste mit `titel`, `text`, `warum`. Im Text keine Mengen nennen, sie gelten sonst nur für eine der beiden Spalten |
@@ -98,6 +100,25 @@ Zahlen und Hintergründe. [Q1]
 | `quellen` | mindestens eine ID |
 
 Weicht eine Zutat um mehr als 5 % vom gemeinsamen Faktor zwischen Übung und Produktion ab, warnt das Prüfskript. Absicht unter `unterschiede_produktion` begründen.
+
+### Gelatine umrechnen
+```yaml
+  - name: Gelatine, 250 Bloom
+    gruppe: Gelatinemasse
+    uebung: 5
+    produktion: 30
+    bloom: 250
+  - name: Wasser
+    gruppe: Gelatinemasse
+    uebung: 30
+    produktion: 180
+    gelatinewasser: true
+```
+Mit `bloom` kann man im Rezept die eigene Gelatine wählen. Die App rechnet nach Q15: neue Menge = Menge im Rezept × √(Bloom im Rezept ÷ eigener Bloom), gerundet auf 0.1 g. Das Wasser und das Total rechnen mit. Ohne `bloom` erscheint keine Umrechnung. Beide Felder stehen nur in der deutschen Datei.
+
+- `summe` gilt immer für die Mengen im Rezept, nicht für umgerechnete.
+- Keine festen Gelatinemengen in Schritte, Unterschiede oder Profitipp schreiben. Sie widersprechen der Umrechnung, das Prüfskript warnt.
+- Mehrere Gelatinen in einem Rezept: Das Wasser gehört in dieselbe `gruppe` wie seine Gelatine.
 
 ## fehler.yaml, praxis.yaml, quiz.yaml, karten.yaml
 Jede Datei ist eine Liste. Jeder Eintrag hat eine einmalige `id` und eine `stufe`.
@@ -174,6 +195,9 @@ Zusätzlich verwendet:
 | `sprunglink` | Erster Verweis der Seite, springt zum Inhalt; nur bei Tastaturfokus sichtbar |
 | `brotkrumen` | `<nav>` mit `<ol>`, erstes Element im Artikel, Weg zurück |
 | `mengen-wahl` | `<div role="group">` mit zwei `knopf` (`aria-pressed`) für Übung und Produktion |
+| `gelatine-wahl` | `<div>` über der Zutatentabelle: Auswahl «Deine Gelatine» (`select`), Zahlenfeld für den eigenen Bloom-Wert, Meldung (`role="status"`) und Hinweis mit Q15. Der Hinweis gehört auch auf den Ausdruck |
+| `umgerechnet` | `<td>` in `zutaten-tabelle` mit umgerechneter Menge, darunter `<div><small>` mit der Menge im Rezept; auch beim Total |
+| `umrechnung` | `<div>` in der Zutatenzeile und beim Total: Vermerk «Umgerechnet von … auf … Bloom» |
 | `begruendung` | `<p>` direkt nach einer `antwort` |
 | `bewertung` | `<fieldset>` mit drei Auswahlfeldern je Kriterium der Selbstbewertung |
 | `blaettern` | `<nav>` am Ende der Seite mit «Weiter» zum nächsten empfohlenen Schritt |

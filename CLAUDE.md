@@ -19,7 +19,7 @@ Interaktives Fachbuch für Patisserie, Konfiserie und Glace. Es führt komplette
 | Videos | Eingebettete YouTube-Videos mit englischem Ton oder englischen Untertiteln |
 | Bilder | Schemazeichnungen und freie Bilddatenbanken mit Lizenznachweis, keine KI-Bilder |
 | Stil | Modernes Fachbuch: hell, ruhig, viel Weissraum, klare Tabellen; Akzentfarbe Cassis, Design freigegeben |
-| Küche | Profiküche mit Spezialgeräten |
+| Küche | Profiküche mit Spezialgeräten, Kanton Graubünden |
 | Mengen | Übungsmenge und Produktionsmenge |
 | Team | Unter-Agenten; nur die Leitung spricht mit dem Auftraggeber |
 

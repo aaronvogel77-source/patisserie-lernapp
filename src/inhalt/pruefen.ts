@@ -5,6 +5,7 @@ import { alsVideo } from './freigaben.ts';
 import type { Bestand, Dokument, KapitelDateien } from './lesen.ts';
 import type { Sprache } from '../sprache/index.ts';
 import { bildPfad, englischerName, HINWEIS_ARTEN, QUELLEN_VERWEIS, TEILE, teileLektion } from './markdown.ts';
+import { GELATINE_QUELLE } from './gelatine.ts';
 import { ALLERGENE, ALLERGENE_EN, pruefe, uebertrage, type Pfad } from './schema.ts';
 
 export interface Befund { art: 'fehler' | 'warnung' | 'info'; datei: string; zeile?: number; stelle?: string; text: string }
@@ -95,6 +96,10 @@ export function unterschiede(de: string, en: string): string[] {
     return teile.length ? [`${was} weichen ab (${teile.join('; ')}).`] : [];
   });
 }
+
+/** Sätze, die Gelatine zusammen mit einer Grammzahl nennen */
+const gelatineMengen = (text: string) =>
+  text.split(/(?<=[.!?;:])\s+/).filter((satz) => /gelatine?/i.test(satz) && /\d\s*(?:g|Gramm|grams?)(?![\p{L}])/u.test(satz));
 
 const stelleVon = (pfad: Pfad) => pfad.map((p) => (typeof p === 'number' ? `Eintrag ${p + 1}` : p)).join(' › ');
 const obj = (w: unknown) => (typeof w === 'object' && w !== null && !Array.isArray(w) ? (w as Record<string, unknown>) : {});
@@ -399,6 +404,7 @@ export function pruefeBestand(bestand: Bestand, { vollstaendig = false } = {}): 
         }
       });
     }
+    pruefeGelatine(dok, daten, zutaten);
     arr(daten.allergene).forEach((a, i) => {
       const gruppe = str(a).replace(/\s*\(.*\)\s*$/, '');
       if (str(a) && !(ALLERGENE as readonly string[]).includes(gruppe)) fehler(dok, ['allergene', i], `«${str(a)}» ist keine bekannte Allergengruppe. Möglich: ${ALLERGENE.join(', ')}; Genaueres in Klammern, z. B. «Hartschalenobst (Mandel)».`);
@@ -412,6 +418,34 @@ export function pruefeBestand(bestand: Bestand, { vollstaendig = false } = {}): 
       if (!arr(haltbarkeit.quellen).length) fehler(dok, ['haltbarkeit', 'quellen'], 'Status «belegt» braucht mindestens eine Quellen-ID.');
     } else if (haltbarkeit.status === 'offen') {
       melde('warnung', dok, ['haltbarkeit'], `Haltbarkeit und Kühlung sind noch nicht belegt.${daten.status === 'freigegeben' ? ' Das Rezept ist trotzdem als freigegeben markiert.' : ''}`);
+    }
+  }
+
+  function pruefeGelatine(dok: Dokument, daten: Record<string, unknown>, zutaten: Record<string, unknown>[]) {
+    const istWasser = (z: Record<string, unknown>) => [true, 'ja'].includes(z.gelatinewasser as string);
+    const gelatinen = zutaten.filter((z) => typeof z.bloom === 'number');
+    zutaten.forEach((z, i) => {
+      if (typeof z.bloom === 'number') {
+        const mangel = quelleGueltig(GELATINE_QUELLE);
+        if (mangel) fehler(dok, ['zutaten', i, 'bloom'], `Die Umrechnung beruht auf ${GELATINE_QUELLE}. ${mangel}`);
+        const imNamen = str(z.name).match(/(\d+)\s*Bloom/i)?.[1];
+        if (imNamen && Number(imNamen) !== z.bloom) fehler(dok, ['zutaten', i, 'bloom'], `Der Name nennt ${imNamen} Bloom, das Feld ${z.bloom}.`);
+        if (istWasser(z)) fehler(dok, ['zutaten', i, 'gelatinewasser'], '«bloom» und «gelatinewasser» gehören zu verschiedenen Zutaten.');
+      } else if (istWasser(z)) {
+        const werte = new Set(gelatinen.map((g) => g.bloom));
+        if (!gelatinen.length) fehler(dok, ['zutaten', i, 'gelatinewasser'], 'In diesem Rezept hat keine Zutat das Feld «bloom».');
+        else if (werte.size > 1 && !gelatinen.some((g) => str(g.gruppe) === str(z.gruppe))) fehler(dok, ['zutaten', i, 'gelatinewasser'], 'Mehrere Gelatinen: Das Wasser muss dieselbe «gruppe» haben wie seine Gelatine.');
+      }
+    });
+    if (!gelatinen.length) return;
+    if (!zutaten.some(istWasser)) melde('warnung', dok, ['zutaten'], 'Gelatine mit «bloom», aber kein Einweichwasser mit «gelatinewasser: true». Das Wasser wird nicht mitgerechnet.');
+    const texte: [Pfad, unknown][] = [
+      ...arr(daten.schritte).flatMap((s, i) => ['titel', 'text', 'warum'].map((f): [Pfad, unknown] => [['schritte', i, f], obj(s)[f]])),
+      ...arr(daten.unterschiede_produktion).map((x, i): [Pfad, unknown] => [['unterschiede_produktion', i], x]),
+      [['profitipp'], daten.profitipp],
+    ];
+    for (const [pfad, text] of texte) {
+      for (const satz of gelatineMengen(str(text))) melde('warnung', dok, pfad, `Feste Gelatinemenge im Text widerspricht der Umrechnung: «${satz.replace(/\s+/g, ' ')}»`);
     }
   }
 

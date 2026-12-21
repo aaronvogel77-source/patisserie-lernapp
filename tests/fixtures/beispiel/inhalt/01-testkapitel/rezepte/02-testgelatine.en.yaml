@@ -1,0 +1,32 @@
+titel: Test recipe with gelatine
+beschreibung: >-
+  Test data: do not prepare this recipe.
+ergibt:
+  uebung: 1 test portion
+  produktion: 10 test portions
+zutaten:
+  - name: Test gelatine, 225 Bloom
+    gruppe: Test mass
+  - name: Test water
+    gruppe: Test mass
+  - name: Test ingredient D
+geraete:
+  - Test device
+schritte:
+  - titel: Only test step
+    text: Look at the test gelatine in the test water.
+    warum: Test reason.
+unterschiede_produktion:
+  - Test difference for a large quantity.
+profitipp: Test tip.
+resteverwertung: Test text on using leftovers.
+anrichten: Test text on plating.
+geschmack:
+  saeure: Test acidity
+  suesse: Test sweetness
+  salz: Test salt
+  bitterkeit: Test bitterness
+  umami: Test umami
+  schaerfe: Test heat
+  textur: Test texture
+allergene: []

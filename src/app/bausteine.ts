@@ -2,6 +2,7 @@ import inhalte from 'virtual:inhalt';
 import { lies } from '../fortschritt/modell.ts';
 import { Speicher } from '../fortschritt/speicher.ts';
 import { lernweg } from '../fortschritt/weg.ts';
+import { GELATINE_QUELLE } from '../inhalt/gelatine.ts';
 import { ALLERGENE, ALLERGENE_EN } from '../inhalt/schema.ts';
 import type { Kapitel, Quelle, Stufe, Uebersetzbar } from '../inhalt/typen.ts';
 import { setzeSprache, sprache, t, type Sprache } from '../sprache/index.ts';
@@ -85,7 +86,7 @@ export function video(id: string): Kind {
   const angaben = [v.kanal, t.videosprachen[v.sprache] ?? v.sprache, v.dauer].filter(Boolean).join(', ');
   const hinweisText = h('p', { role: 'status' }, `${angaben ? `${angaben}. ` : ''}${t.videoHinweis}`);
   const einbettung = () => h('iframe', {
-    src: `https://www.youtube-nocookie.com/embed/${v.youtube}?rel=0`,
+    src: `https://www.youtube-nocookie.com/embed/${v.youtube}?rel=0&cc_load_policy=1&cc_lang_pref=en`,
     title: v.titel,
     allow: 'encrypted-media; picture-in-picture; fullscreen',
     allowfullscreen: true,
@@ -122,6 +123,7 @@ export const quellenVon = (teil: unknown): string[] => {
   const text = JSON.stringify(teil);
   const ids = [...text.matchAll(/"quellen":\[([^\]]*)\]|\/quellen\/(Q\d+[a-z]*)|\[(Q\d+[a-z]*(?:\s*,\s*Q\d+[a-z]*)*)\]/g)]
     .flatMap((x) => (x[1] ?? x[2] ?? x[3] ?? '').match(/Q\d+[a-z]*/g) ?? []);
+  if (/"bloom":\d/.test(text)) ids.push(GELATINE_QUELLE);
   return [...new Set(ids)].sort((a, b) => a.localeCompare(b, 'de', { numeric: true }));
 };
 

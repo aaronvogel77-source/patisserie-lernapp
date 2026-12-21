@@ -1,0 +1,49 @@
+titel: Testrezept mit Gelatine
+stufe: 1
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Testdaten: Dieses Rezept nicht zubereiten.
+ergibt:
+  uebung: 1 Testportion
+  produktion: 10 Testportionen
+zutaten:
+  - name: Testgelatine, 225 Bloom
+    gruppe: Testmasse
+    uebung: 10
+    produktion: 100
+    bloom: 225
+  - name: Testwasser
+    gruppe: Testmasse
+    uebung: 60
+    produktion: 600
+    gelatinewasser: true
+  - name: Testzutat D
+    uebung: 30
+    produktion: 300
+summe:
+  uebung: 100
+  produktion: 1000
+geraete:
+  - Testgerät
+schritte:
+  - titel: Einziger Testschritt
+    text: Testgelatine im Testwasser anschauen.
+    warum: Testbegründung.
+unterschiede_produktion:
+  - Testunterschied bei grosser Menge.
+profitipp: Testtipp.
+haltbarkeit:
+  status: offen
+resteverwertung: Testtext zur Resteverwertung.
+anrichten: Testtext zum Anrichten.
+geschmack:
+  saeure: Testsäure
+  suesse: Testsüsse
+  salz: Testsalz
+  bitterkeit: Testbitterkeit
+  umami: Testumami
+  schaerfe: Testschärfe
+  textur: Testtextur
+allergene: []
+quellen: [Q1]

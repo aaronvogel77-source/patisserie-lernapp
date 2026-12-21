@@ -57,7 +57,7 @@ test('Import übernimmt nur neue und jüngere Einträge', () => {
 const kapitel = bereiteAuf(leseBestand(join(import.meta.dirname, 'fixtures/beispiel'))).kapitel[0]!;
 test('Empfohlener Weg: Reihenfolge und erledigte Schritte', () => {
   assert.deepEqual(lernweg(kapitel, {}).map((s) => s.titel),
-    ['Erste Testlektion', 'Testrezept', 'Fehlerdiagnose', 'Testaufgabe', 'Quiz', 'Karteikarten', 'Zweite Testlektion']);
+    ['Erste Testlektion', 'Testrezept', 'Testrezept mit Gelatine', 'Fehlerdiagnose', 'Testaufgabe', 'Quiz', 'Karteikarten', 'Zweite Testlektion']);
   const am = '2026-01-02T00:00:00.000Z';
   const fertig = lernweg(kapitel, {
     'erledigt:01-testkapitel/lektion/erste-lektion': { am, ja: true },
