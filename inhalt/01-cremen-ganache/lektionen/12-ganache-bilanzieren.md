@@ -48,7 +48,7 @@ Der Zucker einer Couverture steht oft nicht auf dem Datenblatt. Er ergibt sich a
 
 **Zucker: mindestens 30 %** [Q7, Q12, Q13]. Auf einer Seite schreibt Callebaut «35 - 30 % maximum» [Q9]. Zwei andere Seiten desselben Herstellers nennen einen Mindestwert [Q12, Q13]. «Maximum» ist darum vermutlich ein Fehler der Quelle. Eine Obergrenze ist nicht belegt; dort entscheidet der Geschmack.
 
-**Kakaobutter:** Callebaut nennt 26 oder 33 % als Obergrenze [Q9, Q12, Q13]. Für die Arbeit heisst das: Bleibst du unter 26 %, erfüllst du beide.
+**Kakaobutter:** Callebaut nennt 26 oder 33 % als Obergrenze [Q9, Q12, Q13]. Für die Arbeit heisst das: Bleibst du unter 26 %, hältst du beide Obergrenzen ein. Pastry Arts verlangt zugleich mindestens 21 % [Q7].
 
 **Auch die anderen Werte sind keine Gesetze.** Pastry Arts verlangt mindestens 21 % Kakaobutter und 14 % fettfreien Kakao. Die Beispielrezepte auf derselben Seite haben aber nur rund 18.3 % und 13.5 % [Q7].
 
@@ -90,7 +90,7 @@ Callebaut zeigt den Weg an einer Rahmenganache mit zu viel Wasser und zu wenig Z
 | Kakaobutter | 20 % | 20.8 % |
 | Milchfett | 20.1 % | 14.1 % |
 
-Geholfen haben weniger Rahm, geklärte statt frische Butter, mehr Zuckerarten und zusätzliche Kakaobutter [Q12]. Der verbesserte Zuckerwert liegt noch knapp unter dem Ziel.
+Geholfen haben weniger Rahm, geklärte statt frische Butter, mehr Glucosesirup, zusätzlich Invertzucker und zusätzliche Kakaobutter [Q12]. Der verbesserte Zuckerwert liegt noch knapp unter dem Ziel.
 
 ### Menge für deinen Rahmen
 Eine Übungsmenge füllt einen Rahmen von rund 29 x 29 cm Innenmass bei 10 mm Höhe. Hast du einen anderen, rechne in drei Schritten. Als Dichte nehmen wir 1.2 g je Kubikzentimeter an; das ist nicht belegt.

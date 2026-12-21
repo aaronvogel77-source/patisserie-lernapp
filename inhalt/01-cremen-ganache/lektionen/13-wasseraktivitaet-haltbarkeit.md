@@ -45,9 +45,9 @@ Wasser bewegt sich von der feuchten Füllung in die trockene Hülle einer Pralin
 | Milchschokolade mit Sorbit, Invertzucker und Glucosesirup DE 60, bei 16 °C und lichtgeschützt | 3 Monate | [Q5a] |
 | Obergrenze der Übersichtsarbeit | 3 bis 4 Monate | [Q5a] |
 
-**Die Angaben widersprechen sich** bei einem aw um 0.85: Sie reichen von weniger als 2 Wochen bis 38 Tage [Q5a, Q7]. Für die Arbeit heisst das: Übernimm keine dieser Zahlen auf dein Etikett. Sie stammen aus fremden Rezepturen. Die Haltbarkeit legt das Hygienekonzept deines Betriebs fest, bis die eigene Rezeptur geprüft ist. Laut Leitfaden belegt der Hersteller die Haltbarkeit mit einer eigenen Studie, auch nach jeder Rezeptänderung [Q11].
+**Die Angaben widersprechen sich** bei einem aw um 0.85: Sie reichen von weniger als 2 Wochen bis 38 Tage [Q5a, Q7]. Für die Arbeit heisst das: Übernimm keine dieser Zahlen auf dein Etikett. Sie stammen aus fremden Rezepturen. Die Haltbarkeit legt das Hygienekonzept deines Betriebs fest, bis die eigene Rezeptur geprüft ist. Laut Leitfaden belegt der Hersteller die Haltbarkeit mit einer eigenen Studie [Q11]. Wir empfehlen, sie auch nach jeder Rezeptänderung neu zu prüfen.
 
-### Unter welchem aw wächst was nicht mehr?
+### Untere Wachstumsgrenzen
 **Gramnegativ** und **grampositiv** sind zwei grosse Gruppen von Bakterien mit verschieden gebauter Hülle.
 
 Untere Grenzen für das Wachstum, in der Regel [Q11]:
@@ -57,8 +57,10 @@ Untere Grenzen für das Wachstum, in der Regel [Q11]:
 | gramnegative Bakterien | aw 0.95 |
 | grampositive Bakterien | aw 0.90 |
 | Hefen | aw 0.85 |
-| *Staphylococcus aureus*, eine Ausnahme | aw 0.83, Giftbildung bis 0.86 |
+| *Staphylococcus aureus*, eine Ausnahme | Wachstum ab aw 0.83, Giftbildung ab aw 0.86 |
 | Schimmel | aw 0.80 |
+
+Diese Werte sind Faustregeln, keine Sicherheitsgrenzen. Angepasste Hefen und Schimmel wachsen auch bei deutlich tieferen Werten. Keime können in trockener Umgebung lange überleben [Q11].
 
 > Warnung: Die beiden Beispiele mit aw 0.84 und 0.85 liegen über der Grenze von *Staphylococcus aureus* [Q7, Q11]. Der aw-Wert allein macht eine solche Ganache nicht sicher. Dieser Keim gelangt oft über die Hände in Lebensmittel (Fachwissen ohne Quelle). Sauberes Arbeiten, Kühlung und die Prüfung der Rezeptur bleiben nötig.
 

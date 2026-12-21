@@ -23,10 +23,9 @@ Ein **Crémeux** ist dicht und seidig. Eine **Mousse** ist luftig. Die Bavaroise
 1. Crème anglaise auf 82 °C erhitzen, höchstens auf 85 °C, wie in der Lektion «Wie Eigelb bindet und gerinnt». *Warum die Grenze?* Ab 88 °C beginnt die Eiermilch zu gerinnen [Q1].
 2. Heiss auf die gequollene Gelatine passieren. *Warum heiss?* Die Gelatine schmilzt vollständig, ganz ohne zweiten Topf.
 3. Für Mousse und Crémeux auf die Couverture giessen und mit dem Stabmixer emulgieren. *Warum?* Kakaobutter und Wasser verbinden sich nur in feinen Tröpfchen.
-4. Auf die Mischtemperatur abkühlen und dabei rühren. *Warum rühren?* Am Rand kühlt die Masse schneller und geliert dort zuerst.
+4. Auf die Mischtemperatur abkühlen und dabei rühren, das Crémeux auf etwa 30 °C (eigene Festlegung). *Warum rühren?* Am Rand kühlt die Masse schneller und geliert dort zuerst. *Warum nicht kälter?* Das Crémeux würde schon im Becher gelieren.
 5. Für Bavaroise und Mousse weich geschlagenen Rahm in Teilen unterheben.
-6. Das Crémeux auf etwa 30 °C abkühlen lassen (eigene Festlegung). *Warum nicht kälter?* Es würde schon im Becher gelieren.
-7. Sofort in Formen füllen und kühlen.
+6. Sofort in Formen füllen und kühlen.
 
 ![Temperaturachse von 20 bis 40 °C mit der Temperatur der Masse beim Unterheben des Rahms: Bavaroise 28 °C, Mousse auf Crème anglaise 30 °C, Mousse auf Ganache 35 °C. Zu kalt gibt Klümpchen, zu warm geht Luft verloren.](mischtemperaturen.svg "Mischtemperaturen aus drei Einzelrezepten [Q6, Q7]")
 

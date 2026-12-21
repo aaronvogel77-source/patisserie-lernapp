@@ -7,7 +7,7 @@ beschreibung: >-
 
   Probecharge steht noch aus: Das Rezept wurde nie hergestellt, und seine Wasseraktivität ist nicht gemessen.
 
-  Eigene Festlegungen: Ableitung aus einem Beispiel bei Pastry Arts und den Zielbereichen [Q7, Q9, Q12]. Mehr Couverture und Rahm (35 % statt 30 % Fett), keine Magermilch, weniger Glucosesirup, Invertzucker, Dextrose und Butter. Rahmenmass und Dichte sind angenommen.
+  Eigene Festlegungen: Ableitung aus einem Beispiel bei Pastry Arts und den Zielbereichen [Q7, Q9, Q12]. Mehr Couverture und Rahm (35 % statt 30 % Fett), keine Magermilch, weniger Glucosesirup, Invertzucker, Dextrose und Butter. Rahmtemperatur, Rahmenmass und Dichte sind angenommen.
 ergibt:
   uebung: >-
     1000 g für einen Rahmen, etwa 100 Stücke zu 10 g, je rund 29 x 29 mm und 10 mm hoch.
@@ -43,7 +43,8 @@ geraete:
   - Digitalwaage
   - Pfanne
   - Temperiergerät oder Wasserbad
-  - Stabmixer mit hohem Becher
+  - Stabmixer
+  - Hoher Mixbecher, der mindestens 2000 g fasst
   - Einstechthermometer
   - Ganacherahmen, Vorschlag rund 29 x 29 cm Innenmass und 10 mm Höhe, auf Folie
   - Winkelpalette
@@ -55,6 +56,11 @@ schritte:
       Rahmen auf eine glatte, saubere Folie stellen. Eine Übungsmenge passt in rund 29 x 29 cm bei 10 mm Höhe. Für andere Masse die Menge nach der Lektion «Ganache bilanzieren» umrechnen.
     warum: >-
       Die Ganache muss nach dem Emulgieren sofort gegossen werden, solange sie fliesst.
+  - titel: Couverture temperieren
+    text: >-
+      Couverture schmelzen und nach den Angaben des Herstellers temperieren. Flüssig und temperiert halten, bis der Rahm bereit ist. Das Temperieren lernst du im Kapitel Schokolade.
+    warum: >-
+      Temperierte Couverture enthält viele stabile Fettkristalle der Form Beta-V. Sie sind der Keim für eine feine, feste Struktur.
   - titel: Rahm und Zucker erhitzen
     text: >-
       Rahm, Glucosesirup, Invertzucker und Dextrose unter Rühren erhitzen, bis der Rahm fast kocht. Achtung, Verbrühungsgefahr: langsam giessen und trockene Tücher verwenden.
@@ -62,17 +68,12 @@ schritte:
       Alle Zucker lösen sich. Ungelöste Kristalle machen die Ganache sandig.
   - titel: Rahm abkühlen
     text: >-
-      Den Rahm unter Rühren auf höchstens 40 °C abkühlen [Q5a].
+      Den Rahm unter Rühren auf 32 bis 35 °C abkühlen (eigene Festlegung). Unmittelbar vor dem Mischen nochmals messen.
     warum: >-
-      Zu heisser Rahm schmilzt die stabilen Kristalle der Couverture. Dann kann die Ganache körnig werden [Q5a].
-  - titel: Couverture temperieren
-    text: >-
-      Couverture schmelzen und nach den Angaben des Herstellers temperieren. Sie bleibt flüssig, bis der Rahm bereit ist. Das Temperieren lernst du im Kapitel Schokolade.
-    warum: >-
-      Temperierte Couverture enthält viele stabile Fettkristalle der Form Beta-V. Sie sind der Keim für eine feine, feste Struktur.
+      Eine Übersichtsarbeit nennt 40 °C für die Industrie [Q5a]. In unserer Menge würde die Mischung damit rund 36 °C warm (überschlagen). Die stabilen Kristalle schmelzen schon bei etwa 33 bis 34 °C (Fachwissen ohne Quelle). Fehlen sie, kann die Ganache körnig werden [Q5a].
   - titel: Emulgieren
     text: >-
-      Den Rahm in Teilen zur Couverture geben und von der Mitte aus rühren. Mit dem Stabmixer ohne Luft glatt mixen. Die weiche Butter zuletzt einarbeiten, bis die Masse glänzt. Becher höchstens zur Hälfte füllen und den Mixer nur eingetaucht einschalten.
+      Den Rahm in Teilen zur Couverture geben und von der Mitte aus rühren. Mit dem Stabmixer kurz und ohne Luft glatt mixen, zwischendurch messen. Die Masse soll nicht über 33 °C steigen. Die weiche Butter zuletzt einarbeiten, bis die Masse glänzt. Becher höchstens zur Hälfte füllen und den Mixer nur eingetaucht einschalten.
     warum: >-
       Kleine Mengen lassen sich fein verteilen. Die Butter kommt in eine bereits stabile Emulsion. Zu viel Fett am Anfang kann sie trennen.
   - titel: Auf Giesstemperatur bringen
@@ -87,7 +88,7 @@ schritte:
       Eine gleichmässige Schicht ergibt gleich schwere Stücke. Die Folie schützt vor Luft.
   - titel: Kristallisieren lassen
     text: >-
-      Bei rund 16 °C ruhen lassen, bis sich ein Randstück sauber schneiden lässt. Eine Übersichtsarbeit zeigt, dass Ganache bei dieser Temperatur über Stunden bis mehrere Tage kristallisiert [Q5a]. Zuerst nach einer Nacht prüfen.
+      Bei rund 16 °C ruhen lassen, bis sich ein Randstück sauber schneiden lässt. Eine Übersichtsarbeit zeigt, dass Ganache bei dieser Temperatur über Stunden bis mehrere Tage kristallisiert [Q5a]. Zuerst nach einer Nacht prüfen. Diese Angabe betrifft nur die Struktur, nicht die Sicherheit. Bis die Wasseraktivität gemessen ist, dient die Probecharge nur dem Test und wird nicht abgegeben. Wie lange sie ungekühlt stehen darf, legt das Hygienekonzept fest.
     warum: >-
       Das Fett baut sein Netz nur langsam auf. Zu früh geschnitten, schmiert die Ganache.
   - titel: Schneiden und messen
@@ -101,7 +102,7 @@ unterschiede_produktion:
   - >-
     In Teilmengen von höchstens 1000 g emulgieren, je eine pro Rahmen. Der Becher soll mindestens doppelt so viel fassen.
   - >-
-    Den Rahm für alle Teilmengen zusammen erhitzen, aber jede Teilmenge einzeln auf höchstens 40 °C prüfen [Q5a].
+    Den Rahm für alle Teilmengen zusammen erhitzen, danach bei 32 bis 35 °C warm halten. Jede Teilmenge vor dem Mischen messen.
   - >-
     Couverture in einem Temperiergerät bereithalten. Von Hand bleibt eine grosse Menge schwer gleichmässig.
   - >-
@@ -114,7 +115,7 @@ haltbarkeit:
     Luftdicht lagern. Kühlung bei 4 ± 1 °C bremst das Wachstum von Mikroorganismen [Q5a]. Die Haltbarkeit erst festlegen, wenn die Rezeptur geprüft ist.
   quellen: [Q5a]
 resteverwertung: >-
-  Randstücke fein hacken und unter einen Brownieteig ziehen. Nur einwandfreie Stücke verwenden.
+  Randstücke fein hacken und unter einen Brownieteig ziehen. Nur Stücke aus einer geprüften Charge verwenden.
 anrichten: >-
   Stücke mit Couverture überziehen und mit einem feinen Gabelstrich zeichnen. Das Überziehen folgt im Kapitel Schokolade.
 geschmack:

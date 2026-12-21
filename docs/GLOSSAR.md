@@ -5,9 +5,15 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 ## Cremen und Produkte
 | Deutsch | Englisch (britisch) | Hinweis |
 |---|---|---|
-| Creme | pastry cream, custard oder mixture | nie «cream» allein; Bedeutung aus dem Satz ableiten |
-| Rahm | whipping cream | bei Angaben mit Fettgehalt: whipping cream, 35% fat |
+| Creme | pastry cream, custard oder mixture | nie «cream», das ist Rahm; Bedeutung aus dem Satz ableiten |
+| Rahm (allgemein) | cream | mit Fettgehalt, z. B. «cream with 20% fat» |
+| Rahm mit 35 % Fett (Zutat) | whipping cream, 35% fat | |
 | Schlagrahm, geschlagener Rahm | whipped cream | weich geschlagen: softly whipped |
+| Fest geschlagen | whipped to firm peaks | |
+| Masse | mixture | |
+| Flüssiger Ansatz | unwhipped ganache base | aufgeschlagene Ganache vor dem Schlagen |
+| Einlage (Torte) | insert | |
+| Hülle (Praline) | shell | |
 | Crème Chantilly | Chantilly cream | mit Zucker und Vanille |
 | Crème pâtissière | crème pâtissière (pastry cream) | danach pastry cream |
 | Crème anglaise | crème anglaise | Erklärung: egg custard without starch |
@@ -26,7 +32,8 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Praline (gefüllte) | filled chocolate | nicht «praline», das ist Nussmasse |
 | Praliné | praline paste | |
 | Törtchen | tartlet | |
-| Mürbeteig | shortcrust pastry | |
+| Törtchenboden | tart case | |
+| Mürbeteig | sweet shortcrust pastry | «shortcrust» allein ist oft ungesüsst |
 | Brandteig | choux pastry | |
 | Biskuit | sponge | nicht «biscuit» |
 | Streusel | crumble | |
@@ -49,13 +56,13 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Vanillepaste | vanilla paste | |
 | Gelatine | gelatine | britische Schreibweise mit e |
 | Blattgelatine | leaf gelatine | |
-| Blattgelatine Silber | silver leaf gelatine | |
+| Blattgelatine Silber | leaf gelatine, silver grade | «silver leaf» heisst auch Blattsilber |
 | Gelatinepulver | powdered gelatine | |
 | Gelatinemasse | gelatine mass | gequollene Gelatine mit Wasser |
 | Couverture | couverture | chocolate for professional use |
 | Dunkle, Milch-, weisse Couverture | dark, milk, white couverture | |
 | Kakaobutter | cocoa butter | |
-| Fettfreie Kakaotrockenmasse | fat-free cocoa solids | «cocoa solids» allein schliesst die Butter ein |
+| Fettfreie Kakaotrockenmasse | non-fat cocoa solids | «cocoa solids» allein schliesst die Butter ein |
 | Fettfreie Milchtrockenmasse | non-fat milk solids | |
 | Milchfett | milk fat | |
 | Eingesottene Butter, wasserfreie Butter | anhydrous butterfat | nicht «clarified butter» |
@@ -64,6 +71,7 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Invertzucker | invert sugar | |
 | Dextrose | dextrose | |
 | Mascarpone | mascarpone | |
+| Festiger | stabiliser | |
 | Kakaopulver | cocoa powder | |
 
 ## Geräte
@@ -100,6 +108,7 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Abwägen | weigh out | |
 | Aufkochen | bring to the boil | |
 | Köcheln | simmer | |
+| Nachgaren | carry on cooking in the residual heat | |
 | Angleichen (Eigelb) | temper the egg yolk, einmal erklären | im Deutschen nie «Temperieren» dafür |
 | Temperieren (Couverture) | temper | nur für Couverture |
 | Auf Temperatur bringen (Butter) | bring to temperature | nicht «temper» |

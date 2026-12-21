@@ -23,7 +23,7 @@ Wird es zu heiss, zieht sich das Netz zusammen. Es bilden sich feste Flocken. Da
 4. Alles zurück in die Pfanne geben und unter ständigem Rühren auf 82 °C bringen, höchstens auf 85 °C [Q1, Q7]. *Warum rühren?* Sonst gerinnt das Eigelb am heissen Boden, während die Mitte noch kühl ist.
 5. Sofort durch ein feines Sieb in ein kühles Gefäss passieren. *Warum sofort?* Die Pfanne speichert Hitze und gart weiter.
 
-![Temperaturachse von 50 bis 90 °C. Reines Eigelb denaturiert über 60 °C und wird ab 75 °C körnig. Getrennt davon: Rezepte für Crème anglaise mit Milch, Rahm und Zucker enden bei 80 bis 85 °C. Die Werte des reinen Eigelbs gelten nicht für die Creme.](eigelb-temperatur.svg "Reines Eigelb und Crème anglaise im Vergleich [Q5d, Q6, Q7]")
+![Temperaturachse von 50 bis 90 °C. Reines Eigelb denaturiert über 60 °C und wird ab 75 °C körnig. Getrennt davon: Eiermilch aus Ei, Milch und Zucker dickt bei 80 bis 85 °C und gerinnt ab 88 °C. Die Werte des reinen Eigelbs gelten nicht für die Eiermilch.](eigelb-temperatur.svg "Reines Eigelb und Eiermilch im Vergleich [Q1, Q5d]")
 
 Bei kleinen Mengen steigt die Temperatur am Schluss sehr schnell. Nimm die Pfanne kurz vor dem Ziel vom Herd.
 

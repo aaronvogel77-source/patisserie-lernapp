@@ -32,26 +32,26 @@ geraete:
   - Einstechthermometer
   - Wasserbad
 schritte:
-  - titel: Creme glatt rühren und erwärmen
-    text: >-
-      Crème pâtissière glatt rühren, bis sie glänzt. Kurz vor dem Mischen im Wasserbad unter Rühren auf 18 bis 20 °C bringen.
-    warum: >-
-      In kalter Creme erstarrt die Butter sofort zu Körnchen. Klümpchen lassen sich später nicht mehr verteilen.
   - titel: Butter schlagen
     text: >-
       Butter mit 18 bis 20 °C bei mittlerer Geschwindigkeit separat hell und schaumig schlagen [Q2, Q7].
     warum: >-
       In diesem Bereich nimmt Butter Luft auf. Härter bleibt sie in Stücken, weicher hält sie keine Luft.
+  - titel: Creme glatt rühren und erwärmen
+    text: >-
+      Crème pâtissière erst jetzt glatt rühren und im lauwarmen Wasserbad von höchstens 35 °C (eigene Festlegung) unter Rühren auf 18 bis 20 °C bringen.
+    warum: >-
+      In kalter Creme erstarrt die Butter sofort zu Körnchen. Zu heisses Wasser würde den Rand der Creme zu warm machen, und die Butter würde dort schmelzen. Klümpchen lassen sich später nicht mehr verteilen.
   - titel: Zusammen aufschlagen
     text: >-
-      Creme löffelweise zur Butter geben und bei mittlerer Geschwindigkeit weiterschlagen.
+      Creme in kleinen Portionen zur Butter geben und bei mittlerer Geschwindigkeit weiterschlagen.
     warum: >-
       In kleinen Mengen verbinden sich Butterfett und Creme zu einer glatten Emulsion. Zu viel auf einmal kann die Masse trennen.
   - titel: Struktur prüfen
     text: >-
-      Wirkt die Masse griesig, den Kessel aussen kurz anwärmen und weiterschlagen.
+      Wirkt die Masse griesig, den Kessel aussen kurz anwärmen und weiterschlagen. Wird die Masse weich und flüssig, ist sie zu warm. Den Kessel kurz kühlen und weiterschlagen (Erfahrung ohne Quelle).
     warum: >-
-      Die Butter ist zu kalt geworden. Leichte Wärme macht sie wieder geschmeidig (Erfahrung ohne Quelle).
+      In der griesigen Masse ist die Butter zu kalt und körnig, in der flüssigen zu weich. Beides lässt sich meist über die Temperatur beheben (Erfahrung ohne Quelle).
   - titel: Verarbeiten
     text: >-
       Sofort dressieren und danach rund 1 Stunde kühlen.
@@ -61,7 +61,7 @@ unterschiede_produktion:
   - >-
     Butter in kleinen Würfeln rechtzeitig auf 18 bis 20 °C bringen [Q2, Q7]. Ein grosser Block bleibt innen hart.
   - >-
-    Creme in flachen Behältern erwärmen und erst unmittelbar vor dem Mischen aus der Kühlung nehmen.
+    In zwei bis drei Ansätzen arbeiten. Je Ansatz die Creme in kleinen Portionen zugeben und erst dann erwärmen, wenn die Butter geschlagen ist.
   - >-
     Die Maschine braucht länger, bis die Masse glatt ist. Kessel zwischendurch abstreifen.
   - >-
