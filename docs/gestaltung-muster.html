@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Musterseite Gestaltung</title>
+<link rel="stylesheet" href="../src/styles/index.css">
+</head>
+<body>
+<header class="app-kopf">
+  <a href="#">Patisserie-Lernapp</a>
+  <nav class="app-nav" aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="#" aria-current="page">Inhalt</a></li>
+      <li><a href="#">Karteikarten</a></li>
+      <li><a href="#">Suche</a></li>
+      <li><a href="#">Fortschritt</a></li>
+    </ul>
+  </nav>
+  <div class="sprach-wahl" role="group" aria-label="Sprache"><button type="button" lang="de" aria-pressed="true">DE</button><button type="button" lang="en" aria-pressed="false">EN</button></div>
+</header>
+<aside class="timer-leiste" aria-label="Timer"><div class="timer"><a href="#">Laufender Mustertimer</a><span role="timer">00:00</span><span role="alert"></span><button class="knopf" type="button">Beenden</button></div></aside>
+<main>
+<article class="kapitel">
+  <nav class="brotkrumen" aria-label="Pfad"><ol><li><a href="#">Inhalt</a></li><li><a href="#">Musterkapitel</a></li></ol></nav>
+  <h1>Musterseite der Bausteine</h1>
+  <p>Alle Texte hier sind Platzhalter. Zahlen stehen als 000 und sind keine Fachangaben.</p>
+
+  <div class="suche">
+    <label for="s">Suche im Buch</label>
+    <input id="s" type="search" placeholder="Begriff eingeben">
+    <ul><li><a href="#">Muster: erster <mark>Treffer</mark></a></li><li><a href="#">Muster: zweiter <mark>Treffer</mark></a></li></ul>
+  </div>
+
+  <nav class="inhaltsverzeichnis" aria-label="Inhalt">
+    <h2>Inhaltsverzeichnis</h2>
+    <ol>
+      <li><a href="#" aria-current="true"><span>Musterlektion eins</span> <span class="stufe" data-stufe="1">Einsteiger</span></a></li>
+      <li><a href="#"><span>Erledigte Musterlektion</span> <span class="erledigt">Erledigt</span></a></li>
+      <li><a href="#"><span>Musterlektion mit einem längeren Titel, der auf dem Handy umbricht</span> <span class="stufe" data-stufe="2">Fortgeschritten</span></a></li>
+      <li><a href="#"><span>Musterlektion drei</span> <span class="stufe" data-stufe="3">Profi</span></a></li>
+    </ol>
+  </nav>
+
+  <section class="bereich">
+    <h2>Bereich Muster</h2>
+    <ul>
+      <li><article class="kapitel-karte"><h3><a href="#">Musterkapitel A</a></h3><p>Platzhalter für eine kurze Beschreibung des Kapitels.</p>
+        <div class="fortschritt"><progress value="2" max="5" aria-label="Fortschritt"></progress>2 von 5 Lektionen</div></article></li>
+      <li><article class="kapitel-karte"><h3><a href="#">Musterkapitel B</a></h3><p>Platzhalter.</p>
+        <div class="fortschritt"><progress value="0" max="5" aria-label="Fortschritt"></progress>Noch nicht begonnen</div></article></li>
+    </ul>
+  </section>
+
+  <section class="lektion">
+    <span class="stufe" data-stufe="1">Einsteiger</span>
+    <h2>Musterlektion</h2>
+    <p>Platzhalter für den Lesetext. So sieht ein Absatz aus, der über mehrere Zeilen läuft und einen <a href="#">Verweis</a> enthält. Die Zeile bleibt auch am PC kurz genug, damit das Auge den Anfang der nächsten Zeile findet.</p>
+    <div class="merksatz"><p>Platzhalter für den Merksatz: ein Satz, der sitzen muss.</p></div>
+    <details class="tiefe" open><summary>Erklärung <span class="stufe" data-stufe="2">Fortgeschritten</span></summary>
+      <p>Platzhalter für die aufgeklappte Erklärung.</p><ul><li>Erster Punkt</li><li>Zweiter Punkt</li></ul></details>
+    <details class="tiefe"><summary>Profiwissen <span class="stufe" data-stufe="3">Profi</span></summary><p>Platzhalter.</p></details>
+
+    <figure class="schema-bild">
+      <svg viewBox="0 0 400 250" role="img" aria-label="Muster für den Zeichenstil, ohne Fachaussage">
+        <path class="s-raster" d="M20 60H390M20 110H390M20 160H390"/>
+        <path class="s-achse" d="M20 20V210H390"/>
+        <path class="s-verlauf" d="M20 190C90 180 110 70 180 70S290 130 390 130"/>
+        <path class="s-verlauf-2" d="M20 200C160 196 260 185 390 172"/>
+        <circle class="s-punkt" cx="180" cy="70" r="6"/>
+        <path class="s-zeiger" d="M186 64 208 44"/>
+        <text class="s-text-stark" x="213" y="44">Muster-Punkt</text>
+        <text class="s-text" x="390" y="152" text-anchor="end">Verlauf A</text>
+        <text class="s-text" x="390" y="200" text-anchor="end">Verlauf B</text>
+        <text class="s-text" x="20" y="234">Achse Muster</text>
+      </svg>
+      <figcaption>Muster für den Zeichenstil, frei erfunden und ohne Fachaussage.</figcaption>
+    </figure>
+
+    <div class="hinweis" data-art="tipp"><strong>Tipp</strong><p>Platzhalter für einen Tipp aus der Profiküche.</p></div>
+    <div class="hinweis" data-art="warnung"><strong>Achtung</strong><p>Platzhalter für eine Warnung.</p></div>
+    <div class="hinweis" data-art="hygiene"><strong>Hygiene</strong><p>Platzhalter für eine Hygieneangabe.</p></div>
+
+    <div class="video-rahmen"><button type="button">Video laden (Muster)</button><p>Das Video kommt von YouTube und braucht Internet.</p></div>
+  </section>
+
+  <section class="rezept">
+    <h2>Musterrezept</h2>
+    <span class="stufe" data-stufe="1">Einsteiger</span>
+    <div class="hinweis" data-art="entwurf"><strong>Entwurf</strong><p>Dieses Rezept ist noch nicht nachgekocht und freigegeben.</p></div>
+    <div class="mengen-wahl knopf-reihe" role="group" aria-label="Menge wählen"><button class="knopf" type="button" aria-pressed="true">Übung</button><button class="knopf" type="button" aria-pressed="false">Produktion</button></div>
+    <table class="zutaten-tabelle">
+      <thead><tr><th scope="col">Zutat</th><th scope="col">Übung</th><th scope="col">Produktion</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Musterzutat eins</th><td>000 g</td><td>0000 g</td></tr>
+        <tr><th scope="row">Musterzutat mit einem längeren Namen</th><td>00 g</td><td>000 g</td></tr>
+        <tr><th scope="row">Musterzutat drei</th><td>0 g</td><td>00 g</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row">Total</th><td>000 g</td><td>0000 g</td></tr></tfoot>
+    </table>
+    <h3>Zubereitung</h3>
+    <ol>
+      <li class="rezept-schritt"><p>Platzhalter für den ersten Arbeitsschritt.</p><div class="warum"><strong>Warum</strong><p>Platzhalter für die Begründung.</p></div></li>
+      <li class="rezept-schritt"><p>Platzhalter für den zweiten Arbeitsschritt, der etwas länger ist und auf dem Handy umbricht.</p>
+        <div class="timer"><output>00:00</output><button class="knopf" type="button">Starten</button><button class="knopf" type="button">Zurücksetzen</button></div></li>
+    </ol>
+    <h3>Geschmack</h3>
+    <dl class="geschmack"><dt>Säure</dt><dd>Platzhalter</dd><dt>Süsse</dt><dd>Platzhalter</dd><dt>Salz</dt><dd>Platzhalter</dd><dt>Bitterkeit</dt><dd>Platzhalter</dd><dt>Umami</dt><dd>Platzhalter</dd><dt>Schärfe</dt><dd>Platzhalter</dd><dt>Textur</dt><dd>Platzhalter</dd></dl>
+  </section>
+
+  <h2>Üben</h2>
+  <fieldset class="quiz-frage">
+    <legend>Musterfrage: Welche Antwort ist als richtig markiert?</legend>
+    <button type="button" class="antwort" data-ergebnis="richtig">Musterantwort A <strong>Richtig</strong></button>
+    <button type="button" class="antwort" data-ergebnis="falsch">Musterantwort B <strong>Falsch</strong></button>
+    <button type="button" class="antwort">Musterantwort C</button>
+    <p class="begruendung">Platzhalter für die Begründung der Antwort.</p>
+  </fieldset>
+  <button type="button" class="karteikarte">Vorderseite der Musterkarte</button>
+  <p><button class="knopf" data-variante="primaer" type="button">Antwort prüfen</button> <button class="knopf" data-variante="sekundaer" type="button">Überspringen</button> <button class="knopf" type="button" disabled>Gesperrt</button></p>
+
+  <article class="fehler-karte"><h3>Musterfehler</h3><dl><dt>Ursache</dt><dd>Platzhalter</dd><dt>Rettung</dt><dd>Platzhalter</dd><dt>Vorbeugung</dt><dd>Platzhalter</dd></dl></article>
+  <section class="praxis"><h3>Musteraufgabe</h3><p>Platzhalter für den Auftrag.</p>
+    <ul class="checkliste"><li><label><input type="checkbox" checked>Erledigter Punkt</label></li><li><label><input type="checkbox">Offener Punkt mit einem längeren Text, der auf dem Handy umbricht</label></li></ul>
+    <fieldset class="bewertung"><legend>Musterkriterium</legend><label><input type="radio" name="b">Noch nicht</label><label><input type="radio" name="b">Teilweise</label><label><input type="radio" name="b" checked>Sicher</label></fieldset></section>
+
+  <h2>Quellen</h2>
+  <ul class="quellen-liste"><li><strong>Muster-ID</strong> Platzhalter für Titel und Herausgeber, <a href="#">Link</a></li></ul>
+  <nav class="blaettern knopf-reihe" aria-label="Empfohlener Weg"><a class="knopf" data-variante="primaer" href="#">Weiter: nächste Musterlektion</a></nav>
+</article>
+</main>
+</body>
+</html>

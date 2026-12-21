@@ -1,0 +1,56 @@
+/* Rezeptblatt: Mengen und Schritte müssen aus einem Meter Abstand lesbar sein */
+.rezept { max-width: var(--breite-inhalt); padding-top: var(--a5); border-top: 2px solid var(--tinte); }
+.rezept:has(> h1) { margin-inline: auto; padding-top: 0; border-top: 0; }
+.rezept > * + *, .rezept > div:not([class]) > * + * { margin-top: var(--a5); }
+.rezept > div:not([class]) > p + table { margin-top: var(--a4); }
+.rezept > :is(h3, h4):not(:first-child) { margin-top: var(--a6); }
+.rezept > :is(p, ul:not(.quellen-liste)) { max-width: var(--breite-text); }
+.rezept > ol { padding: 0; list-style: none; }
+
+.zutaten-tabelle { width: 100%; font-size: 1.0625rem; }
+.zutaten-tabelle th:not(:first-child), .zutaten-tabelle td:not(:first-child) { text-align: right; white-space: nowrap; }
+.zutaten-tabelle td:not(:first-child) { font-weight: 600; }
+.zutaten-tabelle thead th:not(:first-child) { white-space: normal; }
+.zutaten-tabelle tbody tr:hover { background: var(--flaeche); }
+.zutaten-tabelle small { color: var(--tinte-leise); font-size: var(--gr-klein); }
+.zutaten-tabelle [scope="rowgroup"] { padding-top: var(--a5); }
+.zutaten-tabelle tfoot :is(th, td) { border-bottom: 0; border-top: 2px solid var(--tinte); font-weight: 700; }
+
+/* Arbeitsschritt mit laufender Nummer */
+.rezept { counter-reset: schritt; }
+.rezept-schritt {
+  counter-increment: schritt; position: relative; margin: 0; padding: var(--a4) 0 var(--a4) 3.25rem; min-height: 4rem;
+  border-bottom: 1px solid var(--linie); font: 400 var(--gr-lesen)/1.5 var(--schrift-bedienen); list-style: none;
+}
+.rezept-schritt + .rezept-schritt { margin-top: 0; }
+.rezept-schritt::before {
+  content: counter(schritt); position: absolute; left: 0; top: 0.85rem; width: 2.25rem;
+  color: var(--cassis); font: 700 1.75rem/1.15 var(--schrift-bedienen); font-variant-numeric: tabular-nums;
+}
+.rezept-schritt > * + * { margin-top: var(--a3); }
+
+/* Warum: Begründung zum Schritt, als Lesetext abgesetzt */
+.warum { max-width: var(--breite-text); color: var(--tinte); font: italic 400 1.0625rem/1.5 var(--schrift-lesen); }
+.warum > * + * { margin-top: var(--a2); }
+.warum > :is(strong:first-child, h3, h4), .warum > p:first-child > strong:first-child { color: var(--cassis); font: 700 var(--gr-bedienen)/1.5 var(--schrift-bedienen); letter-spacing: 0; }
+
+/* Geschmacksanalyse */
+.geschmack { max-width: var(--breite-inhalt); font: 400 var(--gr-bedienen)/1.5 var(--schrift-bedienen); }
+.geschmack > * + * { margin-top: var(--a3); }
+dl.geschmack, .geschmack dl { display: grid; grid-template-columns: minmax(6.5rem, max-content) 1fr; border-top: 1px solid var(--linie); }
+.geschmack dt, .geschmack dd { margin: 0 !important; padding: var(--a2) 0; border-bottom: 1px solid var(--linie); }
+.geschmack dt { padding-right: var(--a5); font-weight: 650; }
+
+.timer {
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--a3) var(--a4); max-width: var(--breite-inhalt);
+  padding: var(--a3) var(--a4); border: 1.5px solid var(--linie-stark); border-radius: var(--radius); background: var(--papier);
+  font: 500 var(--gr-bedienen)/1.4 var(--schrift-bedienen);
+}
+.timer :is(output, time, [role="timer"]) { font-size: 2rem; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+
+/* Wahl zwischen Übungs- und Produktionsmenge */
+.mengen-wahl { display: flex; flex-wrap: wrap; gap: 0; }
+.mengen-wahl .knopf { border-radius: 0; margin-left: -1.5px; position: relative; }
+.mengen-wahl .knopf:first-of-type { border-radius: var(--radius) 0 0 var(--radius); margin-left: 0; }
+.mengen-wahl .knopf:last-of-type { border-radius: 0 var(--radius) var(--radius) 0; }
+.mengen-wahl .knopf[aria-pressed="true"] { z-index: 1; background: var(--cassis); color: #fff; }

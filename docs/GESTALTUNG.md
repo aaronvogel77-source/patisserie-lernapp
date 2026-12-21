@@ -1,0 +1,63 @@
+# Gestaltung
+
+Modernes Fachbuch: weisses Papier, eine Akzentfarbe, Linien statt Kästen. Farbige Flächen nur für das, was auffallen muss. Einbinden: nur `src/styles/index.css`. Alle Bausteine zeigt `docs/gestaltung-muster.html` (direkt im Browser öffnen).
+
+## Entscheide
+| Thema | Entscheid |
+|---|---|
+| Lesetext | Source Serif 4, 18 px, Zeilen bis rund 70 Zeichen |
+| Titel, Tabellen, Rezepte, Bedienung | Hanken Grotesk, Ziffern gleich breit |
+| Schriftdateien | Lokal in `src/styles/schriften/`, SIL Open Font License, Lizenztexte daneben |
+| Akzent | Cassis `#7b1e4b`: Verweise, Hauptknopf, Schrittnummern, Stufen |
+| Bedeutung | Immer Farbe und Wort und Zeichen, nie Farbe allein |
+| Tippflächen | Mindestens 44 px, Knöpfe 48 px, Antworten 56 px |
+| Kleinste Schrift | 14 px, nur für Nebenangaben |
+| Dunkle Ansicht | Keine, Auftrag ist ein helles Buch |
+
+Farben, Grössen und Abstände stehen als Variablen in `grundlage.css`. Keine Farbwerte in Bausteinen neu erfinden.
+
+## Dateien
+`grundlage.css` Variablen, Schrift, Tabelle, Knopf, Stufe · `rahmen.css` Kopf, Navigation, Übersicht · `lehrtext.css` Kapiteltext · `rezept.css` · `uebungen.css` · `schema.css` · `druck.css`
+
+## Bausteine
+| Klasse | Verwendung |
+|---|---|
+| `stufe` | `<span class="stufe" data-stufe="1">Einsteiger</span>`. Die Balken kommen aus dem CSS, das Wort muss im Text stehen. |
+| `merksatz` | Ein bis zwei Sätze. Höchstens einer pro Abschnitt. |
+| `tiefe` | `<details>` mit `<summary>`; mehrere hintereinander bilden eine Liste. |
+| `hinweis` | `data-art="tipp\|warnung\|hygiene\|entwurf"`. Beginnt mit `<strong>` oder Titel als Wort («Tipp», «Achtung»). |
+| `rezept` | Enthält Titel, Tabelle, `<ol>` mit `<li class="rezept-schritt">`. Die Nummer kommt aus dem CSS. |
+| `zutaten-tabelle` | Erste Spalte Zutat, alle weiteren Spalten rechtsbündig. Total in `<tfoot>`. |
+| `warum` | Im Schritt, beginnt mit `<strong>Warum</strong>`. |
+| `geschmack` | `<dl>` mit Eigenschaft und Beschreibung. |
+| `timer` | Zeit in `<output>`, `<time>` oder `role="timer"`. |
+| `antwort` | `<button>` oder `<label>` mit Eingabefeld. Nach dem Prüfen `data-ergebnis` setzen und «Richtig» oder «Falsch» als Wort ausgeben. |
+| `karteikarte` | Vorder- und Rückseite im normalen Textfluss, keine Drehung. |
+| `fehler-karte` | Titel ist das Fehlerbild, danach `<dl>` mit Ursache, Rettung, Vorbeugung. |
+| `checkliste` | `<ul>` mit `<li><label><input type="checkbox">Text</label></li>`. |
+| `fortschritt` | `<progress>` und derselbe Stand als Text. |
+| `knopf` | `data-variante="primaer"` höchstens einmal pro Ansicht. Mehrere Knöpfe in `knopf-reihe`. |
+| `mengen-wahl` | Zwei verbundene Knöpfe; gewählt ist `aria-pressed="true"`. |
+| `sprach-wahl` | `<div role="group">` direkt in `app-kopf` mit zwei `<button>` DE und EN, gewählt ist `aria-pressed="true"`. Auf dem Handy neben dem Titel, ab 768 px ganz rechts. |
+| `bewertung`, `begruendung`, `brotkrumen`, `blaettern`, `timer-leiste`, `erledigt`, `folgt`, `quellen-verweis`, `tabelle-rahmen`, `sprunglink` | Aufbau siehe `docs/INHALTSFORMAT.md` unter «Klassen». |
+
+Auf dem Handy rollt der Kopf mit, ab 768 px bleibt er stehen. Laufende Timer bleiben überall oben sichtbar.
+
+## Zwei Sprachen
+Kein Baustein hat eine feste Textbreite; Knöpfe, Navigation und Tabellenköpfe wachsen mit und brechen um. Bedeutungswörter («Tipp», «Richtig») stehen im Markup, nie im CSS, damit sie übersetzbar sind. Beim Umschalten muss `lang` am `<html>` wechseln, sonst trennt der Browser Wörter falsch.
+
+## Fachschemas (SVG)
+- Dateien in `public/schemas/`, im Text in `<figure class="schema-bild">` mit Bildunterschrift und Quellen-ID. Werte nur aus `fakten.md`.
+- Zeichenfläche 400 Einheiten breit, Beschriftung 15 Einheiten. So bleibt der Text auf dem Handy rund 13 px gross. Grösste Anzeigebreite 36rem.
+- Konturen 2, Verläufe 3, Zeigerlinien 1.25 Einheiten. Runde Ecken, keine Schatten, keine Farbverläufe.
+- Zwei Sprachfassungen aus derselben Zeichnung: gleiche Formen und Positionen, nur die Texte unterscheiden sich. Dateinamen `<name>.de.svg` und `<name>.en.svg` (Vorschlag, mit dem app-entwickler abzustimmen).
+- Jede Beschriftung erhält Platz für die längere der beiden Fassungen plus 20 %. Höchstens rund 22 Zeichen pro Zeile, sonst zwei Zeilen im Abstand von 18 Einheiten. Text nie zusammenstauchen oder verkleinern.
+- Beschriftungen am rechten Rand mit `text-anchor="end"` setzen, damit längere Wörter nach innen wachsen. Beide Fassungen einzeln ansehen.
+- Beschriftung direkt am Teil statt in einer Legende, waagrecht, nie auf einer Linie. Reicht der Platz nicht, führt eine Zeigerlinie zum Teil.
+- Zweiter Verlauf blau und gestrichelt, damit er ohne Farbe unterscheidbar bleibt.
+- Stoffe immer gleich: Wasser `#cfe2f0`, Fett `#f5dc9a`, Eiweiss `#e6bfd2`, Stärke `#e9e4da`, Schokolade `#6b4230`, Luft weiss mit Kontur. Jede Fläche erhält eine Kontur und einen Namen; auf Schokolade steht die Schrift daneben.
+- Klassen `s-kontur`, `s-verlauf`, `s-text`, `s-wasser` usw. stehen in `schema.css`. Als `<img>` geladene Dateien brauchen diese Regeln als `<style>` in der Datei selbst und zeigen dort eine Systemschrift; darum Platz für etwas breitere Schrift lassen.
+- Nicht massstäbliche Darstellungen tragen den Vermerk «schematisch».
+
+## Druck
+A4, ohne Navigation, Videos, Quiz, Timer und Knöpfe. Gedruckt wird die gerade gewählte Menge. Aufklappbare Teile werden in neueren Chromium-Browsern offen gedruckt; in anderen Browsern vorher aufklappen.

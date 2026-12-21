@@ -1,0 +1,8 @@
+/* Patisserie-Lernapp: Einstieg. Nur diese Datei einbinden. Beschreibung: docs/GESTALTUNG.md */
+@import url("./grundlage.css");
+@import url("./rahmen.css");
+@import url("./lehrtext.css");
+@import url("./rezept.css");
+@import url("./uebungen.css");
+@import url("./schema.css");
+@import url("./druck.css");
