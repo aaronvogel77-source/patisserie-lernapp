@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350" width="400" height="350" lang="de" role="img" aria-labelledby="t d">
-<title id="t">Temperaturen von Eigelb und Crème anglaise</title>
-<desc id="d">Temperaturachse von 50 bis 90 °C. Reines Eigelb denaturiert über 60 °C und wird ab 75 °C körnig. Getrennt davon: Rezepte für Crème anglaise mit Milch, Rahm und Zucker enden bei 80 bis 85 °C. Die Werte des reinen Eigelbs gelten nicht für die Creme.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 364" width="400" height="364" lang="de" role="img" aria-labelledby="t d">
+<title id="t">Temperaturen von reinem Eigelb und Eiermilch</title>
+<desc id="d">Temperaturachse von 50 bis 90 °C. Reines Eigelb denaturiert über 60 °C und wird ab 75 °C körnig. Getrennt davon: Eiermilch aus Ei, Milch und Zucker dickt bei 80 bis 85 °C und gerinnt ab 88 °C. Die Werte des reinen Eigelbs gelten nicht für die Eiermilch.</desc>
 <style>
 .s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
@@ -14,12 +14,12 @@
 .s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
 .s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
 </style>
-<rect width="400" height="350" fill="#fff"/>
-<path class="s-raster" d="M30 44V108M30 188V262"/>
-<path class="s-raster" d="M115 44V108M115 188V262"/>
-<path class="s-raster" d="M200 44V108M200 188V262"/>
-<path class="s-raster" d="M285 44V108M285 188V262"/>
-<path class="s-raster" d="M370 44V108M370 188V262"/>
+<rect width="400" height="364" fill="#fff"/>
+<path class="s-raster" d="M30 44V108M30 188V276"/>
+<path class="s-raster" d="M115 44V108M115 188V276"/>
+<path class="s-raster" d="M200 44V108M200 188V276"/>
+<path class="s-raster" d="M285 44V108M285 188V276"/>
+<path class="s-raster" d="M370 44V108M370 188V276"/>
 <text class="s-text-stark" x="16" y="24">Reines Eigelb, im Versuch</text>
 <rect x="115" y="52" width="127.5" height="52" fill="#f8eef3" stroke="#20262b" stroke-width="2"/>
 <rect x="242.5" y="52" width="127.5" height="52" fill="#fff" stroke="#20262b" stroke-width="2"/>
@@ -50,22 +50,33 @@
 <text class="s-text" x="115" y="124" text-anchor="middle">über 60 °C</text>
 <text class="s-text" x="242.5" y="124" text-anchor="middle">ab 75 °C</text>
 <path class="s-kontur" style="stroke-width:1.5" stroke-dasharray="3 6" d="M16 146H384"/>
-<text class="s-text-stark" x="16" y="174">Crème anglaise mit Milch, Rahm, Zucker</text>
+<text class="s-text-stark" x="16" y="174">Eiermilch: Ei, Milch und Zucker</text>
 <rect class="s-fett" x="285" y="192" width="42.5" height="42" stroke="#20262b" stroke-width="2"/>
+<rect x="353" y="192" width="17.0" height="42" fill="#fff" stroke="#20262b" stroke-width="2"/>
+<circle cx="358.0" cy="199" r="2.7" fill="#7b1e4b"/>
+<circle cx="365.0" cy="201" r="2" fill="#7b1e4b"/>
+<circle cx="358.0" cy="208" r="2" fill="#7b1e4b"/>
+<circle cx="365.0" cy="210" r="2.7" fill="#7b1e4b"/>
+<circle cx="358.0" cy="217" r="2.7" fill="#7b1e4b"/>
+<circle cx="365.0" cy="219" r="2" fill="#7b1e4b"/>
+<circle cx="358.0" cy="226" r="2" fill="#7b1e4b"/>
+<circle cx="365.0" cy="228" r="2.7" fill="#7b1e4b"/>
 <rect x="113" y="194" width="166" height="40" fill="#fff"/>
-<text class="s-text" x="275" y="209" text-anchor="end">Endtemperatur der</text>
-<text class="s-text" x="275" y="228" text-anchor="end">Rezepte: 80 bis 85 °C</text>
-<path class="s-achse" d="M30 262H370"/>
-<path class="s-achse" d="M30 262v6"/>
-<text class="s-text" x="30" y="285" text-anchor="middle">50</text>
-<path class="s-achse" d="M115 262v6"/>
-<text class="s-text" x="115" y="285" text-anchor="middle">60</text>
-<path class="s-achse" d="M200 262v6"/>
-<text class="s-text" x="200" y="285" text-anchor="middle">70</text>
-<path class="s-achse" d="M285 262v6"/>
-<text class="s-text" x="285" y="285" text-anchor="middle">80</text>
-<path class="s-achse" d="M370 262v6"/>
-<text class="s-text" x="370" y="285" text-anchor="middle">90 °C</text>
-<text class="s-text" x="16" y="318">Zwei verschiedene Massen: Die Werte</text>
-<text class="s-text" x="16" y="337">oben gelten nicht für die Creme.</text>
+<text class="s-text" x="275" y="209" text-anchor="end">dickt bei</text>
+<text class="s-text" x="275" y="228" text-anchor="end">80 bis 85 °C</text>
+<rect x="256" y="238" width="130" height="22" fill="#fff"/>
+<text class="s-text" x="384" y="254" text-anchor="end">gerinnt ab 88 °C</text>
+<path class="s-achse" d="M30 276H370"/>
+<path class="s-achse" d="M30 276v6"/>
+<text class="s-text" x="30" y="299" text-anchor="middle">50</text>
+<path class="s-achse" d="M115 276v6"/>
+<text class="s-text" x="115" y="299" text-anchor="middle">60</text>
+<path class="s-achse" d="M200 276v6"/>
+<text class="s-text" x="200" y="299" text-anchor="middle">70</text>
+<path class="s-achse" d="M285 276v6"/>
+<text class="s-text" x="285" y="299" text-anchor="middle">80</text>
+<path class="s-achse" d="M370 276v6"/>
+<text class="s-text" x="370" y="299" text-anchor="middle">90 °C</text>
+<text class="s-text" x="16" y="332">Zwei verschiedene Massen: Die Werte</text>
+<text class="s-text" x="16" y="351">oben gelten nicht für die Eiermilch.</text>
 </svg>

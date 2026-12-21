@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 402" width="400" height="402" lang="en" role="img" aria-labelledby="t d">
 <title id="t">Balance of the dark framed ganache</title>
-<desc id="d">Shares of the recipe in the total mass against the target ranges: Water 17.8%, target at most 20%; sugar 31.1%, target not clear; cocoa butter 21.1%, target 10 to 33%; milk fat 12.7%, target at most 15%; total fat 33.8%, target 25 to 40%; fat-free cocoa 15.6%, target 10 to 16%.</desc>
+<desc id="d">Shares of the recipe in the total mass against the target ranges: Water 18.3%, target at most 20%; sugar 30.6%, target at least 30%; cocoa butter 21.1%, target 10 to 33%; milk fat 12.7%, target at most 15%; total fat 33.8%, target 25 to 40%; non-fat cocoa 15.6%, target 10 to 16%.</desc>
 <style>
 .s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
@@ -26,17 +26,18 @@
 <path class="s-raster" d="M170 44V368"/>
 <path class="s-raster" d="M255 44V368"/>
 <path class="s-raster" d="M340 44V368"/>
-<!-- Wasser: Rezept 17.8 %, Ziel 0 bis 20 % -->
+<!-- Wasser: Rezept 18.3 %, Ziel 0 bis 20 % -->
 <rect x="-6" y="44" width="372" height="22" fill="#fff"/>
-<text class="s-text-stark" x="-4" y="60">Water 17.8%</text>
+<text class="s-text-stark" x="-4" y="60">Water 18.3%</text>
 <text class="s-text" x="364" y="60" text-anchor="end">at most 20%</text>
 <rect x="0" y="67" width="170" height="22" fill="#dcebe2" stroke="#1e6143" stroke-width="1.5"/>
-<rect x="0" y="73" width="151.3" height="10" fill="#7b1e4b"/>
-<!-- Zucker: Rezept 31.1 %, Ziel offen -->
+<rect x="0" y="73" width="155.6" height="10" fill="#7b1e4b"/>
+<!-- Zucker: Rezept 30.6 %, Ziel mindestens 30 %, nach rechts offen -->
 <rect x="-6" y="98" width="372" height="22" fill="#fff"/>
-<text class="s-text-stark" x="-4" y="114">Sugar 31.1%</text>
-<text class="s-text" x="364" y="114" text-anchor="end">target not clear</text>
-<rect x="0" y="127" width="264.4" height="10" fill="#7b1e4b"/>
+<text class="s-text-stark" x="-4" y="114">Sugar 30.6%</text>
+<text class="s-text" x="364" y="114" text-anchor="end">at least 30%</text>
+<rect x="255" y="121" width="102" height="22" fill="#dcebe2"/><path fill="none" stroke="#1e6143" stroke-width="1.5" d="M357 121H255v22H357"/>
+<rect x="0" y="127" width="260.1" height="10" fill="#7b1e4b"/>
 <!-- Kakaobutter: Rezept 21.1 %, Ziel 10 bis 33 % -->
 <rect x="-6" y="152" width="372" height="22" fill="#fff"/>
 <text class="s-text-stark" x="-4" y="168">Cocoa butter 21.1%</text>
@@ -57,7 +58,7 @@
 <rect x="0" y="289" width="287.3" height="10" fill="#7b1e4b"/>
 <!-- Fettfreier Kakao: Rezept 15.6 %, Ziel 10 bis 16 % -->
 <rect x="-6" y="314" width="372" height="22" fill="#fff"/>
-<text class="s-text-stark" x="-4" y="330">Fat-free cocoa 15.6%</text>
+<text class="s-text-stark" x="-4" y="330">Non-fat cocoa 15.6%</text>
 <text class="s-text" x="364" y="330" text-anchor="end">10 to 16%</text>
 <rect x="85" y="337" width="51" height="22" fill="#dcebe2" stroke="#1e6143" stroke-width="1.5"/>
 <rect x="0" y="343" width="132.6" height="10" fill="#7b1e4b"/>

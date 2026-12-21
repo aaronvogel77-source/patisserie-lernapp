@@ -39,9 +39,11 @@ Farben, Grössen und Abstände stehen als Variablen in `grundlage.css`. Keine Fa
 | `knopf` | `data-variante="primaer"` höchstens einmal pro Ansicht. Mehrere Knöpfe in `knopf-reihe`. |
 | `mengen-wahl` | Zwei verbundene Knöpfe; gewählt ist `aria-pressed="true"`. |
 | `sprach-wahl` | `<div role="group">` direkt in `app-kopf` mit zwei `<button>` DE und EN, gewählt ist `aria-pressed="true"`. Auf dem Handy neben dem Titel, ab 768 px ganz rechts. |
+| `tabelle-rahmen` | Rollt seitlich, wenn die Tabelle zu breit ist. Ein Schatten am Rand zeigt weitere Spalten an. |
+| `uebersetzung-fehlt` | Ruhige graue Angabe, `<p>` unter dem Titel oder `<span>` im Inhaltsverzeichnis. |
 | `bewertung`, `begruendung`, `brotkrumen`, `blaettern`, `timer-leiste`, `erledigt`, `folgt`, `quellen-verweis`, `tabelle-rahmen`, `sprunglink` | Aufbau siehe `docs/INHALTSFORMAT.md` unter «Klassen». |
 
-Auf dem Handy rollt der Kopf mit, ab 768 px bleibt er stehen. Laufende Timer bleiben überall oben sichtbar.
+Auf dem Handy bleibt nur die Zeile mit Titel und Sprachschalter stehen (53 px), die Navigation rollt weg. Ab 768 px bleibt der ganze Kopf stehen (65 px). Laufende Timer stehen direkt darunter. `app-kopf`, `timer-leiste`, Meldungen und `main` müssen darum direkte Kinder von `body` bleiben.
 
 ## Zwei Sprachen
 Kein Baustein hat eine feste Textbreite; Knöpfe, Navigation und Tabellenköpfe wachsen mit und brechen um. Bedeutungswörter («Tipp», «Richtig») stehen im Markup, nie im CSS, damit sie übersetzbar sind. Beim Umschalten muss `lang` am `<html>` wechseln, sonst trennt der Browser Wörter falsch.

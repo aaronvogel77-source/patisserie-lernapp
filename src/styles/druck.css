@@ -11,6 +11,8 @@
   thead { display: table-header-group; }
   .zutaten-tabelle { font-size: 10.5pt; }
   th, td { padding-block: 1.6mm; }
+  .tabelle-rahmen { overflow: visible !important; background: none !important; }
+  .tabelle-rahmen :is(th, td) { min-width: 0 !important; }
   .rezept-schritt { padding: 2mm 0 2mm 10mm; min-height: 0; }
   .rezept-schritt::before { top: 1.6mm; font-size: 15pt; }
   .warum { font-size: 10pt; }

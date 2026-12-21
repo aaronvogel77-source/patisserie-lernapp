@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" width="400" height="270" lang="de" role="img" aria-labelledby="t d">
 <title id="t">Drei Stufen beim Rahmschlagen</title>
-<desc id="d">Weich geschlagener Rahm fällt weich und eignet sich zum Unterheben. Bei fest geschlagenem Rahm steht die Spitze, er eignet sich zum Dressieren. Überschlagener Rahm ist körnig und matt und nicht mehr geeignet. Fest wird nur Rahm mit mindestens 30 % Fett.</desc>
+<desc id="d">Weich geschlagener Rahm fällt weich und eignet sich zum Unterheben. Bei fest geschlagenem Rahm steht die Spitze, er eignet sich zum Dressieren. Überschlagener Rahm ist körnig und matt; nicht unterheben. Fest wird nur Rahm mit mindestens 30 % Fett.</desc>
 <style>
 .s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
@@ -40,7 +40,7 @@
 <text class="s-text" x="200" y="216" text-anchor="middle">dressieren</text>
 <text class="s-text-stark" x="326" y="174" text-anchor="middle">Überschlagen</text>
 <text class="s-text" x="326" y="195" text-anchor="middle">körnig, matt</text>
-<text class="s-text" x="326" y="216" text-anchor="middle">ungeeignet</text>
+<text class="s-text" x="326" y="216" text-anchor="middle">nicht unterheben</text>
 <path class="s-raster" d="M16 232H384"/>
 <text class="s-text" x="16" y="256">Fest wird nur Rahm mit mindestens 30 % Fett.</text>
 </svg>

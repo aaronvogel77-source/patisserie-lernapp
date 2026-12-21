@@ -46,7 +46,12 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-padding: 8rem 0 2rem; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+/* Sprungziele landen unter der stehenden Zeile und unter laufenden Timern.
+   Abstand am Ziel statt scroll-padding am html: sonst springt die Lesestelle beim Sprachwechsel */
+:root { --ziel-abstand: 5.5rem; }
+:root:has(.timer-leiste:not([hidden])) { --ziel-abstand: 11.5rem; }
+main, main :is([id], [tabindex], a, button, input, select, summary, h1, h2, h3) { scroll-margin: var(--ziel-abstand) 0 2rem; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--papier); color: var(--tinte);
   font: 400 var(--gr-lesen)/1.6 var(--schrift-lesen);

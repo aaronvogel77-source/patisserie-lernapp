@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" width="400" height="270" lang="en" role="img" aria-labelledby="t d">
 <title id="t">Three stages of whipping cream</title>
-<desc id="d">Softly whipped cream falls softly and is used for folding in. Firmly whipped cream holds a peak and is used for piping. Over-whipped cream is grainy and dull and no longer suitable. Only cream with at least 30% fat turns firm.</desc>
+<desc id="d">Softly whipped cream falls softly and is used for folding in. Firmly whipped cream holds a peak and is used for piping. Over-whipped cream is grainy and dull; do not fold it in. Only cream with at least 30% fat turns firm.</desc>
 <style>
 .s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
@@ -40,7 +40,7 @@
 <text class="s-text" x="200" y="216" text-anchor="middle">for piping</text>
 <text class="s-text-stark" x="326" y="174" text-anchor="middle">Over-whipped</text>
 <text class="s-text" x="326" y="195" text-anchor="middle">grainy, dull</text>
-<text class="s-text" x="326" y="216" text-anchor="middle">unsuitable</text>
+<text class="s-text" x="326" y="216" text-anchor="middle">do not fold in</text>
 <path class="s-raster" d="M16 232H384"/>
 <text class="s-text" x="16" y="256">Only cream with at least 30% fat turns firm.</text>
 </svg>

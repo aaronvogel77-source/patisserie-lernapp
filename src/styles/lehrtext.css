@@ -83,7 +83,16 @@
 :is(ul, ol).quellen-liste > li { margin: 0; padding: var(--a3) 0; border-bottom: 1px solid var(--linie); overflow-wrap: anywhere; }
 .quellen-liste a { padding-block: 0.75rem; }
 .quellen-verweis { color: var(--tinte-leise); font: 500 0.875rem/1 var(--schrift-bedienen); font-style: normal; }
-.tabelle-rahmen { max-width: var(--breite-inhalt); overflow-x: auto; }
+/* Breite Tabellen rollen seitlich; der Schatten am Rand zeigt, dass dort noch Spalten folgen */
+.tabelle-rahmen, .tiefe > .tabelle-rahmen {
+  max-width: var(--breite-inhalt); overflow-x: auto;
+  background:
+    linear-gradient(to right, var(--papier) 40%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--papier) 40%, transparent) right / 40px 100% no-repeat local,
+    linear-gradient(to right, rgb(32 38 43 / .28), transparent) left / 14px 100% no-repeat scroll,
+    linear-gradient(to left, rgb(32 38 43 / .28), transparent) right / 14px 100% no-repeat scroll;
+}
 .tabelle-rahmen :is(th, td) { min-width: 7rem; }
+.tabelle-rahmen:has(th:nth-child(6)) :is(th, td) { min-width: 5.25rem; }
 .quellen-liste > li:focus { background: var(--cassis-hell); box-shadow: 0 0 0 0.5rem var(--cassis-hell); }
 .quellen-liste p { color: var(--tinte-leise); font-size: var(--gr-klein); }
