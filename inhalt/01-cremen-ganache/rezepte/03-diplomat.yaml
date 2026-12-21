@@ -1,0 +1,108 @@
+titel: Crème diplomat
+stufe: 2
+art: variante
+status: entwurf
+beschreibung: >-
+  Crème pâtissière, mit geschlagenem Rahm gelockert und mit Gelatine stabilisiert. Leicht genug für Törtchen, fest genug zum Dressieren.
+
+  Eigene Festlegungen: Das Verhältnis folgt dem Beispiel von Shimrit Druskin und ist gerundet [Q7]. Druskin verwendet Rahm mit 38 bis 42 % Fett, wir nehmen Rahm mit 35 %. Die Creme wird dadurch etwas leichter.
+ergibt:
+  uebung: >-
+    535 g, reicht für etwa 11 Törtchen mit 45 g.
+  produktion: >-
+    3210 g, reicht für etwa 70 Törtchen mit 45 g.
+zutaten:
+  - name: Crème pâtissière
+    uebung: 250
+    produktion: 1500
+    hinweis: >-
+      nach dem Grundrezept in Stufe 1, vollständig ausgekühlt
+  - name: Gelatine, 250 Bloom
+    uebung: 5
+    produktion: 30
+    hinweis: >-
+      Blatt oder Pulver, von Schwein oder Rind, auf der Feinwaage gewogen. Fischgelatine geliert anders und ist ein Allergen.
+  - name: Wasser
+    uebung: 30
+    produktion: 180
+    hinweis: >-
+      kalt, wird vollständig von der Gelatine aufgenommen
+  - name: Rahm mit 35 % Fett
+    uebung: 250
+    produktion: 1500
+    hinweis: >-
+      gut gekühlt
+summe:
+  uebung: 535
+  produktion: 3210
+geraete:
+  - Digitalwaage und Feinwaage
+  - Rührmaschine mit Schwingbesen
+  - Einstechthermometer
+  - Gummischaber
+  - Wasserbad
+schritte:
+  - titel: Gelatine quellen
+    text: >-
+      Gelatine in das kalte Wasser geben und quellen lassen, bis alles Wasser aufgenommen ist.
+    warum: >-
+      Nur gequollene Gelatine schmilzt gleichmässig.
+  - titel: Rahm schlagen
+    text: >-
+      Rahm weich schlagen und kalt stellen.
+    warum: >-
+      Weicher Rahm lässt sich ohne Klümpchen unterheben.
+  - titel: Creme vorbereiten
+    text: >-
+      Crème pâtissière glatt rühren und im Wasserbad auf 26 bis 32 °C bringen [Q7].
+    warum: >-
+      In kalter Creme würde die Gelatine sofort stocken.
+  - titel: Gelatine einrühren
+    text: >-
+      Gelatinemasse sanft schmelzen. Zuerst mit einem kleinen Teil der Creme verrühren, dann zur restlichen Creme geben.
+    warum: >-
+      So kühlt die Gelatine langsam ab und verteilt sich ohne Fäden.
+  - titel: Rahm unterheben
+    text: >-
+      Rahm in 2 Teilen mit dem Gummischaber unterheben [Q7].
+    warum: >-
+      Der erste Teil lockert die Creme. Der zweite behält dadurch mehr Luft.
+  - titel: Einfüllen und kühlen
+    text: >-
+      Sofort dressieren oder einfüllen, abdecken und kühlen.
+    warum: >-
+      Nach dem Gelieren zerstört jedes Rühren das Netz der Gelatine.
+unterschiede_produktion:
+  - >-
+    Die Creme kühlt in grosser Menge langsamer ab, der Rand aber schnell. Vor dem Unterheben an mehreren Stellen messen.
+  - >-
+    Rahm in mehreren Portionen schlagen, damit er kalt bleibt.
+  - >-
+    In Etappen arbeiten und nur so viel mischen, wie sofort abgefüllt werden kann. Sonst geliert der Rest im Kessel.
+profitipp: >-
+  Stelle Spritzsack, Tülle und Törtchenböden bereit, bevor du die Gelatine schmilzt. Danach geht alles schnell.
+haltbarkeit:
+  status: offen
+resteverwertung: >-
+  Übrige Creme sofort in Gläser füllen und mit Früchten schichten. Gelierte Creme nicht nochmals aufschlagen.
+anrichten: >-
+  In Tupfen auf einen Mürbeteigboden spritzen. Dazwischen frische Beeren setzen und mit einem Kräuterblatt abschliessen.
+geschmack:
+  saeure: >-
+    Kaum vorhanden. Beeren oder Zitrusfrüchte ergänzen.
+  suesse: >-
+    Mild, weniger süss als die Grundcreme.
+  salz: >-
+    Kaum spürbar.
+  bitterkeit: >-
+    Keine.
+  umami: >-
+    Sehr leicht durch Eigelb.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Luftig, zart, mit feinem Stand.
+allergene:
+  - Eier
+  - Milch
+quellen: [Q6, Q7]

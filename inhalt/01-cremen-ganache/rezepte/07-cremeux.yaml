@@ -1,0 +1,120 @@
+titel: Dunkles Schokoladencrémeux
+stufe: 2
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Eine dichte, seidige Creme ohne geschlagenen Rahm. Sie dient als Einlage in Torten oder wird auf dem Dessertteller dressiert.
+
+  Eigene Festlegungen: Die Verhältnisse folgen dem Beispiel von Sally Camacho und sind gerundet [Q7]. Gelatinesorte, abgewogenes Quellwasser und der Zielbereich ab 82 °C sind unsere Wahl; Camacho erhitzt auf 85 °C.
+ergibt:
+  uebung: >-
+    940 g, reicht für etwa 18 Portionen zu 50 g.
+  produktion: >-
+    3760 g, reicht für etwa 75 Portionen zu 50 g.
+zutaten:
+  - name: Blattgelatine Silber
+    gruppe: Gelatinemasse
+    uebung: 10
+    produktion: 40
+    hinweis: >-
+      von Schwein oder Rind, auf der Feinwaage gewogen. Fischgelatine geliert anders und ist ein Allergen.
+  - name: Wasser
+    gruppe: Gelatinemasse
+    uebung: 60
+    produktion: 240
+    hinweis: >-
+      kalt, wird vollständig von der Gelatine aufgenommen
+  - name: Vollmilch
+    gruppe: Crème anglaise
+    uebung: 250
+    produktion: 1000
+  - name: Rahm mit 35 % Fett
+    gruppe: Crème anglaise
+    uebung: 250
+    produktion: 1000
+  - name: Eigelb
+    gruppe: Crème anglaise
+    uebung: 100
+    produktion: 400
+  - name: Zucker
+    gruppe: Crème anglaise
+    uebung: 20
+    produktion: 80
+  - name: Dunkle Couverture 70 %
+    gruppe: Schokolade
+    uebung: 250
+    produktion: 1000
+    hinweis: >-
+      fein gehackt
+summe:
+  uebung: 940
+  produktion: 3760
+geraete:
+  - Digitalwaage und Feinwaage
+  - Pfanne mit dickem Boden
+  - Einstechthermometer
+  - Feines Sieb
+  - Stabmixer mit hohem Becher
+  - Eisbad
+  - Klarsichtfolie
+schritte:
+  - titel: Vorbereiten
+    text: >-
+      Gelatine im kalten Wasser quellen lassen. Couverture in den Mixbecher geben.
+    warum: >-
+      Die fertige Creme muss sofort aus der heissen Pfanne.
+  - titel: Crème anglaise kochen
+    text: >-
+      Milch und Rahm erhitzen, mit Eigelb und Zucker angleichen und unter ständigem Rühren auf 82 bis 85 °C bringen [Q7].
+    warum: >-
+      In diesem Bereich bindet das Eigelb. Darüber gerinnt es leicht.
+  - titel: Übergiessen
+    text: >-
+      Gelatinemasse in der heissen Creme schmelzen und alles durch das Sieb auf die Couverture giessen. Kurz warten.
+    warum: >-
+      Das Sieb hält geronnene Eiteilchen zurück. Die Hitze schmilzt die Couverture.
+  - titel: Mixen
+    text: >-
+      Mit dem Stabmixer emulgieren, bis die Masse glänzt. Den Mixkopf unten halten [Q7].
+    warum: >-
+      Kakaobutter und Wasser verbinden sich nur in feinen Tröpfchen. Luftblasen würden die dichte Struktur stören.
+  - titel: Kühlen
+    text: >-
+      Im Eisbad rühren, bis die Masse abgekühlt ist [Q7]. Einfüllen, direkt abdecken und kalt stellen.
+    warum: >-
+      Schnelles Abkühlen stoppt das Garen. Die Folie verhindert eine Haut.
+unterschiede_produktion:
+  - >-
+    Mit einem grossen Stabmixer arbeiten und den Rand mit dem Schaber lösen.
+  - >-
+    Im Eisbad kühlt nur der Rand schnell. Auf mehrere Gefässe verteilen oder den Schnellkühler einsetzen.
+  - >-
+    Für Einlagen in dünner Schicht abfüllen, dann wird die Masse gleichmässig fest.
+profitipp: >-
+  Rühre das kalte Crémeux vor dem Dressieren mit dem Schaber nur kurz geschmeidig. Aufgeschlagen verliert es seinen dichten Schmelz.
+haltbarkeit:
+  status: offen
+resteverwertung: >-
+  Als dünne Schicht auf Biskuit streichen oder in Törtchenböden füllen.
+anrichten: >-
+  Mit einem Löffel eine langgezogene Nocke formen und auf den Teller setzen. Flockensalz nur gewogen und sehr sparsam darüberstreuen.
+geschmack:
+  saeure: >-
+    Leicht, aus dem Kakao.
+  suesse: >-
+    Niedrig, es ist kaum Zucker zugesetzt.
+  salz: >-
+    Keines zugesetzt.
+  bitterkeit: >-
+    Kräftig, durch Milch und Rahm gemildert.
+  umami: >-
+    Leicht, röstig, durch Eigelb gestützt.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Dicht, glatt, langsam schmelzend.
+allergene:
+  - Eier
+  - Milch
+  - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
+quellen: [Q6, Q7]

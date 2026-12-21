@@ -1,0 +1,75 @@
+titel: Cremen und Ganache
+beschreibung: >-
+  Von der ersten Crème pâtissière bis zur bilanzierten Rahmenganache. Du lernst zuerst, wie Stärke, Ei, Fett und Gelatine arbeiten, und setzt dieses Wissen danach in Rezepten um.
+lernziele:
+  - id: zutaten-erklaeren
+    stufe: 1
+    text: Ich kann erklären, welche Aufgabe Rahm, Milch, Eigelb, Zucker, Stärke und Couverture in einer Creme haben.
+  - id: staerke-verstehen
+    stufe: 1
+    text: Ich kann erklären, warum eine Creme mit Stärke beim Erhitzen bindet und beim Abkühlen fest wird.
+  - id: eigerinnung-steuern
+    stufe: 1
+    text: Ich kann eine Eiercreme mit dem Thermometer führen und erkenne, wann das Eigelb gerinnt.
+  - id: emulsion-verstehen
+    stufe: 1
+    text: Ich kann erklären, was eine Emulsion ist und warum sie sich trennt.
+  - id: rahm-aufschlagen
+    stufe: 1
+    text: Ich kann Rahm weich und fest schlagen und die passende Stufe für den Zweck wählen.
+  - id: creme-patissiere-kochen
+    stufe: 1
+    text: Ich kann eine glatte Crème pâtissière kochen und richtig abdecken.
+  - id: ganache-herstellen
+    stufe: 1
+    text: Ich kann eine einfache dunkle Ganache mit glänzender, glatter Struktur herstellen.
+  - id: gelatine-einsetzen
+    stufe: 2
+    text: Ich kann Gelatine quellen, schmelzen und ohne Klümpchen in eine Creme einrühren.
+  - id: cremen-ableiten
+    stufe: 2
+    text: Ich kann aus Crème pâtissière eine Diplomat und eine Mousseline herstellen und ihren Unterschied erklären.
+  - id: bavaroise-mousse-herstellen
+    stufe: 2
+    text: Ich kann Bavaroise, Schokoladenmousse und Crémeux herstellen und die Temperatur beim Mischen begründen.
+  - id: ganache-aufschlagen
+    stufe: 2
+    text: Ich kann eine helle Ganache ansetzen, kühlen und kalt aufschlagen.
+  - id: ganache-bilanzieren
+    stufe: 3
+    text: Ich kann eine Ganache in ihre Bestandteile zerlegen und mit den Zielbereichen vergleichen.
+  - id: haltbarkeit-einschaetzen
+    stufe: 3
+    text: Ich kann erklären, was Wasseraktivität bedeutet und warum ich die Haltbarkeit selbst prüfen muss.
+  - id: staerke-waehlen
+    stufe: 3
+    text: Ich kann eine Stärke nach Bindung und Kühlverhalten auswählen und einen Vergleichsversuch planen.
+geraete:
+  - name: Digitalwaage
+    wozu: alle Zutaten in Gramm abwägen
+  - name: Feinwaage mit Anzeige in Zehntelgramm
+    wozu: Gelatine und Vanille genau abwägen
+  - name: Einstechthermometer
+    wozu: Eiercremen, Ganache und Mischtemperaturen führen
+  - name: Pfanne mit dickem Boden
+    wozu: Milch und Cremen gleichmässig erhitzen
+  - name: Induktionsherd
+    wozu: Hitze schnell und fein regeln
+  - name: Schwingbesen und Gummischaber
+    wozu: rühren, unterheben, Pfannenboden abstreifen
+  - name: Rührmaschine mit Schwingbesen
+    wozu: Rahm, Butter und Ganache aufschlagen
+  - name: Stabmixer mit hohem Becher
+    wozu: Ganache und Crémeux emulgieren
+  - name: Feines Sieb
+    wozu: Cremen passieren, also durch das Sieb streichen
+  - name: Flache Bleche und Klarsichtfolie
+    wozu: Cremen rasch abkühlen und direkt abdecken
+  - name: Schnellkühler
+    wozu: grössere Mengen zügig kühlen
+  - name: Kochkessel mit Rührwerk
+    wozu: Produktionsmengen kochen, ohne dass sie ansetzen
+  - name: Ganacherahmen und Gitarre
+    wozu: Ganache in gleichmässige Stücke schneiden (Stufe 3)
+  - name: Messgerät für Wasseraktivität
+    wozu: Haltbarkeit einer Ganache beurteilen (Stufe 3)

@@ -1,0 +1,111 @@
+titel: Crème pâtissière
+stufe: 1
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Die Grundcreme der Patisserie: Milch, Eigelb, Zucker und Maisstärke, glatt gekocht. Sie füllt Eclairs und Törtchen und ist die Basis für Diplomat und Mousseline.
+
+  Eigene Festlegungen: Die Mengen liegen im Bereich dreier Profirezepte und sind gerundet [Q6, Q7]. Maisstärke, die Vanillemenge und das Aufkochen haben wir gewählt.
+ergibt:
+  uebung: >-
+    745 g Einwaage, reicht für etwa 15 Törtchen mit 45 g Füllung. Durch Verdampfen wird es weniger.
+  produktion: >-
+    4470 g Einwaage, reicht für etwa 90 Törtchen mit 45 g Füllung. Durch Verdampfen wird es weniger.
+zutaten:
+  - name: Vollmilch
+    uebung: 500
+    produktion: 3000
+  - name: Zucker
+    uebung: 100
+    produktion: 600
+  - name: Maisstärke
+    uebung: 40
+    produktion: 240
+  - name: Eigelb
+    uebung: 100
+    produktion: 600
+    hinweis: >-
+      gekühlt, gewogen ohne Schale und Eiweiss
+  - name: Vanillepaste
+    uebung: 5
+    produktion: 30
+summe:
+  uebung: 745
+  produktion: 4470
+geraete:
+  - Digitalwaage
+  - Pfanne mit dickem Boden
+  - Schwingbesen und Gummischaber
+  - Einstechthermometer
+  - Feines Sieb
+  - Flaches Blech und Klarsichtfolie
+schritte:
+  - titel: Milch erhitzen
+    text: >-
+      Milch und Vanillepaste in der Pfanne erhitzen, bis am Rand kleine Blasen aufsteigen.
+    warum: >-
+      Wärme verteilt das Vanillearoma. Heisse Milch verkürzt die Zeit auf dem Herd, in der die Creme ansetzen kann.
+  - titel: Zucker und Stärke mischen
+    text: >-
+      Zucker und Maisstärke trocken mit dem Schwingbesen verrühren.
+    warum: >-
+      Der Zucker trennt die Stärkekörner. So entstehen weniger Klumpen.
+  - titel: Eigelb einrühren
+    text: >-
+      Eigelb erst dazugeben, wenn die Milch heiss ist [Q7]. Sofort glatt rühren.
+    warum: >-
+      Bleibt Eigelb mit Zucker stehen, entzieht ihm der Zucker Wasser, und es bilden sich feste Körnchen.
+  - titel: Angleichen
+    text: >-
+      Einen Teil der heissen Milch unter Rühren zur Eigelbmasse giessen. Dann alles zurück in die Pfanne geben [Q7].
+    warum: >-
+      Das Eigelb erwärmt sich langsam und stockt nicht in Fäden.
+  - titel: Kochen
+    text: >-
+      Bei mittlerer Hitze kräftig rühren, bis die Creme dick wird und Blasen aufsteigen. Mit dem Thermometer prüfen: mindestens 85 °C [Q7]. Auch durch die Ecken der Pfanne fahren.
+    warum: >-
+      Die Stärke bindet erst mit genug Hitze. Ohne Rühren setzt die Creme am Boden an. Ein Profirezept erhitzt auf 85 °C, ein anderes kocht nochmals auf [Q6, Q7]. Blasen sind für den Anfang das klarste Zeichen.
+  - titel: Ausbreiten und abdecken
+    text: >-
+      Creme durch das Sieb auf ein flaches Blech streichen. Folie direkt auf die Oberfläche legen und sofort kühlen [Q7].
+    warum: >-
+      In dünner Schicht kühlt sie schneller. Ohne Luftkontakt gibt es keine Haut.
+  - titel: Glatt rühren
+    text: >-
+      Die kalte Creme vor dem Verwenden mit dem Schwingbesen glatt rühren.
+    warum: >-
+      Beim Abkühlen ist ein festes Gel entstanden. Rühren macht es wieder geschmeidig.
+unterschiede_produktion:
+  - >-
+    Milch braucht deutlich länger bis zum Kochen. Eigelbmasse deshalb erst anrühren, wenn die Milch fast heiss ist.
+  - >-
+    Kochkessel mit Rührwerk verwenden. In einer grossen Pfanne setzt die Creme von Hand gerührt schnell an.
+  - >-
+    Creme auf mehrere flache Bleche verteilen und im Schnellkühler kühlen. Ein tiefer Behälter kühlt in der Mitte zu langsam.
+profitipp: >-
+  Pfanne vor dem Einfüllen der Milch mit kaltem Wasser ausspülen und nicht abtrocknen. Die Milch setzt weniger an.
+haltbarkeit:
+  status: offen
+resteverwertung: >-
+  Kleine Reste glatt rühren und als Unterlage in Fruchttörtchen oder in Blätterteiggebäck mitbacken. Nur Creme verwenden, die nach dem Hygienekonzept deines Betriebs noch einwandfrei ist.
+anrichten: >-
+  Mit glatter Tülle in einen Törtchenboden spritzen und mit säuerlichen Früchten wie Himbeeren belegen. Die Creme bleibt am Rand sichtbar.
+geschmack:
+  saeure: >-
+    Kaum vorhanden. Säuerliche Früchte gleichen das aus.
+  suesse: >-
+    Mittel, rund und milchig.
+  salz: >-
+    Kaum spürbar, nur aus Milch und Ei.
+  bitterkeit: >-
+    Keine.
+  umami: >-
+    Sehr leicht durch das Eigelb.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Glatt, dicht, cremig. Kalt fest, nach dem Rühren geschmeidig.
+allergene:
+  - Eier
+  - Milch
+quellen: [Q6, Q7]

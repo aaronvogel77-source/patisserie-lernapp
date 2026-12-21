@@ -1,0 +1,137 @@
+titel: Schokoladenmousse auf Crème anglaise
+stufe: 2
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Eine dunkle Mousse mit rundem Kern aus Milchcouverture. Die Crème anglaise macht sie seidig, Kakaobutter und Gelatine geben Stand.
+
+  Eigene Festlegungen: Die Verhältnisse folgen dem Beispiel von Antonio Bachour und sind gerundet [Q6]. Das abgewogene Quellwasser und das Ziel von 82 °C für die Crème anglaise haben wir festgelegt.
+ergibt:
+  uebung: >-
+    1011.5 g, reicht für etwa 14 Portionen zu 70 g.
+  produktion: >-
+    4046 g, reicht für etwa 57 Portionen zu 70 g.
+zutaten:
+  - name: Blattgelatine Silber
+    gruppe: Gelatinemasse
+    uebung: 4.5
+    produktion: 18
+    hinweis: >-
+      von Schwein oder Rind, auf der Feinwaage gewogen. Fischgelatine geliert anders und ist ein Allergen.
+  - name: Wasser
+    gruppe: Gelatinemasse
+    uebung: 27
+    produktion: 108
+    hinweis: >-
+      kalt, wird vollständig von der Gelatine aufgenommen
+  - name: Vollmilch
+    gruppe: Crème anglaise
+    uebung: 100
+    produktion: 400
+  - name: Rahm mit 35 % Fett, für die Crème anglaise
+    gruppe: Crème anglaise
+    uebung: 100
+    produktion: 400
+  - name: Eigelb
+    gruppe: Crème anglaise
+    uebung: 40
+    produktion: 160
+  - name: Zucker
+    gruppe: Crème anglaise
+    uebung: 20
+    produktion: 80
+  - name: Dunkle Couverture 66 %
+    gruppe: Schokolade
+    uebung: 240
+    produktion: 960
+    hinweis: >-
+      fein gehackt
+  - name: Milchcouverture 40 %
+    gruppe: Schokolade
+    uebung: 120
+    produktion: 480
+    hinweis: >-
+      fein gehackt
+  - name: Rahm mit 35 % Fett, zum Schlagen
+    gruppe: Zum Unterheben
+    uebung: 360
+    produktion: 1440
+    hinweis: >-
+      gut gekühlt
+summe:
+  uebung: 1011.5
+  produktion: 4046
+geraete:
+  - Digitalwaage und Feinwaage
+  - Kleine Pfanne mit dickem Boden
+  - Einstechthermometer
+  - Feines Sieb
+  - Stabmixer mit hohem Becher
+  - Rührmaschine mit Schwingbesen
+  - Gummischaber
+schritte:
+  - titel: Vorbereiten
+    text: >-
+      Gelatine im kalten Wasser quellen lassen. Beide Couverturen in den Mixbecher geben. Den Rahm zum Schlagen weich schlagen und kalt stellen.
+    warum: >-
+      Sobald die Schokolade ihre Mischtemperatur hat, muss alles bereitstehen.
+  - titel: Crème anglaise kochen
+    text: >-
+      Milch und Rahm erhitzen, mit Eigelb und Zucker angleichen und unter ständigem Rühren auf 82 °C bringen [Q6]. 85 °C nicht überschreiten.
+    warum: >-
+      Das Eigelb bindet und hilft später, Fett und Wasser zu verbinden. Zu viel Hitze lässt es gerinnen.
+  - titel: Emulgieren
+    text: >-
+      Gelatinemasse in der heissen Creme schmelzen. Durch das Sieb auf die Couverture giessen, kurz warten und glatt mixen.
+    warum: >-
+      Die Hitze schmilzt die Couverture. Das Mixen verteilt die Kakaobutter in feinen Tröpfchen.
+  - titel: Abkühlen
+    text: >-
+      Unter gelegentlichem Rühren auf 30 °C abkühlen [Q6].
+    warum: >-
+      Zu warm verliert der Rahm Luft. Zu kalt erstarrt die Kakaobutter am Rahm zu Stückchen [Q7].
+  - titel: Unterheben
+    text: >-
+      Einen kleinen Teil des Rahms zügig einrühren, den Rest schonend unterheben.
+    warum: >-
+      Der erste Teil gleicht Temperatur und Festigkeit an. So bleibt danach mehr Luft erhalten.
+  - titel: Füllen und kühlen
+    text: >-
+      Sofort in Formen oder Gläser füllen, abdecken und kühlen.
+    warum: >-
+      Kakaobutter und Gelatine werden fest. Rühren würde den Schaum jetzt zerstören.
+unterschiede_produktion:
+  - >-
+    Statt der kleinen Pfanne eine Pfanne mit grossem Boden verwenden, damit die Crème anglaise gleichmässig gart.
+  - >-
+    Die grosse Schokoladenmasse kühlt langsamer. Mit dem Rahmschlagen später beginnen, damit er nicht zu lange steht.
+  - >-
+    Rahm in mehreren Etappen unterheben und den Boden des Kessels immer wieder erfassen.
+profitipp: >-
+  In der Übungsmenge ist sehr wenig Crème anglaise in der Pfanne. Nimm eine kleine Pfanne, niedrige Hitze und miss ständig.
+haltbarkeit:
+  status: offen
+resteverwertung: >-
+  Gefroren in Würfel schneiden und als kalte Einlage in ein Schichtdessert setzen. Ob sich die Mousse dafür eignet, zuerst mit einem Probestück prüfen.
+anrichten: >-
+  Als Nocke auf knusprigem Kakaostreusel anrichten. Eine säuerliche Kirsche setzt den Gegenpol.
+geschmack:
+  saeure: >-
+    Leicht fruchtig aus dem Kakao.
+  suesse: >-
+    Mittel, durch Milchcouverture gerundet.
+  salz: >-
+    Kaum spürbar.
+  bitterkeit: >-
+    Deutlich, aber weich.
+  umami: >-
+    Leicht, röstig.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Luftig und cremig, mit langsamem Schmelz.
+allergene:
+  - Eier
+  - Milch
+  - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
+quellen: [Q6, Q7]

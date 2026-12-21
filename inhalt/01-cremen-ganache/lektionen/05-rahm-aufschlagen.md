@@ -1,0 +1,44 @@
+---
+titel: Rahm aufschlagen
+stufe: 1
+art: technik
+lernziele: [rahm-aufschlagen]
+quellen: [Q5f, Q5g, Q6, Q7]
+---
+## Merksatz
+Nur kalter Rahm mit genügend Fett hält Luft. Zum Unterheben schlägst du ihn weich, nicht steif.
+
+## Erklärung
+Beim Schlagen kommen Luftblasen in den Rahm. Rahm enthält Fettkügelchen mit einer dünnen Hülle. Der Schwingbesen verletzt die Hüllen. Die Kügelchen haften aneinander und legen sich als Stütze um die Luftblasen. So wird der Rahm fest.
+
+Das klappt nur, wenn das Fett zum Teil fest ist. Weiches, warmes Fett stützt nicht, und der Schaum fällt zusammen [Q7].
+
+### Schritt für Schritt
+1. Rahm, Kessel und Schwingbesen gut kühlen. *Warum?* Ein warmer Kessel wärmt den Rahm und macht das Fett weich.
+2. Rahm mit mittlerer Geschwindigkeit anschlagen. *Warum nicht mit voller Kraft?* So entstehen feinere, gleichmässigere Blasen.
+3. Zucker einrieseln lassen, wenn das Rezept ihn verlangt.
+4. Gegen Schluss langsamer schlagen und oft prüfen. *Warum?* Vom perfekten zum überschlagenen Rahm fehlen nur Sekunden.
+5. Sofort verwenden oder kalt stellen.
+
+### Die Stufen erkennen
+
+| Stufe | Merkmal | Verwendung |
+|---|---|---|
+| Weich geschlagen | Spuren bleiben kurz sichtbar, der Rahm fällt weich vom Schwingbesen | unterheben in Mousse, Bavaroise, Diplomat |
+| Fest geschlagen | klare Spuren, die Spitze steht | dressieren, also mit dem Spritzsack aufspritzen |
+| Überschlagen | körnig, matt, gelblich | für Cremen nicht mehr geeignet |
+
+### Warum zum Unterheben nur weich?
+Beim **Unterheben** ziehst du die Masse mit dem Gummischaber von unten nach oben und drehst dabei die Schüssel. Der Rahm wird dabei weiter bearbeitet. Ist er schon fest, wird er körnig, und die Creme verliert Volumen. Die Profirezepte in diesem Kapitel verlangen ebenfalls weich geschlagenen Rahm [Q6, Q7].
+
+> Warnung: Verwende keinen Rahm, der flüssig eingefroren war. Eiskristalle verletzen die Fetthülle, und beim Erhitzen tritt Fett aus [Q7].
+
+> Hygiene: Kühltemperatur und Haltbarkeit von Schlagrahm sind in unseren Quellen noch nicht belegt und bleiben offen. Es gilt das Hygienekonzept deines Betriebs.
+
+## Profiwissen
+- Mindestens 30 % Fett sind nötig, damit ein fester Schaum entsteht [Q5f]. Rahm mit 35 bis 40 % Fett schlägt schnell und gibt gutes Volumen. Rahm mit rund 20 % Fett eignet sich schlecht [Q7].
+- Mindestens 40 % des Fetts sollten kristallin, also fest, sein [Q5f].
+- Rahm mit mehr als 30 % Fett nimmt beim Schlagen um 100 bis 300 % an Volumen zu [Q5g].
+- Eine einzelne Profiküche kühlt aromatisierten Rahm vor dem Schlagen auf 4.4 °C [Q7]. Das ist ein Beispiel aus einem Rezept, keine allgemeine Regel.
+
+Mehr Volumen ist nicht immer besser. Eine stark aufgeschlagene Mousse wirkt leicht, schmeckt aber schwächer, weil im Mund mehr Luft und weniger Masse liegt.

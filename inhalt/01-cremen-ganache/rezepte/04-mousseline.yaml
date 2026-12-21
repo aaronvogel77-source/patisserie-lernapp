@@ -1,0 +1,91 @@
+titel: Crème mousseline
+stufe: 2
+art: variante
+status: entwurf
+beschreibung: >-
+  Crème pâtissière, mit weicher Butter aufgeschlagen. Reich, hell und so formstabil, dass sie zwischen Tortenböden und im Paris-Brest hält.
+
+  Eigene Festlegungen: Der Butteranteil von 30 % der Creme liegt zwischen zwei Profirezepten mit rund 27 und 40 % [Q6, Q7]. Wir machen sie ohne Praliné, damit du die Grundform kennenlernst.
+ergibt:
+  uebung: >-
+    650 g, reicht für etwa 10 Paris-Brest mit 65 g.
+  produktion: >-
+    3900 g, reicht für etwa 60 Paris-Brest mit 65 g.
+zutaten:
+  - name: Crème pâtissière
+    uebung: 500
+    produktion: 3000
+    hinweis: >-
+      nach dem Grundrezept in Stufe 1, vollständig ausgekühlt
+  - name: Butter
+    uebung: 150
+    produktion: 900
+    hinweis: >-
+      ungesalzen, weich, aber nicht geschmolzen
+summe:
+  uebung: 650
+  produktion: 3900
+geraete:
+  - Digitalwaage
+  - Rührmaschine mit Schwingbesen
+  - Gummischaber
+schritte:
+  - titel: Creme glatt rühren
+    text: >-
+      Kalte Crème pâtissière glatt rühren, bis sie glänzt.
+    warum: >-
+      Klümpchen lassen sich später nicht mehr verteilen.
+  - titel: Butter schlagen
+    text: >-
+      Weiche Butter separat hell und schaumig schlagen [Q7].
+    warum: >-
+      Weiche Butter nimmt Luft auf und verbindet sich mit der Creme. Harte Butter bleibt in Stücken.
+  - titel: Zusammen aufschlagen
+    text: >-
+      Creme löffelweise zur Butter geben und bei mittlerer Geschwindigkeit weiterschlagen.
+    warum: >-
+      In kleinen Mengen verteilt sich das Wasser der Creme fein im Fett. Zu viel auf einmal trennt die Masse.
+  - titel: Struktur prüfen
+    text: >-
+      Wirkt die Masse griesig, den Kessel aussen kurz anwärmen und weiterschlagen.
+    warum: >-
+      Zu kalte Butter erstarrt in Körnchen. Leichte Wärme macht sie wieder geschmeidig. Dieser Schritt ist Erfahrungswissen ohne belegte Temperatur.
+  - titel: Verarbeiten
+    text: >-
+      Sofort dressieren und danach kühlen.
+    warum: >-
+      Bei Kälte wird die Butter fest und gibt der Creme Stand.
+unterschiede_produktion:
+  - >-
+    Butter rechtzeitig in kleinen Würfeln temperieren. Ein grosser Block bleibt innen hart.
+  - >-
+    Die Maschine braucht länger, bis die Masse glatt ist. Kessel zwischendurch abstreifen.
+  - >-
+    Portionenweise dressieren, damit die Creme im Kessel nicht zu warm und weich wird.
+profitipp: >-
+  Rühre Praliné oder ein anderes Aroma in die Crème pâtissière, bevor die Butter dazukommt. So bleibt die Mousseline luftig.
+haltbarkeit:
+  status: offen
+resteverwertung: >-
+  Als Trennschicht zwischen Biskuitböden streichen oder mit Praliné zu einer neuen Füllung aufschlagen.
+anrichten: >-
+  Mit gezackter Tülle in hohen Rosetten in den Paris-Brest spritzen. Geröstete Nüsse geben Biss.
+geschmack:
+  saeure: >-
+    Kaum vorhanden.
+  suesse: >-
+    Mittel, durch die Butter gedämpft.
+  salz: >-
+    Leicht milchig. Gewogenes Salz würde den Buttergeschmack heben.
+  bitterkeit: >-
+    Keine.
+  umami: >-
+    Leicht durch Butter und Eigelb.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Dicht, glatt, buttrig, kalt sehr formstabil.
+allergene:
+  - Eier
+  - Milch
+quellen: [Q6, Q7]

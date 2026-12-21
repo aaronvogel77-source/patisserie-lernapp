@@ -1,0 +1,127 @@
+titel: Helle aufgeschlagene Ganache
+stufe: 2
+art: variante
+status: entwurf
+beschreibung: >-
+  Eine rahmreiche Ganache mit weisser Couverture und Mascarpone. Sie ruht über Nacht und wird dann kalt aufgeschlagen wie Schlagrahm.
+
+  Eigene Festlegungen: Die Verhältnisse folgen dem Beispiel von Nicolas Nikolakopoulos und sind gerundet [Q7]. Das Verhältnis von Gelatine zu Wasser nennt das Beispiel nicht; wir rechnen mit der sechsfachen Wassermenge [Q6]. Vanille und den Zeitpunkt für den Mascarpone haben wir gewählt.
+ergibt:
+  uebung: >-
+    585 g, reicht für etwa 19 Tupfen zu 30 g.
+  produktion: >-
+    3510 g, reicht für etwa 117 Tupfen zu 30 g.
+zutaten:
+  - name: Gelatine, 180 Bloom
+    gruppe: Gelatinemasse
+    uebung: 3
+    produktion: 18
+    hinweis: >-
+      von Schwein oder Rind, auf der Feinwaage gewogen. Fischgelatine geliert anders und ist ein Allergen.
+  - name: Wasser
+    gruppe: Gelatinemasse
+    uebung: 18
+    produktion: 108
+    hinweis: >-
+      kalt, wird vollständig von der Gelatine aufgenommen
+  - name: Rahm mit 35 % Fett
+    gruppe: Ganache
+    uebung: 400
+    produktion: 2400
+  - name: Glucosesirup
+    gruppe: Ganache
+    uebung: 15
+    produktion: 90
+  - name: Zucker
+    gruppe: Ganache
+    uebung: 20
+    produktion: 120
+  - name: Vanillepaste
+    gruppe: Ganache
+    uebung: 4
+    produktion: 24
+  - name: Weisse Couverture 34 %
+    gruppe: Ganache
+    uebung: 50
+    produktion: 300
+    hinweis: >-
+      fein gehackt
+  - name: Mascarpone
+    gruppe: Ganache
+    uebung: 75
+    produktion: 450
+summe:
+  uebung: 585
+  produktion: 3510
+geraete:
+  - Digitalwaage und Feinwaage
+  - Pfanne
+  - Stabmixer mit hohem Becher
+  - Klarsichtfolie
+  - Rührmaschine mit Schwingbesen
+  - Spritzsack mit Tülle
+schritte:
+  - titel: Gelatine quellen
+    text: >-
+      Gelatine im kalten Wasser quellen lassen, bis alles Wasser aufgenommen ist.
+    warum: >-
+      Gequollene Gelatine löst sich im heissen Rahm ohne Klümpchen.
+  - titel: Aufkochen
+    text: >-
+      Rahm, Glucosesirup, Zucker und Vanille aufkochen [Q7]. Vom Herd nehmen und die Gelatinemasse einrühren.
+    warum: >-
+      Zucker und Sirup lösen sich. Neben dem Herd schmilzt die Gelatine, ohne zu kochen.
+  - titel: Emulgieren
+    text: >-
+      Über die Couverture giessen, kurz warten und mixen. Mascarpone dazugeben und nochmals glatt mixen.
+    warum: >-
+      Feine Fetttröpfchen geben später einen glatten Schaum. Der Mascarpone kühlt die Masse bereits ab.
+  - titel: Über Nacht kühlen
+    text: >-
+      In ein flaches Gefäss giessen, Folie direkt auflegen und über Nacht kühlen [Q7].
+    warum: >-
+      Das Milchfett wird wieder fest. Erst dann hält es Luft.
+  - titel: Kalt aufschlagen
+    text: >-
+      Direkt aus dem Kühlschrank bei mittlerer Geschwindigkeit schlagen, bis klare Spuren stehen bleiben [Q7]. Früh anhalten.
+    warum: >-
+      Kaltes Fett stützt die Luftblasen. Zu langes Schlagen macht die Creme körnig.
+  - titel: Dressieren
+    text: >-
+      Sofort in den Spritzsack füllen und dressieren.
+    warum: >-
+      Die Creme zieht nach. Später gespritzt, wirkt sie matt und rissig.
+unterschiede_produktion:
+  - >-
+    Auf mehrere flache Gefässe verteilen, sonst ist die Mitte am nächsten Tag zu warm.
+  - >-
+    In mehreren Portionen aufschlagen. In einem vollen Kessel wird ein Teil körnig, während der Rest noch weich ist.
+  - >-
+    Die nicht benötigte Menge flüssig und gekühlt lassen, statt sie fertig aufgeschlagen aufzubewahren.
+profitipp: >-
+  Halte die Maschine an, solange die Creme noch minimal zu weich wirkt. Der Druck im Spritzsack macht sie fester.
+haltbarkeit:
+  status: offen
+resteverwertung: >-
+  Nicht aufgeschlagenen Ansatz als Creme zu Früchten verwenden. Zu fest geschlagene Creme mit frischem, flüssigem Ansatz vorsichtig glatt rühren.
+anrichten: >-
+  Mit einer Saint-Honoré-Tülle in Wellen auf ein Törtchen spritzen. Zitronenabrieb erst nach dem Dressieren daraufgeben.
+geschmack:
+  saeure: >-
+    Leicht, durch den Mascarpone.
+  suesse: >-
+    Mittel, milchig.
+  salz: >-
+    Kaum spürbar.
+  bitterkeit: >-
+    Keine.
+  umami: >-
+    Kaum vorhanden.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Leicht, glatt, mit feinem Stand.
+allergene:
+  - Milch
+  - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
+quellen: [Q6, Q7]
