@@ -1,0 +1,25 @@
+# Videos: Freigabeliste
+
+Status: `vorgeschlagen`, `freigegeben` oder `abgelehnt`. Nur der Auftraggeber gibt frei.
+
+**Stand 21.12.2026.** Existenz, Titel und Kanal sind über die oembed-Abfrage von YouTube geprüft. **Kein Video wurde angesehen**; Technik und Sprache sind aus Titel, Kanal und Suchauszug abgeleitet. Die Dauer war nicht ersichtlich, weil YouTube den Abruf der Videoseite umleitet. Einbetten «Code geliefert» heisst: oembed gab einen Einbettcode zurück; das Abspielen in der App ist nicht getestet.
+
+| ID | Titel | Kanal | Link | Sprache (vermutet) | Dauer | Technik | Einbetten | Hinweis | Status |
+|---|---|---|---|---|---|---|---|---|---|
+| V1 | How To Make Creme Patisserie | The Patisserie Box | https://www.youtube.com/watch?v=CqQOLr_82eM | Englisch | offen | Crème pâtissière | Code geliefert | Laut Suche mit Patissier Xavier Pelloux | vorgeschlagen |
+| V3 | How to Make Bavarian Cream Desserts | Hocking College | https://www.youtube.com/watch?v=2RhkQQGVjf4 | Englisch | offen | Bavaroise | Code geliefert | Fachschule | vorgeschlagen |
+| V4 | Classic French Chocolate Mousse - Pâte à Bombe Technique Explained by CEPC M Kathleen Meisinger | M Kathleen Meisinger | https://www.youtube.com/watch?v=eS2VV09s-9I | Englisch | offen | Mousse mit Pâte à bombe | Code geliefert | Profi-Patissière | vorgeschlagen |
+| V5 | Valrhona - How to make whipped ganache | Valrhona | https://www.youtube.com/watch?v=BOC_mjbtyYU | Englisch | offen | Aufgeschlagene Ganache | Code geliefert | **Hersteller**; laut Suche mit Frédéric Bau | vorgeschlagen |
+| V6 | Ganache using the Cold-Cold Method - Fabian Sänger | Carma Chocolate | https://www.youtube.com/watch?v=EarbrJASfog | Englisch | offen | Ganache, Kalt-Kalt-Methode | Code geliefert | **Hersteller** | vorgeschlagen |
+| V7 | Viscosity, Pastry and Chocolate, Marike van Beurden | Harvard John A. Paulson School of Engineering and Applied Sciences | https://www.youtube.com/watch?v=8HBTlXaLznQ | Englisch | offen | Viskosität, Schokolade (Stufe 3) | Code geliefert | Universität, Vortragsreihe Q4 | vorgeschlagen |
+| V8 | How to make crème anglaise | Leiths Education | https://www.youtube.com/watch?v=9zKWNFkrnK8 | Englisch | offen | Crème anglaise | Code geliefert | Fachschule | vorgeschlagen |
+| V9 | Vanilla Bavarian Cream - Bavarois à la vanille | Le Cordon Bleu Paris | https://www.youtube.com/watch?v=3nPrDiRB8WI | Englisch oder Französisch, prüfen | offen | Bavaroise | Code geliefert | Fachschule; bei französischem Ton nicht zulässig | vorgeschlagen |
+| V10 | DIPLOMAT CREAM - Italian recipe by Iginio Massari | Giallozafferano Italian Recipes | https://www.youtube.com/watch?v=_cVojV_DqxY | Englisch oder Italienisch, prüfen | offen | Diplomat | Code geliefert | Profi-Patissier; bei italienischem Ton nicht zulässig | vorgeschlagen |
+
+V2 (Konditorcreme nach Lafer) ist entfernt: Der Kanal «Irene Geschickte Haende» ist keine erkennbare Fachschule und kein erkennbarer Profi.
+
+## Lücken
+- **Schlagrahm:** «How to whip cream to different consistencies» (https://www.youtube.com/watch?v=o8-fXrUsW7E, laut Suche von Leiths) passt, aber oembed antwortet mit 403. Einbetten ist vermutlich gesperrt.
+- **Einfache Ganache (heisser Rahm auf Schokolade):** nur Haushaltskanäle gefunden.
+- **Mousseline:** nur Blog- und Haushaltskanäle gefunden, z. B. «Mousseline Cream (Crème Mousseline)» von A Baking Journey (https://www.youtube.com/watch?v=SZmE3Gs9L_Q). Entspricht den Kriterien nicht.
+- **Deutsch:** kein passendes Video von Fachschule oder Profi gefunden.
