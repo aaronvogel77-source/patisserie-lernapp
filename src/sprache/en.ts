@@ -65,7 +65,7 @@ export const en: Texte = {
   warum: 'Why',
   unterschiede: 'What changes with the production quantity',
   haltbarkeit: 'Shelf life and refrigeration',
-  haltbarkeitOffen: 'Not confirmed yet: we have no reliable source for this. Do not treat it as a guideline.',
+  haltbarkeitOffen: 'The shelf life in days has not been confirmed yet. Follow the food safety plan of your business.',
   resteverwertung: 'Using leftovers',
   anrichten: 'Plating',
   geschmack: 'Flavour',

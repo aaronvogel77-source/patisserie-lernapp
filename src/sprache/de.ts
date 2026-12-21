@@ -63,7 +63,7 @@ export const de = {
   warum: 'Warum',
   unterschiede: 'Was sich bei der Produktionsmenge ändert',
   haltbarkeit: 'Haltbarkeit und Kühlung',
-  haltbarkeitOffen: 'Noch offen: Dafür liegt noch kein Beleg vor. Nicht als Vorgabe verwenden.',
+  haltbarkeitOffen: 'Die Haltbarkeit in Tagen ist noch offen. Es gilt das Hygienekonzept deines Betriebs.',
   resteverwertung: 'Resteverwertung',
   anrichten: 'Anrichten',
   geschmack: 'Geschmack',
