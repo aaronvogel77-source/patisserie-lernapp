@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" width="400" height="270" lang="de" role="img" aria-labelledby="t d">
+<title id="t">Drei Stufen beim Rahmschlagen</title>
+<desc id="d">Weich geschlagener Rahm fällt weich und eignet sich zum Unterheben. Bei fest geschlagenem Rahm steht die Spitze, er eignet sich zum Dressieren. Überschlagener Rahm ist körnig und matt und nicht mehr geeignet. Fest wird nur Rahm mit mindestens 30 % Fett.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="270" fill="#fff"/>
+<text class="s-text-stark" x="16" y="26">Länger schlagen</text>
+<path class="s-kontur" d="M148 21L382 21M375.4 16.5L382 21L375.4 25.5"/>
+<path class="s-luft" d="M20 146C22 120 38 116 48 96C54 82 62 66 80 64C94 62 100 74 92 82C88 76 82 78 82 88C84 108 126 118 130 146Z" stroke="#20262b" stroke-width="2"/>
+<path class="s-kontur" style="stroke-width:1.5" d="M44 122C58 112 88 114 102 124"/>
+<path class="s-luft" d="M145 146C146 128 162 126 168 112C176 96 192 84 200 48C208 84 224 96 232 112C238 126 254 128 255 146Z" stroke="#20262b" stroke-width="2"/>
+<path class="s-kontur" style="stroke-width:1.5" d="M164 126C184 116 216 116 236 126M178 104C192 96 208 96 222 104M190 82C196 79 204 79 210 82"/>
+<polygon class="s-fett" points="297.5,134.0 294.5,142.7 286.0,144.6 278.6,143.3 274.4,134.0 275.4,125.6 286.0,122.1 295.4,126.3" stroke="#20262b" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon class="s-fett" points="324.4,130.0 319.1,141.1 308.0,143.1 295.9,140.7 293.5,130.0 295.5,119.6 308.0,113.7 319.9,118.3" stroke="#20262b" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon class="s-fett" points="347.1,133.0 343.5,143.2 334.0,144.5 325.6,141.5 318.1,133.0 323.9,124.3 334.0,120.4 343.1,123.6" stroke="#20262b" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon class="s-fett" points="371.1,134.0 367.5,143.5 358.0,147.6 348.5,141.7 343.7,134.0 347.7,125.3 358.0,122.9 368.0,125.3" stroke="#20262b" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon class="s-fett" points="382.1,138.0 381.0,144.7 374.0,147.0 368.0,143.3 365.9,138.0 367.0,132.8 374.0,130.7 380.7,132.4" stroke="#20262b" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon class="s-fett" points="312.4,108.0 307.0,117.6 298.0,118.7 288.7,115.4 286.7,108.0 288.7,100.3 298.0,94.8 306.4,98.4" stroke="#20262b" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon class="s-fett" points="338.7,104.0 332.2,113.9 322.0,118.2 311.4,114.1 305.1,104.0 311.9,93.6 322.0,90.9 334.1,94.1" stroke="#20262b" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon class="s-fett" points="358.9,110.0 354.7,118.7 346.0,122.4 336.6,117.5 332.7,110.0 336.5,101.8 346.0,97.2 353.4,102.5" stroke="#20262b" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon class="s-fett" points="324.4,84.0 320.3,90.5 314.0,92.8 307.4,90.2 304.7,84.0 307.6,77.7 314.0,75.9 321.1,77.0" stroke="#20262b" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon class="s-fett" points="342.2,84.0 340.9,89.5 334.0,92.2 327.4,89.3 325.8,84.0 327.1,78.2 334.0,76.4 339.8,77.9" stroke="#20262b" stroke-width="1.5" stroke-linejoin="round"/>
+<path class="s-achse" d="M16 148H132M142 148H258M268 148H384"/>
+<text class="s-text-stark" x="74" y="174" text-anchor="middle">Weich</text>
+<text class="s-text" x="74" y="195" text-anchor="middle">fällt weich</text>
+<text class="s-text" x="74" y="216" text-anchor="middle">unterheben</text>
+<text class="s-text-stark" x="200" y="174" text-anchor="middle">Fest</text>
+<text class="s-text" x="200" y="195" text-anchor="middle">Spitze steht</text>
+<text class="s-text" x="200" y="216" text-anchor="middle">dressieren</text>
+<text class="s-text-stark" x="326" y="174" text-anchor="middle">Überschlagen</text>
+<text class="s-text" x="326" y="195" text-anchor="middle">körnig, matt</text>
+<text class="s-text" x="326" y="216" text-anchor="middle">ungeeignet</text>
+<path class="s-raster" d="M16 232H384"/>
+<text class="s-text" x="16" y="256">Fest wird nur Rahm mit mindestens 30 % Fett.</text>
+</svg>

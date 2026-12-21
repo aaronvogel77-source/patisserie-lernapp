@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 254" width="400" height="254" lang="en" role="img" aria-labelledby="t d">
+<title id="t">Two types of emulsion and a separated mixture</title>
+<desc id="d">On the left, fat droplets float in water, as in cream and hot ganache. In the middle, water droplets sit in fat, as in butter. On the right, the fat lies separated on top of the water.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="254" fill="#fff"/>
+<rect class="s-wasser" x="16" y="14" width="116" height="160" rx="6" stroke="#20262b" stroke-width="2"/>
+<rect class="s-fett" x="142" y="14" width="116" height="160" rx="6" stroke="#20262b" stroke-width="2"/>
+<circle class="s-fett" cx="58" cy="56" r="24" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text" x="58" y="61" text-anchor="middle">Fat</text>
+<circle class="s-fett" cx="104" cy="36" r="12" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-fett" cx="108" cy="74" r="14" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-fett" cx="38" cy="98" r="11" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-fett" cx="76" cy="106" r="13" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-fett" cx="112" cy="112" r="10" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text" x="74" y="158" text-anchor="middle">Water</text>
+<circle class="s-wasser" cx="184" cy="56" r="33" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text" x="184" y="61" text-anchor="middle">Water</text>
+<circle class="s-wasser" cx="236" cy="34" r="11" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-wasser" cx="238" cy="70" r="12" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-wasser" cx="166" cy="108" r="11" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-wasser" cx="202" cy="112" r="12" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-wasser" cx="236" cy="106" r="13" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text" x="200" y="158" text-anchor="middle">Fat</text>
+<path class="s-fett" d="M268 20a6 6 0 0 1 6-6h104a6 6 0 0 1 6 6V78H268z"/><path class="s-wasser" d="M268 78H384V168a6 6 0 0 1-6 6H274a6 6 0 0 1-6-6z"/>
+<rect x="268" y="14" width="116" height="160" rx="6" fill="none" stroke="#20262b" stroke-width="2"/><path class="s-kontur" d="M268 78H384"/>
+<text class="s-text" x="326" y="52" text-anchor="middle">Fat</text>
+<text class="s-text" x="326" y="132" text-anchor="middle">Water</text>
+<text class="s-text-stark" x="74" y="200" text-anchor="middle">Fat in water</text>
+<text class="s-text" x="74" y="222" text-anchor="middle">Cream, hot</text>
+<text class="s-text" x="74" y="241" text-anchor="middle">ganache</text>
+<text class="s-text-stark" x="200" y="200" text-anchor="middle">Water in fat</text>
+<text class="s-text" x="200" y="222" text-anchor="middle">Butter</text>
+<text class="s-text-stark" x="326" y="200" text-anchor="middle">Separated</text>
+<text class="s-text" x="326" y="222" text-anchor="middle">no longer</text>
+<text class="s-text" x="326" y="241" text-anchor="middle">an emulsion</text>
+</svg>

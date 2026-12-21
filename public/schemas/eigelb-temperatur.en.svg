@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350" width="400" height="350" lang="en" role="img" aria-labelledby="t d">
+<title id="t">Temperatures of egg yolk and crème anglaise</title>
+<desc id="d">Temperature axis from 50 to 90 °C. Pure egg yolk denatures above 60 °C and turns grainy from 75 °C. Shown separately: recipes for crème anglaise with milk, cream and sugar finish at 80 to 85 °C. The values for pure yolk do not apply to the custard.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="350" fill="#fff"/>
+<path class="s-raster" d="M30 44V108M30 188V262"/>
+<path class="s-raster" d="M115 44V108M115 188V262"/>
+<path class="s-raster" d="M200 44V108M200 188V262"/>
+<path class="s-raster" d="M285 44V108M285 188V262"/>
+<path class="s-raster" d="M370 44V108M370 188V262"/>
+<text class="s-text-stark" x="16" y="24">Pure egg yolk, in a lab test</text>
+<rect x="115" y="52" width="127.5" height="52" fill="#f8eef3" stroke="#20262b" stroke-width="2"/>
+<rect x="242.5" y="52" width="127.5" height="52" fill="#fff" stroke="#20262b" stroke-width="2"/>
+<circle cx="251.5" cy="62" r="3.4" fill="#7b1e4b"/>
+<circle cx="251.5" cy="95" r="3.4" fill="#7b1e4b"/>
+<circle cx="262.5" cy="62" r="2" fill="#7b1e4b"/>
+<circle cx="262.5" cy="95" r="2" fill="#7b1e4b"/>
+<circle cx="273.5" cy="62" r="2.7" fill="#7b1e4b"/>
+<circle cx="273.5" cy="95" r="2.7" fill="#7b1e4b"/>
+<circle cx="284.5" cy="62" r="3.4" fill="#7b1e4b"/>
+<circle cx="284.5" cy="95" r="3.4" fill="#7b1e4b"/>
+<circle cx="295.5" cy="62" r="2" fill="#7b1e4b"/>
+<circle cx="295.5" cy="95" r="2" fill="#7b1e4b"/>
+<circle cx="306.5" cy="62" r="2.7" fill="#7b1e4b"/>
+<circle cx="306.5" cy="95" r="2.7" fill="#7b1e4b"/>
+<circle cx="317.5" cy="62" r="3.4" fill="#7b1e4b"/>
+<circle cx="317.5" cy="95" r="3.4" fill="#7b1e4b"/>
+<circle cx="328.5" cy="62" r="2" fill="#7b1e4b"/>
+<circle cx="328.5" cy="95" r="2" fill="#7b1e4b"/>
+<circle cx="339.5" cy="62" r="2.7" fill="#7b1e4b"/>
+<circle cx="339.5" cy="95" r="2.7" fill="#7b1e4b"/>
+<circle cx="350.5" cy="62" r="3.4" fill="#7b1e4b"/>
+<circle cx="350.5" cy="95" r="3.4" fill="#7b1e4b"/>
+<circle cx="361.5" cy="62" r="2" fill="#7b1e4b"/>
+<circle cx="361.5" cy="95" r="2" fill="#7b1e4b"/>
+<text class="s-text" x="178.75" y="83" text-anchor="middle">denatures</text>
+<text class="s-text" x="306.25" y="83" text-anchor="middle">turns grainy</text>
+<text class="s-text" x="115" y="124" text-anchor="middle">above 60 °C</text>
+<text class="s-text" x="242.5" y="124" text-anchor="middle">from 75 °C</text>
+<path class="s-kontur" style="stroke-width:1.5" stroke-dasharray="3 6" d="M16 146H384"/>
+<text class="s-text-stark" x="16" y="174">Crème anglaise with milk, cream, sugar</text>
+<rect class="s-fett" x="285" y="192" width="42.5" height="42" stroke="#20262b" stroke-width="2"/>
+<rect x="113" y="194" width="166" height="40" fill="#fff"/>
+<text class="s-text" x="275" y="209" text-anchor="end">Final temperature</text>
+<text class="s-text" x="275" y="228" text-anchor="end">in recipes: 80 to 85 °C</text>
+<path class="s-achse" d="M30 262H370"/>
+<path class="s-achse" d="M30 262v6"/>
+<text class="s-text" x="30" y="285" text-anchor="middle">50</text>
+<path class="s-achse" d="M115 262v6"/>
+<text class="s-text" x="115" y="285" text-anchor="middle">60</text>
+<path class="s-achse" d="M200 262v6"/>
+<text class="s-text" x="200" y="285" text-anchor="middle">70</text>
+<path class="s-achse" d="M285 262v6"/>
+<text class="s-text" x="285" y="285" text-anchor="middle">80</text>
+<path class="s-achse" d="M370 262v6"/>
+<text class="s-text" x="370" y="285" text-anchor="middle">90 °C</text>
+<text class="s-text" x="16" y="318">Two different mixtures: the values</text>
+<text class="s-text" x="16" y="337">above do not apply to the custard.</text>
+</svg>

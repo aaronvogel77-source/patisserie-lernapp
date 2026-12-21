@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 504" width="400" height="504" lang="en" role="img" aria-labelledby="t d">
+<title id="t">How starch thickens</title>
+<desc id="d">Cold starch granules are small. When hot they swell and chains leak out. On cooling the chains form a network, a gel. In pure water gelatinisation starts at 60.8 °C for wheat starch and 66.2 °C for maize starch.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="504" fill="#fff"/>
+<rect class="s-wasser" x="16" y="12" width="120" height="96" rx="6" stroke="#20262b" stroke-width="2"/>
+<circle class="s-staerke" cx="38" cy="36" r="7" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-staerke" cx="74" cy="30" r="6" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-staerke" cx="110" cy="42" r="7" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-staerke" cx="54" cy="64" r="6" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-staerke" cx="92" cy="70" r="8" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-staerke" cx="36" cy="90" r="7" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-staerke" cx="70" cy="92" r="6" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-staerke" cx="114" cy="92" r="6" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text-stark" x="150" y="36">Cold</text>
+<text class="s-text" x="150" y="60">The granules float</text>
+<text class="s-text" x="150" y="79">small in the liquid.</text>
+<path class="s-kontur" d="M76 110L76 126M80.0 120.2L76 126L72.0 120.2"/>
+<rect class="s-wasser" x="16" y="130" width="120" height="96" rx="6" stroke="#20262b" stroke-width="2"/>
+<circle class="s-staerke" cx="44" cy="160" r="20" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-staerke" cx="98" cy="158" r="19" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-staerke" cx="62" cy="200" r="20" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-staerke" cx="110" cy="202" r="16" stroke="#20262b" stroke-width="1.5"/>
+<path class="s-verlauf" style="stroke-width:2" d="M62 154C68 144 72 156 78 146M42 179C36 184 34 188 26 192M96 176C94 182 86 178 82 186M110 187C116 182 118 186 128 178M80 210C86 212 86 218 94 218"/>
+<text class="s-text-stark" x="150" y="154">Hot</text>
+<text class="s-text" x="150" y="178">The granules swell, chains</text>
+<text class="s-text" x="150" y="197">leak out: it thickens.</text>
+<path class="s-kontur" d="M76 228L76 244M80.0 238.2L76 244L72.0 238.2"/>
+<rect class="s-wasser" x="16" y="248" width="120" height="96" rx="6" stroke="#20262b" stroke-width="2"/>
+<path class="s-verlauf" stroke-width="2" style="stroke-width:2" d="M22 300C40 288 60 306 78 294S116 306 130 296M72 254C64 272 80 288 74 300S92 320 86 338M22 262C40 252 60 268 74 262S112 252 130 260M24 334C40 338 60 342 84 334S116 342 130 338M26 258C18 284 32 308 26 336M126 256C132 278 118 298 128 338"/>
+<circle class="s-staerke" cx="44" cy="278" r="20" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-staerke" cx="98" cy="276" r="19" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-staerke" cx="62" cy="318" r="20" stroke="#20262b" stroke-width="1.5"/>
+<circle class="s-staerke" cx="110" cy="320" r="16" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text-stark" x="150" y="272">Cooled</text>
+<text class="s-text" x="150" y="296">The chains form a network</text>
+<text class="s-text" x="150" y="315">and hold water: a gel.</text>
+<text class="s-text-stark" x="16" y="392">Gelatinisation starts in pure water at</text>
+<path class="s-raster" d="M30 430V470"/><path class="s-achse" d="M30 470v6"/>
+<text class="s-text" x="30" y="493" text-anchor="middle">55</text>
+<path class="s-raster" d="M115 430V470"/><path class="s-achse" d="M115 470v6"/>
+<text class="s-text" x="115" y="493" text-anchor="middle">60</text>
+<path class="s-raster" d="M200 430V470"/><path class="s-achse" d="M200 470v6"/>
+<text class="s-text" x="200" y="493" text-anchor="middle">65</text>
+<path class="s-raster" d="M285 430V470"/><path class="s-achse" d="M285 470v6"/>
+<text class="s-text" x="285" y="493" text-anchor="middle">70</text>
+<path class="s-raster" d="M370 430V470"/><path class="s-achse" d="M370 470v6"/>
+<text class="s-text" x="370" y="493" text-anchor="middle">75 °C</text>
+<path class="s-achse" d="M30 470H370"/>
+<path class="s-verlauf" d="M128.6 422V468"/><circle class="s-punkt" cx="128.6" cy="422" r="7"/>
+<text class="s-text" x="118.6" y="427" text-anchor="end">Wheat 60.8</text>
+<path class="s-verlauf" d="M220.4 422V468"/><circle class="s-punkt" cx="220.4" cy="422" r="7"/>
+<text class="s-text" x="230.4" y="427" text-anchor="start">Maize 66.2</text>
+</svg>

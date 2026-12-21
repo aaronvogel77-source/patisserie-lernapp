@@ -50,14 +50,16 @@ Kein Baustein hat eine feste Textbreite; Knöpfe, Navigation und Tabellenköpfe 
 - Dateien in `public/schemas/`, im Text in `<figure class="schema-bild">` mit Bildunterschrift und Quellen-ID. Werte nur aus `fakten.md`.
 - Zeichenfläche 400 Einheiten breit, Beschriftung 15 Einheiten. So bleibt der Text auf dem Handy rund 13 px gross. Grösste Anzeigebreite 36rem.
 - Konturen 2, Verläufe 3, Zeigerlinien 1.25 Einheiten. Runde Ecken, keine Schatten, keine Farbverläufe.
-- Zwei Sprachfassungen aus derselben Zeichnung: gleiche Formen und Positionen, nur die Texte unterscheiden sich. Dateinamen `<name>.de.svg` und `<name>.en.svg` (Vorschlag, mit dem app-entwickler abzustimmen).
+- Zwei Sprachfassungen aus derselben Zeichnung: gleiche Formen und Positionen, nur die Texte unterscheiden sich. Dateinamen: Deutsch `name.svg`, Englisch `name.en.svg`.
 - Jede Beschriftung erhält Platz für die längere der beiden Fassungen plus 20 %. Höchstens rund 22 Zeichen pro Zeile, sonst zwei Zeilen im Abstand von 18 Einheiten. Text nie zusammenstauchen oder verkleinern.
 - Beschriftungen am rechten Rand mit `text-anchor="end"` setzen, damit längere Wörter nach innen wachsen. Beide Fassungen einzeln ansehen.
 - Beschriftung direkt am Teil statt in einer Legende, waagrecht, nie auf einer Linie. Reicht der Platz nicht, führt eine Zeigerlinie zum Teil.
 - Zweiter Verlauf blau und gestrichelt, damit er ohne Farbe unterscheidbar bleibt.
-- Stoffe immer gleich: Wasser `#cfe2f0`, Fett `#f5dc9a`, Eiweiss `#e6bfd2`, Stärke `#e9e4da`, Schokolade `#6b4230`, Luft weiss mit Kontur. Jede Fläche erhält eine Kontur und einen Namen; auf Schokolade steht die Schrift daneben.
+- Stoffe immer gleich: Wasser `#cfe2f0`, Fett `#f5dc9a`, Eiweiss `#e6bfd2`, Stärke `#e9e4da`, Schokolade `#6b4230`, Luft weiss mit Kontur. Jede Fläche erhält eine Kontur und einen Namen; auf dunkler Schokolade steht die Schrift weiss, Milch- und weisse Schokolade ist `#dcb68c` mit dunkler Schrift.
 - Klassen `s-kontur`, `s-verlauf`, `s-text`, `s-wasser` usw. stehen in `schema.css`. Als `<img>` geladene Dateien brauchen diese Regeln als `<style>` in der Datei selbst und zeigen dort eine Systemschrift; darum Platz für etwas breitere Schrift lassen.
-- Nicht massstäbliche Darstellungen tragen den Vermerk «schematisch».
+- Temperatur- und Prozentachsen sind massstäblich. In `ganache-bilanz` gilt 1 % = 8.5 Einheiten; bei neuen Werten Balkenbreite, Text und `desc` in beiden Sprachen ändern.
+- Jede Datei enthält `title` und `desc`. Als `<img>` liest der Screenreader nur den Alternativtext, darum ist er Pflicht.
+- Nicht massstäbliche Darstellungen tragen in der Bildunterschrift den Vermerk «schematisch».
 
 ## Druck
 A4, ohne Navigation, Videos, Quiz, Timer und Knöpfe. Gedruckt wird die gerade gewählte Menge. Aufklappbare Teile werden in neueren Chromium-Browsern offen gedruckt; in anderen Browsern vorher aufklappen.

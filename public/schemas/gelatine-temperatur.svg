@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 306" width="400" height="306" lang="de" role="img" aria-labelledby="t d">
+<title id="t">Gelatine geliert und schmilzt bei verschiedenen Temperaturen</title>
+<desc id="d">Temperaturachse von 10 bis 40 °C. Beim Abkühlen geliert Gelatine von Säugetieren bei etwa 20 bis 25 °C. Beim Erwärmen schmilzt das Gel erst bei etwa 28 bis 31 °C.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="306" fill="#fff"/>
+<path class="s-raster" d="M30 46V238"/><path class="s-achse" d="M30 238v6"/>
+<text class="s-text" x="30" y="261" text-anchor="middle">10</text>
+<path class="s-raster" d="M85 46V238"/><path class="s-achse" d="M85 238v6"/>
+<text class="s-text" x="85" y="261" text-anchor="middle">15</text>
+<path class="s-raster" d="M140 46V238"/><path class="s-achse" d="M140 238v6"/>
+<text class="s-text" x="140" y="261" text-anchor="middle">20</text>
+<path class="s-raster" d="M195 46V238"/><path class="s-achse" d="M195 238v6"/>
+<text class="s-text" x="195" y="261" text-anchor="middle">25</text>
+<path class="s-raster" d="M250 46V238"/><path class="s-achse" d="M250 238v6"/>
+<text class="s-text" x="250" y="261" text-anchor="middle">30</text>
+<path class="s-raster" d="M305 46V238"/><path class="s-achse" d="M305 238v6"/>
+<text class="s-text" x="305" y="261" text-anchor="middle">35</text>
+<path class="s-raster" d="M360 46V238"/><path class="s-achse" d="M360 238v6"/>
+<text class="s-text" x="360" y="261" text-anchor="middle">40 °C</text>
+<path class="s-achse" d="M30 238H360"/>
+<rect x="14" y="18" width="372" height="24" fill="#fff"/>
+<text class="s-text-stark" x="16" y="34">Abkühlen: geliert bei 20 bis 25 °C</text>
+<path class="s-verlauf-2" d="M360 72L41 72M47.6 76.5L41 72L47.6 67.5"/>
+<rect x="140" y="52" width="55" height="40" fill="#cfe2f0" stroke="#20262b" stroke-width="2"/>
+<rect x="49.5" y="80" width="60" height="20" fill="#fff"/>
+<text class="s-text" x="79.5" y="95" text-anchor="middle">Gel</text>
+<rect x="286" y="80" width="60" height="20" fill="#fff"/>
+<text class="s-text" x="316" y="95" text-anchor="middle">flüssig</text>
+<rect x="14" y="122" width="372" height="24" fill="#fff"/>
+<text class="s-text-stark" x="16" y="138">Erwärmen: schmilzt bei 28 bis 31 °C</text>
+<path class="s-verlauf" d="M30 176L349 176M342.4 171.5L349 176L342.4 180.5"/>
+<rect x="228" y="156" width="33" height="40" fill="#e6bfd2" stroke="#20262b" stroke-width="2"/>
+<rect x="49.5" y="184" width="60" height="20" fill="#fff"/>
+<text class="s-text" x="79.5" y="199" text-anchor="middle">Gel</text>
+<rect x="286" y="184" width="60" height="20" fill="#fff"/>
+<text class="s-text" x="316" y="199" text-anchor="middle">flüssig</text>
+<text class="s-text" x="16" y="292">Gilt für Gelatine von Säugetieren.</text>
+</svg>

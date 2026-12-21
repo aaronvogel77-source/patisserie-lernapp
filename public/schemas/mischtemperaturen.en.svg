@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 322" width="400" height="322" lang="en" role="img" aria-labelledby="t d">
+<title id="t">Mixing temperatures from three single recipes</title>
+<desc id="d">Temperature axis from 20 to 40 °C showing the temperature of the mixture when the cream is folded in: bavarois 28 °C, mousse on crème anglaise 30 °C, mousse on ganache 35 °C. Too cold gives lumps, too warm loses air.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="322" fill="#fff"/>
+<text class="s-text-stark" x="16" y="24">Mixture when folding in the cream</text>
+<text class="s-text" x="16" y="44">Three single recipes, not fixed rules</text>
+<path class="s-raster" d="M30 60V234"/><path class="s-achse" d="M30 234v6"/>
+<text class="s-text" x="30" y="257" text-anchor="middle">20</text>
+<path class="s-raster" d="M115 60V234"/><path class="s-achse" d="M115 234v6"/>
+<text class="s-text" x="115" y="257" text-anchor="middle">25</text>
+<path class="s-raster" d="M200 60V234"/><path class="s-achse" d="M200 234v6"/>
+<text class="s-text" x="200" y="257" text-anchor="middle">30</text>
+<path class="s-raster" d="M285 60V234"/><path class="s-achse" d="M285 234v6"/>
+<text class="s-text" x="285" y="257" text-anchor="middle">35</text>
+<path class="s-raster" d="M370 60V234"/><path class="s-achse" d="M370 234v6"/>
+<text class="s-text" x="370" y="257" text-anchor="middle">40 °C</text>
+<path class="s-achse" d="M30 234H370"/>
+<rect x="28" y="68" width="204" height="20" fill="#fff"/>
+<text class="s-text" x="30" y="84">Bavarois</text>
+<path class="s-verlauf" d="M30 98H166"/><circle class="s-punkt" cx="166" cy="98" r="8"/>
+<rect x="177" y="88" width="48" height="20" fill="#fff"/>
+<text class="s-text-stark" x="179" y="103">28 °C</text>
+<rect x="28" y="122" width="204" height="20" fill="#fff"/>
+<text class="s-text" x="30" y="138">Mousse on crème anglaise</text>
+<path class="s-verlauf" d="M30 152H200"/><circle class="s-punkt" cx="200" cy="152" r="8"/>
+<rect x="211" y="142" width="48" height="20" fill="#fff"/>
+<text class="s-text-stark" x="213" y="157">30 °C</text>
+<rect x="28" y="176" width="204" height="20" fill="#fff"/>
+<text class="s-text" x="30" y="192">Mousse on ganache</text>
+<path class="s-verlauf" d="M30 206H285"/><circle class="s-punkt" cx="285" cy="206" r="8"/>
+<rect x="296" y="196" width="48" height="20" fill="#fff"/>
+<text class="s-text-stark" x="298" y="211">35 °C</text>
+<path class="s-kontur" d="M180 284L20 284M26.6 288.5L20 284L26.6 279.5"/>
+<path class="s-kontur" d="M220 284L380 284M373.4 279.5L380 284L373.4 288.5"/>
+<text class="s-text" x="16" y="308">Too cold: lumps</text>
+<text class="s-text" x="384" y="308" text-anchor="end">Too warm: air is lost</text>
+</svg>

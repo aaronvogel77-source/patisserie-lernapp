@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 390" width="400" height="390" lang="en" role="img" aria-labelledby="t d">
+<title id="t">Emulsifying ganache from the centre</title>
+<desc id="d">Bowl from above: a spiral leads slowly outwards from the glossy core in the centre. Below, the ratio of chocolate to cream: dark 2 to 1, milk or white 2.5 to 1 up to 3 to 1.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="390" fill="#fff"/>
+<circle class="s-hell" cx="100" cy="100" r="84" stroke="#20262b" stroke-width="2"/><circle class="s-schokolade" cx="100" cy="100" r="74" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="100" cy="100" r="17" fill="#3d2218" stroke="#fff" stroke-width="1.5"/>
+<path fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" d="M107.2 81.4L110.2 82.3L113.0 83.6L115.6 85.5L118.0 87.7L120.0 90.3L121.7 93.3L122.9 96.5L123.6 100.0L123.7 103.6L123.4 107.2L122.4 110.8L120.9 114.3L118.9 117.6L116.3 120.5L113.3 123.1L109.8 125.3L106.0 126.9L102.0 127.9L97.7 128.4L93.4 128.1L89.1 127.2L85.0 125.7L81.0 123.5L77.4 120.7L74.2 117.4L71.5 113.5L69.4 109.2L67.9 104.6L67.1 99.7L67.1 94.7L67.8 89.7L69.3 84.9L71.6 80.2L74.5 75.9L78.1 72.0L82.4 68.6L87.1 65.9L92.2 63.9L97.7 62.7L103.3 62.4L109.0 62.9L114.6 64.2L120.0 66.4L125.1 69.4L129.7 73.2L133.8 77.7L137.1 82.8L139.7 88.5L141.4 94.5L142.2 100.7L142.1 107.1L141.0 113.4L138.9 119.6L135.9 125.5L132.0 130.8L127.3 135.6L121.9 139.7L115.9 142.9L109.4 145.3L102.5 146.6L95.5 146.9L88.4 146.1L81.5 144.3L74.8 141.4L68.7 137.5L63.1 132.7L58.2 127.1L54.2 120.7L51.2 113.7L49.3 106.4L48.5 98.7L48.8 90.9L50.3 83.2L53.0 75.8L56.8 68.8L61.6 62.4L67.4 56.7L74.0 51.9L81.3 48.1L89.2 45.5L97.4 44.1L105.9 43.9L114.3 44.9L122.6 47.3L130.4 50.9L137.7 55.6L144.2 61.5L149.9 68.3L154.5 75.9L157.9 84.2"/>
+<path fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M158.6 72.2L157.9 84.2L147.0 79.2"/>
+<text class="s-text-stark" x="200" y="40">1</text>
+<text class="s-text" x="217" y="40">Start in the centre</text>
+<text class="s-text" x="217" y="59">with small circles</text>
+<text class="s-text-stark" x="200" y="92">2</text>
+<text class="s-text" x="217" y="92">The core turns glossy</text>
+<text class="s-text-stark" x="200" y="125">3</text>
+<text class="s-text" x="217" y="125">Slowly work</text>
+<text class="s-text" x="217" y="144">outwards</text>
+<path class="s-raster" d="M16 200H384"/>
+<text class="s-text-stark" x="16" y="226">Chocolate to cream, by weight</text>
+<text class="s-text" x="16" y="254">Dark 2:1</text>
+<rect class="s-schokolade" x="16" y="264" width="184" height="36" stroke="#20262b" stroke-width="2"/><rect class="s-hell" x="200" y="264" width="92" height="36" stroke="#20262b" stroke-width="2"/>
+<text class="s-text" x="108" y="287" text-anchor="middle" style="fill:#fff">Chocolate: 2</text>
+<text class="s-text" x="246" y="287" text-anchor="middle">Cream: 1</text>
+<text class="s-text" x="16" y="328">Milk or white 2.5:1 to 3:1</text>
+<rect x="16" y="338" width="230.0" height="36" fill="#dcb68c" stroke="#20262b" stroke-width="2"/>
+<rect x="246.0" y="338" width="46.0" height="36" fill="#fff" stroke="#20262b" stroke-width="2" stroke-dasharray="5 4"/>
+<rect class="s-hell" x="292" y="338" width="92" height="36" stroke="#20262b" stroke-width="2"/>
+<text class="s-text" x="131" y="361" text-anchor="middle">Chocolate: 2.5 to 3</text>
+<text class="s-text" x="338" y="361" text-anchor="middle">Cream: 1</text>
+</svg>
