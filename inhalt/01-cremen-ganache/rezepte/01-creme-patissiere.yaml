@@ -5,7 +5,7 @@ status: entwurf
 beschreibung: >-
   Die Grundcreme der Patisserie: Milch, Eigelb, Zucker und Maisstärke, glatt gekocht. Sie füllt Eclairs und Törtchen und ist die Basis für Diplomat und Mousseline.
 
-  Eigene Festlegungen: Die Mengen liegen im Bereich dreier Profirezepte und sind gerundet [Q6, Q7]. Maisstärke, die Vanillemenge und das Aufkochen haben wir gewählt.
+  Eigene Festlegungen: Maisstärke, Vanillemenge, 1 min Kochzeit und 2 Stunden Kühlzeit. Die übrigen Mengen liegen im Bereich dreier Profirezepte [Q6, Q7].
 ergibt:
   uebung: >-
     745 g Einwaage, reicht für etwa 15 Törtchen mit 45 g Füllung. Durch Verdampfen wird es weniger.
@@ -36,25 +36,24 @@ geraete:
   - Digitalwaage
   - Pfanne mit dickem Boden
   - Schwingbesen und Gummischaber
-  - Einstechthermometer
   - Feines Sieb
   - Flaches Blech und Klarsichtfolie
 schritte:
   - titel: Milch erhitzen
     text: >-
-      Milch und Vanillepaste in der Pfanne erhitzen, bis am Rand kleine Blasen aufsteigen.
+      Rund ein Zehntel der Milch kalt zurückbehalten. Die übrige Milch mit der Vanillepaste in der Pfanne erhitzen, bis am Rand kleine Blasen aufsteigen.
     warum: >-
       Wärme verteilt das Vanillearoma. Heisse Milch verkürzt die Zeit auf dem Herd, in der die Creme ansetzen kann.
   - titel: Zucker und Stärke mischen
     text: >-
-      Zucker und Maisstärke trocken mit dem Schwingbesen verrühren.
+      Zucker und Maisstärke trocken mit dem Schwingbesen verrühren [Q1].
     warum: >-
       Der Zucker trennt die Stärkekörner. So entstehen weniger Klumpen.
   - titel: Eigelb einrühren
     text: >-
-      Eigelb erst dazugeben, wenn die Milch heiss ist [Q7]. Sofort glatt rühren.
+      Eigelb und die kalte Milch erst dazugeben, wenn die übrige Milch heiss ist [Q7]. Sofort glatt rühren.
     warum: >-
-      Bleibt Eigelb mit Zucker stehen, entzieht ihm der Zucker Wasser, und es bilden sich feste Körnchen.
+      Bleibt Eigelb mit Zucker stehen, entzieht ihm der Zucker Wasser, und es bilden sich feste Körnchen. Die kalte Milch macht die sonst sehr zähe Masse geschmeidig.
   - titel: Angleichen
     text: >-
       Einen Teil der heissen Milch unter Rühren zur Eigelbmasse giessen. Dann alles zurück in die Pfanne geben [Q7].
@@ -62,12 +61,12 @@ schritte:
       Das Eigelb erwärmt sich langsam und stockt nicht in Fäden.
   - titel: Kochen
     text: >-
-      Bei mittlerer Hitze kräftig rühren, bis die Creme dick wird und Blasen aufsteigen. Mit dem Thermometer prüfen: mindestens 85 °C [Q7]. Auch durch die Ecken der Pfanne fahren.
+      Bei mittlerer Hitze kräftig rühren, bis die Creme dick wird und die ersten Blasen aufsteigen. Ab dann unter kräftigem Rühren 1 min weiterkochen. Auch durch die Ecken der Pfanne fahren. Achtung: Die kochende Creme spritzt und klebt auf der Haut. Langen Schwingbesen und trockene Tücher verwenden.
     warum: >-
-      Die Stärke bindet erst mit genug Hitze. Ohne Rühren setzt die Creme am Boden an. Ein Profirezept erhitzt auf 85 °C, ein anderes kocht nochmals auf [Q6, Q7]. Blasen sind für den Anfang das klarste Zeichen.
+      Maisstärke bindet erst beim Siedepunkt vollständig [Q2]. Das Köcheln nimmt ihr den Stärkegeschmack, zu lange Hitze macht die Creme aber wieder dünn [Q1]. Ohne Rühren setzt sie am Boden an.
   - titel: Ausbreiten und abdecken
     text: >-
-      Creme durch das Sieb auf ein flaches Blech streichen. Folie direkt auf die Oberfläche legen und sofort kühlen [Q7].
+      Creme durch das Sieb auf ein flaches Blech streichen. Folie direkt auf die Oberfläche legen und sofort kühlen [Q7]. Rund 2 Stunden durchkühlen lassen.
     warum: >-
       In dünner Schicht kühlt sie schneller. Ohne Luftkontakt gibt es keine Haut.
   - titel: Glatt rühren
@@ -86,10 +85,13 @@ profitipp: >-
   Pfanne vor dem Einfüllen der Milch mit kaltem Wasser ausspülen und nicht abtrocknen. Die Milch setzt weniger an.
 haltbarkeit:
   status: offen
+  kuehlung: >-
+    Für Cremen nennt ein Leitfaden im Auftrag des BLV Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020), aber keine Frist in Tagen [Q11]. Die Frist legt das Hygienekonzept deines Betriebs fest.
+  quellen: [Q11]
 resteverwertung: >-
   Kleine Reste glatt rühren und als Unterlage in Fruchttörtchen oder in Blätterteiggebäck mitbacken. Nur Creme verwenden, die nach dem Hygienekonzept deines Betriebs noch einwandfrei ist.
 anrichten: >-
-  Mit glatter Tülle in einen Törtchenboden spritzen und mit säuerlichen Früchten wie Himbeeren belegen. Die Creme bleibt am Rand sichtbar.
+  Mit glatter Tülle in einen Törtchenboden spritzen und mit säuerlichen Früchten wie Himbeeren belegen. Die Creme bleibt am Rand sichtbar. Der Teigboden bringt weitere Allergene mit, meist Gluten.
 geschmack:
   saeure: >-
     Kaum vorhanden. Säuerliche Früchte gleichen das aus.
@@ -108,4 +110,4 @@ geschmack:
 allergene:
   - Eier
   - Milch
-quellen: [Q6, Q7]
+quellen: [Q1, Q2, Q6, Q7]

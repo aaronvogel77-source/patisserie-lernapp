@@ -1,0 +1,174 @@
+# Glossar Deutsch und Englisch
+
+Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist die Vorgabe. «Fachwissen» bei der Übersetzung: Die Begriffe stammen aus dem üblichen Sprachgebrauch der Patisserie, nicht aus einer freigegebenen Quelle. In jeder Lektion den Begriff beim ersten Auftreten erklären, wie im deutschen Text.
+
+## Cremen und Produkte
+| Deutsch | Englisch (britisch) | Hinweis |
+|---|---|---|
+| Creme | pastry cream, custard oder mixture | nie «cream» allein; Bedeutung aus dem Satz ableiten |
+| Rahm | whipping cream | bei Angaben mit Fettgehalt: whipping cream, 35% fat |
+| Schlagrahm, geschlagener Rahm | whipped cream | weich geschlagen: softly whipped |
+| Crème Chantilly | Chantilly cream | mit Zucker und Vanille |
+| Crème pâtissière | crème pâtissière (pastry cream) | danach pastry cream |
+| Crème anglaise | crème anglaise | Erklärung: egg custard without starch |
+| Eiercreme | custard | |
+| Eiermilch | custard mixture | Ei, Milch und Zucker vor dem Binden |
+| Crème diplomat | diplomat cream | |
+| Crème mousseline | mousseline cream | |
+| Bavaroise | bavarois | Mehrzahl gleich |
+| Mousse | mousse | |
+| Crémeux | crémeux | |
+| Namelaka | namelaka | |
+| Ganache | ganache | |
+| Aufgeschlagene Ganache | whipped ganache | |
+| Rahmenganache | framed ganache | nicht «cream ganache» |
+| Pâte à bombe | pâte à bombe | |
+| Praline (gefüllte) | filled chocolate | nicht «praline», das ist Nussmasse |
+| Praliné | praline paste | |
+| Törtchen | tartlet | |
+| Mürbeteig | shortcrust pastry | |
+| Brandteig | choux pastry | |
+| Biskuit | sponge | nicht «biscuit» |
+| Streusel | crumble | |
+| Basis | base | |
+
+## Zutaten
+| Deutsch | Englisch (britisch) | Hinweis |
+|---|---|---|
+| Vollmilch | whole milk | |
+| Magermilch | skimmed milk | |
+| Eigelb | egg yolk | |
+| Vollei | whole egg | |
+| Zucker, Haushaltzucker, Saccharose | sugar, sucrose | sucrose nur im Profiwissen |
+| Maisstärke | cornflour | nicht «cornstarch» (US); in Zahlen zur Forschung: maize starch |
+| Wachsmaisstärke | waxy maize starch | |
+| Weizenstärke, Kartoffelstärke | wheat starch, potato starch | |
+| Modifizierte Stärke | modified starch | |
+| Vorverkleisterte Stärke | pregelatinised starch | |
+| Cremepulver | custard powder | Zutat aus dem Rezept von Rouzaud |
+| Vanillepaste | vanilla paste | |
+| Gelatine | gelatine | britische Schreibweise mit e |
+| Blattgelatine | leaf gelatine | |
+| Blattgelatine Silber | silver leaf gelatine | |
+| Gelatinepulver | powdered gelatine | |
+| Gelatinemasse | gelatine mass | gequollene Gelatine mit Wasser |
+| Couverture | couverture | chocolate for professional use |
+| Dunkle, Milch-, weisse Couverture | dark, milk, white couverture | |
+| Kakaobutter | cocoa butter | |
+| Fettfreie Kakaotrockenmasse | fat-free cocoa solids | «cocoa solids» allein schliesst die Butter ein |
+| Fettfreie Milchtrockenmasse | non-fat milk solids | |
+| Milchfett | milk fat | |
+| Eingesottene Butter, wasserfreie Butter | anhydrous butterfat | nicht «clarified butter» |
+| Geklärte Butter | clarified butter | nur dort, wo die Quelle sie nennt |
+| Glucosesirup | glucose syrup | |
+| Invertzucker | invert sugar | |
+| Dextrose | dextrose | |
+| Mascarpone | mascarpone | |
+| Kakaopulver | cocoa powder | |
+
+## Geräte
+| Deutsch | Englisch (britisch) | Hinweis |
+|---|---|---|
+| Pfanne | saucepan | nicht «pan» |
+| Kessel | mixer bowl | Schüssel der Rührmaschine |
+| Kochkessel mit Rührwerk | cooking kettle with stirrer | |
+| Rührmaschine | stand mixer | |
+| Schwingbesen | whisk | an der Maschine: whisk attachment |
+| Gummischaber | spatula | rubber spatula beim ersten Mal |
+| Winkelpalette | offset palette knife | |
+| Stabmixer | stick blender | «immersion blender» ist US |
+| Mixglocke, Mixkopf | blender head | |
+| Mixbecher | tall mixing jug | keine Masseinheit |
+| Sieb | sieve | |
+| Einstechthermometer | probe thermometer | |
+| Feinwaage | precision scale | |
+| Wasserbad | bain-marie | |
+| Eisbad | ice bath | |
+| Schnellkühler | blast chiller | |
+| Blech | tray | |
+| Klarsichtfolie | cling film | |
+| Folie direkt auflegen | press cling film directly onto the surface | |
+| Spritzsack, Tülle | piping bag, nozzle | |
+| Saint-Honoré-Tülle | Saint-Honoré nozzle | |
+| Ganacherahmen | ganache frame | |
+| Gitarre | guitar cutter | |
+| Temperiergerät | tempering machine | nur für Couverture |
+
+## Techniken
+| Deutsch | Englisch (britisch) | Hinweis |
+|---|---|---|
+| Abwägen | weigh out | |
+| Aufkochen | bring to the boil | |
+| Köcheln | simmer | |
+| Angleichen (Eigelb) | temper the egg yolk, einmal erklären | im Deutschen nie «Temperieren» dafür |
+| Temperieren (Couverture) | temper | nur für Couverture |
+| Auf Temperatur bringen (Butter) | bring to temperature | nicht «temper» |
+| Passieren | pass through a sieve | |
+| Glatt rühren | stir until smooth | |
+| Aufschlagen | whip | Butter: beat until light |
+| Unterheben | fold in | |
+| Emulgieren | emulsify | |
+| Mixen | blend | |
+| Dressieren | pipe | |
+| Quellen (Gelatine) | bloom (soak) | Verwechslung mit dem Bloom-Wert vermeiden: «soak» bevorzugen |
+| Quellen (Stärke) | swell | |
+| Kristallisieren lassen | leave to crystallise | |
+| Überziehen | enrobe | |
+| Stürzen | turn out | |
+| Probeansatz | test batch | |
+| Probecharge | trial batch | |
+| Mise en place | mise en place | |
+
+## Eigenschaften und Vorgänge
+| Deutsch | Englisch (britisch) | Hinweis |
+|---|---|---|
+| Gerinnen | curdle | Eigelb, Eiercreme |
+| Stocken | set (Gelatine), curdle (Ei) | nach Zutat unterscheiden |
+| Gelieren | set, gel | |
+| Denaturieren | denature | |
+| Binden, andicken | thicken | |
+| Verkleisterung | gelatinisation | hat nichts mit Gelatine zu tun |
+| Retrogradation | retrogradation | |
+| Synärese, Wasseraustritt | syneresis, weeping | |
+| Amylose, Amylopektin, Amylase | amylose, amylopectin, amylase | |
+| Stand | firmness, body | «gibt Stand»: gives it structure |
+| Zieht nach | continues to firm up | |
+| Schmelz | melt-in-the-mouth texture | |
+| Schnittfest | firm enough to slice | |
+| Getrennt (Emulsion) | split | |
+| Überschlagen | over-whipped | |
+| Griesig, körnig, sandig | grainy, grainy, gritty | sandig: ungelöster Zucker |
+| Klümpchen, Klumpen | lumps | |
+| Haut | skin | |
+| Emulsion, Emulgator | emulsion, emulsifier | |
+| Lecithin | lecithin | |
+| Bloom-Wert | Bloom value | Gelstärke, grossgeschrieben |
+| Fettreif | fat bloom | |
+| Beta-V | beta V (Form V) | |
+| Bilanz, bilanzieren | balance, balancing | |
+| Anteil | share, proportion | |
+| Wasseraktivität (aw) | water activity (aw) | |
+| Haltbarkeit | shelf life | |
+| Verbrauchsdatum | use-by date | |
+| Mindesthaltbarkeitsdatum | best-before date | |
+| Hygienekonzept | food safety plan | |
+| Rosenprobe | rose test, coating the spatula | im Text beschreiben |
+| Viskosität | viscosity | |
+| Mundgefühl | mouthfeel | |
+
+## Aufbau und App
+| Deutsch | Englisch (britisch) | Hinweis |
+|---|---|---|
+| Merksatz, Erklärung, Profiwissen | Key point, Explanation, Professional knowledge | feste Überschriften |
+| Tipp, Warnung, Hygiene | Tip, Caution, Hygiene | feste Wörter der Hinweisboxen |
+| Übungsmenge | practice batch | |
+| Produktionsmenge | production batch | |
+| Eigene Festlegung | our own choice | nicht belegt |
+| Fachwissen ohne Quelle | trade knowledge, no source | |
+| Erfahrung ohne Quelle | kitchen experience, no source | |
+| Entwurf | draft | |
+| Resteverwertung | using leftovers | |
+| Anrichten | plating | |
+| Nocke | quenelle | |
+| Gabelstrich | fork mark | |
+| Grundrezept, Variante, Profirezept | basic recipe, variation, professional recipe | |

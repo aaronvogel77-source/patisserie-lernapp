@@ -5,18 +5,20 @@ status: entwurf
 beschreibung: >-
   Eine bilanzierte Ganache zum Giessen in den Rahmen und Schneiden. Das Rechenbeispiel zu diesem Rezept steht in der Lektion «Ganache bilanzieren».
 
-  Eigene Festlegungen: Die Rezeptur ist eine eigene Ableitung aus einem Beispiel bei Pastry Arts und den Zielbereichen zweier Quellen [Q7, Q9]. Rahm mit 35 % Fett ersetzt Magermilch und einen Teil der Butter, der Zuckersirup ist reduziert. Sie wurde noch nicht hergestellt, und ihre Wasseraktivität ist nicht gemessen.
+  Probecharge steht noch aus: Das Rezept wurde nie hergestellt, und seine Wasseraktivität ist nicht gemessen.
+
+  Eigene Festlegungen: Ableitung aus einem Beispiel bei Pastry Arts und den Zielbereichen [Q7, Q9, Q12]. Mehr Couverture und Rahm (35 % statt 30 % Fett), keine Magermilch, weniger Glucosesirup, Invertzucker, Dextrose und Butter. Rahmenmass und Dichte sind angenommen.
 ergibt:
   uebung: >-
-    1000 g, ergibt etwa 100 Würfel zu 10 g vor dem Zuschneiden der Ränder.
+    1000 g für einen Rahmen, etwa 100 Stücke zu 10 g, je rund 29 x 29 mm und 10 mm hoch.
   produktion: >-
-    4000 g, ergibt etwa 400 Würfel zu 10 g vor dem Zuschneiden der Ränder.
+    4000 g für vier Rahmen, etwa 400 Stücke zu 10 g.
 zutaten:
   - name: Dunkle Couverture 64 %
     uebung: 565
     produktion: 2260
     hinweis: >-
-      fein gehackt, einwandfrei temperiert
+      flüssig und temperiert, wenn der Rahm dazukommt
   - name: Rahm mit 35 % Fett
     uebung: 270
     produktion: 1080
@@ -40,38 +42,44 @@ summe:
 geraete:
   - Digitalwaage
   - Pfanne
+  - Temperiergerät oder Wasserbad
   - Stabmixer mit hohem Becher
   - Einstechthermometer
-  - Ganacherahmen auf Folie
+  - Ganacherahmen, Vorschlag rund 29 x 29 cm Innenmass und 10 mm Höhe, auf Folie
   - Winkelpalette
   - Gitarre
   - Messgerät für Wasseraktivität
 schritte:
   - titel: Rahmen vorbereiten
     text: >-
-      Rahmen auf eine glatte, saubere Folie stellen. Couverture in den trockenen Mixbecher geben.
+      Rahmen auf eine glatte, saubere Folie stellen. Eine Übungsmenge passt in rund 29 x 29 cm bei 10 mm Höhe. Für andere Masse die Menge nach der Lektion «Ganache bilanzieren» umrechnen.
     warum: >-
-      Die Ganache muss sofort nach dem Mixen gegossen werden, solange sie fliesst.
+      Die Ganache muss nach dem Emulgieren sofort gegossen werden, solange sie fliesst.
   - titel: Rahm und Zucker erhitzen
     text: >-
-      Rahm, Glucosesirup, Invertzucker und Dextrose unter Rühren erhitzen, bis der Rahm fast kocht.
+      Rahm, Glucosesirup, Invertzucker und Dextrose unter Rühren erhitzen, bis der Rahm fast kocht. Achtung, Verbrühungsgefahr: langsam giessen und trockene Tücher verwenden.
     warum: >-
       Alle Zucker lösen sich. Ungelöste Kristalle machen die Ganache sandig.
-  - titel: Übergiessen
+  - titel: Rahm abkühlen
     text: >-
-      Heissen Rahm auf die Couverture giessen und kurz warten [Q5a].
+      Den Rahm unter Rühren auf höchstens 40 °C abkühlen [Q5a].
     warum: >-
-      Die Couverture schmilzt durch die Hitze des Rahms.
+      Zu heisser Rahm schmilzt die stabilen Kristalle der Couverture. Dann kann die Ganache körnig werden [Q5a].
+  - titel: Couverture temperieren
+    text: >-
+      Couverture schmelzen und nach den Angaben des Herstellers temperieren. Sie bleibt flüssig, bis der Rahm bereit ist. Das Temperieren lernst du im Kapitel Schokolade.
+    warum: >-
+      Temperierte Couverture enthält viele stabile Fettkristalle der Form Beta-V. Sie sind der Keim für eine feine, feste Struktur.
   - titel: Emulgieren
     text: >-
-      Von der Mitte aus rühren, dann mit dem Stabmixer ohne Luft mixen. Weiche Butter einarbeiten, bis die Masse glänzt.
+      Den Rahm in Teilen zur Couverture geben und von der Mitte aus rühren. Mit dem Stabmixer ohne Luft glatt mixen. Die weiche Butter zuletzt einarbeiten, bis die Masse glänzt. Becher höchstens zur Hälfte füllen und den Mixer nur eingetaucht einschalten.
     warum: >-
-      Die Butter kommt am Schluss in eine bereits stabile Emulsion. Zu viel Fett am Anfang kann sie trennen.
-  - titel: Temperatur führen
+      Kleine Mengen lassen sich fein verteilen. Die Butter kommt in eine bereits stabile Emulsion. Zu viel Fett am Anfang kann sie trennen.
+  - titel: Auf Giesstemperatur bringen
     text: >-
-      Weiter emulgieren, bis die Masse rund 30 °C erreicht. Dieser Wert stammt aus einem Versuch mit Fruchtganache [Q5a].
+      Nicht weitermixen. Unter gelegentlichem Rühren auf rund 30 °C kommen lassen, dann kurz nachmixen. Der Wert stammt aus einem Versuch mit Fruchtganache [Q5a]. Wird die Masse vorher dick, sofort giessen.
     warum: >-
-      Kühler gegossen kristallisiert die Kakaobutter gleichmässiger. Wird die Masse schon dick, sofort giessen.
+      Der Stabmixer erwärmt die Masse eher, als dass er sie kühlt. Bei rund 30 °C fliesst sie noch, und die Kristalle bleiben besser erhalten.
   - titel: Giessen
     text: >-
       In den Rahmen giessen, mit der Winkelpalette glätten und direkt mit Folie abdecken.
@@ -79,9 +87,9 @@ schritte:
       Eine gleichmässige Schicht ergibt gleich schwere Stücke. Die Folie schützt vor Luft.
   - titel: Kristallisieren lassen
     text: >-
-      An einem kühlen, trockenen Ort ruhen lassen, bis sich die Ganache sauber schneiden lässt. Zuerst ein Randstück prüfen.
+      Bei rund 16 °C ruhen lassen, bis sich ein Randstück sauber schneiden lässt. Eine Übersichtsarbeit zeigt, dass Ganache bei dieser Temperatur über Stunden bis mehrere Tage kristallisiert [Q5a]. Zuerst nach einer Nacht prüfen.
     warum: >-
-      Das Fett baut sein Netz nur langsam auf. Zu früh geschnitten, schmiert die Ganache. Eine belegte Zeit und Temperatur fehlen uns.
+      Das Fett baut sein Netz nur langsam auf. Zu früh geschnitten, schmiert die Ganache.
   - titel: Schneiden und messen
     text: >-
       Mit der Gitarre schneiden. Von jeder neuen Charge eine Probe aus der Mitte auf Wasseraktivität messen.
@@ -89,26 +97,26 @@ schritte:
       Nur die Messung zeigt, wie frei das Wasser ist. Die Bilanz allein reicht dafür nicht.
 unterschiede_produktion:
   - >-
-    Mehrere Rahmen gleichzeitig bereitstellen. Die Masse dickt im Becher ein, während du giesst.
+    Vier Rahmen bereitstellen. Die Masse dickt im Becher ein, während du giesst.
   - >-
-    In Teilmengen emulgieren, wenn der Mixer den ganzen Becher nicht gleichmässig erfasst.
+    In Teilmengen von höchstens 1000 g emulgieren, je eine pro Rahmen. Der Becher soll mindestens doppelt so viel fassen.
   - >-
-    Die grössere Menge kühlt langsamer. Nach Temperatur arbeiten, nicht nach Zeit.
+    Den Rahm für alle Teilmengen zusammen erhitzen, aber jede Teilmenge einzeln auf höchstens 40 °C prüfen [Q5a].
+  - >-
+    Couverture in einem Temperiergerät bereithalten. Von Hand bleibt eine grosse Menge schwer gleichmässig.
   - >-
     Bei jeder Charge Datum, Mengen, Temperatur und Wasseraktivität notieren.
 profitipp: >-
   Wäge die erste Füllung deines Rahmens und schreibe das Gewicht auf den Rahmen. Beim nächsten Mal triffst du die Schichthöhe sofort.
 haltbarkeit:
   status: offen
-  dauer: >-
-    Ein ähnliches Beispiel gibt 38 Tage an [Q7]. Eine Übersichtsarbeit nennt für Ganache mit frischem Rahm meist etwa 2 bis 3 Wochen und für Proben mit einer Wasseraktivität über 0.85 auch weniger als 2 Wochen [Q5a]. Für dieses Rezept ist nichts gemessen. Eine eigene Prüfung bleibt nötig.
   kuehlung: >-
-    Luftdicht lagern. Kühlung bei 4 ± 1 °C bremst das Wachstum von Mikroorganismen [Q5a].
-  quellen: [Q5a, Q7]
+    Luftdicht lagern. Kühlung bei 4 ± 1 °C bremst das Wachstum von Mikroorganismen [Q5a]. Die Haltbarkeit erst festlegen, wenn die Rezeptur geprüft ist.
+  quellen: [Q5a]
 resteverwertung: >-
-  Randstücke sanft schmelzen und als Füllung für Törtchen verwenden oder in Trinkschokolade einrühren.
+  Randstücke fein hacken und unter einen Brownieteig ziehen. Nur einwandfreie Stücke verwenden.
 anrichten: >-
-  Würfel mit Couverture überziehen und mit einem feinen Gabelstrich zeichnen. Das Überziehen folgt im Kapitel Schokolade.
+  Stücke mit Couverture überziehen und mit einem feinen Gabelstrich zeichnen. Das Überziehen folgt im Kapitel Schokolade.
 geschmack:
   saeure: >-
     Leicht, je nach Kakaoherkunft.
@@ -119,12 +127,13 @@ geschmack:
   bitterkeit: >-
     Kräftig, durch Zucker und Milchfett gerundet.
   umami: >-
-    Leicht, röstig.
+    Kaum vorhanden.
   schaerfe: >-
     Keine.
   textur: >-
     Schnittfest, zart, sauber schmelzend.
 allergene:
   - Milch
+  - Hartschalenobst (Spuren in der Couverture möglich, Etikett prüfen)
   - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
-quellen: [Q5a, Q7, Q9]
+quellen: [Q5a, Q7, Q9, Q12]

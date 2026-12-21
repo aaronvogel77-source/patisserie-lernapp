@@ -5,7 +5,7 @@ status: entwurf
 beschreibung: >-
   Crème pâtissière, mit weicher Butter aufgeschlagen. Reich, hell und so formstabil, dass sie zwischen Tortenböden und im Paris-Brest hält.
 
-  Eigene Festlegungen: Der Butteranteil von 30 % der Creme liegt zwischen zwei Profirezepten mit rund 27 und 40 % [Q6, Q7]. Wir machen sie ohne Praliné, damit du die Grundform kennenlernst.
+  Eigene Festlegungen: 30 % Butter, zwischen zwei Profirezepten mit rund 27 und 40 % [Q6, Q7], gleiche Temperatur für Creme und Butter, Kühlzeit.
 ergibt:
   uebung: >-
     650 g, reicht für etwa 10 Paris-Brest mit 65 g.
@@ -21,7 +21,7 @@ zutaten:
     uebung: 150
     produktion: 900
     hinweis: >-
-      ungesalzen, weich, aber nicht geschmolzen
+      ungesalzen, 18 bis 20 °C [Q2, Q7]
 summe:
   uebung: 650
   produktion: 3900
@@ -29,35 +29,39 @@ geraete:
   - Digitalwaage
   - Rührmaschine mit Schwingbesen
   - Gummischaber
+  - Einstechthermometer
+  - Wasserbad
 schritte:
-  - titel: Creme glatt rühren
+  - titel: Creme glatt rühren und erwärmen
     text: >-
-      Kalte Crème pâtissière glatt rühren, bis sie glänzt.
+      Crème pâtissière glatt rühren, bis sie glänzt. Kurz vor dem Mischen im Wasserbad unter Rühren auf 18 bis 20 °C bringen.
     warum: >-
-      Klümpchen lassen sich später nicht mehr verteilen.
+      In kalter Creme erstarrt die Butter sofort zu Körnchen. Klümpchen lassen sich später nicht mehr verteilen.
   - titel: Butter schlagen
     text: >-
-      Weiche Butter separat hell und schaumig schlagen [Q7].
+      Butter mit 18 bis 20 °C bei mittlerer Geschwindigkeit separat hell und schaumig schlagen [Q2, Q7].
     warum: >-
-      Weiche Butter nimmt Luft auf und verbindet sich mit der Creme. Harte Butter bleibt in Stücken.
+      In diesem Bereich nimmt Butter Luft auf. Härter bleibt sie in Stücken, weicher hält sie keine Luft.
   - titel: Zusammen aufschlagen
     text: >-
       Creme löffelweise zur Butter geben und bei mittlerer Geschwindigkeit weiterschlagen.
     warum: >-
-      In kleinen Mengen verteilt sich das Wasser der Creme fein im Fett. Zu viel auf einmal trennt die Masse.
+      In kleinen Mengen verbinden sich Butterfett und Creme zu einer glatten Emulsion. Zu viel auf einmal kann die Masse trennen.
   - titel: Struktur prüfen
     text: >-
       Wirkt die Masse griesig, den Kessel aussen kurz anwärmen und weiterschlagen.
     warum: >-
-      Zu kalte Butter erstarrt in Körnchen. Leichte Wärme macht sie wieder geschmeidig. Dieser Schritt ist Erfahrungswissen ohne belegte Temperatur.
+      Die Butter ist zu kalt geworden. Leichte Wärme macht sie wieder geschmeidig (Erfahrung ohne Quelle).
   - titel: Verarbeiten
     text: >-
-      Sofort dressieren und danach kühlen.
+      Sofort dressieren und danach rund 1 Stunde kühlen.
     warum: >-
       Bei Kälte wird die Butter fest und gibt der Creme Stand.
 unterschiede_produktion:
   - >-
-    Butter rechtzeitig in kleinen Würfeln temperieren. Ein grosser Block bleibt innen hart.
+    Butter in kleinen Würfeln rechtzeitig auf 18 bis 20 °C bringen [Q2, Q7]. Ein grosser Block bleibt innen hart.
+  - >-
+    Creme in flachen Behältern erwärmen und erst unmittelbar vor dem Mischen aus der Kühlung nehmen.
   - >-
     Die Maschine braucht länger, bis die Masse glatt ist. Kessel zwischendurch abstreifen.
   - >-
@@ -66,17 +70,20 @@ profitipp: >-
   Rühre Praliné oder ein anderes Aroma in die Crème pâtissière, bevor die Butter dazukommt. So bleibt die Mousseline luftig.
 haltbarkeit:
   status: offen
+  kuehlung: >-
+    Für Cremen nennt ein Leitfaden im Auftrag des BLV Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020), aber keine Frist in Tagen [Q11]. Die Frist legt das Hygienekonzept deines Betriebs fest.
+  quellen: [Q11]
 resteverwertung: >-
   Als Trennschicht zwischen Biskuitböden streichen oder mit Praliné zu einer neuen Füllung aufschlagen.
 anrichten: >-
-  Mit gezackter Tülle in hohen Rosetten in den Paris-Brest spritzen. Geröstete Nüsse geben Biss.
+  Mit gezackter Tülle in hohen Rosetten in den Paris-Brest spritzen. Geröstete Nüsse geben Biss, sind aber ein Allergen (Hartschalenobst). Auch Brandteig enthält Gluten, Eier und Milch.
 geschmack:
   saeure: >-
     Kaum vorhanden.
   suesse: >-
     Mittel, durch die Butter gedämpft.
   salz: >-
-    Leicht milchig. Gewogenes Salz würde den Buttergeschmack heben.
+    Leicht milchig, keines zugesetzt.
   bitterkeit: >-
     Keine.
   umami: >-
@@ -88,4 +95,4 @@ geschmack:
 allergene:
   - Eier
   - Milch
-quellen: [Q6, Q7]
+quellen: [Q2, Q6, Q7]

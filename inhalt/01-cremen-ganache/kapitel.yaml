@@ -69,6 +69,8 @@ geraete:
     wozu: grössere Mengen zügig kühlen
   - name: Kochkessel mit Rührwerk
     wozu: Produktionsmengen kochen, ohne dass sie ansetzen
+  - name: Temperiergerät oder Wasserbad
+    wozu: Couverture temperieren, Cremen sanft erwärmen
   - name: Ganacherahmen und Gitarre
     wozu: Ganache in gleichmässige Stücke schneiden (Stufe 3)
   - name: Messgerät für Wasseraktivität

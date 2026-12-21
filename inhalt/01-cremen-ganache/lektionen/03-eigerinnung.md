@@ -3,10 +3,11 @@ titel: Wie Eigelb bindet und gerinnt
 stufe: 1
 art: grundlagen
 lernziele: [eigerinnung-steuern]
-quellen: [Q5d, Q6, Q7]
+videos: [V8]
+quellen: [Q1, Q5d, Q6, Q7, Q11]
 ---
 ## Merksatz
-Eigelb bindet durch sanfte Hitze. Zu viel Hitze macht aus der Creme Rührei, und das lässt sich nicht zurücknehmen.
+Eigelb bindet durch sanfte Hitze. Über 85 °C droht Rührei, und das lässt sich nicht zurücknehmen [Q1].
 
 ## Erklärung
 Eigelb enthält Eiweissstoffe. Stell sie dir als kleine Knäuel vor. Hitze faltet die Knäuel auf. Dieser Vorgang heisst **Denaturieren**. Die offenen Fäden verbinden sich zu einem Netz, und die Creme wird dicker.
@@ -17,21 +18,32 @@ Wird es zu heiss, zieht sich das Netz zusammen. Es bilden sich feste Flocken. Da
 **Crème anglaise** ist eine Eiercreme aus Milch, Rahm, Eigelb und Zucker ohne Stärke. In diesem Kapitel dient sie als Basis für Bavaroise, Schokoladenmousse und Crémeux.
 
 1. Milch und Rahm erhitzen.
-2. Eigelb und Zucker verrühren. *Warum?* Der Zucker verteilt sich und löst sich leichter.
-3. Einen Teil der heissen Flüssigkeit unter Rühren zum Eigelb geben. *Warum?* Das Eigelb erwärmt sich langsam. Dieses Angleichen heisst **Temperieren** [Q7].
-4. Alles zurück in die Pfanne geben und unter ständigem Rühren auf die Zieltemperatur bringen [Q7]. *Warum rühren?* Sonst gerinnt das Eigelb am heissen Boden, während die Mitte noch kühl ist.
+2. Eigelb und Zucker verrühren, aber erst, wenn die Milch fast heiss ist. *Warum so spät?* Zucker entzieht dem Eigelb Wasser, und es bilden sich feste Körnchen.
+3. Einen Teil der heissen Flüssigkeit unter Rühren zum Eigelb geben. *Warum?* Das Eigelb erwärmt sich langsam und stockt nicht. Dieser Schritt heisst **Angleichen** [Q1, Q7].
+4. Alles zurück in die Pfanne geben und unter ständigem Rühren auf 82 °C bringen, höchstens auf 85 °C [Q1, Q7]. *Warum rühren?* Sonst gerinnt das Eigelb am heissen Boden, während die Mitte noch kühl ist.
 5. Sofort durch ein feines Sieb in ein kühles Gefäss passieren. *Warum sofort?* Die Pfanne speichert Hitze und gart weiter.
+
+![Temperaturachse von 50 bis 90 °C. Reines Eigelb denaturiert über 60 °C und wird ab 75 °C körnig. Getrennt davon: Rezepte für Crème anglaise mit Milch, Rahm und Zucker enden bei 80 bis 85 °C. Die Werte des reinen Eigelbs gelten nicht für die Creme.](eigelb-temperatur.svg "Reines Eigelb und Crème anglaise im Vergleich [Q5d, Q6, Q7]")
 
 Bei kleinen Mengen steigt die Temperatur am Schluss sehr schnell. Nimm die Pfanne kurz vor dem Ziel vom Herd.
 
 > Tipp: Die Rosenprobe hilft als zweite Kontrolle: Die Creme überzieht den Gummischaber, und beim Daraufblasen bilden sich Wellen. Sie ersetzt das Thermometer nicht.
 
+> Warnung: Heisse Milch und heisse Creme verbrühen die Haut. Langsam giessen, Pfannenstiel nach innen drehen und trockene Tücher als Topflappen verwenden.
+
 > Warnung: Mixen macht eine geronnene Creme wieder glatt für das Auge. Der Geschmack nach gekochtem Ei bleibt [Q7]. Setze die Creme neu an.
 
-> Hygiene: Kerntemperatur, Haltezeit, Kühlung und Haltbarkeit von Eiercremen sind hier noch offen, weil eine freigegebene Quelle fehlt. Die Temperaturen dieser Lektion beschreiben die Bindung, nicht die Sicherheit. Richte dich nach dem Hygienekonzept deines Betriebs.
+> Hygiene: Die Temperaturen dieser Lektion beschreiben die Bindung, nicht die Sicherheit. Eine sichere Kerntemperatur mit Haltezeit ist noch nicht belegt. Ein Leitfaden im Auftrag des Bundes nennt für Cremen Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020) [Q11]. Eine Frist in Tagen steht nicht darin; sie legt das Hygienekonzept deines Betriebs fest.
 
 ## Profiwissen
-Die Profirezepte nennen verschiedene Endtemperaturen für die Basis:
+Was mit einer Mischung aus Ei, Milch und Zucker geschieht [Q1]:
+
+| Temperatur [Q1] | Wirkung |
+|---|---|
+| 80 bis 85 °C | die Mischung dickt |
+| 88 bis 90 °C | sie beginnt zu gerinnen |
+
+Zwischen Erfolg und Rührei liegen also nur wenige Grad. Die Profirezepte nennen verschiedene Endtemperaturen für die Basis:
 
 | Endtemperatur | Rezept von |
 |---|---|
@@ -40,10 +52,10 @@ Die Profirezepte nennen verschiedene Endtemperaturen für die Basis:
 | 82 °C, daneben 185 °F, was 85 °C entspricht | Antonio Bachour [Q6] |
 | 85 °C | Aurélien Decaix [Q7] |
 
-Für die Arbeit heisst das: Der genutzte Bereich reicht von 80 bis 85 °C [Q6, Q7]. Wir zielen in den Rezepten auf 82 °C und gehen nie über 85 °C. So bleibt dir am Anfang eine Reserve nach oben.
+Für die Arbeit heisst das: Alle Werte liegen im Bereich, in dem die Mischung dickt [Q1, Q6, Q7]. Wir zielen in den Rezepten auf 82 °C und gehen nie über 85 °C. So bleibt dir am Anfang eine Reserve nach oben.
 
 Die Zutatenmengen liegen nahe beieinander. Auf 500 g Milch und 500 g Rahm kommen 197 bis 200 g Eigelb und 98 bis 106 g Zucker (umgerechnet) [Q6, Q7].
 
 In reinem Eigelb beginnt die Denaturierung über 60 °C. Ab 75 °C verklumpen weitere Bestandteile, und die Struktur wird körnig. Darunter zählen Temperatur und Zeit gemeinsam: Weniger Hitze braucht länger für dieselbe Wirkung [Q5d].
 
-Warum verträgt die Crème anglaise dann 80 °C und mehr? Der Versuch wurde mit Eigelb ohne Milch und Zucker gemacht [Q5d]. Naheliegend ist, dass die Verdünnung das Eigelb schützt. Gemessen ist das in unseren Quellen nicht.
+Warum verträgt die Crème anglaise dann 80 °C und mehr? Der Versuch wurde mit Eigelb ohne Milch und Zucker gemacht [Q5d]. In andere Flüssigkeiten gemischt, gerinnen Eier erst bei höherer Temperatur [Q1]. Die Eiweissstoffe sind verdünnt und finden schwerer zueinander.

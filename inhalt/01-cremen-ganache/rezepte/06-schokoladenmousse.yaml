@@ -5,7 +5,7 @@ status: entwurf
 beschreibung: >-
   Eine dunkle Mousse mit rundem Kern aus Milchcouverture. Die Crème anglaise macht sie seidig, Kakaobutter und Gelatine geben Stand.
 
-  Eigene Festlegungen: Die Verhältnisse folgen dem Beispiel von Antonio Bachour und sind gerundet [Q6]. Das abgewogene Quellwasser und das Ziel von 82 °C für die Crème anglaise haben wir festgelegt.
+  Eigene Festlegungen: Abgewogenes Quellwasser, Ziel 82 °C und Kühlzeit. Die Verhältnisse folgen Antonio Bachour, gerundet [Q6].
 ergibt:
   uebung: >-
     1011.5 g, reicht für etwa 14 Portionen zu 70 g.
@@ -17,7 +17,7 @@ zutaten:
     uebung: 4.5
     produktion: 18
     hinweis: >-
-      von Schwein oder Rind, auf der Feinwaage gewogen. Fischgelatine geliert anders und ist ein Allergen.
+      von Schwein oder Rind, auf der Feinwaage gewogen. Fischgelatine geliert anders und ist ein Allergen. Probeansatz bei anderer Gelatine.
   - name: Wasser
     gruppe: Gelatinemasse
     uebung: 27
@@ -72,17 +72,17 @@ geraete:
 schritte:
   - titel: Vorbereiten
     text: >-
-      Gelatine im kalten Wasser quellen lassen. Beide Couverturen in den Mixbecher geben. Den Rahm zum Schlagen weich schlagen und kalt stellen.
+      Gelatine im kalten Wasser 5 min quellen lassen [Q7]. Blätter vorher zerschneiden und einmal wenden. Beide Couverturen in den Mixbecher geben. Den Rahm zum Schlagen weich schlagen und kalt stellen.
     warum: >-
       Sobald die Schokolade ihre Mischtemperatur hat, muss alles bereitstehen.
   - titel: Crème anglaise kochen
     text: >-
-      Milch und Rahm erhitzen, mit Eigelb und Zucker angleichen und unter ständigem Rühren auf 82 °C bringen [Q6]. 85 °C nicht überschreiten.
+      Milch und Rahm erhitzen. Eigelb und Zucker erst kurz vorher verrühren, mit der heissen Flüssigkeit angleichen und unter ständigem Rühren auf 82 °C bringen [Q6]. 85 °C nicht überschreiten [Q1]. Achtung, Verbrühungsgefahr: langsam giessen und trockene Tücher verwenden.
     warum: >-
-      Das Eigelb bindet und hilft später, Fett und Wasser zu verbinden. Zu viel Hitze lässt es gerinnen.
+      Das Eigelb bindet und hilft später, Fett und Wasser zu verbinden. Ab 88 °C beginnt die Eiermilch zu gerinnen [Q1].
   - titel: Emulgieren
     text: >-
-      Gelatinemasse in der heissen Creme schmelzen. Durch das Sieb auf die Couverture giessen, kurz warten und glatt mixen.
+      Gelatinemasse in der heissen Creme schmelzen. Durch das Sieb auf die Couverture giessen, 1 min warten und glatt mixen. Achtung, heiss: Becher höchstens zur Hälfte füllen, Mixer erst eingetaucht einschalten und vor dem Herausziehen ausschalten.
     warum: >-
       Die Hitze schmilzt die Couverture. Das Mixen verteilt die Kakaobutter in feinen Tröpfchen.
   - titel: Abkühlen
@@ -97,12 +97,14 @@ schritte:
       Der erste Teil gleicht Temperatur und Festigkeit an. So bleibt danach mehr Luft erhalten.
   - titel: Füllen und kühlen
     text: >-
-      Sofort in Formen oder Gläser füllen, abdecken und kühlen.
+      Sofort in Formen oder Gläser füllen, abdecken und mindestens 4 Stunden kühlen.
     warum: >-
       Kakaobutter und Gelatine werden fest. Rühren würde den Schaum jetzt zerstören.
 unterschiede_produktion:
   - >-
     Statt der kleinen Pfanne eine Pfanne mit grossem Boden verwenden, damit die Crème anglaise gleichmässig gart.
+  - >-
+    Zum Emulgieren in Teilmengen von höchstens 1000 g arbeiten oder einen hohen Eimer mit grossem Stabmixer verwenden.
   - >-
     Die grosse Schokoladenmasse kühlt langsamer. Mit dem Rahmschlagen später beginnen, damit er nicht zu lange steht.
   - >-
@@ -111,10 +113,13 @@ profitipp: >-
   In der Übungsmenge ist sehr wenig Crème anglaise in der Pfanne. Nimm eine kleine Pfanne, niedrige Hitze und miss ständig.
 haltbarkeit:
   status: offen
+  kuehlung: >-
+    Für Cremen nennt ein Leitfaden im Auftrag des BLV Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020), aber keine Frist in Tagen [Q11]. Die Frist legt das Hygienekonzept deines Betriebs fest.
+  quellen: [Q11]
 resteverwertung: >-
-  Gefroren in Würfel schneiden und als kalte Einlage in ein Schichtdessert setzen. Ob sich die Mousse dafür eignet, zuerst mit einem Probestück prüfen.
+  Überschüssige Mousse sofort in kleine Gläser füllen, bevor sie fest wird. Mit Biskuitresten geschichtet wird daraus ein zweites Dessert.
 anrichten: >-
-  Als Nocke auf knusprigem Kakaostreusel anrichten. Eine säuerliche Kirsche setzt den Gegenpol.
+  Als Nocke auf knusprigem Kakaostreusel anrichten. Eine säuerliche Kirsche setzt den Gegenpol. Streusel bringen weitere Allergene mit, meist Gluten und Milch.
 geschmack:
   saeure: >-
     Leicht fruchtig aus dem Kakao.
@@ -125,7 +130,7 @@ geschmack:
   bitterkeit: >-
     Deutlich, aber weich.
   umami: >-
-    Leicht, röstig.
+    Kaum vorhanden.
   schaerfe: >-
     Keine.
   textur: >-
@@ -133,5 +138,6 @@ geschmack:
 allergene:
   - Eier
   - Milch
+  - Hartschalenobst (Spuren in der Couverture möglich, Etikett prüfen)
   - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
-quellen: [Q6, Q7]
+quellen: [Q1, Q6, Q7]

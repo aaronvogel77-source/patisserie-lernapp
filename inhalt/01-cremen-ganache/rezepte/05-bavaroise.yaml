@@ -5,7 +5,7 @@ status: entwurf
 beschreibung: >-
   Eine Crème anglaise mit Gelatine, gelockert mit weich geschlagenem Rahm. An ihr übst du die Mischtemperatur.
 
-  Eigene Festlegungen: Die Verhältnisse folgen dem Beispiel von Aurélien Decaix [Q7]. Vanille, Gelatine mit 200 Bloom und das Ziel von 82 °C haben wir gewählt; Decaix nennt keinen Bloom-Wert und erhitzt auf 85 °C.
+  Eigene Festlegungen: Vanille, 200 Bloom, Ziel 82 °C und Kühlzeit. Die Verhältnisse folgen Aurélien Decaix, der auf 85 °C erhitzt und keinen Bloom-Wert nennt [Q7].
 ergibt:
   uebung: >-
     595 g, reicht für etwa 8 Portionen zu 70 g.
@@ -17,7 +17,7 @@ zutaten:
     uebung: 6
     produktion: 48
     hinweis: >-
-      von Schwein oder Rind, auf der Feinwaage gewogen. Fischgelatine geliert anders und ist ein Allergen.
+      von Schwein oder Rind, auf der Feinwaage gewogen. Fischgelatine geliert anders und ist ein Allergen. Probeansatz bei anderer Gelatine.
   - name: Wasser
     gruppe: Gelatinemasse
     uebung: 36
@@ -65,7 +65,7 @@ geraete:
 schritte:
   - titel: Gelatine quellen
     text: >-
-      Gelatine im kalten Wasser quellen lassen, bis alles Wasser aufgenommen ist.
+      Gelatine im kalten Wasser 5 min quellen lassen [Q7]. Blätter vorher zerschneiden und einmal wenden, bis alles Wasser aufgenommen ist.
     warum: >-
       Gequollene Gelatine schmilzt später in der heissen Creme ohne Klümpchen.
   - titel: Rahm schlagen
@@ -75,14 +75,14 @@ schritte:
       Später bleibt dafür keine Zeit. Weicher Rahm mischt sich schonend.
   - titel: Milch und Rahm erhitzen
     text: >-
-      Milch, den Rahm für die Crème anglaise und Vanille erhitzen. Eigelb und Zucker verrühren.
+      Milch, den Rahm für die Crème anglaise und Vanille erhitzen. Eigelb und Zucker erst verrühren, wenn die Milch fast heiss ist.
     warum: >-
-      Wärme löst das Vanillearoma. Der Zucker verteilt sich im Eigelb.
+      Wärme löst das Vanillearoma. Steht Eigelb lange mit Zucker, bilden sich feste Körnchen.
   - titel: Crème anglaise kochen
     text: >-
-      Heisse Flüssigkeit zum Eigelb rühren, zurück in die Pfanne geben und unter ständigem Rühren auf 82 °C erhitzen. 85 °C nicht überschreiten [Q7].
+      Heisse Flüssigkeit zum Eigelb rühren, zurück in die Pfanne geben und unter ständigem Rühren auf 82 °C erhitzen. 85 °C nicht überschreiten [Q1, Q7]. Achtung, Verbrühungsgefahr: langsam giessen und trockene Tücher verwenden.
     warum: >-
-      Das Eigelb bindet. Wird es zu heiss, gerinnt es und schmeckt nach gekochtem Ei [Q7].
+      Zwischen 80 und 85 °C dickt die Mischung, ab 88 °C beginnt sie zu gerinnen [Q1].
   - titel: Auf die Gelatine passieren
     text: >-
       Sofort durch das Sieb auf die Gelatinemasse giessen und rühren, bis sie geschmolzen ist.
@@ -95,12 +95,14 @@ schritte:
       Wärmer verliert der Rahm Luft. Kälter beginnt die Gelatine zu stocken.
   - titel: Rahm unterheben und füllen
     text: >-
-      Rahm in Teilen unterheben. Sofort in Formen füllen, abdecken und kühlen, bis die Bavaroise fest ist.
+      Rahm in Teilen unterheben. Sofort in Formen füllen, abdecken und mindestens 4 Stunden kühlen, bis die Bavaroise fest ist.
     warum: >-
       Der erste Teil lockert die Creme, der Rest behält sein Volumen.
 unterschiede_produktion:
   - >-
     Die Crème anglaise gart durch gespeicherte Hitze länger nach. Früher vom Herd nehmen und sofort passieren.
+  - >-
+    Für die Crème anglaise eine grosse Pfanne oder einen Kochkessel mit Rührwerk verwenden.
   - >-
     Zum Abkühlen einen flachen Behälter im Eisbad verwenden und an mehreren Stellen messen.
   - >-
@@ -109,6 +111,9 @@ profitipp: >-
   Tauche die Form vor dem Stürzen ganz kurz in warmes Wasser. Die äusserste Schicht schmilzt, und die Bavaroise gleitet heraus.
 haltbarkeit:
   status: offen
+  kuehlung: >-
+    Für Cremen nennt ein Leitfaden im Auftrag des BLV Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020), aber keine Frist in Tagen [Q11]. Die Frist legt das Hygienekonzept deines Betriebs fest.
+  quellen: [Q11]
 resteverwertung: >-
   Reste würfeln und mit Früchten und Biskuit im Glas schichten. Geschlagene Bavaroise nicht nochmals schmelzen und neu aufschlagen.
 anrichten: >-
@@ -131,4 +136,4 @@ geschmack:
 allergene:
   - Eier
   - Milch
-quellen: [Q6, Q7]
+quellen: [Q1, Q6, Q7]

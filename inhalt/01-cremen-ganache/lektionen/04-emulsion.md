@@ -18,6 +18,8 @@ Es gibt zwei Arten:
 | Fett in Wasser | Rahm, heisse Ganache | Fetttröpfchen schweben in Wasser [Q5a, Q7] |
 | Wasser in Fett | Butter | Wassertröpfchen sitzen im Fett [Q7] |
 
+![Links schweben Fetttröpfchen in Wasser, wie in Rahm und heisser Ganache. In der Mitte sitzen Wassertröpfchen in Fett, wie in Butter. Rechts liegt das Fett getrennt über dem Wasser.](emulsion-arten.svg "Zwei Arten von Emulsion und eine getrennte Masse [Q5a, Q7]")
+
 ### Was eine Emulsion stabil macht
 - **Ausgewogenes Rezept:** Es braucht genug Wasser für das Fett und umgekehrt.
 - **Langsam zugeben:** Kleine Mengen lassen sich fein verteilen.
@@ -31,11 +33,13 @@ Eine gute Emulsion glänzt, ist glatt und zieht sich elastisch vom Gummischaber.
 
 > Tipp: Halte den Stabmixer ganz unten im hohen Becher und bewege ihn kaum. An der Oberfläche zieht er Luft ein. Luftblasen stören eine Ganache oder ein Crémeux.
 
+> Warnung: Heisse Masse kann beim Mixen herausspritzen. Den Becher höchstens zur Hälfte füllen, den Stabmixer erst eingetaucht einschalten und vor dem Herausziehen ausschalten.
+
 ### Eine getrennte Masse retten
 Bringe sie zurück in den mittleren Temperaturbereich und mixe sie mit dem Stabmixer. Stimmt das Verhältnis von Fett und Wasser nicht, hilft auch langes Mixen nichts [Q7]. Dann muss das Rezept geändert werden.
 
 ## Profiwissen
-**Zu kalt:** Fett erstarrt zu scharfkantigen Teilchen. **Zu heiss:** Die Tröpfchen bewegen sich stark, stossen zusammen und verschmelzen [Q7].
+**Zu kalt:** Fett erstarrt zu scharfkantigen Teilchen. **Zu heiss:** In der Hitze treffen sich die Tröpfchen öfter und vereinigen sich zu grossen Tropfen [Q7].
 
 In der heissen Ganache schützen Milchproteine die Tröpfchen aus Milchfett. Beim Abkühlen kristallisieren Kakaobutter und Milchfett und bauen Brücken zwischen den Tröpfchen. Diese Brücken geben der Ganache Stand. Fliessen zu viele Tröpfchen zusammen, bevor das Fett kristallisiert, trennt sich die Ganache [Q5a].
 

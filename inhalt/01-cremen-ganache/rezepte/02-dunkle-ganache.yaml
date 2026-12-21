@@ -5,7 +5,7 @@ status: entwurf
 beschreibung: >-
   Zwei Zutaten, eine Emulsion. An dieser Ganache lernst du, wie sich Kakaobutter und Wasser verbinden. Kalt wird sie fest und lässt sich formen.
 
-  Eigene Festlegungen: Das Verhältnis 2:1 von dunkler Schokolade zu Rahm ist belegt [Q5a]. Kakaogehalt der Couverture und Fettgehalt des Rahms haben wir gewählt.
+  Eigene Festlegungen: Kakaogehalt, Fettgehalt des Rahms, Rettung bei 35 bis 40 °C und Ruhezeiten. Das Verhältnis 2:1 ist belegt [Q5a].
 ergibt:
   uebung: >-
     750 g, reicht für etwa 50 Kugeln zu 15 g.
@@ -38,47 +38,50 @@ schritte:
       Kleine Stücke schmelzen gleichmässig. Wassertropfen würden die Couverture klumpig machen.
   - titel: Rahm erhitzen
     text: >-
-      Rahm erhitzen, bis er fast kocht, und sofort über die Couverture giessen [Q5a].
+      Rahm erhitzen, bis er fast kocht, und sofort über die Couverture giessen [Q5a]. Achtung, Verbrühungsgefahr: langsam giessen und trockene Tücher verwenden.
     warum: >-
       Seine Hitze muss für die ganze Couverture reichen. Langes Kochen verdampft Wasser und verändert das Verhältnis.
   - titel: Ruhen lassen
     text: >-
-      Kurz stehen lassen, ohne zu rühren.
+      1 min stehen lassen, ohne zu rühren.
     warum: >-
       Die Wärme dringt in die Stücke ein. Rührst du zu früh, kühlt die Masse ab, bevor alles geschmolzen ist.
   - titel: Emulgieren
     text: >-
-      Mit dem Gummischaber in der Mitte kleine Kreise rühren und langsam nach aussen arbeiten. Danach mit dem Stabmixer glatt mixen, den Mixkopf immer unten halten.
+      Mit dem Gummischaber in der Mitte kleine Kreise rühren und langsam nach aussen arbeiten. Danach mit dem Stabmixer glatt mixen, den Mixkopf immer unten halten. Bleiben Stücke, im Wasserbad kurz und sanft erwärmen, ohne dass Wasser hineinkommt. Achtung, heiss: Becher höchstens zur Hälfte füllen, Mixer erst eingetaucht einschalten und vor dem Herausziehen ausschalten.
     warum: >-
       In der Mitte entsteht ein stabiler Kern, der das Fett nach und nach aufnimmt. Feine Tröpfchen trennen sich weniger leicht.
   - titel: Kontrollieren
     text: >-
-      Die Ganache muss glänzen und glatt sein. Steht Fett am Rand, auf mittlere Temperatur bringen und nochmals mixen [Q7].
+      Die Ganache muss glänzen und glatt sein. Steht Fett am Rand, auf 35 bis 40 °C bringen und nochmals mixen [Q7].
     warum: >-
       Zu heiss verschmelzen die Fetttröpfchen, zu kalt erstarrt das Fett [Q7].
   - titel: Auskühlen
     text: >-
-      In ein sauberes, flaches Gefäss giessen, Folie direkt auflegen und ruhig auskühlen lassen.
+      Nicht weitermixen. Ab und zu umrühren, bis die Ganache rund 30 °C hat [Q5a]. In ein sauberes, flaches Gefäss giessen, Folie direkt auflegen und über Nacht kühl ruhen lassen.
     warum: >-
-      Beim Abkühlen kristallisiert das Fett und gibt der Ganache Stand [Q5a]. Die Folie schützt vor Luft und Austrocknen.
+      Beim Abkühlen kristallisiert das Fett und gibt der Ganache Stand [Q5a]. Der Stabmixer würde sie eher wärmen als kühlen. Die 30 °C stammen aus einem Versuch mit Fruchtganache. Die Folie schützt vor Austrocknen.
+  - titel: Formen
+    text: >-
+      Sobald die Ganache fest ist und sich sauber abstechen lässt, gleich schwere Portionen abwägen. Mit Handschuhen zügig zu Kugeln rollen.
+    warum: >-
+      Zu weiche Ganache klebt und verläuft. Warme Hände schmelzen das Fett, Handschuhe halten die Oberfläche sauber.
 unterschiede_produktion:
   - >-
     Die Masse bleibt länger warm. Vor dem Mixen die Temperatur messen, statt nach Zeit zu arbeiten.
   - >-
-    Einen grossen Stabmixer verwenden und länger mixen, bis auch der Rand homogen ist.
+    In Teilmengen von höchstens 1000 g mixen. Der Becher soll mindestens doppelt so viel fassen. Alternativ einen grossen Stabmixer in einem hohen Eimer verwenden.
   - >-
     Zum Auskühlen auf mehrere flache Gefässe verteilen. In hoher Schicht kristallisiert die Mitte viel später.
 profitipp: >-
-  Lege den Becher beim Mixen leicht schräg. Eingezogene Luft steigt so auf, statt in der Ganache zu bleiben.
+  Neige den ausgeschalteten Stabmixer beim Eintauchen leicht. So entweicht die Luft unter der Mixglocke, bevor du einschaltest.
 haltbarkeit:
   status: offen
-  dauer: >-
-    Richtwert der Quelle für Ganache mit frischem Rahm: meist etwa 2 bis 3 Wochen, ohne Angabe der Lagertemperatur. Proben mit einer Wasseraktivität über 0.85 hielten in einer Arbeit weniger als 2 Wochen [Q5a]. Für dieses Rezept ist nichts gemessen. Eine eigene Prüfung bleibt nötig.
   kuehlung: >-
     Luftdicht lagern. Kühlung bei 4 ± 1 °C bremst das Wachstum von Mikroorganismen [Q5a].
   quellen: [Q5a]
 resteverwertung: >-
-  In heisser Milch zu Trinkschokolade verrühren oder sanft erwärmen und als Schicht in ein Törtchen giessen.
+  Reste sanft erwärmen und als dünne Schicht in ein Törtchen giessen oder unter Buttercreme schlagen.
 anrichten: >-
   Zu Kugeln formen und in Kakaopulver rollen. Dazu passt eine Kaffeecreme oder eine säuerliche Frucht.
 geschmack:
@@ -87,16 +90,17 @@ geschmack:
   suesse: >-
     Mässig, nur aus der Couverture.
   salz: >-
-    Keines zugesetzt. Eine kleine, gewogene Menge Salz würde die Bitterkeit mildern.
+    Keines zugesetzt. Rund 2 g Salz auf 1000 g Ganache mildern die Bitterkeit; ein Rezept eines Herstellers dosiert ähnlich [Q12].
   bitterkeit: >-
     Deutlich, prägend.
   umami: >-
-    Leicht, röstige Kakaonoten.
+    Kaum vorhanden.
   schaerfe: >-
     Keine.
   textur: >-
     Fest und schnittfähig, im Mund schmelzend.
 allergene:
   - Milch
+  - Hartschalenobst (Spuren in der Couverture möglich, Etikett prüfen)
   - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
-quellen: [Q5a, Q7]
+quellen: [Q5a, Q7, Q12]

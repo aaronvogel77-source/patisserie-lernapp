@@ -5,7 +5,7 @@ status: entwurf
 beschreibung: >-
   Eine dichte, seidige Creme ohne geschlagenen Rahm. Sie dient als Einlage in Torten oder wird auf dem Dessertteller dressiert.
 
-  Eigene Festlegungen: Die Verhältnisse folgen dem Beispiel von Sally Camacho und sind gerundet [Q7]. Gelatinesorte, abgewogenes Quellwasser und der Zielbereich ab 82 °C sind unsere Wahl; Camacho erhitzt auf 85 °C.
+  Eigene Festlegungen: Blattgelatine Silber, abgewogenes Quellwasser, 30 °C beim Einfüllen und Kühlzeit. Die Verhältnisse folgen Sally Camacho, gerundet [Q7].
 ergibt:
   uebung: >-
     940 g, reicht für etwa 18 Portionen zu 50 g.
@@ -17,7 +17,7 @@ zutaten:
     uebung: 10
     produktion: 40
     hinweis: >-
-      von Schwein oder Rind, auf der Feinwaage gewogen. Fischgelatine geliert anders und ist ein Allergen.
+      von Schwein oder Rind, auf der Feinwaage gewogen. Fischgelatine geliert anders und ist ein Allergen. Probeansatz bei anderer Gelatine.
   - name: Wasser
     gruppe: Gelatinemasse
     uebung: 60
@@ -60,32 +60,32 @@ geraete:
 schritte:
   - titel: Vorbereiten
     text: >-
-      Gelatine im kalten Wasser quellen lassen. Couverture in den Mixbecher geben.
+      Gelatine im kalten Wasser 5 min quellen lassen [Q7]. Blätter vorher zerschneiden und einmal wenden. Couverture in den Mixbecher geben.
     warum: >-
       Die fertige Creme muss sofort aus der heissen Pfanne.
   - titel: Crème anglaise kochen
     text: >-
-      Milch und Rahm erhitzen, mit Eigelb und Zucker angleichen und unter ständigem Rühren auf 82 bis 85 °C bringen [Q7].
+      Milch und Rahm erhitzen. Eigelb und Zucker erst kurz vorher verrühren, mit der heissen Flüssigkeit angleichen und unter ständigem Rühren auf 82 bis 85 °C bringen [Q1, Q7]. Achtung, Verbrühungsgefahr: langsam giessen und trockene Tücher verwenden.
     warum: >-
-      In diesem Bereich bindet das Eigelb. Darüber gerinnt es leicht.
+      In diesem Bereich bindet das Eigelb. Ab 88 °C beginnt die Eiermilch zu gerinnen [Q1].
   - titel: Übergiessen
     text: >-
-      Gelatinemasse in der heissen Creme schmelzen und alles durch das Sieb auf die Couverture giessen. Kurz warten.
+      Gelatinemasse in der heissen Creme schmelzen und alles durch das Sieb auf die Couverture giessen. 1 min warten.
     warum: >-
       Das Sieb hält geronnene Eiteilchen zurück. Die Hitze schmilzt die Couverture.
   - titel: Mixen
     text: >-
-      Mit dem Stabmixer emulgieren, bis die Masse glänzt. Den Mixkopf unten halten [Q7].
+      Mit dem Stabmixer emulgieren, bis die Masse glänzt [Q7]. Den Mixkopf unten halten. Achtung, heiss: Becher höchstens zur Hälfte füllen, Mixer erst eingetaucht einschalten und vor dem Herausziehen ausschalten.
     warum: >-
       Kakaobutter und Wasser verbinden sich nur in feinen Tröpfchen. Luftblasen würden die dichte Struktur stören.
   - titel: Kühlen
     text: >-
-      Im Eisbad rühren, bis die Masse abgekühlt ist [Q7]. Einfüllen, direkt abdecken und kalt stellen.
+      Im Eisbad unter Rühren auf etwa 30 °C abkühlen [Q7]. Sofort einfüllen, direkt abdecken und mindestens 4 Stunden kühlen.
     warum: >-
-      Schnelles Abkühlen stoppt das Garen. Die Folie verhindert eine Haut.
+      Schnelles Abkühlen stoppt das Garen. Kälter würde die Gelatine schon im Becher gelieren, sie tut das bei etwa 20 bis 25 °C [Q5h]. Die Folie verhindert eine Haut.
 unterschiede_produktion:
   - >-
-    Mit einem grossen Stabmixer arbeiten und den Rand mit dem Schaber lösen.
+    In Teilmengen von höchstens 1000 g mixen oder einen hohen Eimer mit grossem Stabmixer verwenden. Den Rand mit dem Schaber lösen.
   - >-
     Im Eisbad kühlt nur der Rand schnell. Auf mehrere Gefässe verteilen oder den Schnellkühler einsetzen.
   - >-
@@ -94,10 +94,13 @@ profitipp: >-
   Rühre das kalte Crémeux vor dem Dressieren mit dem Schaber nur kurz geschmeidig. Aufgeschlagen verliert es seinen dichten Schmelz.
 haltbarkeit:
   status: offen
+  kuehlung: >-
+    Für Cremen nennt ein Leitfaden im Auftrag des BLV Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020), aber keine Frist in Tagen [Q11]. Die Frist legt das Hygienekonzept deines Betriebs fest.
+  quellen: [Q11]
 resteverwertung: >-
   Als dünne Schicht auf Biskuit streichen oder in Törtchenböden füllen.
 anrichten: >-
-  Mit einem Löffel eine langgezogene Nocke formen und auf den Teller setzen. Flockensalz nur gewogen und sehr sparsam darüberstreuen.
+  Mit einem Löffel eine langgezogene Nocke formen und auf den Teller setzen. Dazu passen eingelegte Kirschen oder ein knuspriges Kakaogebäck; dessen Allergene separat angeben.
 geschmack:
   saeure: >-
     Leicht, aus dem Kakao.
@@ -108,7 +111,7 @@ geschmack:
   bitterkeit: >-
     Kräftig, durch Milch und Rahm gemildert.
   umami: >-
-    Leicht, röstig, durch Eigelb gestützt.
+    Sehr leicht, durch Eigelb.
   schaerfe: >-
     Keine.
   textur: >-
@@ -116,5 +119,6 @@ geschmack:
 allergene:
   - Eier
   - Milch
+  - Hartschalenobst (Spuren in der Couverture möglich, Etikett prüfen)
   - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
-quellen: [Q6, Q7]
+quellen: [Q1, Q5h, Q7]

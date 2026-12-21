@@ -3,7 +3,7 @@ titel: Diplomat und Mousseline ableiten
 stufe: 2
 art: technik
 lernziele: [cremen-ableiten]
-quellen: [Q5h, Q6, Q7]
+quellen: [Q2, Q5h, Q6, Q7, Q11]
 ---
 ## Merksatz
 Eine Grundcreme, zwei Richtungen: Rahm und Gelatine machen sie leicht, Butter macht sie fest und reich.
@@ -23,15 +23,16 @@ Profis kochen eine Crème pâtissière und machen daraus mehrere Cremen. Das spa
 4. Sofort einfüllen und kühlen. *Warum?* Nach dem Gelieren zerstört jedes Rühren das Netz der Gelatine.
 
 ### Mousseline
-1. Crème pâtissière kalt glatt rühren.
-2. Weiche Butter separat schaumig schlagen [Q7]. *Warum?* Weiche Butter nimmt Luft auf. Harte Butter bleibt in Stücken.
-3. Beides zusammen aufschlagen, bis die Creme hell und glatt ist [Q7]. *Warum?* Das Schlagen verteilt das Wasser der Creme fein im Butterfett.
+1. Butter auf 18 bis 20 °C bringen [Q2, Q7] und bei mittlerer Geschwindigkeit schaumig schlagen [Q7]. *Warum?* So nimmt sie Luft auf. Harte Butter bleibt in Stücken, zu weiche hält keine Luft.
+2. Crème pâtissière glatt rühren und kurz vor dem Mischen auf dieselbe Temperatur bringen (eigene Festlegung). *Warum?* In kalter Creme erstarrt die Butter sofort zu Körnchen.
+3. Beides zusammen aufschlagen, bis die Creme hell und glatt ist [Q7]. *Warum?* Das Schlagen verbindet Butterfett und Creme zu einer glatten Emulsion.
+4. Sofort verarbeiten und kühlen.
 
-Wirkt die Mousseline griesig, ist die Butter meist zu kalt geworden. Wärme den Kessel aussen kurz an und schlage weiter. Das ist Erfahrung aus der Küche. Eine belegte Zieltemperatur fehlt uns.
+Wirkt die Mousseline griesig, ist die Masse meist zu kalt. Wärme den Kessel aussen kurz an und schlage weiter. Das ist Erfahrung ohne Quelle.
 
 > Tipp: Rühre Aromen wie Praliné in die Grundcreme, bevor Rahm oder Butter dazukommt. So musst du die fertige Creme weniger bearbeiten.
 
-> Hygiene: Kühlung und Haltbarkeit beider Cremen sind noch offen. Es gilt das Hygienekonzept deines Betriebs.
+> Hygiene: Halte die warme Phase kurz. Stelle alles bereit, bevor du die Creme erwärmst, und kühle danach sofort in flachen Behältern. Ein Leitfaden im Auftrag des Bundes nennt für Cremen Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020) [Q11]. Eine Frist in Tagen steht nicht darin; sie legt das Hygienekonzept deines Betriebs fest.
 
 ## Profiwissen
 **Diplomat, Beispiel von Shimrit Druskin:** gleich viel Crème pâtissière und Rahm, dazu rund 1.0 % Gelatine mit 250 Bloom. Der Rahm hat 38 bis 42 % Fett, und die Creme ist beim Unterheben 26 bis 32 °C warm [Q7].
@@ -46,3 +47,5 @@ Diese Temperatur passt zur Gelatine: Solche von Säugetieren geliert bei etwa 20
 | Emma Nemechek [Q7] | rund 27 % |
 
 Für die Arbeit heisst das: Mehr Butter gibt mehr Stand und mehr Fettgeschmack, weniger Butter lässt die Vanille deutlicher hervortreten. Unser Rezept liegt mit 30 % dazwischen, das ist eine eigene Festlegung.
+
+Butter ist bei 10 °C fast zu hart und bei 27 °C zu weich zum Verarbeiten [Q2].

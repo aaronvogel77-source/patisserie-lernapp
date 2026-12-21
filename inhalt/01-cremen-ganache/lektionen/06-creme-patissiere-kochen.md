@@ -3,7 +3,8 @@ titel: Crème pâtissière kochen
 stufe: 1
 art: technik
 lernziele: [creme-patissiere-kochen, staerke-verstehen]
-quellen: [Q5c, Q6, Q7]
+videos: [V1]
+quellen: [Q1, Q2, Q5c, Q6, Q7, Q11]
 ---
 ## Merksatz
 Angleichen, unter Rühren kochen, direkt abdecken. Diese drei Handgriffe entscheiden über eine glatte Crème pâtissière.
@@ -13,19 +14,21 @@ Angleichen, unter Rühren kochen, direkt abdecken. Diese drei Handgriffe entsche
 
 ### Schritt für Schritt
 1. Milch mit Vanille erhitzen. *Warum?* Wärme löst das Aroma und verkürzt das spätere Kochen.
-2. Zucker und Stärke trocken mischen. *Warum?* Der Zucker trennt die Stärkekörner, es gibt weniger Klumpen.
-3. Eigelb erst einrühren, wenn die Milch heiss ist. Eine Profiküche rät davon ab, diese Mischung im Voraus anzusetzen [Q7]. *Warum?* Zucker entzieht dem Eigelb Wasser. Bleibt die Mischung stehen, bilden sich feste Körnchen.
+2. Zucker und Stärke trocken mischen [Q1]. *Warum?* Der Zucker trennt die Stärkekörner, es gibt weniger Klumpen.
+3. Einen kleinen Teil der kalten Milch zurückbehalten. Damit das Eigelb erst einrühren, wenn die übrige Milch heiss ist. Ohne diese Milch wird die Masse sehr zäh. Eine Profiküche rät davon ab, diese Mischung im Voraus anzusetzen [Q7]. *Warum?* Zucker entzieht dem Eigelb Wasser. Bleibt die Mischung stehen, bilden sich feste Körnchen.
 4. Einen Teil der heissen Milch unter Rühren zur Eigelbmasse geben, dann alles in die Pfanne zurück [Q7]. *Warum?* Das Eigelb erwärmt sich langsam und stockt nicht in Fäden.
-5. Unter kräftigem Rühren erhitzen, bis die Creme dick ist und Blasen aufsteigen. *Warum?* Erst mit genug Hitze bindet die Stärke vollständig.
+5. Unter kräftigem Rühren erhitzen, bis die Creme dick ist und die ersten Blasen aufsteigen. Ab dann unter Rühren 1 min weiterkochen (eigene Festlegung). *Warum?* Maisstärke bindet erst beim Siedepunkt vollständig [Q2], und der Stärkegeschmack verschwindet [Q1].
 6. Creme flach auf ein Blech geben. *Warum?* Eine dünne Schicht kühlt schneller als ein voller Topf.
 7. Folie direkt auf die Oberfläche legen und kühlen [Q7]. *Warum?* Ohne Luftkontakt trocknet nichts an, und es gibt keine Haut.
+
+> Warnung: Kochende Stärkecreme spritzt und klebt auf der Haut. Arbeite mit langem Schwingbesen, mittlerer Hitze und trockenen Tüchern.
 
 ### Vor dem Weiterverarbeiten
 Die kalte Creme ist ein festes Gel. Rühre sie glatt, bis sie glänzt. Erst dann mischst du Rahm, Butter oder Aroma darunter.
 
 > Tipp: Sobald die Creme andickt, ziehe die Pfanne kurz von der Platte und rühre kräftig weiter. So holst du kleine Klumpen ein, bevor sie fest werden.
 
-> Hygiene: Kühltemperatur, Abkühlzeit und Haltbarkeit der Crème pâtissière sind noch offen, weil eine freigegebene Quelle fehlt. Richte dich nach dem Hygienekonzept deines Betriebs.
+> Hygiene: Kühle die Creme sofort und nie in tiefen Behältern. Ein Leitfaden im Auftrag des Bundes nennt für Cremen Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020) [Q11]. Eine Frist in Tagen steht nicht darin; sie legt das Hygienekonzept deines Betriebs fest.
 
 ## Profiwissen
 Drei Rezepte von Profis, umgerechnet auf 1000 g Milch [Q6, Q7]:
@@ -36,7 +39,9 @@ Drei Rezepte von Profis, umgerechnet auf 1000 g Milch [Q6, Q7]:
 | Emma Nemechek [Q7] | 198 g Eigelb | 254 g | 79 g Maisstärke | auf 85 °C |
 | Shimrit Druskin [Q7] | 248 g Eigelb | 248 g | 98 g Maisstärke | bis dick und glatt |
 
-**Aufkochen oder 85 °C?** Beide Wege kommen vor [Q6, Q7]. Für die Arbeit heisst das: Mindestens 85 °C sollten es sein. Unser Rezept lässt die Creme aufkochen, weil du die Blasen ohne Thermometer siehst. Das ist unsere Festlegung, kein Beweis gegen den anderen Weg.
+**Aufkochen oder 85 °C?** Beide Wege kommen in Rezepten vor [Q6, Q7]. Zwei Lehrbücher sprechen für das Kochen: Maisstärke verkleistert erst beim Siedepunkt fertig [Q2], und Köcheln nimmt ihr den Stärkegeschmack [Q1]. Eine Dauer nennen sie nicht. Die 1 min ist unsere Festlegung. Viel länger sollte es nicht sein, denn zu lange Hitze macht die Creme wieder dünn [Q1].
+
+Für das Kochen spricht auch die **Amylase**. Dieses Enzym im Eigelb baut Stärke ab und kann eine zu wenig erhitzte Creme nach dem Kühlen wieder flüssig machen (Fachwissen ohne Quelle).
 
 Die Crème pâtissière wird damit heisser als eine Crème anglaise. Warum das Eigelb neben der Stärke mehr Hitze verträgt, ist in unseren Quellen nicht belegt. Merke dir vorerst nur: **Diese Hitze gilt für Cremen mit Stärke, nicht für Cremen ohne.**
 
