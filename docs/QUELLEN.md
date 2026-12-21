@@ -52,10 +52,10 @@ Q10 und Q11 schliessen die Lücke Hygiene und Haltbarkeit in der Schweiz, Q12 un
 
 | ID | Quelle | Art | Nutzen | Rechte | Status |
 |---|---|---|---|---|---|
-| Q10 | Kanton Aargau, Amt für Verbraucherschutz, Merkblätter zur Lebensmittelsicherheit: https://www.ag.ch/de/themen/gesundheit/lebensmittel-und-umweltsicherheit/lebensmittelsicherheit/merkblaetter-lebensmittelsicherheit, besonders Nr. 10 Kühllagerung, Nr. 12 Lagerung und Haltbarkeitsfristen, Nr. 15 Hygiene bei geschlagenem Rahm | Behörde (nicht in den gewählten Quellenarten) | Kühltemperaturen, Fristen, Rahm | nicht geprüft | vorgeschlagen |
-| Q11 | BLV, Leitfaden zur Reduktion von Lebensmittelverlusten bei der Datierung von Lebensmitteln: über https://www.blv.admin.ch | Behörde (nicht in den gewählten Quellenarten) | Einordnung und Datierung von Cremen | nicht geprüft | vorgeschlagen |
-| Q12 | Callebaut, Ideal Formulation and Balancing Example: https://www.callebaut.com/en/ideal-formulation-and-balancing-example | Hersteller | Rechenbeispiel zur Ganache-Bilanz | nicht geöffnet | vorgeschlagen |
-| Q13 | Callebaut, Extending Shelf Life, Controlling Moisture: https://www.callebaut.com/en/extending-shelf-life-controlling-moisture | Hersteller | Wasseraktivität und Haltbarkeit | nicht geöffnet | vorgeschlagen |
+| Q10 | Kanton Aargau, Amt für Verbraucherschutz, Merkblätter zur Lebensmittelsicherheit: https://www.ag.ch/de/themen/gesundheit/lebensmittel-und-umweltsicherheit/lebensmittelsicherheit/merkblaetter-lebensmittelsicherheit, besonders Nr. 10 Kühllagerung, Nr. 12 Lagerung und Haltbarkeitsfristen, Nr. 15 Hygiene bei geschlagenem Rahm | Behörde (nicht in den gewählten Quellenarten) | Kühltemperaturen, Fristen, Rahm | nicht geprüft | freigegeben |
+| Q11 | BLV, Leitfaden zur Reduktion von Lebensmittelverlusten bei der Datierung von Lebensmitteln: über https://www.blv.admin.ch | Behörde (nicht in den gewählten Quellenarten) | Einordnung und Datierung von Cremen | nicht geprüft | freigegeben |
+| Q12 | Callebaut, Ideal Formulation and Balancing Example: https://www.callebaut.com/en/ideal-formulation-and-balancing-example | Hersteller | Rechenbeispiel zur Ganache-Bilanz | nicht geöffnet | freigegeben |
+| Q13 | Callebaut, Extending Shelf Life, Controlling Moisture: https://www.callebaut.com/en/extending-shelf-life-controlling-moisture | Hersteller | Wasseraktivität und Haltbarkeit | nicht geöffnet | freigegeben |
 
 ## Lücken
 - Frei zugängliche Rezepte von Richemont oder vom Schweizerischen Bäcker-Confiseurmeister-Verband wurden nicht gefunden.

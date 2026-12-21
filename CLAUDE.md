@@ -15,8 +15,8 @@ Interaktives Fachbuch für Patisserie, Konfiserie und Glace. Es führt komplette
 | Interaktiv | Quiz, Karteikarten, Fehlerdiagnose, Praxisaufgaben. Rechner wurden nicht gewählt |
 | Lernweg | Empfohlene Reihenfolge, aber alles offen zugänglich |
 | Quellen | Nur einzeln freigegebene Quellen aus `docs/QUELLEN.md`; Fachschulen/Verbände, Profi-Patissiers, Lebensmittelwissenschaft |
-| Sprachen | App auf Deutsch (Schweizer Fachbegriffe, ss statt ß); Quellen und Videos Deutsch oder Englisch |
-| Videos | Eingebettete YouTube-Videos |
+| Sprachen | App vollständig auf Deutsch (Schweizer Fachbegriffe, ss statt ß) und Englisch, umschaltbar; Quellen Deutsch oder Englisch |
+| Videos | Eingebettete YouTube-Videos, nur englischsprachige |
 | Bilder | Schemazeichnungen und freie Bilddatenbanken mit Lizenznachweis, keine KI-Bilder |
 | Stil | Modernes Fachbuch: hell, ruhig, viel Weissraum, klare Tabellen |
 | Küche | Profiküche mit Spezialgeräten |
@@ -50,7 +50,8 @@ Kapitel 1 deckt ab: 1) Crème pâtissière, Crème anglaise, Schlagrahm, einfach
 - Inhalte liegen getrennt vom Code als Dateien mit festem Schema; ein Prüfskript lehnt fehlende Pflichtfelder, andere Einheiten als Gramm und nicht freigegebene Quellen ab.
 - Fortschritt in IndexedDB, mit Export und Import als Datei.
 - Videos laden erst nach Antippen über youtube-nocookie.com.
-- Offen: Wo die App veröffentlicht wird und ob die Adresse öffentlich erreichbar sein darf.
+- Veröffentlichung und Zugang zur Adresse: vom Auftraggeber auf später verschoben. Bis dahin nichts veröffentlichen.
+- Deutsch ist die Hauptfassung. Mengen, Temperaturen, Quellen, Status und Kennungen stehen nur dort; Englisch enthält nur Texte. So können die Fassungen nicht auseinanderlaufen. Der Fortschritt gilt für beide Sprachen.
 
 ## Ablauf für Kapitel 1
 1. Auftraggeber gibt Quellen frei.
@@ -58,8 +59,9 @@ Kapitel 1 deckt ab: 1) Crème pâtissière, Crème anglaise, Schlagrahm, einfach
 3. Parallel: app-entwickler baut das Grundgerüst mit Inhaltsschema, gestalter die Gestaltung, fachautor die Texte und Rezepte.
 4. fachpruefer prüft; Mängel gehen zurück an fachautor.
 5. didaktiker erstellt Quiz, Karteikarten, Fehlerdiagnose und Praxisaufgaben aus dem geprüften Text.
-6. tester prüft die fertige App.
-7. Leitung zeigt Bildschirmfotos und eine testbare Version. Erst nach Freigabe folgt das nächste Kapitel.
+6. uebersetzer überträgt die geprüfte Fassung ins Englische.
+7. tester prüft die fertige App in beiden Sprachen.
+8. Leitung zeigt Bildschirmfotos und eine testbare Version. Erst nach Freigabe folgt das nächste Kapitel.
 
 ## Führung des Teams
 - Jeder Auftrag nennt Ziel, Eingabedateien, Ausgabedateien und Abnahmekriterien.
@@ -73,6 +75,7 @@ Kapitel 1 deckt ab: 1) Crème pâtissière, Crème anglaise, Schlagrahm, einfach
 | `docs/QUELLEN.md`, `docs/VIDEOS.md`, `inhalt/<kapitel>/fakten.md` | quellen-scout |
 | `inhalt/<kapitel>/` Texte und Rezepte | fachautor |
 | `inhalt/<kapitel>/` Quiz, Karten, Fehler, Praxis | didaktiker |
+| Englische Fassung unter `inhalt/` | uebersetzer |
 | `src/`, `scripts/`, `tests/`, `docs/INHALTSFORMAT.md`, Konfiguration | app-entwickler |
 | `src/styles/`, `public/schemas/`, `docs/GESTALTUNG.md` | gestalter |
 | `docs/pruefung/` | Leitung, aus Berichten von fachpruefer und tester |
