@@ -12,13 +12,13 @@ Interaktives Fachbuch für Patisserie, Konfiserie und Glace. Es führt komplette
 | Umfang | Alle vier Bereiche: Teige/Massen/Cremen, Schokolade/Konfiserie, Glace/Sorbet, Dessertteller/Torten |
 | Version 1 | Ein komplettes Kapitel «Cremen und Ganache», Anfänger bis Profi |
 | Fachtiefe | In Stufen: Merksatz, dann aufklappbar Erklärung, dann Profiwissen mit Zahlen |
-| Interaktiv | Quiz, Karteikarten, Fehlerdiagnose, Praxisaufgaben. Rechner wurden nicht gewählt |
+| Interaktiv | Quiz, Karteikarten, Fehlerdiagnose, Praxisaufgaben. Dazu nur ein Rechner: Gelatinemenge nach Bloom umrechnen |
 | Lernweg | Empfohlene Reihenfolge, aber alles offen zugänglich |
 | Quellen | Nur einzeln freigegebene Quellen aus `docs/QUELLEN.md`; Fachschulen/Verbände, Profi-Patissiers, Lebensmittelwissenschaft |
 | Sprachen | App vollständig auf Deutsch (Schweizer Fachbegriffe, ss statt ß) und Englisch, umschaltbar; Quellen Deutsch oder Englisch |
-| Videos | Eingebettete YouTube-Videos, nur englischsprachige |
+| Videos | Eingebettete YouTube-Videos mit englischem Ton oder englischen Untertiteln |
 | Bilder | Schemazeichnungen und freie Bilddatenbanken mit Lizenznachweis, keine KI-Bilder |
-| Stil | Modernes Fachbuch: hell, ruhig, viel Weissraum, klare Tabellen |
+| Stil | Modernes Fachbuch: hell, ruhig, viel Weissraum, klare Tabellen; Akzentfarbe Cassis, Design freigegeben |
 | Küche | Profiküche mit Spezialgeräten |
 | Mengen | Übungsmenge und Produktionsmenge |
 | Team | Unter-Agenten; nur die Leitung spricht mit dem Auftraggeber |

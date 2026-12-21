@@ -33,6 +33,7 @@ Q1 bis Q9 am 21.12.2026 vom Auftraggeber freigegeben. Ergebnis der Prüfung: Abs
 | Q11 | gelesen: Leitfaden (52 PDF-Seiten, November 2021; Kapitel 2, 3.1, 3.2 und zu Milch, Eiern und Süsswaren) auf https://digitalcollection.zhaw.ch/bitstream/11475/23508/3/2021_Spielmann-Prada-etal_BLV-Datierungsleitfaden.pdf, DOI 10.21256/zhaw-23508; dazu die verweisende BLV-Seite https://www.blv.admin.ch/de/lebensmitteletikette | G. Spielmann-Prada et al., ZHAW Wädenswil, im Auftrag des BLV | keine Lizenz: im Archiv steht «Not specified», im Dokument kein Hinweis gesehen; auf der BLV-Seite «© BLV». Nur Fakten und Link | Cremen: 5 °C und Verbrauchsdatum, aw-Grenzen, Allergene; keine Fristen in Tagen. Rechtsstand 1.7.2020 |
 | Q12 | gelesen | Callebaut | wie Q9 | Rechenbeispiel zur Bilanz |
 | Q13 | gelesen | Callebaut | wie Q9 | Freies und gebundenes Wasser |
+| Q15 | Eking Gelatin, Conversion Between Gelatine Sheets and Gelatin Powder: https://www.ekinggelatin.com/Conversion-gelatin-sheets-powder | Hersteller | Gelatine nach Bloom umrechnen | Nur Fakten und Link; Seite am 21.12.2026 gelesen | freigegeben |
 
 ### Benutzte Fachartikel (Q5)
 Der Status folgt aus der Freigabe von Q5 für offene Fachartikel auf PMC. Lizenz je Artikel auf der PMC-Seite gelesen.

@@ -400,3 +400,11 @@ Nicht entschieden; der fachautor nennt beide Werte oder fragt nach.
 - Schokolade und Viskosität: https://opentextbc.ca/ingredients/chapter/viscosity/
 
 Eine Person kann diese Seiten im Browser öffnen und die Texte als Datei bereitstellen. (erledigt)
+
+## 23. Gelatine nach Bloom umrechnen (Q15, gelesen am 21.12.2026)
+- Formel: neue Menge = Menge im Rezept × √(Bloom im Rezept ÷ Bloom der eigenen Gelatine). [Q15] (Abschnitt «The Two Ways to Convert Gelatin»)
+- Beispiel: 10 g mit 225 Bloom entsprechen 11.86 g mit 160 Bloom, die Quelle rundet auf 12 g. Einfaches Verhältnis ergäbe rund 14 g und eine zu feste Masse. [Q15]
+- Einfaches Verhältnis (Menge × Bloom bleibt gleich) taugt laut Quelle nur bei sehr kleinem Unterschied. [Q15]
+- Typische Bloom-Werte der Blattgelatine: Titan 120, Bronze 140, Silber 160, Gold 200, Platin 250. Handelsübliche Werte können abweichen; massgebend ist die Packung. [Q15]
+- Pulver nimmt das Fünf- bis Sechsfache seines Gewichts an Wasser auf. Ausgedrückte Blätter bringen laut Quelle fast kein zusätzliches Wasser mit. [Q15]
+- Einordnung: Faustformel eines Herstellers, keine Norm. Andere Seiten rechnen mit dem einfachen Verhältnis. Deshalb immer ein Probeansatz.

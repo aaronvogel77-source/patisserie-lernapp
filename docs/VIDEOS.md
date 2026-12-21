@@ -2,7 +2,7 @@
 
 Status: `vorgeschlagen`, `freigegeben` oder `abgelehnt`. Nur der Auftraggeber gibt frei.
 
-Entscheid vom 21.12.2026: Alle englischsprachigen Videos der Liste sind freigegeben. V9 und V10 bleiben «vorgeschlagen», bis geprüft ist, dass der Ton englisch ist.
+Entscheid vom 21.12.2026: Alle englischsprachigen Videos der Liste sind freigegeben. Ergänzung: Auch Videos mit englischen Untertiteln sind zulässig. V9 und V10 bleiben «vorgeschlagen», bis englischer Ton oder englische Untertitel belegt sind.
 
 **Stand 21.12.2026.** Existenz, Titel und Kanal sind über die oembed-Abfrage von YouTube geprüft. **Kein Video wurde angesehen**; Technik und Sprache sind aus Titel, Kanal und Suchauszug abgeleitet. Die Dauer war nicht ersichtlich, weil YouTube den Abruf der Videoseite umleitet. Einbetten «Code geliefert» heisst: oembed gab einen Einbettcode zurück; das Abspielen in der App ist nicht getestet.
 
