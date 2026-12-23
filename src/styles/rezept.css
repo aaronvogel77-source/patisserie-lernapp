@@ -54,3 +54,29 @@ dl.geschmack, .geschmack dl { display: grid; grid-template-columns: minmax(6.5re
 .mengen-wahl .knopf:first-of-type { border-radius: var(--radius) 0 0 var(--radius); margin-left: 0; }
 .mengen-wahl .knopf:last-of-type { border-radius: 0 var(--radius) var(--radius) 0; }
 .mengen-wahl .knopf[aria-pressed="true"] { z-index: 1; background: var(--cassis); color: #fff; }
+
+/* Eigene Gelatine wählen: Beschriftung über dem Feld, beide Felder gleich hoch */
+.gelatine-wahl {
+  display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--a4) var(--a5);
+  padding: var(--a4) 0; border-block: 1px solid var(--linie); font: 400 var(--gr-bedienen)/1.45 var(--schrift-bedienen);
+}
+.gelatine-wahl > p { margin: 0; }
+.gelatine-wahl > p:has(> label) { display: flex; flex-direction: column; gap: var(--a2); }
+.gelatine-wahl :is(select, input) {
+  height: var(--tippflaeche); margin: 0; border: 1.5px solid var(--linie-stark); border-radius: var(--radius);
+  background: var(--papier); color: var(--tinte); font: 500 var(--gr-bedienen)/1.3 var(--schrift-bedienen);
+}
+.gelatine-wahl select { min-width: 12rem; }
+.gelatine-wahl input { width: 8rem; padding: 0.5rem 0.75rem; font-variant-numeric: tabular-nums; }
+.gelatine-wahl input[aria-invalid="true"] { border: 2px solid var(--tinte); }
+.gelatine-wahl > [role="status"] { flex: 1 0 100%; font-weight: 600; }
+.gelatine-wahl > p:last-child { flex: 1 0 100%; color: var(--tinte-leise); }
+.gelatine-wahl small { font-size: var(--gr-klein); }
+
+/* Umgerechnete Menge: Balken links, Vermerk und Menge im Rezept darunter */
+.zutaten-tabelle tbody tr:has(.umgerechnet) { background: var(--cassis-hell); }
+.zutaten-tabelle tbody tr:has(.umgerechnet) > th { padding-left: var(--a3); border-left: 4px solid var(--cassis); }
+.zutaten-tabelle:has(.umgerechnet) :is(th, td):last-child { padding-right: var(--a3); }
+.zutaten-tabelle td.umgerechnet { font-weight: 700; }
+.umgerechnet > div, .umrechnung { font-weight: 400; }
+.zutaten-tabelle .umrechnung small { color: var(--cassis-dunkel); font-weight: 600; }

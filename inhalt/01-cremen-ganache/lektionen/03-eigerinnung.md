@@ -4,7 +4,7 @@ stufe: 1
 art: grundlagen
 lernziele: [eigerinnung-steuern]
 videos: [V8]
-quellen: [Q1, Q5d, Q6, Q7, Q11]
+quellen: [Q1, Q5d, Q6, Q7, Q10]
 ---
 ## Merksatz
 Eigelb bindet durch sanfte Hitze. Über 85 °C droht Rührei, und das lässt sich nicht zurücknehmen [Q1].
@@ -33,7 +33,7 @@ Bei kleinen Mengen steigt die Temperatur am Schluss sehr schnell. Nimm die Pfann
 
 > Warnung: Mixen macht eine geronnene Creme wieder glatt für das Auge. Der Geschmack nach gekochtem Ei bleibt [Q7]. Setze die Creme neu an.
 
-> Hygiene: Die Temperaturen dieser Lektion beschreiben die Bindung, nicht die Sicherheit. Eine sichere Kerntemperatur mit Haltezeit ist noch nicht belegt. Ein Leitfaden im Auftrag des Bundes nennt für Cremen Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020) [Q11]. Eine Frist in Tagen steht nicht darin; sie legt das Hygienekonzept deines Betriebs fest.
+> Hygiene: Die Temperaturen dieser Lektion beschreiben die Bindung, nicht die Sicherheit. Für die Sicherheit nennt ein Merkblatt des Kantons Aargau beim Erhitzen mindestens 70 °C im Kern, besonders bei Eiergerichten. Eine Haltezeit nennt es nicht. Mit 82 °C liegst du darüber. Pasteurisiertes Eigelb aus der Packung lagerst du bei höchstens 4 °C [Q10]. Behandle das Produkt als Tagesprodukt: zugedeckt bei höchstens 5 °C lagern und am Herstellungstag verbrauchen [Q10]. Alle Regeln stehen in der Lektion «Crème pâtissière kochen».
 
 ## Profiwissen
 Was mit einer Mischung aus Ei, Milch und Zucker geschieht [Q1]:

@@ -16,13 +16,15 @@ zutaten:
     uebung: 250
     produktion: 1500
     hinweis: >-
-      nach dem Grundrezept in Stufe 1, vollständig ausgekühlt
+      nach dem Grundrezept in Stufe 1, am selben Tag gekocht und auf höchstens 5 °C gekühlt [Q10]
   - name: Gelatine, 250 Bloom
+    bloom: 250
     uebung: 5
     produktion: 30
     hinweis: >-
       Blatt oder Pulver, von Schwein oder Rind, auf der Feinwaage gewogen. Fischgelatine geliert anders und ist ein Allergen. Probeansatz bei anderer Gelatine.
   - name: Wasser
+    gelatinewasser: true
     uebung: 30
     produktion: 180
     hinweis: >-
@@ -54,7 +56,7 @@ schritte:
       Weicher Rahm lässt sich ohne Klümpchen unterheben.
   - titel: Creme vorbereiten
     text: >-
-      Crème pâtissière glatt rühren und im Wasserbad auf 26 bis 32 °C bringen [Q7]. Diese warme Phase kurz halten.
+      Crème pâtissière glatt rühren und im Wasserbad auf 26 bis 32 °C bringen [Q7]. Zügig arbeiten und diese warme Phase kurz halten.
     warum: >-
       In kalter Creme würde die Gelatine sofort stocken.
   - titel: Gelatine einrühren
@@ -69,7 +71,7 @@ schritte:
       Der erste Teil lockert die Creme. Der zweite behält dadurch mehr Luft.
   - titel: Einfüllen und kühlen
     text: >-
-      Sofort dressieren oder einfüllen, abdecken und rund 2 Stunden kühlen.
+      Sofort dressieren oder einfüllen, abdecken und sofort auf höchstens 5 °C kühlen [Q10]. Nach rund 2 Stunden ist die Creme fest (eigene Festlegung).
     warum: >-
       Nach dem Gelieren zerstört jedes Rühren das Netz der Gelatine.
 unterschiede_produktion:
@@ -82,12 +84,14 @@ unterschiede_produktion:
 profitipp: >-
   Stelle Spritzsack, Tülle und Törtchenböden bereit, bevor du die Gelatine schmilzt. Danach geht alles schnell.
 haltbarkeit:
-  status: offen
+  status: belegt
+  dauer: >-
+    Tagesprodukt: am Herstellungstag verbrauchen (Empfehlung für leicht verderbliche Süssspeisen) [Q10]. Längere Fristen brauchen eine eigene, dokumentierte Selbstkontrolle des Betriebs.
   kuehlung: >-
-    Für Cremen nennt ein Leitfaden im Auftrag des BLV Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020), aber keine Frist in Tagen [Q11]. Die Frist legt das Hygienekonzept deines Betriebs fest.
-  quellen: [Q11]
+    Höchstens 5 °C im Produkt, zugedeckt [Q10]. Stand es 3 Stunden ungekühlt, entsorgen [Q10].
+  quellen: [Q10]
 resteverwertung: >-
-  Übrige Creme sofort in Gläser füllen und mit Früchten schichten. Gelierte Creme nicht nochmals aufschlagen.
+  Übrige Creme sofort in Gläser füllen, mit Früchten schichten und am selben Tag servieren. Gelierte Creme nicht nochmals aufschlagen.
 anrichten: >-
   In Tupfen auf einen Mürbeteigboden spritzen. Dazwischen frische Beeren setzen und mit einem Kräuterblatt abschliessen. Der Teig bringt weitere Allergene mit, meist Gluten.
 geschmack:
@@ -108,4 +112,4 @@ geschmack:
 allergene:
   - Eier
   - Milch
-quellen: [Q7]
+quellen: [Q7, Q10]

@@ -3,9 +3,9 @@ stufe: 2
 art: variante
 status: entwurf
 beschreibung: >-
-  Eine rahmreiche Ganache mit weisser Couverture und Mascarpone. Sie ruht über Nacht und wird dann kalt aufgeschlagen wie Schlagrahm.
+  Eine rahmreiche Ganache mit weisser Couverture und Mascarpone. Sie wird am Morgen angesetzt, gut gekühlt und am selben Tag kalt aufgeschlagen wie Schlagrahm.
 
-  Eigene Festlegungen: Sechsfache Wassermenge für die Gelatine, Vanille und die Zugabe der Gelatine im heissen Rahm; im Original kommt sie mit dem Mascarpone dazu. Die Verhältnisse folgen Nicolas Nikolakopoulos [Q7].
+  Eigene Festlegungen: Sechsfache Wassermenge für die Gelatine, Vanille und die Zugabe der Gelatine im heissen Rahm; im Original kommt sie mit dem Mascarpone dazu. Mindestens 6 Stunden Kühlzeit statt über Nacht wie im Original; das ist noch nicht erprobt. Die Verhältnisse folgen Nicolas Nikolakopoulos [Q7].
 ergibt:
   uebung: >-
     585 g, reicht für etwa 19 Tupfen zu 30 g.
@@ -13,12 +13,14 @@ ergibt:
     3510 g, reicht für etwa 117 Tupfen zu 30 g.
 zutaten:
   - name: Gelatine, 180 Bloom
+    bloom: 180
     gruppe: Gelatinemasse
     uebung: 3
     produktion: 18
     hinweis: >-
       von Schwein oder Rind, auf der Feinwaage gewogen. Fischgelatine geliert anders und ist ein Allergen. Probeansatz bei anderer Gelatine.
   - name: Wasser
+    gelatinewasser: true
     gruppe: Gelatinemasse
     uebung: 18
     produktion: 108
@@ -76,14 +78,14 @@ schritte:
       Über die Couverture giessen, 1 min warten und mixen. Mascarpone dazugeben und nochmals glatt mixen. Achtung, heiss: Becher höchstens zur Hälfte füllen, Mixer erst eingetaucht einschalten und vor dem Herausziehen ausschalten.
     warum: >-
       Feine Fetttröpfchen geben später einen glatten Schaum. Der Mascarpone kühlt die Masse bereits ab.
-  - titel: Über Nacht kühlen
+  - titel: Mindestens 6 Stunden kühlen
     text: >-
-      In ein flaches Gefäss giessen, Folie direkt auflegen und über Nacht kühlen [Q7].
+      In ein flaches Gefäss giessen, Folie direkt auflegen und sofort kühlen. Vom Kochen an gilt: 50 bis 10 °C in höchstens 2 Stunden durchlaufen, Schicht höchstens 6 cm, Verlauf messen [Q10]. Mindestens 6 Stunden kühlen, bis der Ansatz durchgehend höchstens 5 °C hat (Zeit: eigene Festlegung).
     warum: >-
-      Das Milchfett wird wieder fest. Erst dann hält es Luft.
+      Das Milchfett wird wieder fest. Erst dann hält es Luft. Das Originalrezept kühlt über Nacht [Q7] und wird damit wahrscheinlich stabiler. Dann ist die Creme aber kein Tagesprodukt mehr. Dieser Weg geht nur mit dokumentierter Selbstkontrolle des Betriebs.
   - titel: Kalt aufschlagen
     text: >-
-      Direkt aus dem Kühlschrank bei mittlerer Geschwindigkeit schlagen, bis klare Spuren stehen bleiben [Q7]. Früh anhalten.
+      Zuerst eine kleine Probe schlagen. Bleibt sie flüssig, den Ansatz weiterkühlen. Dann direkt aus dem Kühlschrank bei mittlerer Geschwindigkeit schlagen, bis klare Spuren stehen bleiben [Q7]. Früh anhalten.
     warum: >-
       Kaltes Fett stützt die Luftblasen. Zu langes Schlagen macht die Creme körnig.
   - titel: Dressieren
@@ -93,22 +95,24 @@ schritte:
       Die Creme zieht nach. Später gespritzt, wirkt sie matt und rissig.
 unterschiede_produktion:
   - >-
-    Auf mehrere flache Gefässe verteilen, sonst ist die Mitte am nächsten Tag zu warm.
+    Auf mehrere flache Gefässe verteilen und im Schnellkühler kühlen. Sonst ist die Mitte nach 6 Stunden noch zu warm.
   - >-
     Den Ansatz in Teilmengen von höchstens 1000 g mixen.
   - >-
     In mehreren Portionen aufschlagen. In einem vollen Kessel wird ein Teil körnig, während der Rest noch weich ist.
   - >-
-    Die nicht benötigte Menge flüssig und gekühlt lassen, statt sie fertig aufgeschlagen aufzubewahren.
+    Die noch nicht benötigte Menge flüssig und gekühlt lassen und erst kurz vor dem Service desselben Tages aufschlagen.
 profitipp: >-
   Halte die Maschine an, solange die Creme noch minimal zu weich wirkt. Der Druck im Spritzsack macht sie fester.
 haltbarkeit:
-  status: offen
+  status: belegt
+  dauer: >-
+    Tagesprodukt: am Herstellungstag verbrauchen (Empfehlung für leicht verderbliche Süssspeisen) [Q10]. Längere Fristen brauchen eine eigene, dokumentierte Selbstkontrolle des Betriebs.
   kuehlung: >-
-    Für Cremen nennt ein Leitfaden im Auftrag des BLV Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020), aber keine Frist in Tagen [Q11]. Die Frist legt das Hygienekonzept deines Betriebs fest.
-  quellen: [Q11]
+    Höchstens 5 °C im Produkt, zugedeckt [Q10]. Stand es 3 Stunden ungekühlt, entsorgen [Q10].
+  quellen: [Q10]
 resteverwertung: >-
-  Nicht aufgeschlagenen Ansatz als Creme zu Früchten verwenden. Zu fest geschlagene Creme mit frischem, flüssigem Ansatz vorsichtig glatt rühren.
+  Nicht aufgeschlagenen Ansatz am selben Tag als Creme zu Früchten verwenden. Zu fest geschlagene Creme mit frischem, flüssigem Ansatz vorsichtig glatt rühren.
 anrichten: >-
   Mit einer Saint-Honoré-Tülle in Wellen auf ein Törtchen spritzen. Zitronenabrieb erst nach dem Dressieren daraufgeben. Der Teigboden bringt weitere Allergene mit, meist Gluten.
 geschmack:
@@ -130,4 +134,4 @@ allergene:
   - Milch
   - Hartschalenobst (Spuren in der Couverture möglich, Etikett prüfen)
   - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
-quellen: [Q6, Q7]
+quellen: [Q6, Q7, Q10]

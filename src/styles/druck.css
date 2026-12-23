@@ -13,6 +13,11 @@
   th, td { padding-block: 1.6mm; }
   .tabelle-rahmen { overflow: visible !important; background: none !important; }
   .tabelle-rahmen :is(th, td) { min-width: 0 !important; }
+  /* Gewählte Gelatine als Text statt als Bedienfeld */
+  .gelatine-wahl { gap: 1mm 6mm; padding: 2mm 0; }
+  .gelatine-wahl > p:has(> label) { flex-direction: row; align-items: baseline; gap: 1.5mm; }
+  .gelatine-wahl :is(select, input) { appearance: none; width: auto; min-width: 0; height: auto; min-height: 0; padding: 0; border: 0 !important; background: none; color: #000; }
+  .gelatine-wahl input { appearance: textfield; width: 4em; }
   .rezept-schritt { padding: 2mm 0 2mm 10mm; min-height: 0; }
   .rezept-schritt::before { top: 1.6mm; font-size: 15pt; }
   .warum { font-size: 10pt; }

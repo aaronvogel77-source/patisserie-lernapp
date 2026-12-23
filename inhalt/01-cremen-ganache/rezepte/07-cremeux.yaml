@@ -13,12 +13,14 @@ ergibt:
     3760 g, reicht für etwa 75 Portionen zu 50 g.
 zutaten:
   - name: Blattgelatine Silber
+    bloom: 160
     gruppe: Gelatinemasse
     uebung: 10
     produktion: 40
     hinweis: >-
-      von Schwein oder Rind, auf der Feinwaage gewogen. Fischgelatine geliert anders und ist ein Allergen. Probeansatz bei anderer Gelatine.
+      von Schwein oder Rind, auf der Feinwaage gewogen. Silber hat typisch 160 Bloom, massgebend ist die Packung [Q15]. Fischgelatine geliert anders und ist ein Allergen. Probeansatz bei anderer Gelatine.
   - name: Wasser
+    gelatinewasser: true
     gruppe: Gelatinemasse
     uebung: 60
     produktion: 240
@@ -36,6 +38,8 @@ zutaten:
     gruppe: Crème anglaise
     uebung: 100
     produktion: 400
+    hinweis: >-
+      gewogen ohne Schale und Eiweiss. Aus der Packung (pasteurisiertes Eigelb) bei höchstens 4 °C lagern [Q10].
   - name: Zucker
     gruppe: Crème anglaise
     uebung: 20
@@ -80,25 +84,27 @@ schritte:
       Kakaobutter und Wasser verbinden sich nur in feinen Tröpfchen. Luftblasen würden die dichte Struktur stören.
   - titel: Kühlen
     text: >-
-      Im Eisbad [Q7] unter Rühren auf etwa 30 °C abkühlen (eigene Festlegung). Sofort einfüllen, direkt abdecken und mindestens 4 Stunden kühlen.
+      Im Eisbad [Q7] unter Rühren auf etwa 30 °C abkühlen (eigene Festlegung). Sofort einfüllen, direkt abdecken und ohne Pause weiter auf höchstens 5 °C kühlen. Vom Kochen an gilt: 50 bis 10 °C in höchstens 2 Stunden durchlaufen, Schicht höchstens 6 cm, Verlauf messen [Q10]. Nach mindestens 4 Stunden ist das Crémeux fest (eigene Festlegung).
     warum: >-
       Schnelles Abkühlen stoppt das Garen. Kälter würde die Gelatine schon im Becher gelieren, sie tut das bei etwa 20 bis 25 °C [Q5h]. Die Folie verhindert eine Haut.
 unterschiede_produktion:
   - >-
     In Teilmengen von höchstens 1000 g mixen oder einen hohen Eimer mit grossem Stabmixer verwenden. Den Rand mit dem Schaber lösen.
   - >-
-    Im Eisbad kühlt nur der Rand schnell. Auf mehrere Gefässe verteilen oder den Schnellkühler einsetzen.
+    Im Eisbad kühlt nur der Rand schnell. Auf mehrere Gefässe verteilen oder den Schnellkühler einsetzen. Den Temperaturverlauf messen [Q10].
   - >-
     Für Einlagen in dünner Schicht abfüllen, dann wird die Masse gleichmässig fest.
 profitipp: >-
   Rühre das kalte Crémeux vor dem Dressieren mit dem Schaber nur kurz geschmeidig. Aufgeschlagen verliert es seinen dichten Schmelz.
 haltbarkeit:
-  status: offen
+  status: belegt
+  dauer: >-
+    Tagesprodukt: am Herstellungstag verbrauchen (Empfehlung für leicht verderbliche Süssspeisen) [Q10]. Längere Fristen brauchen eine eigene, dokumentierte Selbstkontrolle des Betriebs.
   kuehlung: >-
-    Für Cremen nennt ein Leitfaden im Auftrag des BLV Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020), aber keine Frist in Tagen [Q11]. Die Frist legt das Hygienekonzept deines Betriebs fest.
-  quellen: [Q11]
+    Höchstens 5 °C im Produkt, zugedeckt [Q10]. Stand es 3 Stunden ungekühlt, entsorgen [Q10].
+  quellen: [Q10]
 resteverwertung: >-
-  Als dünne Schicht auf Biskuit streichen oder in Törtchenböden füllen.
+  Am selben Tag als dünne Schicht auf Biskuit streichen oder in Törtchenböden füllen.
 anrichten: >-
   Mit einem Löffel eine langgezogene Nocke formen und auf den Teller setzen. Dazu passen eingelegte Kirschen oder ein knuspriges Kakaogebäck; dessen Allergene separat angeben.
 geschmack:
@@ -121,4 +127,4 @@ allergene:
   - Milch
   - Hartschalenobst (Spuren in der Couverture möglich, Etikett prüfen)
   - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
-quellen: [Q1, Q5h, Q7]
+quellen: [Q1, Q5h, Q7, Q10, Q15]

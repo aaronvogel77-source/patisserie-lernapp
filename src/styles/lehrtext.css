@@ -94,5 +94,6 @@
 }
 .tabelle-rahmen :is(th, td) { min-width: 7rem; }
 .tabelle-rahmen:has(th:nth-child(6)) :is(th, td) { min-width: 5.25rem; }
+.tabelle-rahmen:has(th:nth-child(6)) td:not(:first-child) { white-space: nowrap; }
 .quellen-liste > li:focus { background: var(--cassis-hell); box-shadow: 0 0 0 0.5rem var(--cassis-hell); }
 .quellen-liste p { color: var(--tinte-leise); font-size: var(--gr-klein); }

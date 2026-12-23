@@ -3,7 +3,7 @@ titel: Gelatine verstehen und einsetzen
 stufe: 2
 art: grundlagen
 lernziele: [gelatine-einsetzen]
-quellen: [Q1, Q2, Q5h, Q5i, Q6, Q7]
+quellen: [Q1, Q2, Q5h, Q5i, Q6, Q7, Q15]
 ---
 ## Merksatz
 Gelatine zuerst kalt quellen, dann sanft schmelzen und warm einrühren. In einer kalten Creme stockt sie sofort.
@@ -37,7 +37,31 @@ Der **Bloom-Wert** misst die Stärke des Gels [Q5h].
 | 150 bis 220 | mittel |
 | 220 bis 300 | hoch |
 
-Ein hoher Wert heisst auch: Das Gel schmilzt und geliert bei höherer Temperatur und geliert schneller [Q5h]. Unsere Rezepte nennen deshalb Menge und Bloom-Wert oder Sorte zusammen. Hat deine Gelatine einen anderen Wert, ändert sich die nötige Menge. Mache dann zuerst einen Probeansatz.
+Ein hoher Wert heisst auch: Das Gel schmilzt und geliert bei höherer Temperatur und geliert schneller [Q5h]. Unsere Rezepte nennen deshalb Menge und Bloom-Wert oder Sorte zusammen. Hat deine Gelatine einen anderen Wert, ändert sich die nötige Menge.
+
+### Gelatine umrechnen
+Blattgelatine trägt oft nur einen Sortennamen. Typische Werte [Q15]:
+
+| Sorte | Bloom [Q15] |
+|---|---|
+| Titan | 120 |
+| Bronze | 140 |
+| Silber | 160 |
+| Gold | 200 |
+| Platin | 250 |
+
+Massgebend ist immer die Angabe auf der Packung. Die Faustformel eines Herstellers lautet [Q15]:
+
+**Neue Menge = Menge im Rezept × √(Bloom im Rezept ÷ Bloom deiner Gelatine)**
+
+Beispiel: Ein Rezept verlangt 10 g mit 225 Bloom. Du hast Silber mit 160 Bloom [Q15].
+1. 225 geteilt durch 160 ergibt 1.406.
+2. Die Wurzel daraus ist 1.186.
+3. 10 g mal 1.186 ergibt 11.86 g, also rund 12 g.
+
+*Warum die Wurzel?* Rechnest du ohne sie, kommst du auf rund 14 g, und die Masse wird zu fest [Q15].
+
+In den Rezepten rechnet die App das für dich: Wähle unter «Deine Gelatine» deine Sorte oder gib den Bloom-Wert ein. Das Quellwasser wird mit umgerechnet. Die Formel ist keine Norm, und andere Anbieter rechnen anders. Mache darum immer zuerst einen Probeansatz.
 
 ### Temperaturen
 

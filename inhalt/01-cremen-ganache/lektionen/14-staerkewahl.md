@@ -34,9 +34,9 @@ Für unser Grundrezept ist Maisstärke richtig: Sie ist einfach erhältlich und 
 2. Von beiden Cremen gleich viel in gleiche, gewogene Gefässe füllen und abdecken.
 3. Nach festen Zeiten das ausgetretene Wasser abgiessen und wägen.
 4. Ausgetretenes Wasser durch die Menge der Creme teilen. Das ergibt den Wasserverlust in Prozent.
-5. Stand, Glanz und Mundgefühl notieren.
+5. Stand und Glanz notieren, das Mundgefühl nur am Herstellungstag.
 
-> Tipp: Der Versuch prüft nur die Struktur. Koste keine Probe, die länger steht, als es dein Hygienekonzept erlaubt.
+> Tipp: Der Versuch prüft nur die Struktur. Koste die Cremen nur am Herstellungstag. Proben, die länger stehen, beschriftest du mit «Versuch» und entsorgst sie danach.
 
 ## Profiwissen
 Maisstärke dickt beim Abkühlen nach und bildet ein schnittfestes Gel. Wachsmaisstärke bleibt klar, dickt kalt nicht nach und verträgt Tiefkühlen [Q1].

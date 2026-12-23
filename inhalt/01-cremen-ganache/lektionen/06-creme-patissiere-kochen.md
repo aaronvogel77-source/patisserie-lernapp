@@ -4,7 +4,7 @@ stufe: 1
 art: technik
 lernziele: [creme-patissiere-kochen, staerke-verstehen]
 videos: [V1]
-quellen: [Q1, Q2, Q5c, Q6, Q7, Q11]
+quellen: [Q1, Q2, Q5c, Q6, Q7, Q10]
 ---
 ## Merksatz
 Angleichen, unter Rühren kochen, direkt abdecken. Diese drei Handgriffe entscheiden über eine glatte Crème pâtissière.
@@ -18,8 +18,8 @@ Angleichen, unter Rühren kochen, direkt abdecken. Diese drei Handgriffe entsche
 3. Einen kleinen Teil der kalten Milch zurückbehalten. Damit das Eigelb erst einrühren, wenn die übrige Milch heiss ist. Ohne diese Milch wird die Masse sehr zäh. Eine Profiküche rät davon ab, diese Mischung im Voraus anzusetzen [Q7]. *Warum?* Zucker entzieht dem Eigelb Wasser. Bleibt die Mischung stehen, bilden sich feste Körnchen.
 4. Einen Teil der heissen Milch unter Rühren zur Eigelbmasse geben, dann alles in die Pfanne zurück [Q7]. *Warum?* Das Eigelb erwärmt sich langsam und stockt nicht in Fäden.
 5. Unter kräftigem Rühren erhitzen, bis die Creme dick ist und die ersten Blasen aufsteigen. Ab dann unter Rühren 1 min weiterkochen (eigene Festlegung). *Warum?* Maisstärke bindet erst beim Siedepunkt vollständig [Q2], und der Stärkegeschmack verschwindet [Q1].
-6. Creme flach auf ein Blech geben. *Warum?* Eine dünne Schicht kühlt schneller als ein voller Topf.
-7. Folie direkt auf die Oberfläche legen und kühlen [Q7]. *Warum?* Ohne Luftkontakt trocknet nichts an, und es gibt keine Haut.
+6. Creme flach auf ein Blech geben, höchstens 6 cm hoch [Q10]. *Warum?* Eine dünne Schicht kühlt schneller als ein voller Topf.
+7. Folie direkt auf die Oberfläche legen und sofort kühlen [Q7]. *Warum?* Ohne Luftkontakt trocknet nichts an, und es gibt keine Haut.
 
 > Warnung: Kochende Stärkecreme spritzt und klebt auf der Haut. Arbeite mit langem Schwingbesen, mittlerer Hitze und trockenen Tüchern.
 
@@ -28,7 +28,22 @@ Die kalte Creme ist ein festes Gel. Rühre sie glatt, bis sie glänzt. Erst dann
 
 > Tipp: Sobald die Creme andickt, ziehe die Pfanne kurz von der Platte und rühre kräftig weiter. So holst du kleine Klumpen ein, bevor sie fest werden.
 
-> Hygiene: Kühle die Creme sofort und nie in tiefen Behältern. Ein Leitfaden im Auftrag des Bundes nennt für Cremen Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020) [Q11]. Eine Frist in Tagen steht nicht darin; sie legt das Hygienekonzept deines Betriebs fest.
+### Hygiene: sieben Regeln für Cremen
+Cremen verderben leicht. Sie enthalten viel Wasser und Eiweiss, darin vermehren sich Keime leicht. Diese Regeln stammen aus Merkblättern des Kantons Aargau für Betriebe [Q10]. Ein **HACCP-Konzept** ist der schriftliche Plan, mit dem ein Betrieb seine Hygienerisiken überwacht.
+
+| Regel [Q10] | Verbindlichkeit im Merkblatt |
+|---|---|
+| Am Herstellungstag verbrauchen (**Tagesprodukt**) | Empfehlung |
+| Höchstens 5 °C im Produkt, zugedeckt | «müssen» für leicht verderbliche Lebensmittel, Empfehlung für Patisseriewaren |
+| Eiprodukte aus der Packung höchstens 4 °C | Vorschrift |
+| Beim Erhitzen mindestens 70 °C im Kern | Massnahme im HACCP-Konzept |
+| 50 bis 10 °C in höchstens 2 Stunden, Schicht höchstens 6 cm, Verlauf messen | Massnahme im HACCP-Konzept |
+| Nach 3 Stunden ohne Kühlung entsorgen, auch bereitgestellte Zutaten und Reste vom Buffet | «müssen» |
+| Mit Produktionsdatum beschriften, was nicht am Herstellungstag verbraucht wird | «müssen» |
+
+Die Merkblätter nennen Crème pâtissière nicht einzeln. Wir ordnen sie vorsichtig den leicht verderblichen Süssspeisen zu. Willst du sie länger aufbewahren, braucht dein Betrieb eine eigene, schriftlich dokumentierte **Selbstkontrolle**, also einen geprüften Nachweis, dass das Produkt sicher bleibt.
+
+> Hygiene: Miss im Produkt, nicht nur im Kühlschrank [Q10]. Koche die Creme am Morgen und plane alle Produkte daraus für denselben Tag.
 
 ## Profiwissen
 Drei Rezepte von Profis, umgerechnet auf 1000 g Milch [Q6, Q7]:

@@ -16,7 +16,7 @@ zutaten:
     uebung: 500
     produktion: 3000
     hinweis: >-
-      nach dem Grundrezept in Stufe 1, vollständig ausgekühlt
+      nach dem Grundrezept in Stufe 1, am selben Tag gekocht und auf höchstens 5 °C gekühlt [Q10]
   - name: Butter
     uebung: 150
     produktion: 900
@@ -54,7 +54,7 @@ schritte:
       In der griesigen Masse ist die Butter zu kalt und körnig, in der flüssigen zu weich. Beides lässt sich meist über die Temperatur beheben (Erfahrung ohne Quelle).
   - titel: Verarbeiten
     text: >-
-      Sofort dressieren und danach rund 1 Stunde kühlen.
+      Sofort dressieren und danach auf höchstens 5 °C kühlen [Q10]. Nach rund 1 Stunde ist die Creme fest (eigene Festlegung).
     warum: >-
       Bei Kälte wird die Butter fest und gibt der Creme Stand.
 unterschiede_produktion:
@@ -69,12 +69,14 @@ unterschiede_produktion:
 profitipp: >-
   Rühre Praliné oder ein anderes Aroma in die Crème pâtissière, bevor die Butter dazukommt. So bleibt die Mousseline luftig.
 haltbarkeit:
-  status: offen
+  status: belegt
+  dauer: >-
+    Tagesprodukt: am Herstellungstag verbrauchen (Empfehlung für leicht verderbliche Süssspeisen) [Q10]. Längere Fristen brauchen eine eigene, dokumentierte Selbstkontrolle des Betriebs.
   kuehlung: >-
-    Für Cremen nennt ein Leitfaden im Auftrag des BLV Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020), aber keine Frist in Tagen [Q11]. Die Frist legt das Hygienekonzept deines Betriebs fest.
-  quellen: [Q11]
+    Höchstens 5 °C im Produkt, zugedeckt [Q10]. Stand es 3 Stunden ungekühlt, entsorgen [Q10].
+  quellen: [Q10]
 resteverwertung: >-
-  Als Trennschicht zwischen Biskuitböden streichen oder mit Praliné zu einer neuen Füllung aufschlagen.
+  Am selben Tag und durchgehend gekühlt: als Trennschicht zwischen Biskuitböden streichen oder mit Praliné zu einer neuen Füllung aufschlagen.
 anrichten: >-
   Mit gezackter Tülle in hohen Rosetten in den Paris-Brest spritzen. Geröstete Nüsse geben Biss, sind aber ein Allergen (Hartschalenobst). Auch Brandteig enthält Gluten, Eier und Milch.
 geschmack:
@@ -95,4 +97,4 @@ geschmack:
 allergene:
   - Eier
   - Milch
-quellen: [Q2, Q6, Q7]
+quellen: [Q2, Q6, Q7, Q10]

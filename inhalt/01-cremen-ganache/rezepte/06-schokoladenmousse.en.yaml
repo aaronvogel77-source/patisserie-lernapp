@@ -1,0 +1,120 @@
+titel: Chocolate mousse on crème anglaise
+beschreibung: >-
+  A dark mousse rounded off with milk couverture. The crème anglaise makes it silky, cocoa butter and gelatine make it firm.
+
+  Our own choices: weighed soaking water, target of 82 °C and chilling time. The ratios follow Antonio Bachour, rounded [Q6].
+ergibt:
+  uebung: >-
+    1,011.5 g, enough for about 14 portions of 70 g.
+  produktion: >-
+    4,046 g, enough for about 57 portions of 70 g.
+zutaten:
+  - name: Leaf gelatine, silver grade
+    gruppe: Gelatine mass
+    hinweis: >-
+      from pigs or cattle, weighed on the precision scale. Silver grade typically has 160 Bloom; the packet is what counts [Q15]. Fish gelatine sets differently and is an allergen. Make a test batch if you use a different gelatine.
+  - name: Water
+    gruppe: Gelatine mass
+    hinweis: >-
+      cold, is completely absorbed by the gelatine
+  - name: Whole milk
+    gruppe: Crème anglaise
+  - name: Whipping cream, 35% fat, for the crème anglaise
+    gruppe: Crème anglaise
+  - name: Egg yolk
+    gruppe: Crème anglaise
+    hinweis: >-
+      weighed without shell and egg white. Store packaged egg yolk (pasteurised) at 4 °C at most [Q10].
+  - name: Sugar
+    gruppe: Crème anglaise
+  - name: Dark couverture 66%
+    gruppe: Chocolate
+    hinweis: >-
+      finely chopped
+  - name: Milk couverture 40%
+    gruppe: Chocolate
+    hinweis: >-
+      finely chopped
+  - name: Whipping cream, 35% fat, for whipping
+    gruppe: For folding in
+    hinweis: >-
+      well chilled
+geraete:
+  - Digital scale and precision scale
+  - Small heavy-based saucepan
+  - Probe thermometer
+  - Fine sieve
+  - Stick blender with a tall jug
+  - Stand mixer with whisk attachment
+  - Rubber spatula
+schritte:
+  - titel: Prepare
+    text: >-
+      Leave the gelatine to soak in the cold water for 5 min [Q7]. Cut leaves up first and turn them once. Put both couvertures in the mixing jug. Softly whip the cream for whipping and keep it cold.
+    warum: >-
+      Once the chocolate reaches its mixing temperature, everything must be ready.
+  - titel: Cook the crème anglaise
+    text: >-
+      Heat the milk and cream. Mix the egg yolk and sugar only shortly before, temper them with the hot liquid and bring to 82 °C, stirring all the time [Q6]. Do not go above 85 °C [Q1]. Caution, risk of scalding: pour slowly and use dry cloths.
+    warum: >-
+      The egg yolk thickens the custard and later helps to combine fat and water. From 88 °C the custard mixture starts to curdle [Q1].
+  - titel: Emulsify
+    text: >-
+      Melt the gelatine mass in the hot custard. Pour through the sieve onto the couverture, wait 1 min and blend until smooth. Caution, hot: fill the jug no more than half full, switch the blender on only once it is immersed, and switch it off before you lift it out.
+    warum: >-
+      The heat melts the couverture. Blending spreads the cocoa butter in fine droplets.
+  - titel: Cool
+    text: >-
+      Cool quickly to 30 °C while stirring [Q6]. From cooking onwards: take it from 50 to 10 °C in 2 hours at most, in a layer no more than 6 cm deep, and measure how the temperature falls [Q10].
+    warum: >-
+      If it is too warm, the whipped cream loses air. If it is too cold, the cocoa butter sets into small pieces when it meets the cream [Q7].
+  - titel: Fold in
+    text: >-
+      Quickly stir in a small part of the whipped cream, then gently fold in the rest.
+    warum: >-
+      The first part evens out temperature and firmness. This keeps more air in afterwards.
+  - titel: Fill and chill
+    text: >-
+      Fill into moulds or glasses at once, cover and carry on chilling to 5 °C or below without a break [Q10]. After at least 4 hours the mousse is firm.
+    warum: >-
+      Cocoa butter and gelatine become firm. Stirring would destroy the foam now.
+unterschiede_produktion:
+  - >-
+    Instead of the small saucepan, use one with a wide base so that the crème anglaise cooks evenly.
+  - >-
+    Emulsify in part batches of 1,000 g at most, or use a tall bucket with a large stick blender.
+  - >-
+    The large chocolate mixture cools more slowly. Cool it in shallow containers in an ice bath and measure how the temperature falls [Q10]. Start whipping the cream later so that it does not stand for too long.
+  - >-
+    Fold in the whipped cream in several stages and keep reaching down to the bottom of the bowl.
+profitipp: >-
+  With the practice batch there is very little crème anglaise in the saucepan. Use a small saucepan and low heat, and measure constantly.
+haltbarkeit:
+  dauer: >-
+    Same-day product: use on the day it is made (recommendation for highly perishable desserts) [Q10]. Longer periods require the business to have its own documented self-monitoring.
+  kuehlung: >-
+    5 °C at most in the product, covered [Q10]. If it has stood unchilled for 3 hours, throw it away [Q10].
+resteverwertung: >-
+  Fill any extra mousse into small glasses at once, before it sets. Layered with leftover sponge, it becomes a second dessert for the same day.
+anrichten: >-
+  Serve as a quenelle on crisp cocoa crumble. A sharp cherry adds contrast. Crumble adds further allergens, usually gluten and milk.
+geschmack:
+  saeure: >-
+    Slightly fruity, from the cocoa.
+  suesse: >-
+    Medium, rounded by the milk couverture.
+  salz: >-
+    Barely noticeable.
+  bitterkeit: >-
+    Clear, but soft.
+  umami: >-
+    Hardly any.
+  schaerfe: >-
+    None.
+  textur: >-
+    Airy and creamy, melts slowly.
+allergene:
+  - Eggs
+  - Milk
+  - Tree nuts (traces possible in the couverture, check the label)
+  - Soya (possible as lecithin in the couverture, check the label)

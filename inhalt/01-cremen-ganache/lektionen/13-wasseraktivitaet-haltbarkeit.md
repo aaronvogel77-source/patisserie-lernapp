@@ -3,7 +3,7 @@ titel: Wasseraktivität und Haltbarkeit
 stufe: 3
 art: grundlagen
 lernziele: [haltbarkeit-einschaetzen]
-quellen: [Q5a, Q7, Q11, Q13]
+quellen: [Q5a, Q7, Q10, Q11, Q13]
 ---
 ## Merksatz
 Nicht die Menge des Wassers entscheidet über die Haltbarkeit, sondern wie viel davon frei verfügbar ist. Diesen Wert musst du messen.
@@ -30,6 +30,16 @@ Ganache wird nach dem Emulgieren nicht mehr erhitzt. Was danach hineinkommt, ble
 Besonders empfindliche Lebensmittel, in denen sich krankmachende Keime vermehren können, brauchen ein **Verbrauchsdatum** und Kühlung. Das zuständige Bundesamt, das BLV, nennt Patisseriewaren als Beispiel. Nach Ablauf darf das Produkt weder abgegeben noch verarbeitet werden, auch wenn es gut riecht und aussieht [Q11].
 
 Ein Leitfaden im Auftrag des BLV ordnet Cremen und gefüllte Patisserie bei 5 °C mit Verbrauchsdatum ein. Er nennt sie kurz bis sehr kurz haltbar, gibt aber keine Frist in Tagen an. Der Leitfaden hat den Rechtsstand 1.7.2020 und richtet sich vor allem an Hersteller verpackter Lebensmittel. Prüfe, was heute gilt [Q11].
+
+Merkblätter des Kantons Aargau werden für Betriebe konkreter [Q10]:
+- **Tagesprodukt:** Leicht verderbliche Süssspeisen am Herstellungstag verbrauchen. Das ist eine Empfehlung.
+- **Datum:** Was nicht am Herstellungstag verbraucht wird, muss das Produktionsdatum tragen.
+- **Tiefkühlen:** Nur frische Ware einfrieren und mit dem Einfrierdatum beschriften. Nach dem Auftauen das Auftaudatum notieren. Danach gelten dieselben Fristen wie bei frischer Ware.
+- **Ungekühlt:** Leicht verderbliche Ware muss nach 3 Stunden ohne Kühlung entsorgt werden.
+
+Pralinen und Schnittganache nennen die Merkblätter nicht. Ihre Haltbarkeit bleibt offen. Ruhezeiten über Nacht oder länger, wie bei der Rahmenganache, brauchen eine eigene, schriftlich dokumentierte Selbstkontrolle.
+
+Die Merkblätter stammen vom Kanton Aargau [Q10]. Für euren Betrieb ist das Amt für Lebensmittelsicherheit und Tiergesundheit Graubünden zuständig. Fragt im Zweifel dort nach.
 
 ### Wenn Feuchtigkeit wandert
 Wasser bewegt sich von der feuchten Füllung in die trockene Hülle einer Praline. Die Hülle kann dann reissen. Eine tiefere Wasseraktivität in der Füllung beugt vor [Q5a]. Auch Öl wandert: Es löst Fett aus der Hülle und führt zu grauem **Fettreif** [Q5a].

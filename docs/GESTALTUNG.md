@@ -39,6 +39,8 @@ Farben, Grössen und Abstände stehen als Variablen in `grundlage.css`. Keine Fa
 | `knopf` | `data-variante="primaer"` höchstens einmal pro Ansicht. Mehrere Knöpfe in `knopf-reihe`. |
 | `mengen-wahl` | Zwei verbundene Knöpfe; gewählt ist `aria-pressed="true"`. |
 | `sprach-wahl` | `<div role="group">` direkt in `app-kopf` mit zwei `<button>` DE und EN, gewählt ist `aria-pressed="true"`. Auf dem Handy neben dem Titel, ab 768 px ganz rechts. |
+| `gelatine-wahl` | Beschriftung über dem Feld, Felder gleich hoch. Im Druck stehen Auswahl und Wert als Text ohne Rahmen. |
+| `umgerechnet`, `umrechnung` | Zeile mit Balken links, fetter neuer Menge und Vermerk. Die Menge im Rezept steht klein darunter. Balken und Vermerk erscheinen auch im Druck. |
 | `tabelle-rahmen` | Rollt seitlich, wenn die Tabelle zu breit ist. Ein Schatten am Rand zeigt weitere Spalten an. |
 | `uebersetzung-fehlt` | Ruhige graue Angabe, `<p>` unter dem Titel oder `<span>` im Inhaltsverzeichnis. |
 | `bewertung`, `begruendung`, `brotkrumen`, `blaettern`, `timer-leiste`, `erledigt`, `folgt`, `quellen-verweis`, `tabelle-rahmen`, `sprunglink` | Aufbau siehe `docs/INHALTSFORMAT.md` unter «Klassen». |

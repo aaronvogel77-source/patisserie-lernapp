@@ -78,7 +78,7 @@ So liest du das Ergebnis: Das Wasser liegt unter 20 %, der Zucker knapp über 30
 
 Das Ergebnis hängt an der Couverture. Mit weniger Kakaobutter oder weniger fettfreiem Kakao fällt es unter die Werte von Pastry Arts. Rechne deshalb mit dem Datenblatt deiner Couverture nach.
 
-![Anteile des Rezepts an der Gesamtmasse gegen die Zielbereiche für Wasser, Zucker, Kakaobutter, Milchfett, Gesamtfett und fettfreien Kakao.](ganache-bilanz.svg "Die Rahmenganache im Vergleich mit den Zielbereichen [Q7, Q9]")
+![Anteile des Rezepts an der Gesamtmasse gegen die Zielbereiche: Wasser 18.3 %, Ziel höchstens 20 %; Zucker 30.6 %, mindestens 30 %; Kakaobutter 21.1 %, 10 bis 33 %; Milchfett 12.7 %, höchstens 15 %; Gesamtfett 33.8 %, 25 bis 40 %; fettfreier Kakao 15.6 %, 10 bis 16 %.](ganache-bilanz.svg "Die Rahmenganache im Vergleich mit den Zielbereichen [Q7, Q9, Q12, Q13]")
 
 ### Eine Ganache verbessern
 Callebaut zeigt den Weg an einer Rahmenganache mit zu viel Wasser und zu wenig Zucker [Q12]:

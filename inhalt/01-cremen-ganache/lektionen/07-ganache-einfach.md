@@ -18,7 +18,7 @@ Ganache ist eine Emulsion aus Schokolade und Rahm. Heiss übergiessen, von der M
 4. In der Mitte mit kleinen Kreisen beginnen und langsam nach aussen rühren. *Warum?* So entsteht zuerst ein kleiner, stabiler Kern. Er nimmt das übrige Fett nach und nach auf.
 5. Mit dem Stabmixer glatt mixen, ohne Luft einzuziehen. *Warum?* Feine Tröpfchen trennen sich weniger leicht.
 6. Bleiben Stücke zurück, die Masse im Wasserbad kurz und sanft erwärmen. Dabei darf kein Wasser hineinkommen. Danach nochmals mixen.
-7. Ab und zu umrühren, bis die Ganache rund 30 °C hat [Q5a]. In ein flaches Gefäss giessen, direkt mit Folie abdecken und ruhig auskühlen lassen. *Warum?* So bilden sich viele feine Fettkristalle.
+7. Ab und zu umrühren, bis die Ganache rund 30 °C hat [Q5a]. In ein flaches Gefäss giessen, direkt mit Folie abdecken und im Kühlschrank fest werden lassen. *Warum?* Beim Rühren und Abkühlen bilden sich viele feine Fettkristalle.
 
 ![Schüssel von oben: Eine Spirale führt vom glänzenden Kern in der Mitte langsam nach aussen. Darunter das Verhältnis von Schokolade zu Rahm: dunkel 2 zu 1, Milch oder weiss 2.5 zu 1 bis 3 zu 1.](ganache-emulgieren.svg "Von der Mitte aus emulgieren [Q5a]")
 
@@ -41,7 +41,7 @@ Verhältnis Schokolade zu Rahm laut einer Übersichtsarbeit, ohne Unterscheidung
 
 Milch- und weisse Schokolade geben der Ganache weniger Stand, weil ihnen fettfreie Kakaotrockenmasse ganz oder teilweise fehlt. Mehr davon macht die Ganache fester [Q5a].
 
-**Körnige Ganache:** Kakaobutter kann in verschiedenen Kristallformen erstarren. Die gewünschte stabile Form heisst **Beta-V**. Fehlen diese Kristalle, kann die Ganache körnig werden [Q5a]. Fast kochender Rahm schmilzt auch die stabilen Kristalle der Couverture. Gute Couverture allein genügt also nicht. Lass die Masse unter gelegentlichem Rühren auf rund 30 °C kommen und danach ruhig auskühlen. Der Wert stammt aus einem Versuch mit Fruchtganache [Q5a]. In Stufe 3 lernst du einen Weg, bei dem die Kristalle erhalten bleiben.
+**Körnige Ganache:** Kakaobutter kann in verschiedenen Kristallformen erstarren. Die gewünschte stabile Form heisst **Beta-V**. Fehlen diese Kristalle, kann die Ganache körnig werden [Q5a]. Fast kochender Rahm schmilzt auch die stabilen Kristalle der Couverture. Gute Couverture allein genügt also nicht. Lass die Masse unter gelegentlichem Rühren auf rund 30 °C kommen und danach ruhig fest werden. Der Wert stammt aus einem Versuch mit Fruchtganache [Q5a]. In Stufe 3 lernst du einen Weg, bei dem die Kristalle erhalten bleiben.
 
 **Getrennte Ganache:** Bringe sie auf 35 bis 40 °C (eigene Festlegung) und emulgiere sie mit dem Stabmixer [Q7]. In einem Versuch mit Fruchtganache reichten 3 min Emulgieren bei einer Endtemperatur von rund 30 °C [Q5a].
 

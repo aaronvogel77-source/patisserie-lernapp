@@ -159,6 +159,13 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Wasseraktivität (aw) | water activity (aw) | |
 | Haltbarkeit | shelf life | |
 | Verbrauchsdatum | use-by date | |
+| Tagesprodukt | same-day product | am Herstellungstag verbrauchen |
+| Selbstkontrolle | self-monitoring (documented food safety checks) | Schweizer Begriff, beim ersten Auftreten erklären |
+| HACCP-Konzept | HACCP plan | |
+| Hygienekonzept | food safety plan | |
+| Produktionsdatum | production date | |
+| Einfrierdatum, Auftaudatum | freezing date, thawing date | |
+| Merkblatt (Kanton Aargau) | guidance sheet (Canton of Aargau) | |
 | Mindesthaltbarkeitsdatum | best-before date | |
 | Hygienekonzept | food safety plan | |
 | Rosenprobe | rose test, coating the spatula | im Text beschreiben |

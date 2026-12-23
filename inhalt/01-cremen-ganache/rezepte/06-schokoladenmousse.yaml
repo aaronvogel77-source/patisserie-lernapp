@@ -13,12 +13,14 @@ ergibt:
     4046 g, reicht für etwa 57 Portionen zu 70 g.
 zutaten:
   - name: Blattgelatine Silber
+    bloom: 160
     gruppe: Gelatinemasse
     uebung: 4.5
     produktion: 18
     hinweis: >-
-      von Schwein oder Rind, auf der Feinwaage gewogen. Fischgelatine geliert anders und ist ein Allergen. Probeansatz bei anderer Gelatine.
+      von Schwein oder Rind, auf der Feinwaage gewogen. Silber hat typisch 160 Bloom, massgebend ist die Packung [Q15]. Fischgelatine geliert anders und ist ein Allergen. Probeansatz bei anderer Gelatine.
   - name: Wasser
+    gelatinewasser: true
     gruppe: Gelatinemasse
     uebung: 27
     produktion: 108
@@ -36,6 +38,8 @@ zutaten:
     gruppe: Crème anglaise
     uebung: 40
     produktion: 160
+    hinweis: >-
+      gewogen ohne Schale und Eiweiss. Aus der Packung (pasteurisiertes Eigelb) bei höchstens 4 °C lagern [Q10].
   - name: Zucker
     gruppe: Crème anglaise
     uebung: 20
@@ -87,7 +91,7 @@ schritte:
       Die Hitze schmilzt die Couverture. Das Mixen verteilt die Kakaobutter in feinen Tröpfchen.
   - titel: Abkühlen
     text: >-
-      Unter gelegentlichem Rühren auf 30 °C abkühlen [Q6].
+      Unter Rühren zügig auf 30 °C abkühlen [Q6]. Vom Kochen an gilt: 50 bis 10 °C in höchstens 2 Stunden durchlaufen, Schicht höchstens 6 cm, Verlauf messen [Q10].
     warum: >-
       Zu warm verliert der Rahm Luft. Zu kalt erstarrt die Kakaobutter am Rahm zu Stückchen [Q7].
   - titel: Unterheben
@@ -97,7 +101,7 @@ schritte:
       Der erste Teil gleicht Temperatur und Festigkeit an. So bleibt danach mehr Luft erhalten.
   - titel: Füllen und kühlen
     text: >-
-      Sofort in Formen oder Gläser füllen, abdecken und mindestens 4 Stunden kühlen.
+      Sofort in Formen oder Gläser füllen, abdecken und ohne Pause weiter auf höchstens 5 °C kühlen [Q10]. Nach mindestens 4 Stunden ist die Mousse fest (eigene Festlegung).
     warum: >-
       Kakaobutter und Gelatine werden fest. Rühren würde den Schaum jetzt zerstören.
 unterschiede_produktion:
@@ -106,18 +110,20 @@ unterschiede_produktion:
   - >-
     Zum Emulgieren in Teilmengen von höchstens 1000 g arbeiten oder einen hohen Eimer mit grossem Stabmixer verwenden.
   - >-
-    Die grosse Schokoladenmasse kühlt langsamer. Mit dem Rahmschlagen später beginnen, damit er nicht zu lange steht.
+    Die grosse Schokoladenmasse kühlt langsamer. In flachen Behältern im Eisbad abkühlen und den Verlauf messen [Q10]. Mit dem Rahmschlagen später beginnen, damit er nicht zu lange steht.
   - >-
     Rahm in mehreren Etappen unterheben und den Boden des Kessels immer wieder erfassen.
 profitipp: >-
   In der Übungsmenge ist sehr wenig Crème anglaise in der Pfanne. Nimm eine kleine Pfanne, niedrige Hitze und miss ständig.
 haltbarkeit:
-  status: offen
+  status: belegt
+  dauer: >-
+    Tagesprodukt: am Herstellungstag verbrauchen (Empfehlung für leicht verderbliche Süssspeisen) [Q10]. Längere Fristen brauchen eine eigene, dokumentierte Selbstkontrolle des Betriebs.
   kuehlung: >-
-    Für Cremen nennt ein Leitfaden im Auftrag des BLV Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020), aber keine Frist in Tagen [Q11]. Die Frist legt das Hygienekonzept deines Betriebs fest.
-  quellen: [Q11]
+    Höchstens 5 °C im Produkt, zugedeckt [Q10]. Stand es 3 Stunden ungekühlt, entsorgen [Q10].
+  quellen: [Q10]
 resteverwertung: >-
-  Überschüssige Mousse sofort in kleine Gläser füllen, bevor sie fest wird. Mit Biskuitresten geschichtet wird daraus ein zweites Dessert.
+  Überschüssige Mousse sofort in kleine Gläser füllen, bevor sie fest wird. Mit Biskuitresten geschichtet wird daraus ein zweites Dessert für denselben Tag.
 anrichten: >-
   Als Nocke auf knusprigem Kakaostreusel anrichten. Eine säuerliche Kirsche setzt den Gegenpol. Streusel bringen weitere Allergene mit, meist Gluten und Milch.
 geschmack:
@@ -140,4 +146,4 @@ allergene:
   - Milch
   - Hartschalenobst (Spuren in der Couverture möglich, Etikett prüfen)
   - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
-quellen: [Q1, Q6, Q7]
+quellen: [Q1, Q6, Q7, Q10, Q15]

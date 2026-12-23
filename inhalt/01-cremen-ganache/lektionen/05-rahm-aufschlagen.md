@@ -3,7 +3,7 @@ titel: Rahm aufschlagen
 stufe: 1
 art: technik
 lernziele: [rahm-aufschlagen]
-quellen: [Q1, Q2, Q5f, Q5g, Q6, Q7]
+quellen: [Q1, Q2, Q5f, Q5g, Q6, Q7, Q10]
 ---
 ## Merksatz
 Nur kalter Rahm mit genügend Fett hält Luft. Zum Unterheben schlägst du ihn weich, nicht steif.
@@ -28,7 +28,7 @@ Das klappt nur, wenn das Fett zum Teil fest ist. Weiches, warmes Fett stützt ni
 | Fest geschlagen | klare Spuren, die Spitze steht | dressieren, also mit dem Spritzsack aufspritzen |
 | Überschlagen | körnig, matt, gelblich | nicht unterheben; leicht überschlagenen Rahm zuerst retten |
 
-![Weich geschlagener Rahm fällt weich und eignet sich zum Unterheben. Bei fest geschlagenem Rahm steht die Spitze, er eignet sich zum Dressieren. Überschlagener Rahm ist körnig und matt. Fest wird nur Rahm mit mindestens 30 % Fett.](rahm-stufen.svg "Die Stufen beim Rahmschlagen [Q5f, Q6, Q7]")
+![Weich geschlagener Rahm fällt weich und eignet sich zum Unterheben. Bei fest geschlagenem Rahm steht die Spitze, er eignet sich zum Dressieren. Überschlagener Rahm ist körnig und matt; nicht unterheben. Fest wird nur Rahm mit mindestens 30 % Fett.](rahm-stufen.svg "Die Stufen beim Rahmschlagen [Q5f, Q6, Q7]")
 
 ### Überschlagenen Rahm verstehen
 Schlägst du zu lange, trennt sich das Fett von der Flüssigkeit, und es entsteht Butter [Q2]. Ist der Rahm erst leicht körnig, hilft es oft, flüssigen, kalten Rahm in kleinen Mengen von Hand einzurühren, bis er wieder glatt ist. Diese Rettung ist Erfahrung ohne Quelle. Ist schon Butter da, hilft sie nicht mehr.
@@ -38,7 +38,7 @@ Beim **Unterheben** ziehst du die Masse mit dem Gummischaber von unten nach oben
 
 > Warnung: Verwende keinen Rahm, der flüssig eingefroren war. Das Eis beschädigt die Hüllen der Fettkügelchen. Erhitzt du den Rahm später, setzt sich Fett ab [Q7].
 
-> Hygiene: Kühltemperatur und Haltbarkeit von Schlagrahm sind in unseren Quellen noch nicht belegt und bleiben offen. Es gilt das Hygienekonzept deines Betriebs.
+> Hygiene: Rahm gehört zu den gekühlten Milchprodukten: höchstens 5 °C im Produkt (Empfehlung) [Q10]. Geschlagenen Rahm nennen die Merkblätter nicht einzeln. Wir behandeln ihn vorsichtig als Tagesprodukt. Schlage nur so viel, wie du sofort brauchst.
 
 ## Profiwissen
 - Mindestens 30 % Fett sind nötig, damit ein fester Schaum entsteht [Q5f]. Rahm mit 35 bis 40 % Fett schlägt schnell und gibt gutes Volumen. Rahm mit rund 20 % Fett eignet sich schlecht [Q7]. Ein Lehrbuch setzt die Grenze höher, bei 32 bis 36 % [Q2]. Für die Arbeit heisst das: Mit Rahm von 35 % bist du auf der sicheren Seite.

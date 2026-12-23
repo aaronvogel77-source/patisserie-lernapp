@@ -5,7 +5,7 @@ status: entwurf
 beschreibung: >-
   Die Grundcreme der Patisserie: Milch, Eigelb, Zucker und Maisstärke, glatt gekocht. Sie füllt Eclairs und Törtchen und ist die Basis für Diplomat und Mousseline.
 
-  Eigene Festlegungen: Maisstärke, Vanillemenge, 1 min Kochzeit und 2 Stunden Kühlzeit. Die übrigen Mengen liegen im Bereich dreier Profirezepte [Q6, Q7].
+  Eigene Festlegungen: Maisstärke, Vanillemenge, 1 min Kochzeit. Die übrigen Mengen liegen im Bereich dreier Profirezepte [Q6, Q7].
 ergibt:
   uebung: >-
     745 g Einwaage, reicht für etwa 15 Törtchen mit 45 g Füllung. Durch Verdampfen wird es weniger.
@@ -25,7 +25,7 @@ zutaten:
     uebung: 100
     produktion: 600
     hinweis: >-
-      gekühlt, gewogen ohne Schale und Eiweiss
+      gekühlt, gewogen ohne Schale und Eiweiss. Aus der Packung (pasteurisiertes Eigelb) bei höchstens 4 °C lagern [Q10].
   - name: Vanillepaste
     uebung: 5
     produktion: 30
@@ -36,6 +36,7 @@ geraete:
   - Digitalwaage
   - Pfanne mit dickem Boden
   - Schwingbesen und Gummischaber
+  - Einstechthermometer
   - Feines Sieb
   - Flaches Blech und Klarsichtfolie
 schritte:
@@ -66,9 +67,9 @@ schritte:
       Maisstärke bindet erst beim Siedepunkt vollständig [Q2]. Das Köcheln nimmt ihr den Stärkegeschmack, zu lange Hitze macht die Creme aber wieder dünn [Q1]. Ohne Rühren setzt sie am Boden an.
   - titel: Ausbreiten und abdecken
     text: >-
-      Creme durch das Sieb auf ein flaches Blech streichen. Folie direkt auf die Oberfläche legen und sofort kühlen [Q7]. Rund 2 Stunden durchkühlen lassen.
+      Creme durch das Sieb auf ein flaches Blech streichen. Folie direkt auf die Oberfläche legen und sofort kühlen [Q7]. Die Schicht ist höchstens 6 cm hoch. Den Bereich von 50 bis 10 °C in höchstens 2 Stunden durchlaufen, mit dem Thermometer messen und die Zeit notieren [Q10]. Weiterkühlen, bis die Creme höchstens 5 °C hat.
     warum: >-
-      In dünner Schicht kühlt sie schneller. Ohne Luftkontakt gibt es keine Haut.
+      In dünner Schicht kühlt sie schneller. Zwischen 50 und 10 °C soll sie nur kurz bleiben, weil sich Keime in der Wärme rasch vermehren. Ohne Luftkontakt gibt es keine Haut.
   - titel: Glatt rühren
     text: >-
       Die kalte Creme vor dem Verwenden mit dem Schwingbesen glatt rühren.
@@ -80,16 +81,18 @@ unterschiede_produktion:
   - >-
     Kochkessel mit Rührwerk verwenden. In einer grossen Pfanne setzt die Creme von Hand gerührt schnell an.
   - >-
-    Creme auf mehrere flache Bleche verteilen und im Schnellkühler kühlen. Ein tiefer Behälter kühlt in der Mitte zu langsam.
+    Creme auf mehrere flache Bleche verteilen und im Schnellkühler kühlen, Schicht höchstens 6 cm. Den Temperaturverlauf messen und in die Rezeptur aufnehmen [Q10].
 profitipp: >-
   Pfanne vor dem Einfüllen der Milch mit kaltem Wasser ausspülen und nicht abtrocknen. Die Milch setzt weniger an.
 haltbarkeit:
-  status: offen
+  status: belegt
+  dauer: >-
+    Tagesprodukt: am Herstellungstag verbrauchen (Empfehlung für leicht verderbliche Süssspeisen) [Q10]. Längere Fristen brauchen eine eigene, dokumentierte Selbstkontrolle des Betriebs.
   kuehlung: >-
-    Für Cremen nennt ein Leitfaden im Auftrag des BLV Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020), aber keine Frist in Tagen [Q11]. Die Frist legt das Hygienekonzept deines Betriebs fest.
-  quellen: [Q11]
+    Höchstens 5 °C im Produkt, zugedeckt [Q10]. Stand es 3 Stunden ungekühlt, entsorgen [Q10].
+  quellen: [Q10]
 resteverwertung: >-
-  Kleine Reste glatt rühren und als Unterlage in Fruchttörtchen oder in Blätterteiggebäck mitbacken. Nur Creme verwenden, die nach dem Hygienekonzept deines Betriebs noch einwandfrei ist.
+  Kleine Reste glatt rühren und als Unterlage in Fruchttörtchen oder in Blätterteiggebäck mitbacken. Nur am Herstellungstag und nur Creme verwenden, die durchgehend gekühlt war. Auch das Gebäck ist ein Tagesprodukt.
 anrichten: >-
   Mit glatter Tülle in einen Törtchenboden spritzen und mit säuerlichen Früchten wie Himbeeren belegen. Die Creme bleibt am Rand sichtbar. Der Teigboden bringt weitere Allergene mit, meist Gluten.
 geschmack:
@@ -110,4 +113,4 @@ geschmack:
 allergene:
   - Eier
   - Milch
-quellen: [Q1, Q2, Q6, Q7]
+quellen: [Q1, Q2, Q6, Q7, Q10]

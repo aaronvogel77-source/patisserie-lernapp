@@ -1,0 +1,118 @@
+titel: Vanilla bavarois
+beschreibung: >-
+  A crème anglaise with gelatine, lightened with softly whipped cream. Use it to practise the mixing temperature.
+
+  Our own choices: vanilla, 200 Bloom, target of 82 °C and chilling time. The ratios follow Aurélien Decaix, whose recipe heats to 85 °C and gives no Bloom value [Q7].
+ergibt:
+  uebung: >-
+    595 g, enough for about 8 portions of 70 g.
+  produktion: >-
+    4,760 g, enough for about 68 portions of 70 g.
+zutaten:
+  - name: Gelatine, 200 Bloom
+    gruppe: Gelatine mass
+    hinweis: >-
+      from pigs or cattle, weighed on the precision scale. Fish gelatine sets differently and is an allergen. Make a test batch if you use a different gelatine.
+  - name: Water
+    gruppe: Gelatine mass
+    hinweis: >-
+      cold, is completely absorbed by the gelatine
+  - name: Whole milk
+    gruppe: Crème anglaise
+  - name: Whipping cream, 35% fat, for the crème anglaise
+    gruppe: Crème anglaise
+  - name: Egg yolk
+    gruppe: Crème anglaise
+    hinweis: >-
+      weighed without shell and egg white. Store packaged egg yolk (pasteurised) at 4 °C at most [Q10].
+  - name: Sugar
+    gruppe: Crème anglaise
+  - name: Vanilla paste
+    gruppe: Crème anglaise
+  - name: Whipping cream, 35% fat, for whipping
+    gruppe: For folding in
+    hinweis: >-
+      well chilled
+geraete:
+  - Digital scale and precision scale
+  - Heavy-based saucepan
+  - Probe thermometer
+  - Fine sieve
+  - Stand mixer with whisk attachment
+  - Rubber spatula
+  - Moulds
+  - Ice bath
+schritte:
+  - titel: Soak the gelatine
+    text: >-
+      Leave the gelatine to soak in the cold water for 5 min [Q7]. Cut leaves up first and turn them once, until all the water has been absorbed.
+    warum: >-
+      Soaked gelatine later melts in the hot custard without lumps.
+  - titel: Whip the cream
+    text: >-
+      Softly whip the cream for folding in and keep it cold.
+    warum: >-
+      There is no time for this later. Soft cream mixes in gently.
+  - titel: Heat the milk and cream
+    text: >-
+      Heat the milk, the cream for the crème anglaise and the vanilla. Only mix the egg yolk and sugar when the milk is almost hot.
+    warum: >-
+      Heat releases the vanilla flavour. If egg yolk stands with sugar for long, hard little grains form.
+  - titel: Cook the crème anglaise
+    text: >-
+      Stir the hot liquid into the egg yolk, return it to the saucepan and heat to 82 °C, stirring all the time. Do not go above 85 °C [Q1, Q7]. Caution, risk of scalding: pour slowly and use dry cloths.
+    warum: >-
+      Between 80 and 85 °C the mixture thickens, from 88 °C it starts to curdle [Q1].
+  - titel: Pass onto the gelatine
+    text: >-
+      Pour through the sieve onto the gelatine mass at once and stir until it has melted.
+    warum: >-
+      The custard stops cooking, and the remaining heat melts the gelatine.
+  - titel: Cool
+    text: >-
+      Cool quickly to 28 °C in an ice bath while stirring [Q7]. From cooking onwards: take it from 50 to 10 °C in 2 hours at most, in a layer no more than 6 cm deep, and measure how the temperature falls [Q10].
+    warum: >-
+      If it is warmer, the whipped cream loses air. If it is colder, the gelatine starts to set.
+  - titel: Fold in the whipped cream and fill
+    text: >-
+      Fold in the whipped cream in stages. Fill into shallow moulds at once, cover and carry on chilling to 5 °C or below without a break [Q10]. After at least 4 hours the bavarois is firm.
+    warum: >-
+      The first part loosens the custard, the rest keeps its volume. The custard is still warm on purpose when you mix, so work quickly.
+unterschiede_produktion:
+  - >-
+    Stored heat keeps the crème anglaise cooking for longer. Take it off the hob earlier and pass it through the sieve at once.
+  - >-
+    Use a large saucepan or a cooking kettle with stirrer for the crème anglaise.
+  - >-
+    To cool, use a shallow container in the ice bath and measure in several places. Use a blast chiller for the filled moulds.
+  - >-
+    Large moulds take longer to set. Check a test piece before turning out.
+profitipp: >-
+  Dip the mould very briefly in warm water before turning out. The outer layer melts and the bavarois slides out.
+haltbarkeit:
+  dauer: >-
+    Same-day product: use on the day it is made (recommendation for highly perishable desserts) [Q10]. Longer periods require the business to have its own documented self-monitoring.
+  kuehlung: >-
+    5 °C at most in the product, covered [Q10]. If it has stood unchilled for 3 hours, throw it away [Q10].
+resteverwertung: >-
+  Cut leftovers into cubes, layer them in a glass with fruit and sponge and serve on the same day. Do not melt bavarois that contains whipped cream and whip it again.
+anrichten: >-
+  Turn out and place in the centre of the plate. Pour fruit sauce beside it so that the pale surface stays clean.
+geschmack:
+  saeure: >-
+    Hardly any. A berry sauce adds freshness.
+  suesse: >-
+    Restrained, so that sweet accompaniments suit it.
+  salz: >-
+    Barely noticeable.
+  bitterkeit: >-
+    None.
+  umami: >-
+    Very slight, from the egg yolk.
+  schaerfe: >-
+    None.
+  textur: >-
+    Airy, tender, melting, with a clean cut.
+allergene:
+  - Eggs
+  - Milk

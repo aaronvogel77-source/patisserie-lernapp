@@ -1,0 +1,97 @@
+titel: Crème pâtissière
+beschreibung: >-
+  The basic custard of the pastry kitchen: milk, egg yolk, sugar and cornflour, cooked until smooth. It fills eclairs and tartlets and is the base for diplomat cream and mousseline cream.
+
+  Our own choices: cornflour, quantity of vanilla, 1 min boiling time. The other quantities lie within the range of three professional recipes [Q6, Q7].
+ergibt:
+  uebung: >-
+    745 g ingredient weight, enough for about 15 tartlets with 45 g filling. Evaporation reduces the final weight.
+  produktion: >-
+    4,470 g ingredient weight, enough for about 90 tartlets with 45 g filling. Evaporation reduces the final weight.
+zutaten:
+  - name: Whole milk
+  - name: Sugar
+  - name: Cornflour
+  - name: Egg yolk
+    hinweis: >-
+      chilled, weighed without shell and egg white. Store packaged egg yolk (pasteurised) at 4 °C at most [Q10].
+  - name: Vanilla paste
+geraete:
+  - Digital scale
+  - Heavy-based saucepan
+  - Whisk and rubber spatula
+  - Probe thermometer
+  - Fine sieve
+  - Shallow tray and cling film
+schritte:
+  - titel: Heat the milk
+    text: >-
+      Keep back about a tenth of the milk, cold. Heat the rest of the milk with the vanilla paste in the saucepan until small bubbles rise at the edge.
+    warum: >-
+      Heat spreads the vanilla flavour. Hot milk shortens the time on the hob, when the custard could catch.
+  - titel: Mix the sugar and cornflour
+    text: >-
+      Mix the sugar and cornflour dry with the whisk [Q1].
+    warum: >-
+      The sugar separates the starch granules, so fewer lumps form.
+  - titel: Stir in the egg yolk
+    text: >-
+      Add the egg yolk and the cold milk only when the rest of the milk is hot [Q7]. Stir until smooth at once.
+    warum: >-
+      If egg yolk is left standing with sugar, the sugar draws water out of it and hard little grains form. The cold milk loosens the mixture, which would otherwise be very stiff.
+  - titel: Temper the egg yolk
+    text: >-
+      Pour part of the hot milk into the egg yolk mixture while stirring. Then return everything to the saucepan [Q7].
+    warum: >-
+      The egg yolk warms up slowly and does not curdle into threads.
+  - titel: Boil
+    text: >-
+      Stir vigorously over medium heat until the custard thickens and the first bubbles rise. From then on, boil for another 1 min while stirring vigorously. Move the whisk through the corners of the saucepan too. Caution: the boiling custard spits and sticks to the skin. Use a long whisk and dry cloths.
+    warum: >-
+      Cornflour only thickens fully at boiling point [Q2]. Simmering removes its starchy taste, but heating for too long makes the custard thin again [Q1]. Without stirring, it catches on the base.
+  - titel: Spread out and cover
+    text: >-
+      Pass the custard through the sieve onto a shallow tray. Press cling film directly onto the surface and chill at once [Q7]. The layer is no more than 6 cm deep. Take it from 50 to 10 °C in 2 hours at most, measure with the thermometer and write down the time [Q10]. Carry on chilling until the pastry cream is at 5 °C or below.
+    warum: >-
+      It cools faster in a thin layer. It should only spend a short time between 50 and 10 °C, because germs multiply quickly in the warmth. Without contact with air, no skin forms.
+  - titel: Stir until smooth
+    text: >-
+      Before use, stir the cold pastry cream with the whisk until smooth.
+    warum: >-
+      A firm gel has formed during cooling. Stirring makes it supple again.
+unterschiede_produktion:
+  - >-
+    The milk takes much longer to boil. So only mix the egg yolk mixture when the milk is almost hot.
+  - >-
+    Use a cooking kettle with stirrer. In a large saucepan, custard stirred by hand catches quickly.
+  - >-
+    Spread the pastry cream over several shallow trays and cool it in the blast chiller, in a layer no more than 6 cm deep. Measure how the temperature falls and record it in the recipe [Q10].
+profitipp: >-
+  Rinse the saucepan with cold water before you pour in the milk, and do not dry it. The milk catches less.
+haltbarkeit:
+  dauer: >-
+    Same-day product: use on the day it is made (recommendation for highly perishable desserts) [Q10]. Longer periods require the business to have its own documented self-monitoring.
+  kuehlung: >-
+    5 °C at most in the product, covered [Q10]. If it has stood unchilled for 3 hours, throw it away [Q10].
+resteverwertung: >-
+  Stir small leftovers until smooth and bake them as a base layer in fruit tartlets or puff pastries. Only on the day it is made, and only pastry cream that has been kept chilled throughout. The baked pastries are a same-day product too.
+anrichten: >-
+  Pipe into a tart case with a plain nozzle and top with sharp fruit such as raspberries. Leave the pastry cream visible at the edge. The tart case adds further allergens, usually gluten.
+geschmack:
+  saeure: >-
+    Hardly any. Sharp fruit balances this.
+  suesse: >-
+    Medium, round and milky.
+  salz: >-
+    Barely noticeable, only from the milk and egg.
+  bitterkeit: >-
+    None.
+  umami: >-
+    Very slight, from the egg yolk.
+  schaerfe: >-
+    None.
+  textur: >-
+    Smooth, dense, creamy. Firm when cold, supple after stirring.
+allergene:
+  - Eggs
+  - Milk

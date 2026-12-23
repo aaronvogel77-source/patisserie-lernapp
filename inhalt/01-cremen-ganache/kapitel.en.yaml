@@ -1,0 +1,63 @@
+titel: Creams and ganache
+beschreibung: >-
+  From your first crème pâtissière to a balanced framed ganache. First you learn how starch, egg, fat and gelatine work. Then you put this knowledge to use in recipes.
+lernziele:
+  - id: zutaten-erklaeren
+    text: I can explain what cream, milk, egg yolk, sugar, starch and couverture do in a custard or cream filling.
+  - id: staerke-verstehen
+    text: I can explain why a custard with starch thickens when heated and sets when it cools.
+  - id: eigerinnung-steuern
+    text: I can control an egg custard with a thermometer and recognise when the egg yolk curdles.
+  - id: emulsion-verstehen
+    text: I can explain what an emulsion is and why it splits.
+  - id: rahm-aufschlagen
+    text: I can whip cream softly or to firm peaks and choose the right stage for the purpose.
+  - id: creme-patissiere-kochen
+    text: I can cook a smooth crème pâtissière and cover it correctly.
+  - id: ganache-herstellen
+    text: I can make a simple dark ganache with a glossy, smooth texture.
+  - id: gelatine-einsetzen
+    text: I can soak and melt gelatine and stir it into a mixture without lumps.
+  - id: cremen-ableiten
+    text: I can turn crème pâtissière into diplomat cream and mousseline cream and explain the difference.
+  - id: bavaroise-mousse-herstellen
+    text: I can make bavarois, chocolate mousse and crémeux and give the reason for each mixing temperature.
+  - id: ganache-aufschlagen
+    text: I can prepare a white ganache, chill it and whip it cold.
+  - id: ganache-bilanzieren
+    text: I can break a ganache down into its components and compare them with the target ranges.
+  - id: haltbarkeit-einschaetzen
+    text: I can explain what water activity means and why I have to test the shelf life myself.
+  - id: staerke-waehlen
+    text: I can choose a starch by how it thickens and how it behaves when chilled, and I can plan a comparison test.
+geraete:
+  - name: Digital scale
+    wozu: to weigh all ingredients in grams
+  - name: Precision scale that shows tenths of a gram
+    wozu: to weigh gelatine and vanilla accurately
+  - name: Probe thermometer
+    wozu: to control egg custards, ganache and mixing temperatures
+  - name: Heavy-based saucepan
+    wozu: to heat milk and custards evenly
+  - name: Induction hob
+    wozu: to adjust the heat quickly and precisely
+  - name: Whisk and rubber spatula
+    wozu: to stir, fold in and scrape the base of the saucepan
+  - name: Stand mixer with whisk attachment
+    wozu: to whip cream, butter and ganache
+  - name: Stick blender with a tall jug
+    wozu: to emulsify ganache and crémeux
+  - name: Fine sieve
+    wozu: to pass custards, which means pressing them through the sieve
+  - name: Shallow trays and cling film
+    wozu: to cool custards quickly and cover them directly
+  - name: Blast chiller
+    wozu: to chill larger quantities quickly
+  - name: Cooking kettle with stirrer
+    wozu: to cook production batches without them catching on the base
+  - name: Tempering machine or bain-marie
+    wozu: to temper couverture and warm mixtures gently
+  - name: Ganache frame and guitar cutter
+    wozu: to cut ganache into even pieces (level 3)
+  - name: Water activity meter
+    wozu: to assess the shelf life of a ganache (level 3)

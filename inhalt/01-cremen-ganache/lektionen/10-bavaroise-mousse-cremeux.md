@@ -4,7 +4,7 @@ stufe: 2
 art: technik
 lernziele: [bavaroise-mousse-herstellen, eigerinnung-steuern]
 videos: [V3, V4]
-quellen: [Q1, Q5h, Q6, Q7, Q11]
+quellen: [Q1, Q5h, Q6, Q7, Q10]
 ---
 ## Merksatz
 Alle drei beginnen mit einer Eiercreme. Beim Mischen entscheidet die Temperatur: zu warm verliert Luft, zu kalt gibt Klümpchen.
@@ -38,7 +38,7 @@ Ein **Crémeux** ist dicht und seidig. Eine **Mousse** ist luftig. Die Bavaroise
 
 > Warnung: Heisse Masse kann beim Mixen herausspritzen. Den Becher höchstens zur Hälfte füllen, den Stabmixer erst eingetaucht einschalten und vor dem Herausziehen ausschalten.
 
-> Hygiene: Halte die warme Phase kurz und kühle nicht in tiefen Behältern. Ein Leitfaden im Auftrag des Bundes nennt für Cremen Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020) [Q11]. Eine Frist in Tagen steht nicht darin; sie legt das Hygienekonzept deines Betriebs fest. Die Anforderungen beim schwachen Erhitzen von Eigelb sind noch nicht belegt.
+> Hygiene: Halte die warme Phase kurz und kühle nicht in tiefen Behältern. Die Masse ist beim Mischen absichtlich noch rund 30 °C warm. Arbeite zügig und kühle danach sofort weiter: 50 bis 10 °C in höchstens 2 Stunden, Schicht höchstens 6 cm [Q10]. Behandle das Produkt als Tagesprodukt: zugedeckt bei höchstens 5 °C lagern und am Herstellungstag verbrauchen [Q10]. Alle Regeln stehen in der Lektion «Crème pâtissière kochen».
 
 ## Profiwissen
 Mischtemperaturen aus einzelnen Profirezepten:

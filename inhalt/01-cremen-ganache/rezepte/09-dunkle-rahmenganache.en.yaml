@@ -1,0 +1,119 @@
+titel: Dark framed ganache
+beschreibung: >-
+  A balanced ganache for pouring into a frame and cutting. The worked example for this recipe is in the lesson “Balancing a ganache”.
+
+  A trial batch is still to be made: this recipe has never been produced, and its water activity has not been measured.
+
+  Our own choices: derived from an example in Pastry Arts and the target ranges [Q7, Q9, Q12]. More couverture and cream (35% instead of 30% fat), no skimmed milk, less glucose syrup, invert sugar, dextrose and butter. The cream temperature, frame size and density are assumptions.
+ergibt:
+  uebung: >-
+    1,000 g for one frame, about 100 pieces of 10 g, each about 29 x 29 mm and 10 mm high.
+  produktion: >-
+    4,000 g for four frames, about 400 pieces of 10 g.
+zutaten:
+  - name: Dark couverture 64%
+    hinweis: >-
+      liquid and tempered when the cream is added
+  - name: Whipping cream, 35% fat
+  - name: Glucose syrup DE 42
+  - name: Invert sugar
+  - name: Dextrose
+  - name: Anhydrous butterfat
+    hinweis: >-
+      butter with the water removed, soft
+geraete:
+  - Digital scale
+  - Saucepan
+  - Tempering machine or bain-marie
+  - Stick blender
+  - Tall mixing jug that holds at least 2,000 g
+  - Probe thermometer
+  - Ganache frame, suggested size about 29 x 29 cm inside and 10 mm high, on a plastic sheet
+  - Offset palette knife
+  - Guitar cutter
+  - Water activity meter
+schritte:
+  - titel: Prepare the frame
+    text: >-
+      Place the frame on a smooth, clean plastic sheet. One practice batch fits into about 29 x 29 cm at a height of 10 mm. For other sizes, convert the quantity as shown in the lesson “Balancing a ganache”.
+    warum: >-
+      The ganache has to be poured straight after emulsifying, while it still flows.
+  - titel: Temper the couverture
+    text: >-
+      Melt the couverture and temper it according to the manufacturer's instructions. Keep it liquid and tempered until the cream is ready. You will learn tempering in the chapter on chocolate.
+    warum: >-
+      Tempered couverture contains many stable fat crystals of the beta V form. They are the seed for a fine, firm texture.
+  - titel: Heat the cream and sugars
+    text: >-
+      Heat the cream, glucose syrup, invert sugar and dextrose while stirring until the cream almost boils. Caution, risk of scalding: pour slowly and use dry cloths.
+    warum: >-
+      All the sugars dissolve. Undissolved crystals make the ganache gritty.
+  - titel: Cool the cream
+    text: >-
+      Cool the cream to 32 to 35 °C while stirring (our own choice). Measure again immediately before mixing.
+    warum: >-
+      A review article gives 40 °C for industry [Q5a]. In our quantity, the mixture would then be at about 36 °C (rough calculation). The stable crystals already melt at about 33 to 34 °C (trade knowledge, no source). Without them, the ganache can turn grainy [Q5a].
+  - titel: Emulsify
+    text: >-
+      Add the cream to the couverture in stages and stir from the centre. Blend briefly with the stick blender until smooth, without drawing in air, and measure in between. The mixture should not rise above 33 °C. Work in the soft butterfat last, until the mixture is glossy. Fill the jug no more than half full and only switch the blender on when it is immersed.
+    warum: >-
+      Small amounts are easier to spread finely. The butterfat goes into an emulsion that is already stable. Too much fat at the start can make it split.
+  - titel: Bring to pouring temperature
+    text: >-
+      Do not carry on blending. Let it come to about 30 °C, stirring now and then, then blend again briefly. This value comes from an experiment with fruit ganache [Q5a]. If the mixture thickens before that, pour it at once.
+    warum: >-
+      The stick blender warms the mixture rather than cooling it. At about 30 °C it still flows, and the crystals survive better.
+  - titel: Pour
+    text: >-
+      Pour into the frame, smooth with the offset palette knife and press cling film directly onto the surface.
+    warum: >-
+      An even layer gives pieces of equal weight. The film protects against air.
+  - titel: Leave to crystallise
+    text: >-
+      Leave to rest at about 16 °C until a piece from the edge can be cut cleanly. A review article shows that ganache crystallises at this temperature over hours to several days [Q5a]. Check for the first time after one night. This information is only about texture, not about safety. Until the water activity has been measured, the trial batch is for testing only and is not supplied to anyone. This resting time is only possible with documented self-monitoring by the business. The food safety plan sets how long the ganache may stand unchilled.
+    warum: >-
+      The fat only builds its network slowly. If you cut the ganache too early, it smears. This is why a short chilling time on the same day does not replace this rest.
+  - titel: Cut and measure
+    text: >-
+      Cut with the guitar cutter. From every new batch, take a sample from the middle and measure its water activity.
+    warum: >-
+      Only measuring shows how free the water is. The balance alone is not enough for this.
+unterschiede_produktion:
+  - >-
+    Have four frames ready. The mixture thickens in the jug while you pour.
+  - >-
+    Emulsify in part batches of 1,000 g at most, one for each frame. The jug should hold at least twice as much.
+  - >-
+    Heat the cream for all part batches together, then keep it warm at 32 to 35 °C. Measure for each part batch before mixing.
+  - >-
+    Keep the couverture ready in a tempering machine. By hand, it is difficult to keep a large quantity even.
+  - >-
+    For every batch, write down the date, quantities, temperature and water activity.
+profitipp: >-
+  Weigh the first filling of your frame and write the weight on the frame. Next time you will get the right layer height straight away.
+haltbarkeit:
+  kuehlung: >-
+    Store airtight. Chilling at 4 ± 1 °C slows the growth of microorganisms [Q5a]. The information sheets from the Canton of Aargau do not mention ganache for cutting. Only set the shelf life once the recipe has been tested.
+resteverwertung: >-
+  Chop edge pieces finely and fold them into a brownie batter. Only use pieces from a batch that has been tested.
+anrichten: >-
+  Enrobe the pieces with couverture and decorate them with a fine fork mark. Enrobing follows in the chapter on chocolate.
+geschmack:
+  saeure: >-
+    Slight, depending on the origin of the cocoa.
+  suesse: >-
+    Medium, clearer than in the simple ganache.
+  salz: >-
+    None added.
+  bitterkeit: >-
+    Strong, rounded by the sugar and milk fat.
+  umami: >-
+    Hardly any.
+  schaerfe: >-
+    None.
+  textur: >-
+    Firm enough to slice, tender, melts cleanly.
+allergene:
+  - Milk
+  - Tree nuts (traces possible in the couverture, check the label)
+  - Soya (possible as lecithin in the couverture, check the label)

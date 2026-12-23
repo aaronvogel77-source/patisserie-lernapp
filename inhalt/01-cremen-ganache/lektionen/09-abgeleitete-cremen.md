@@ -3,7 +3,7 @@ titel: Diplomat und Mousseline ableiten
 stufe: 2
 art: technik
 lernziele: [cremen-ableiten]
-quellen: [Q2, Q5h, Q6, Q7, Q11]
+quellen: [Q2, Q5h, Q6, Q7, Q10]
 ---
 ## Merksatz
 Eine Grundcreme, zwei Richtungen: Rahm und Gelatine machen sie leicht, Butter macht sie fest und reich.
@@ -32,7 +32,7 @@ Wirkt die Mousseline griesig, ist die Masse meist zu kalt. Wärme den Kessel aus
 
 > Tipp: Rühre Aromen wie Praliné in die Grundcreme, bevor Rahm oder Butter dazukommt. So musst du die fertige Creme weniger bearbeiten.
 
-> Hygiene: Halte die warme Phase kurz. Stelle alles bereit, bevor du die Creme erwärmst, und kühle danach sofort in flachen Behältern. Ein Leitfaden im Auftrag des Bundes nennt für Cremen Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020) [Q11]. Eine Frist in Tagen steht nicht darin; sie legt das Hygienekonzept deines Betriebs fest.
+> Hygiene: Halte die warme Phase kurz. Stelle alles bereit, bevor du die Creme erwärmst, und kühle danach sofort in flachen Behältern. Behandle das Produkt als Tagesprodukt: zugedeckt bei höchstens 5 °C lagern und am Herstellungstag verbrauchen [Q10]. Alle Regeln stehen in der Lektion «Crème pâtissière kochen». Auch die Crème pâtissière dafür kochst du am selben Tag.
 
 ## Profiwissen
 **Diplomat, Beispiel von Shimrit Druskin:** gleich viel Crème pâtissière und Rahm, dazu rund 1.0 % Gelatine mit 250 Bloom. Der Rahm hat 38 bis 42 % Fett, und die Creme ist beim Unterheben 26 bis 32 °C warm [Q7].

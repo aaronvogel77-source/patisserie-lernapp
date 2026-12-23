@@ -13,12 +13,14 @@ ergibt:
     4760 g, reicht für etwa 68 Portionen zu 70 g.
 zutaten:
   - name: Gelatine, 200 Bloom
+    bloom: 200
     gruppe: Gelatinemasse
     uebung: 6
     produktion: 48
     hinweis: >-
       von Schwein oder Rind, auf der Feinwaage gewogen. Fischgelatine geliert anders und ist ein Allergen. Probeansatz bei anderer Gelatine.
   - name: Wasser
+    gelatinewasser: true
     gruppe: Gelatinemasse
     uebung: 36
     produktion: 288
@@ -36,6 +38,8 @@ zutaten:
     gruppe: Crème anglaise
     uebung: 50
     produktion: 400
+    hinweis: >-
+      gewogen ohne Schale und Eiweiss. Aus der Packung (pasteurisiertes Eigelb) bei höchstens 4 °C lagern [Q10].
   - name: Zucker
     gruppe: Crème anglaise
     uebung: 25
@@ -90,32 +94,34 @@ schritte:
       Die Creme gart nicht weiter, und die Resthitze schmilzt die Gelatine.
   - titel: Abkühlen
     text: >-
-      Im Eisbad unter Rühren auf 28 °C abkühlen [Q7].
+      Im Eisbad unter Rühren zügig auf 28 °C abkühlen [Q7]. Vom Kochen an gilt: 50 bis 10 °C in höchstens 2 Stunden durchlaufen, Schicht höchstens 6 cm, Verlauf messen [Q10].
     warum: >-
       Wärmer verliert der Rahm Luft. Kälter beginnt die Gelatine zu stocken.
   - titel: Rahm unterheben und füllen
     text: >-
-      Rahm in Teilen unterheben. Sofort in Formen füllen, abdecken und mindestens 4 Stunden kühlen, bis die Bavaroise fest ist.
+      Rahm in Teilen unterheben. Sofort in flache Formen füllen, abdecken und ohne Pause weiter auf höchstens 5 °C kühlen [Q10]. Nach mindestens 4 Stunden ist die Bavaroise fest (eigene Festlegung).
     warum: >-
-      Der erste Teil lockert die Creme, der Rest behält sein Volumen.
+      Der erste Teil lockert die Creme, der Rest behält sein Volumen. Beim Mischen ist die Creme absichtlich noch warm, darum zügig arbeiten.
 unterschiede_produktion:
   - >-
     Die Crème anglaise gart durch gespeicherte Hitze länger nach. Früher vom Herd nehmen und sofort passieren.
   - >-
     Für die Crème anglaise eine grosse Pfanne oder einen Kochkessel mit Rührwerk verwenden.
   - >-
-    Zum Abkühlen einen flachen Behälter im Eisbad verwenden und an mehreren Stellen messen.
+    Zum Abkühlen einen flachen Behälter im Eisbad verwenden und an mehreren Stellen messen. Für die gefüllten Formen einen Schnellkühler einsetzen.
   - >-
     Grosse Formen brauchen länger bis zum Gelieren. Vor dem Stürzen ein Probestück prüfen.
 profitipp: >-
   Tauche die Form vor dem Stürzen ganz kurz in warmes Wasser. Die äusserste Schicht schmilzt, und die Bavaroise gleitet heraus.
 haltbarkeit:
-  status: offen
+  status: belegt
+  dauer: >-
+    Tagesprodukt: am Herstellungstag verbrauchen (Empfehlung für leicht verderbliche Süssspeisen) [Q10]. Längere Fristen brauchen eine eigene, dokumentierte Selbstkontrolle des Betriebs.
   kuehlung: >-
-    Für Cremen nennt ein Leitfaden im Auftrag des BLV Lagerung bei 5 °C und ein Verbrauchsdatum (Rechtsstand 1.7.2020), aber keine Frist in Tagen [Q11]. Die Frist legt das Hygienekonzept deines Betriebs fest.
-  quellen: [Q11]
+    Höchstens 5 °C im Produkt, zugedeckt [Q10]. Stand es 3 Stunden ungekühlt, entsorgen [Q10].
+  quellen: [Q10]
 resteverwertung: >-
-  Reste würfeln und mit Früchten und Biskuit im Glas schichten. Geschlagene Bavaroise nicht nochmals schmelzen und neu aufschlagen.
+  Reste würfeln, mit Früchten und Biskuit im Glas schichten und am selben Tag servieren. Geschlagene Bavaroise nicht nochmals schmelzen und neu aufschlagen.
 anrichten: >-
   Gestürzt in die Tellermitte setzen. Fruchtsauce daneben giessen, damit die helle Oberfläche sauber bleibt.
 geschmack:
@@ -136,4 +142,4 @@ geschmack:
 allergene:
   - Eier
   - Milch
-quellen: [Q1, Q6, Q7]
+quellen: [Q1, Q6, Q7, Q10]
