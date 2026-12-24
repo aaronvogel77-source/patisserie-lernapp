@@ -38,7 +38,7 @@ Ein **Crémeux** ist dicht und seidig. Eine **Mousse** ist luftig. Die Bavaroise
 
 > Warnung: Heisse Masse kann beim Mixen herausspritzen. Den Becher höchstens zur Hälfte füllen, den Stabmixer erst eingetaucht einschalten und vor dem Herausziehen ausschalten.
 
-> Hygiene: Halte die warme Phase kurz und kühle nicht in tiefen Behältern. Die Masse ist beim Mischen absichtlich noch rund 30 °C warm. Arbeite zügig und kühle danach sofort weiter: 50 bis 10 °C in höchstens 2 Stunden, Schicht höchstens 6 cm [Q10]. Behandle das Produkt als Tagesprodukt: zugedeckt bei höchstens 5 °C lagern und am Herstellungstag verbrauchen [Q10]. Alle Regeln stehen in der Lektion «Crème pâtissière kochen».
+> Hygiene: Halte die warme Phase kurz und kühle nicht in tiefen Behältern. Die Masse ist beim Mischen absichtlich noch rund 30 °C warm. Arbeite zügig und kühle danach sofort weiter: 50 bis 10 °C in höchstens 2 Stunden [Q10]. Schichten und Formen über 2 cm Höhe gehören in den Schnellkühler (eigene Festlegung). Behandle das Produkt als Tagesprodukt: zugedeckt bei höchstens 5 °C lagern und am Herstellungstag verbrauchen [Q10]. Alle Regeln stehen in der Lektion «Crème pâtissière kochen».
 
 ## Profiwissen
 Mischtemperaturen aus einzelnen Profirezepten:

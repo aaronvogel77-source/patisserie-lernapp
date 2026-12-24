@@ -15,7 +15,7 @@ Eine einfache Ganache enthält mehr Couverture als Rahm und wird fest. Die **auf
 1. Rahm mit Glucosesirup und Zucker aufkochen [Q7]. **Glucosesirup** ist ein zähflüssiger Zuckersirup aus Stärke. *Warum?* Der Zucker löst sich, und die Hitze schmilzt Gelatine und Couverture.
 2. Gequollene Gelatine einrühren, dann über die Couverture giessen und 1 min warten.
 3. Mit dem Stabmixer emulgieren, dann den Mascarpone einmixen. *Warum?* Nur eine feine Emulsion lässt sich später glatt aufschlagen.
-4. Direkt abdecken, sofort kühlen und mindestens 6 Stunden bei höchstens 5 °C ruhen lassen (eigene Festlegung, noch nicht erprobt). *Warum so lange?* Das Milchfett muss wieder fest werden, sonst hält die Creme keine Luft.
+4. Höchstens 2 cm hoch einfüllen (eigene Festlegung). Direkt abdecken und sofort kühlen, insgesamt mindestens 6 Stunden, davon mindestens 4 Stunden mit höchstens 5 °C im Ansatz (eigene Festlegung, noch nicht erprobt). *Warum so lange?* Das Milchfett muss wieder fest werden, sonst hält die Creme keine Luft.
 5. Kalt aufschlagen, bis Spuren stehen bleiben [Q7]. *Warum kalt?* Weiches Fett stützt die Luftblasen nicht.
 
 ### Den richtigen Moment treffen

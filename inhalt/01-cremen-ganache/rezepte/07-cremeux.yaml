@@ -5,7 +5,7 @@ status: entwurf
 beschreibung: >-
   Eine dichte, seidige Creme ohne geschlagenen Rahm. Sie dient als Einlage in Torten oder wird auf dem Dessertteller dressiert.
 
-  Eigene Festlegungen: Blattgelatine Silber, abgewogenes Quellwasser, 30 °C beim Einfüllen und Kühlzeit. Die Verhältnisse folgen Sally Camacho, gerundet [Q7].
+  Eigene Festlegungen: Blattgelatine Silber mit 160 Bloom (im Original ohne Angabe), abgewogenes Quellwasser, Ziel 82 °C statt 85 °C im Original, 30 °C beim Einfüllen und Kühlzeit. Die Verhältnisse folgen Sally Camacho, gerundet [Q7].
 ergibt:
   uebung: >-
     940 g, reicht für etwa 18 Portionen zu 50 g.
@@ -61,6 +61,7 @@ geraete:
   - Stabmixer mit hohem Becher
   - Eisbad
   - Klarsichtfolie
+  - Schnellkühler (für hohe Schichten und Formen)
 schritte:
   - titel: Vorbereiten
     text: >-
@@ -69,9 +70,9 @@ schritte:
       Die fertige Creme muss sofort aus der heissen Pfanne.
   - titel: Crème anglaise kochen
     text: >-
-      Milch und Rahm erhitzen. Eigelb und Zucker erst kurz vorher verrühren, mit der heissen Flüssigkeit angleichen und unter ständigem Rühren auf 82 bis 85 °C bringen [Q1, Q7]. Achtung, Verbrühungsgefahr: langsam giessen und trockene Tücher verwenden.
+      Milch und Rahm erhitzen. Eigelb und Zucker erst kurz vorher verrühren, mit der heissen Flüssigkeit angleichen und unter ständigem Rühren auf 82 °C bringen (eigene Festlegung). 85 °C nicht überschreiten [Q1, Q7]. Achtung, Verbrühungsgefahr: langsam giessen und trockene Tücher verwenden.
     warum: >-
-      In diesem Bereich bindet das Eigelb. Ab 88 °C beginnt die Eiermilch zu gerinnen [Q1].
+      Zwischen 80 und 85 °C bindet das Eigelb. Ab 88 °C beginnt die Eiermilch zu gerinnen [Q1].
   - titel: Übergiessen
     text: >-
       Gelatinemasse in der heissen Creme schmelzen und alles durch das Sieb auf die Couverture giessen. 1 min warten.
@@ -84,14 +85,14 @@ schritte:
       Kakaobutter und Wasser verbinden sich nur in feinen Tröpfchen. Luftblasen würden die dichte Struktur stören.
   - titel: Kühlen
     text: >-
-      Im Eisbad [Q7] unter Rühren auf etwa 30 °C abkühlen (eigene Festlegung). Sofort einfüllen, direkt abdecken und ohne Pause weiter auf höchstens 5 °C kühlen. Vom Kochen an gilt: 50 bis 10 °C in höchstens 2 Stunden durchlaufen, Schicht höchstens 6 cm, Verlauf messen [Q10]. Nach mindestens 4 Stunden ist das Crémeux fest (Zeit: eigene Festlegung).
+      Im Eisbad [Q7] unter Rühren auf etwa 30 °C abkühlen (eigene Festlegung). Sofort einfüllen, direkt abdecken und ohne Pause weiter auf höchstens 5 °C kühlen. Vom Kochen an gilt: 50 bis 10 °C in höchstens 2 Stunden durchlaufen, Verlauf messen [Q10]. Schichten und Formen über 2 cm Höhe in den Schnellkühler stellen (eigene Festlegung). Nach mindestens 4 Stunden ist das Crémeux fest (Zeit: eigene Festlegung).
     warum: >-
       Schnelles Abkühlen stoppt das Garen. Kälter würde die Gelatine schon im Becher gelieren, sie tut das bei etwa 20 bis 25 °C [Q5h]. Die Folie verhindert eine Haut.
 unterschiede_produktion:
   - >-
     In Teilmengen von höchstens 1000 g mixen oder einen hohen Eimer mit grossem Stabmixer verwenden. Den Rand mit dem Schaber lösen.
   - >-
-    Im Eisbad kühlt nur der Rand schnell. Auf mehrere Gefässe verteilen oder den Schnellkühler einsetzen. Den Temperaturverlauf messen [Q10].
+    Im Eisbad kühlt nur der Rand schnell. Auf mehrere Gefässe verteilen und im Schnellkühler kühlen. Den Temperaturverlauf messen [Q10].
   - >-
     Für Einlagen in dünner Schicht abfüllen, dann wird die Masse gleichmässig fest.
 profitipp: >-

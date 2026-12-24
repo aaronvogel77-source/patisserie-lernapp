@@ -5,7 +5,7 @@ status: entwurf
 beschreibung: >-
   Eine dunkle Mousse mit rundem Kern aus Milchcouverture. Die Crème anglaise macht sie seidig, Kakaobutter und Gelatine geben Stand.
 
-  Eigene Festlegungen: Abgewogenes Quellwasser, Ziel 82 °C und Kühlzeit. Die Verhältnisse folgen Antonio Bachour, gerundet [Q6].
+  Eigene Festlegungen: Abgewogenes Quellwasser, Ziel 82 °C, Kühlzeit und Bloom-Wert 160 (Bachour nennt nur «Silber»). Die Verhältnisse folgen Antonio Bachour, gerundet [Q6].
 ergibt:
   uebung: >-
     1011.5 g, reicht für etwa 14 Portionen zu 70 g.
@@ -73,6 +73,7 @@ geraete:
   - Stabmixer mit hohem Becher
   - Rührmaschine mit Schwingbesen
   - Gummischaber
+  - Schnellkühler (für hohe Schichten und Formen)
 schritte:
   - titel: Vorbereiten
     text: >-
@@ -91,7 +92,7 @@ schritte:
       Die Hitze schmilzt die Couverture. Das Mixen verteilt die Kakaobutter in feinen Tröpfchen.
   - titel: Abkühlen
     text: >-
-      Unter Rühren zügig auf 30 °C abkühlen [Q6]. Vom Kochen an gilt: 50 bis 10 °C in höchstens 2 Stunden durchlaufen, Schicht höchstens 6 cm, Verlauf messen [Q10].
+      Unter Rühren zügig auf 30 °C abkühlen [Q6]. Vom Kochen an gilt: 50 bis 10 °C in höchstens 2 Stunden durchlaufen, Verlauf messen [Q10].
     warum: >-
       Zu warm verliert der Rahm Luft. Zu kalt erstarrt die Kakaobutter am Rahm zu Stückchen [Q7].
   - titel: Unterheben
@@ -101,7 +102,7 @@ schritte:
       Der erste Teil gleicht Temperatur und Festigkeit an. So bleibt danach mehr Luft erhalten.
   - titel: Füllen und kühlen
     text: >-
-      Sofort in Formen oder Gläser füllen, abdecken und ohne Pause weiter auf höchstens 5 °C kühlen [Q10]. Nach mindestens 4 Stunden ist die Mousse fest (Zeit: eigene Festlegung).
+      Sofort in Formen oder Gläser füllen, abdecken und ohne Pause weiter auf höchstens 5 °C kühlen [Q10]. Schichten und Formen über 2 cm Höhe in den Schnellkühler stellen (eigene Festlegung). Nach mindestens 4 Stunden ist die Mousse fest (Zeit: eigene Festlegung).
     warum: >-
       Kakaobutter und Gelatine werden fest. Rühren würde den Schaum jetzt zerstören.
 unterschiede_produktion:
