@@ -20,6 +20,8 @@ Das klappt nur, wenn das Fett zum Teil fest ist. Weiches, warmes Fett stützt ni
 4. Gegen Schluss langsamer schlagen und oft prüfen. *Warum?* Vom perfekten zum überschlagenen Rahm fehlen nur Sekunden.
 5. Sofort verwenden oder kalt stellen.
 
+Die Mengen findest du im Rezept «Schlagrahm» in Stufe 1.
+
 ### Die Stufen erkennen
 
 | Stufe | Merkmal | Verwendung |

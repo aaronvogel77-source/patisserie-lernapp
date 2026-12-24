@@ -1,0 +1,117 @@
+titel: Crème anglaise
+stufe: 1
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Die Eiercreme ohne Stärke: Milch, Rahm, Eigelb und Zucker, mit dem Thermometer sanft erhitzt. An ihr übst du, Eigelb zu binden, ohne dass es gerinnt. In Stufe 2 ist sie die Basis für Bavaroise, Mousse und Crémeux.
+
+  Eigene Festlegungen: Vanillemenge, Ziel 82 °C und die Verwendung als Sauce. Die Verhältnisse folgen Aurélien Decaix, der auf 85 °C erhitzt und die Creme als Basis einer Bavaroise nutzt [Q7].
+ergibt:
+  uebung: >-
+    655 g Einwaage, reicht als Sauce für etwa 12 Portionen zu 50 g. Durch Verdampfen und Passieren wird es weniger.
+  produktion: >-
+    3930 g Einwaage, reicht als Sauce für etwa 72 Portionen zu 50 g. Durch Verdampfen und Passieren wird es weniger.
+zutaten:
+  - name: Vollmilch
+    uebung: 250
+    produktion: 1500
+  - name: Rahm mit 35 % Fett
+    uebung: 250
+    produktion: 1500
+  - name: Eigelb
+    uebung: 100
+    produktion: 600
+    hinweis: >-
+      gekühlt, gewogen ohne Schale und Eiweiss. Aus der Packung (pasteurisiertes Eigelb) bei höchstens 4 °C lagern [Q10].
+  - name: Zucker
+    uebung: 50
+    produktion: 300
+  - name: Vanillepaste
+    uebung: 5
+    produktion: 30
+summe:
+  uebung: 655
+  produktion: 3930
+geraete:
+  - Digitalwaage
+  - Pfanne mit dickem Boden
+  - Schwingbesen und Gummischaber
+  - Einstechthermometer
+  - Feines Sieb
+  - Eisbad mit zwei Schüsseln
+  - Klarsichtfolie
+schritte:
+  - titel: Eisbad und Sieb bereitstellen
+    text: >-
+      Eine grosse Schüssel mit Eis und kaltem Wasser füllen. Eine zweite, trockene Schüssel hineinstellen und das Sieb darauflegen.
+    warum: >-
+      Am Schluss zählen Sekunden. Die Creme muss sofort aus der heissen Pfanne.
+  - titel: Milch und Rahm erhitzen
+    text: >-
+      Milch, Rahm und Vanillepaste in der Pfanne erhitzen, bis am Rand kleine Blasen aufsteigen.
+    warum: >-
+      Wärme verteilt das Vanillearoma und verkürzt die Zeit, in der das Eigelb auf dem Herd steht.
+  - titel: Eigelb und Zucker verrühren
+    text: >-
+      Eigelb und Zucker erst verrühren, wenn die Milch fast heiss ist. Nicht schaumig schlagen.
+    warum: >-
+      Bleibt Eigelb mit Zucker stehen, entzieht ihm der Zucker Wasser, und es bilden sich feste Körnchen. Schaum verdeckt später, wie dick die Creme ist.
+  - titel: Angleichen
+    text: >-
+      Einen Teil der heissen Flüssigkeit unter Rühren langsam zum Eigelb giessen. Dann alles zurück in die Pfanne geben [Q1, Q7]. Achtung, Verbrühungsgefahr: langsam giessen, Pfannenstiel nach innen drehen und trockene Tücher verwenden.
+    warum: >-
+      Das Eigelb erwärmt sich langsam und stockt nicht in Fäden.
+  - titel: Auf 82 °C bringen
+    text: >-
+      Bei mittlerer bis niedriger Hitze ständig mit dem Gummischaber über den ganzen Boden rühren, bis die Creme 82 °C hat (eigene Festlegung). 85 °C nicht überschreiten und nie kochen lassen [Q1, Q7]. Die Pfanne kurz vor dem Ziel vom Herd nehmen.
+    warum: >-
+      Zwischen 80 und 85 °C dickt die Mischung, ab 88 °C beginnt sie zu gerinnen [Q1]. Ohne Rühren stockt das Eigelb am heissen Boden zuerst. Die Pfanne speichert Hitze und gart weiter.
+  - titel: Sofort passieren
+    text: >-
+      Die Creme sofort durch das Sieb in die Schüssel im Eisbad giessen.
+    warum: >-
+      Das Sieb hält Eifäden zurück. Das kalte Gefäss stoppt das Garen.
+  - titel: Im Eisbad kalt rühren
+    text: >-
+      Unter Rühren im Eisbad kühlen, bis die Creme unter 10 °C hat. Den Bereich von 50 bis 10 °C in höchstens 2 Stunden durchlaufen und den Verlauf messen [Q10]. Danach direkt abdecken und im Kühlschrank auf höchstens 5 °C weiterkühlen.
+    warum: >-
+      Rühren bringt immer neue Creme an die kalte Wand, darum geht es viel schneller als im Kühlschrank. Zwischen 50 und 10 °C soll sie nur kurz bleiben, weil sich Keime in der Wärme rasch vermehren.
+unterschiede_produktion:
+  - >-
+    Einen Kochkessel mit Rührwerk oder eine breite Pfanne verwenden. Die grosse Menge erwärmt sich langsamer, am Boden bleibt die Gefahr aber gleich.
+  - >-
+    Die Creme gart durch gespeicherte Hitze länger nach. Schon bei 80 °C vom Herd nehmen (eigene Festlegung), sofort passieren und die Temperatur nachmessen.
+  - >-
+    Auf mehrere Schüsseln im Eisbad verteilen und jede rühren. Eis nachfüllen und in jeder Schüssel messen [Q10].
+profitipp: >-
+  Mache zur Kontrolle die Rosenprobe: Die Creme überzieht den Gummischaber, und beim Daraufblasen bilden sich Wellen. Sie ersetzt das Thermometer nicht.
+haltbarkeit:
+  status: belegt
+  dauer: >-
+    Tagesprodukt: am Herstellungstag verbrauchen (Empfehlung für leicht verderbliche Süssspeisen) [Q10]. Längere Fristen brauchen eine eigene, dokumentierte Selbstkontrolle des Betriebs.
+  kuehlung: >-
+    Höchstens 5 °C im Produkt, zugedeckt [Q10]. Stand es 3 Stunden ungekühlt, entsorgen [Q10].
+  quellen: [Q10]
+resteverwertung: >-
+  Durchgehend gekühlte Reste am selben Tag als Sauce zu einem weiteren Dessert servieren. Geronnene Creme nicht glatt mixen und weiterverwenden, der Geschmack nach gekochtem Ei bleibt [Q7].
+anrichten: >-
+  Kalt als Spiegel auf den Teller giessen und ein warmes Schokoladentörtchen oder pochierte Früchte daraufsetzen. Beigaben wie Törtchen bringen weitere Allergene mit, meist Gluten.
+geschmack:
+  saeure: >-
+    Keine. Säuerliche Früchte bringen Spannung.
+  suesse: >-
+    Mild, rund und milchig.
+  salz: >-
+    Kaum spürbar, nur aus Milch und Ei.
+  bitterkeit: >-
+    Keine.
+  umami: >-
+    Sehr leicht durch das Eigelb.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Flüssig und seidig, überzieht den Löffel. Kalt etwas dicker.
+allergene:
+  - Eier
+  - Milch
+quellen: [Q1, Q7, Q10]

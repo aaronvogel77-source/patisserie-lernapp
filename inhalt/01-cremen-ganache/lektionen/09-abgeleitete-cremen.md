@@ -32,7 +32,7 @@ Wirkt die Mousseline griesig, ist die Masse meist zu kalt. Wärme den Kessel aus
 
 > Tipp: Rühre Aromen wie Praliné in die Grundcreme, bevor Rahm oder Butter dazukommt. So musst du die fertige Creme weniger bearbeiten.
 
-> Hygiene: Halte die warme Phase kurz. Stelle alles bereit, bevor du die Creme erwärmst, und kühle danach sofort in flachen Behältern. Schichten und Formen über 2 cm Höhe gehören in den Schnellkühler (eigene Festlegung). Behandle das Produkt als Tagesprodukt: zugedeckt bei höchstens 5 °C lagern und am Herstellungstag verbrauchen [Q10]. Alle Regeln stehen in der Lektion «Crème pâtissière kochen». Auch die Crème pâtissière dafür kochst du am selben Tag.
+> Hygiene: Halte die warme Phase kurz. Stelle alles bereit, bevor du die Creme erwärmst, und kühle danach sofort in flachen Behältern. Im gewöhnlichen Kühlschrank füllst du höchstens 1 cm hoch ein, im Kühlraum mit Umluft höchstens 2 cm. Höheres gehört in den Schnellkühler (eigene Festlegung). Behandle das Produkt als Tagesprodukt: zugedeckt bei höchstens 5 °C lagern und am Herstellungstag verbrauchen [Q10]. Alle Regeln stehen in der Lektion «Crème pâtissière kochen». Auch die Crème pâtissière dafür kochst du am selben Tag.
 
 ## Profiwissen
 **Diplomat, Beispiel von Shimrit Druskin:** gleich viel Crème pâtissière und Rahm, dazu rund 1.0 % Gelatine mit 250 Bloom. Der Rahm hat 38 bis 42 % Fett, und die Creme ist beim Unterheben 26 bis 32 °C warm [Q7].

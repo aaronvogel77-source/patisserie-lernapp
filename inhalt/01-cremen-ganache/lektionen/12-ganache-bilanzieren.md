@@ -3,6 +3,7 @@ titel: Ganache bilanzieren
 stufe: 3
 art: grundlagen
 lernziele: [ganache-bilanzieren]
+videos: [V6]
 quellen: [Q2, Q5a, Q7, Q9, Q12, Q13]
 ---
 ## Merksatz
@@ -91,6 +92,8 @@ Callebaut zeigt den Weg an einer Rahmenganache mit zu viel Wasser und zu wenig Z
 | Milchfett | 20.1 % | 14.1 % |
 
 Geholfen haben weniger Rahm, geklärte statt frische Butter, mehr Glucosesirup, zusätzlich Invertzucker und zusätzliche Kakaobutter [Q12]. Der verbesserte Zuckerwert liegt noch knapp unter dem Ziel.
+
+**Zum Video:** Laut Titel zeigt es eine Ganache nach der Kalt-Kalt-Methode, vom Hersteller Carma. Es ist eine Ergänzung und keine Anleitung für unsere Rahmenganache. Übernimm daraus keine Temperaturen in unser Rezept.
 
 ### Menge für deinen Rahmen
 Eine Übungsmenge füllt einen Rahmen von rund 29 x 29 cm Innenmass bei 10 mm Höhe. Hast du einen anderen, rechne in drei Schritten. Als Dichte nehmen wir 1.2 g je Kubikzentimeter an; das ist nicht belegt.

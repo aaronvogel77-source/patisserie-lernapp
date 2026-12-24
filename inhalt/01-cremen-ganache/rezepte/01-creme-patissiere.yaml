@@ -5,7 +5,7 @@ status: entwurf
 beschreibung: >-
   Die Grundcreme der Patisserie: Milch, Eigelb, Zucker und Maisstärke, glatt gekocht. Sie füllt Eclairs und Törtchen und ist die Basis für Diplomat und Mousseline.
 
-  Eigene Festlegungen: Maisstärke, Vanillemenge, 1 min Kochzeit und höchstens 2 cm Schichthöhe. Die übrigen Mengen liegen im Bereich dreier Profirezepte [Q6, Q7].
+  Eigene Festlegungen: Maisstärke, Vanillemenge, 1 min Kochzeit und die Schichthöhen beim Kühlen. Die übrigen Mengen liegen im Bereich dreier Profirezepte [Q6, Q7].
 ergibt:
   uebung: >-
     745 g Einwaage, reicht für etwa 15 Törtchen mit 45 g Füllung. Durch Verdampfen wird es weniger.
@@ -38,7 +38,7 @@ geraete:
   - Schwingbesen und Gummischaber
   - Einstechthermometer
   - Feines Sieb
-  - Flaches Blech und Klarsichtfolie
+  - Blech mit Rand und Klarsichtfolie; die Übungsmenge braucht bei 1 cm Höhe rund 30 x 25 cm (Annahme 1 g je Kubikzentimeter)
 schritte:
   - titel: Milch erhitzen
     text: >-
@@ -67,7 +67,7 @@ schritte:
       Maisstärke bindet erst beim Siedepunkt vollständig [Q2]. Das Köcheln nimmt ihr den Stärkegeschmack, zu lange Hitze macht die Creme aber wieder dünn [Q1]. Ohne Rühren setzt sie am Boden an.
   - titel: Ausbreiten und abdecken
     text: >-
-      Creme durch das Sieb auf ein flaches Blech streichen. Folie direkt auf die Oberfläche legen und sofort kühlen [Q7]. Die Schicht ist höchstens 2 cm hoch (eigene Festlegung). Den Bereich von 50 bis 10 °C in höchstens 2 Stunden durchlaufen, mit dem Thermometer messen und die Zeit notieren [Q10]. Weiterkühlen, bis die Creme höchstens 5 °C hat.
+      Creme durch das Sieb auf ein flaches Blech streichen. Folie direkt auf die Oberfläche legen und sofort kühlen [Q7]. Die Schicht ist höchstens 2 cm hoch, wenn du im Schnellkühler oder im Kühlraum mit Umluft kühlst, im gewöhnlichen Kühlschrank höchstens 1 cm (eigene Festlegung). Höhere Schichten nur im Schnellkühler kühlen. Den Bereich von 50 bis 10 °C in höchstens 2 Stunden durchlaufen, mit dem Thermometer in der Mitte messen und die Zeit notieren [Q10]. Die Messung entscheidet, nicht die Höhe. Weiterkühlen, bis die Creme höchstens 5 °C hat.
     warum: >-
       In dünner Schicht kühlt sie schneller. Zwischen 50 und 10 °C soll sie nur kurz bleiben, weil sich Keime in der Wärme rasch vermehren. Ohne Luftkontakt gibt es keine Haut.
   - titel: Glatt rühren
@@ -81,7 +81,7 @@ unterschiede_produktion:
   - >-
     Kochkessel mit Rührwerk verwenden. In einer grossen Pfanne setzt die Creme von Hand gerührt schnell an.
   - >-
-    Creme auf mehrere Bleche höchstens 2 cm hoch verteilen (eigene Festlegung) und im Schnellkühler kühlen. Den Temperaturverlauf messen und in die Rezeptur aufnehmen [Q10].
+    Creme höchstens 2 cm hoch verteilen (eigene Festlegung) und im Schnellkühler oder im Kühlraum mit Umluft kühlen. Dafür reichen zwei Bleche von 40 x 30 cm Innenmass. Im gewöhnlichen Kühlschrank wären es bei 1 cm Höhe vier. Den Temperaturverlauf messen und in die Rezeptur aufnehmen [Q10].
 profitipp: >-
   Pfanne vor dem Einfüllen der Milch mit kaltem Wasser ausspülen und nicht abtrocknen. Die Milch setzt weniger an.
 haltbarkeit:

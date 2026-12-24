@@ -1,0 +1,96 @@
+titel: Schlagrahm
+stufe: 1
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Kalter Rahm, leicht gezuckert und luftig geschlagen. Du lernst, früh genug anzuhalten: weich zum Unterheben, fest zum Dressieren.
+
+  Eigene Festlegung: 50 g Zucker auf 1000 g Rahm. Unsere Quellen nennen für Schlagrahm keine Zuckermenge. In der Praxisaufgabe «Drei Rahmstufen sehen und fühlen» und zum Unterheben in Cremen lässt du den Zucker weg, ausser das Rezept verlangt ihn.
+ergibt:
+  uebung: >-
+    210 g, reicht für etwa 10 Portionen zu 20 g.
+  produktion: >-
+    2100 g, reicht für etwa 100 Portionen zu 20 g.
+zutaten:
+  - name: Rahm mit 35 % Fett
+    uebung: 200
+    produktion: 2000
+    hinweis: >-
+      direkt aus dem Kühlschrank, höchstens 5 °C [Q10]
+  - name: Zucker
+    uebung: 10
+    produktion: 100
+    hinweis: >-
+      fein, zum Unterheben in Cremen weglassen
+summe:
+  uebung: 210
+  produktion: 2100
+geraete:
+  - Digitalwaage
+  - Rührmaschine mit Schwingbesen, für kleine Mengen Schüssel und Schwingbesen
+  - Gummischaber
+  - Spritzsack mit Tülle
+schritte:
+  - titel: Alles kühlen
+    text: >-
+      Kessel und Schwingbesen kalt stellen. Den Rahm bis zum Schlagen im Kühlschrank lassen.
+    warum: >-
+      Nur kaltes, teilweise festes Fett stützt die Luftblasen. In einem warmen Kessel wird es weich, und der Schaum fällt zusammen [Q7].
+  - titel: Anschlagen
+    text: >-
+      Den Rahm mit mittlerer Geschwindigkeit schlagen, bis er leicht andickt.
+    warum: >-
+      So entstehen feinere, gleichmässigere Blasen als mit voller Kraft.
+  - titel: Zucker zugeben
+    text: >-
+      Den Zucker während des Weiterschlagens einrieseln lassen [Q2].
+    warum: >-
+      In den bewegten Rahm gestreut, verteilt er sich gleichmässig und löst sich auf.
+  - titel: Stufe treffen
+    text: >-
+      Langsamer schlagen und oft anhalten. Weich geschlagen bleiben die Spuren kurz sichtbar, und der Rahm fällt weich vom Schwingbesen. Fest geschlagen steht die Spitze, und die Oberfläche ist noch glatt.
+    warum: >-
+      Zwischen fest und überschlagen liegen nur Sekunden. Zu lange geschlagen trennt sich das Fett, und es entsteht Butter [Q2].
+  - titel: Sofort verwenden
+    text: >-
+      Gleich dressieren oder unterheben. Was warten muss, zugedeckt bei höchstens 5 °C kühl stellen [Q10].
+    warum: >-
+      Warm gewordener Schlagrahm fällt zusammen [Q7] und verdirbt leicht.
+unterschiede_produktion:
+  - >-
+    Den Kessel nicht randvoll füllen, denn Rahm nimmt beim Schlagen stark an Volumen zu [Q5g]. Lieber in mehreren Portionen schlagen.
+  - >-
+    Die Maschine früher anhalten und die letzten Umdrehungen von Hand schlagen. Im grossen Kessel ist der Rand oft schon fest, wenn die Mitte noch weich ist.
+  - >-
+    Nur so viel schlagen, wie gleich gebraucht wird. Den Rest flüssig im Kühlschrank lassen.
+profitipp: >-
+  Mit Vanille und Zucker heisst der Schlagrahm Crème Chantilly [Q1]. Gib die Vanille zusammen mit dem Zucker dazu.
+haltbarkeit:
+  status: belegt
+  dauer: >-
+    Tagesprodukt: am Herstellungstag verbrauchen (Empfehlung für leicht verderbliche Süssspeisen) [Q10]. Schlagrahm nennt das Merkblatt nicht einzeln, die Zuordnung ist unsere vorsichtige Auslegung. Längere Fristen brauchen eine eigene, dokumentierte Selbstkontrolle des Betriebs.
+  kuehlung: >-
+    Höchstens 5 °C im Produkt, zugedeckt [Q10]. Stand es 3 Stunden ungekühlt, entsorgen [Q10].
+  quellen: [Q10]
+resteverwertung: >-
+  Durchgehend gekühlte Reste am selben Tag unter eine Schokoladensauce rühren oder in heisse Schokolade geben. Ist der Rahm leicht körnig, etwas flüssigen, kalten Rahm von Hand einrühren (Erfahrung ohne Quelle).
+anrichten: >-
+  Mit der Sterntülle eine Rosette neben ein Stück Schokoladenkuchen spritzen oder eine Nocke abstechen. Der helle Rahm hebt sich von dunklen Desserts gut ab. Kuchen bringt weitere Allergene mit, meist Gluten und Eier.
+geschmack:
+  saeure: >-
+    Keine.
+  suesse: >-
+    Sehr mild. Er nimmt süssen Desserts die Schwere.
+  salz: >-
+    Kaum spürbar.
+  bitterkeit: >-
+    Keine.
+  umami: >-
+    Kaum vorhanden.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Luftig und glatt, weich fliessend oder mit klarem Stand.
+allergene:
+  - Milch
+quellen: [Q1, Q2, Q5g, Q7, Q10]

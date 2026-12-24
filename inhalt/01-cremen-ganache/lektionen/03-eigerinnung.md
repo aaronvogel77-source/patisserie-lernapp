@@ -15,7 +15,7 @@ Eigelb enthält Eiweissstoffe. Stell sie dir als kleine Knäuel vor. Hitze falte
 Wird es zu heiss, zieht sich das Netz zusammen. Es bilden sich feste Flocken. Das Eigelb ist **geronnen**, die Creme fühlt sich griesig an.
 
 ### Die Basis: Crème anglaise
-**Crème anglaise** ist eine Eiercreme aus Milch, Rahm, Eigelb und Zucker ohne Stärke. In diesem Kapitel dient sie als Basis für Bavaroise, Schokoladenmousse und Crémeux.
+**Crème anglaise** ist eine Eiercreme aus Milch, Rahm, Eigelb und Zucker ohne Stärke. Übe sie zuerst mit dem Rezept «Crème anglaise» in Stufe 1. In Stufe 2 dient sie als Basis für Bavaroise, Schokoladenmousse und Crémeux.
 
 1. Milch und Rahm erhitzen.
 2. Eigelb und Zucker verrühren, aber erst, wenn die Milch fast heiss ist. *Warum so spät?* Zucker entzieht dem Eigelb Wasser, und es bilden sich feste Körnchen.
@@ -49,7 +49,7 @@ Zwischen Erfolg und Rührei liegen also nur wenige Grad. Die Profirezepte nennen
 |---|---|
 | 80 °C | Yann Duytsche [Q6] |
 | 82 °C | Sanjana Patel [Q7] |
-| 82 °C, daneben 185 °F, was 85 °C entspricht | Antonio Bachour [Q6] |
+| 82 °C, daneben ein zweiter Wert, der 85 °C entspricht | Antonio Bachour [Q6] |
 | 85 °C | Aurélien Decaix [Q7] |
 
 Für die Arbeit heisst das: Alle Werte liegen im Bereich, in dem die Mischung dickt [Q1, Q6, Q7]. Wir zielen in den Rezepten auf 82 °C und gehen nie über 85 °C. So bleibt dir am Anfang eine Reserve nach oben.

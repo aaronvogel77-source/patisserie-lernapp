@@ -18,7 +18,7 @@ Angleichen, unter Rühren kochen, direkt abdecken. Diese drei Handgriffe entsche
 3. Einen kleinen Teil der kalten Milch zurückbehalten. Damit das Eigelb erst einrühren, wenn die übrige Milch heiss ist. Ohne diese Milch wird die Masse sehr zäh. Eine Profiküche rät davon ab, diese Mischung im Voraus anzusetzen [Q7]. *Warum?* Zucker entzieht dem Eigelb Wasser. Bleibt die Mischung stehen, bilden sich feste Körnchen.
 4. Einen Teil der heissen Milch unter Rühren zur Eigelbmasse geben, dann alles in die Pfanne zurück [Q7]. *Warum?* Das Eigelb erwärmt sich langsam und stockt nicht in Fäden.
 5. Unter kräftigem Rühren erhitzen, bis die Creme dick ist und die ersten Blasen aufsteigen. Ab dann unter Rühren 1 min weiterkochen (eigene Festlegung). *Warum?* Maisstärke bindet erst beim Siedepunkt vollständig [Q2], und der Stärkegeschmack verschwindet [Q1].
-6. Creme höchstens 2 cm hoch auf ein Blech geben (eigene Festlegung). *Warum?* Eine dünne Schicht kühlt schneller als ein voller Topf.
+6. Creme flach auf ein Blech geben: höchstens 2 cm hoch im Schnellkühler oder im Kühlraum mit Umluft, im gewöhnlichen Kühlschrank höchstens 1 cm (eigene Festlegung). *Warum?* Eine dünne Schicht kühlt schneller als ein voller Topf.
 7. Folie direkt auf die Oberfläche legen und sofort kühlen [Q7]. *Warum?* Ohne Luftkontakt trocknet nichts an, und es gibt keine Haut.
 
 > Warnung: Kochende Stärkecreme spritzt und klebt auf der Haut. Arbeite mit langem Schwingbesen, mittlerer Hitze und trockenen Tüchern.
@@ -43,7 +43,17 @@ Cremen verderben leicht. Sie enthalten viel Wasser und Eiweiss, darin vermehren 
 
 Die Merkblätter nennen Crème pâtissière nicht einzeln. Wir ordnen sie vorsichtig den leicht verderblichen Süssspeisen zu. Willst du sie länger aufbewahren, braucht dein Betrieb eine eigene, schriftlich dokumentierte **Selbstkontrolle**, also einen geprüften Nachweis, dass das Produkt sicher bleibt.
 
-Eine Schichthöhe für Cremen nennt das Merkblatt nicht. Die 6 cm darin gelten für stückige Produkte [Q10]. Wir füllen Cremen höchstens 2 cm hoch ein (eigene Festlegung). Höhere Schichten kühlst du nur im Schnellkühler. Entscheidend ist immer die Messung in der Mitte.
+Eine Schichthöhe für Cremen nennt das Merkblatt nicht. Die 6 cm darin gelten für stückige Produkte [Q10]. Wir legen selbst fest (eigene Festlegung):
+
+| Wo du kühlst | Höchste Schicht |
+|---|---|
+| Gewöhnlicher Kühlschrank | 1 cm |
+| Kühlraum mit Umluft | 2 cm |
+| Schnellkühler | 2 cm; Höheres nur hier und nur, wenn die Messung stimmt |
+
+*Warum der Unterschied?* Bewegte Luft trägt die Wärme schneller weg als ruhende. Entscheidend ist immer die Messung in der Mitte: Schafft dein Gerät die 2 Stunden nicht, füllst du flacher ein.
+
+Rechne die Fläche vorher aus. 100 g Creme brauchen bei 1 cm Höhe rund 100 Quadratzentimeter, bei 2 cm die Hälfte (Annahme: 1 g je Kubikzentimeter). Die Übungsmenge passt so bei 1 cm Höhe auf rund 30 x 25 cm.
 
 Dauert das Abkühlen von 50 auf 10 °C länger als 2 Stunden, entsorgen wir die Creme. Das ist unsere vorsichtige Ableitung, im Merkblatt [Q10] steht es nicht so.
 

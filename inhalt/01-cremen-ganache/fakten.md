@@ -430,7 +430,7 @@ Vom Auftraggeber am 21.12.2026 als PDF geliefert, von der Leitung vollständig g
 Einordnung:
 - Die Merkblätter nennen Crème pâtissière, Mousse oder Bavaroise nicht einzeln. Die Zuordnung zu «Dessert / Süssspeisen (leicht verderblich)» ist unsere vorsichtige Auslegung.
 - Pralinen und Schnittganache nennen sie nicht. Deren Haltbarkeit bleibt offen.
-- Berichtigt am 24.12.2026: Die 6 cm gelten nur für stückige Produkte. Für Cremen legen wir höchstens 2 cm fest (eigene Festlegung), höhere Schichten und Formen nur mit Schnellkühler. Massgebend ist die Messung in der Mitte.
+- Berichtigt am 24.12.2026: Die 6 cm gelten nur für stückige Produkte. Für Cremen legen wir fest (eigene Festlegung): im gewöhnlichen Kühlschrank höchstens 1 cm, im Kühlraum mit Umluft oder im Schnellkühler höchstens 2 cm, höhere Schichten und Formen nur mit Schnellkühler. Massgebend ist die Messung in der Mitte.
 - Längere Fristen nur mit eigener, schriftlich dokumentierter Selbstkontrolle. In anderen Kantonen gibt die dortige Lebensmittelkontrolle Auskunft.
 - Folge für Rezepte mit Ruhezeit über Nacht: Das Produkt ist am Folgetag kein Tagesprodukt im Sinn der Empfehlung.
 
