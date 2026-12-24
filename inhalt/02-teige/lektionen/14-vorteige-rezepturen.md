@@ -22,9 +22,19 @@ Für einen **Vorteig** mischst du einen Teil von Mehl, Wasser und Hefe schon Stu
 
 ### So baust du einen Poolish ein
 1. Entscheide, wie viel des Mehls in den Vorteig geht, zum Beispiel ein Fünftel.
-2. Nimm gleich viel Wasser und ziehe Mehl und Wasser vom Hauptteig ab. *Warum abziehen?* Die Gesamtmengen bleiben gleich, nur der Zeitpunkt ändert sich.
+2. Nimm gleich viel Wasser und ziehe Mehl, Wasser und Hefe des Vorteigs vom Hauptteig ab. *Warum abziehen?* Die Gesamtmengen bleiben gleich, nur der Zeitpunkt ändert sich.
 3. Wähle die Hefemenge nach der Zeit: Wenig Hefe braucht länger.
 4. Er ist reif, wenn er voller Blasen ist und in der Mitte leicht einsinkt.
+
+Beispiel für unseren Croissantteig (berechnet, nicht erprobt):
+
+| Zutat | Gesamt | Poolish | Hauptteig |
+|---|---|---|---|
+| Mehl | 500 g | 100 g | 400 g |
+| Wasser | 130 g | 100 g | 30 g |
+| Frischhefe | 25 g | 0.8 g | 24.2 g |
+
+Die Hefe im Poolish ist 0.8 % seines Mehls. Er reift 7 bis 8 Stunden bei 26 bis 29 °C [Q20]. Milch und alles Übrige bleiben im Hauptteig. Für 0.8 g brauchst du die Feinwaage.
 
 ### Eine Rezeptur beurteilen
 1. Alle Mengen in Bäckerprozente umrechnen.
@@ -58,6 +68,7 @@ Spannen in Bäckerprozenten, berechnet aus den Rezepten unserer Sammlung:
 | Geriebener Teig [Q19, Q20] | 50 bis 80 | keiner | Wasser: 25 bis 30 | 0.5 bis 1 |
 | Süsser Mürbeteig [Q7, Q19, Q23] | 48 bis 62.5 | 23 bis 62.5 | Ei: 19 bis 25 | 0.8 bis 1.3 |
 | Blätterteig [Q7, Q19, Q23, Q30] | 80 bis 106 gesamt | keiner | Wasser: 29 bis 51 | 2.1 bis 3 |
+| Blitzblätterteig [Q20] | 75 bis 100 | keiner | Wasser: 50 | 1.5 bis 2 |
 | Süsser Hefeteig, Brioche [Q7, Q19, Q20] | 12 bis 67 | 10 bis 22 | je nach Ei | 2 bis 2.5 |
 | Croissant, Gipfeli, Plunder [Q7, Q19, Q27, Q29] | 40 bis 60 zum Tourieren, 0 bis 20 im Teig | 2 bis 12.5 | 45 bis 60 | 1.8 bis 2.4 |
 

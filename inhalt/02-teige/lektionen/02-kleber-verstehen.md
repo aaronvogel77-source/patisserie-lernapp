@@ -24,6 +24,8 @@ Der Kleber verhält sich ähnlich wie ein Gummiband: Er lässt sich dehnen und z
 
 Die Einteilung in der Tabelle ist Fachwissen ohne Quelle.
 
+![Ein Keil wird von links nach rechts dicker, sein Netz dichter: wenig Kleber in geriebenem Teig, Mürbeteig und Zuckerteig, mittel in Blätterteig, viel in Hefeteig und Strudelteig. Die Übergänge sind fliessend.](kleber-skala.svg "Wie viel Kleber ein Teig braucht, schematisch (Fachwissen ohne Quelle)")
+
 ### Wie du Kleber bremst
 1. **Fett zuerst ans Mehl.** *Warum?* Das Fett umhüllt das Mehl, und weniger Wasser kommt heran [Q20].
 2. **Wenig Wasser.** *Warum?* Ohne Wasser bildet sich kein Kleber.

@@ -23,6 +23,8 @@ Hefe macht Gas, Kleber hält es fest. Du steuerst beides mit Kneten, Temperatur 
 
 Zwischen diesen Bereichen gibt es keinen Knick, sondern einen fliessenden Übergang. Flüssigkeit für Hefe soll höchstens 37 °C haben [Q19].
 
+![Senkrechte Temperaturachse von 10 bis 60 °C. 15 bis 20 °C: arbeitet langsam. 26 bis 29 °C: arbeitet normal. 32 bis 38 °C: arbeitet schnell, das Aroma leidet eher. 59 °C: ist tot. Dazwischen sind die Übergänge fliessend. Flüssigkeit für Hefe höchstens 37 °C.](hefe-temperatur.svg "Hefe und Temperatur [Q2, Q19]")
+
 ### Schritt für Schritt
 1. Mehl, Zucker, Hefe, Milch und Ei mischen. Salz nicht direkt auf die Hefe geben [Q2]. *Warum?* Salz bremst sie.
 2. Kneten, bis der Teig glatt wird und sich vom Kessel löst. *Warum zuerst ohne Butter?* Fett stört den Kleber. Er soll schon stehen.

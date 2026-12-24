@@ -63,17 +63,17 @@ schritte:
       Der Teig braucht genug Kleber, damit die Schichten nicht reissen. In der Ruhe entspannt er sich und wird so kühl wie nötig.
   - titel: Butterplatte formen
     text: >-
-      Die Tourierbutter zwischen Papieren klopfen und zu einem gleichmässigen Rechteck rollen. Ziel 13 bis 15 °C [Q29].
+      Die Tourierbutter zwischen Papieren klopfen und zu einer Platte von 14 × 20 cm rollen, rund 1 cm dick (berechnet, nicht erprobt). Ziel 13 bis 15 °C [Q29].
     warum: >-
       Durchgearbeitete Butter ist biegsam. Zu kalt bricht sie, zu warm tritt sie aus.
   - titel: Butter einschlagen
     text: >-
-      Teig doppelt so gross ausrollen wie die Butter. Butter auflegen, Teig darüberklappen und Ränder verschliessen. Der Teig soll 5 bis 8 °C haben [Q7] und gleich fest sein wie die Butter.
+      Teig auf 32 × 24 cm ausrollen, das ist doppelt so gross wie die Butter plus 2 cm Rand (berechnet, nicht erprobt). Butter auf eine Hälfte legen, die andere darüberklappen und Ränder verschliessen. Der Teig soll 5 bis 8 °C haben [Q7] und gleich fest sein wie die Butter.
     warum: >-
       Nur gleich feste Schichten dehnen sich gemeinsam. Der geschlossene Rand hält die Butter innen.
   - titel: Vier einfache Touren geben
     text: >-
-      Zu einem langen Rechteck rollen, Mehl abbürsten und dreifach falten. 30 min kühlen, um 90° drehen und wiederholen, bis vier Touren liegen [Q21, Q30].
+      Auf rund 25 × 50 cm und 8 mm Dicke rollen (berechnet, nicht erprobt), Mehl abbürsten und dreifach falten. 30 min kühlen, um 90° drehen und wiederholen, bis vier Touren liegen [Q21, Q30].
     warum: >-
       Jede Tour verdreifacht die Schichten. Die Pause macht die Butter wieder fest und entspannt den Teig.
   - titel: Ausrollen und schneiden
@@ -83,14 +83,14 @@ schritte:
       Ein stumpfes Messer drückt die Schichten zusammen, und das Stück geht schief auf. Die Ruhe vermindert das Schrumpfen.
   - titel: Backen
     text: >-
-      Ofen auf 210 °C Ober- und Unterhitze vorheizen; die Stücke bleiben gekühlt, bis er heiss ist. In der Mitte rund 15 min backen. Temperatur und Zeit stammen aus einem Versuch im Etagenofen mit 2.5 mm dickem Teig [Q30]. Fertig sind sie, wenn auch die Seiten goldbraun sind. Achtung: Beim Öffnen tritt heisser Dampf aus. Auf dem Gitter auskühlen lassen.
+      Ofen auf 210 °C Ober- und Unterhitze vorheizen; die Stücke bleiben gekühlt, bis er heiss ist. In der Mitte rund 15 min backen. Temperatur und Zeit stammen aus einem Versuch im Etagenofen mit 2.5 mm dickem Teig und Pflanzenfett statt Butter [Q30]; entscheide darum nach der Farbe. Fertig sind sie, wenn auch die Seiten goldbraun sind. Achtung: Beim Öffnen tritt heisser Dampf aus. Auf dem Gitter auskühlen lassen.
     warum: >-
       Die Hitze macht Dampf, der die Schichten hebt. Helle Seiten sind innen noch feucht und fallen zusammen.
 unterschiede_produktion:
   - >-
     Den Teig nur kurz kneten. Eine grosse Maschine erwärmt ihn stärker, darum das Wasser kälter nehmen und die Temperatur messen.
   - >-
-    Zu mehreren gleichen Blöcken einschlagen. Ein einziger grosser Block kühlt innen zu langsam.
+    4 Blöcke in Übungsgrösse einschlagen, dann gelten die gleichen Masse und Dicken. Ein einziger grosser Block kühlt innen zu langsam.
   - >-
     Auf der Ausrollmaschine die Dicke in kleinen Schritten senken. Grosse Sprünge zerreissen die Butter.
   - >-
@@ -124,4 +124,5 @@ geschmack:
 allergene:
   - Gluten (Weizen)
   - Milch
+  - Eier (mit Cremefüllung)
 quellen: [Q2, Q7, Q10, Q20, Q21, Q26, Q29, Q30]

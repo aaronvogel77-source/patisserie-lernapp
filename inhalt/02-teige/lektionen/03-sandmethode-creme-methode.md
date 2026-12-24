@@ -41,6 +41,8 @@ Beide Methoden ergeben gute Böden, und Profis verwenden beide für süsse Teige
 ## Profiwissen
 Die Grösse der Butterstücke bestimmt das Ergebnis. Fein verrieben wird der Teig mürb und sandig, grob gelassen eher blättrig [Q20]. Der Übergang ist fliessend.
 
+![Links ist die Butter fein im Mehl verrieben, das Gebäck wird mürb und sandig. Rechts bleiben grobe Butterstücke, das Gebäck wird eher blättrig. Der Übergang ist fliessend.](butter-im-mehl.svg "Die Grösse der Butterstücke, schematisch [Q20]")
+
 Die École Valrhona zeigt eine Zwischenform: Ein Teil des Mehls kommt schon zur Buttermasse, der Rest erst am Schluss [Q23]. Das erste Mehl bindet Wasser aus dem Ei, die Masse trennt sich weniger leicht (unsere Erklärung, nicht aus der Quelle).
 
 Alles auf einmal zu mischen ist verlockend. Der Teig wird dadurch aber elastischer [Q31], also weniger mürb und schwieriger auszurollen.

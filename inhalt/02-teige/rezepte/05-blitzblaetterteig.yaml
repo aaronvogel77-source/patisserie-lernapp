@@ -55,6 +55,7 @@ geraete:
   - Mehlbesen und Lineal
   - Backpapier und Klarsichtfolie
   - Backblech
+  - Teigkarte
 schritte:
   - titel: Butter untermischen
     text: >-
@@ -73,7 +74,7 @@ schritte:
       Das Mehl nimmt das Wasser auf, und die Butter bleibt fest.
   - titel: Vier einfache Touren geben
     text: >-
-      Ausrollen, Mehl abbürsten, dreifach falten und um 90° drehen [Q20]. Nach je zwei Touren 30 min kühlen, bei weicher Butter früher.
+      Auf rund 25 × 50 cm und 8 mm Dicke rollen (berechnet, nicht erprobt), Mehl abbürsten, dreifach falten und um 90° drehen [Q20]. Nach je zwei Touren 30 min kühlen, bei weicher Butter früher. Beim ersten Mal ist der Teig bröckelig; mit der Teigkarte zusammenschieben. Nach der zweiten Tour hält er (Erfahrung ohne Quelle).
     warum: >-
       Mit jeder Tour werden die Butterstücke flacher und liegen besser geschichtet.
   - titel: Fertig kühlen und ausrollen
@@ -83,7 +84,7 @@ schritte:
       Der Teig ist schnell gemacht und hat viel Spannung. Ohne Ruhe zieht er sich stark zusammen.
   - titel: Backen
     text: >-
-      Ofen auf 210 °C Ober- und Unterhitze vorheizen; der Teig bleibt gekühlt, bis er heiss ist. In der Mitte backen, bis die Platte auch in der Mitte und unten goldbraun ist. Als Anhalt dienen 15 min aus einem Versuch mit touriertem Teig von 2.5 mm Dicke [Q30]; grosse Platten brauchen eher länger. Achtung: Beim Öffnen tritt heisser Dampf aus.
+      Ofen auf 210 °C Ober- und Unterhitze vorheizen; der Teig bleibt gekühlt, bis er heiss ist. In der Mitte backen, bis die Platte auch in der Mitte und unten goldbraun ist. Als Anhalt dienen 15 min aus einem Versuch mit touriertem Teig von 2.5 mm Dicke und Pflanzenfett statt Butter [Q30]; grosse Platten brauchen eher länger. Achtung: Beim Öffnen tritt heisser Dampf aus.
     warum: >-
       Dampf hebt die Schichten, die Hitze macht sie fest.
 unterschiede_produktion:
@@ -92,7 +93,7 @@ unterschiede_produktion:
   - >-
     Die Maschine nur wenige Umdrehungen laufen lassen und den Teig als grobe Masse herausnehmen.
   - >-
-    In Blöcke teilen und auf der Ausrollmaschine verarbeiten. Am Anfang eine grosse Walzenöffnung wählen, damit keine Butterstücke herausreissen.
+    In 4 Blöcke in Übungsgrösse teilen und auf der Ausrollmaschine verarbeiten. Am Anfang eine grosse Walzenöffnung wählen, damit keine Butterstücke herausreissen.
 profitipp: >-
   Nimm diesen Teig für Tarteböden und Käsegebäck. Für hohe Pasteten verwendest du besser den Teig mit Butter innen oder aussen.
 haltbarkeit:
@@ -122,4 +123,5 @@ geschmack:
 allergene:
   - Gluten (Weizen)
   - Milch
+  - Eier (möglich in der Glace, Etikett prüfen)
 quellen: [Q10, Q20, Q26, Q30]

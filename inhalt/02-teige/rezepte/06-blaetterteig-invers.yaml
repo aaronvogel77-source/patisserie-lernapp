@@ -5,7 +5,7 @@ status: entwurf
 beschreibung: >-
   Hier liegt die Butter aussen und der Teig innen. In vielen Büchern heisst er auch französischer Blätterteig. Er schrumpft kaum [Q20] und eignet sich gut für Mille-feuille.
 
-  Eigene Festlegungen: die gerundeten Mengen. Verhältnis und Tourenfolge folgen der École Valrhona [Q23]: doppelt, doppelt, einfach, einfach, das sind 144 Fettschichten (berechnet).
+  Eigene Festlegungen: die gerundeten Mengen. Verhältnis und Tourenfolge folgen der École Valrhona [Q23]: doppelt, doppelt, einfach, einfach, das sind 144 Teigschichten (berechnet).
 ergibt:
   uebung: >-
     1207 g mit Streumehl, reicht für etwa 3 Platten von 30 × 40 cm, 2 mm dick, rund 290 g pro Platte. Der Rest sind Abschnitte (berechnet, nicht erprobt).
@@ -66,24 +66,24 @@ geraete:
   - Backpapier und Klarsichtfolie
   - Zweites Backblech zum Beschweren
 schritte:
-  - titel: Buttermasse mischen
-    text: >-
-      Kalte Butter und ihr Mehl kurz zu einer glatten Masse mischen. Zwischen Papieren zu einem Rechteck rollen und kühlen.
-    warum: >-
-      Das Mehl macht die Butter fester. Aussen berührt sie direkt Tisch und Walzen.
   - titel: Teig mischen
     text: >-
-      Wasser, Essig, Salz und geschmolzene Butter mit dem Mehl kurz zu einem Teig verarbeiten. Halb so gross rollen wie die Buttermasse und kühlen. Rohen Teig nicht probieren, rohes Mehl ist nicht keimfrei [Q26].
+      Wasser, Essig, Salz und geschmolzene Butter mit dem Mehl kurz zu einem Teig verarbeiten. Auf 15 × 20 cm rollen, rund 17 mm dick (berechnet, nicht erprobt), und kühlen. Rohen Teig nicht probieren, rohes Mehl ist nicht keimfrei [Q26].
     warum: >-
       Der Teig liegt später innen und muss kühl und entspannt sein.
+  - titel: Buttermasse mischen
+    text: >-
+      Kalte Butter und ihr Mehl kurz zu einer glatten Masse mischen. Zwischen Papieren auf 30 × 20 cm rollen, rund 9 mm dick (berechnet, nicht erprobt), und kühlen.
+    warum: >-
+      Das Mehl macht die Butter fester. Aussen berührt sie direkt Tisch und Walzen. Sie kommt nach dem Teig an die Reihe, damit sie nicht zu hart wird, wie es Valrhona empfiehlt [Q23].
   - titel: Einschlagen
     text: >-
-      Die Buttermasse soll 12 bis 15 °C haben, der Teig 5 bis 8 °C [Q7]. Teig auf die Buttermasse legen und mit ihr einhüllen.
+      Die Buttermasse soll 12 bis 15 °C haben, der Teig 5 bis 8 °C [Q7]. Teig auf eine Hälfte der Buttermasse legen, die andere Hälfte darüberklappen und die Ränder andrücken.
     warum: >-
       Bei diesen Temperaturen sind beide etwa gleich fest und dehnen sich gemeinsam.
   - titel: Zwei doppelte Touren geben
     text: >-
-      Ausrollen, Mehl abbürsten, beide Enden zur Mitte und dann zusammenklappen. 30 min kühlen, um 90° drehen und wiederholen [Q7, Q23].
+      Auf rund 25 × 50 cm und 8 mm Dicke rollen (berechnet, nicht erprobt), Mehl abbürsten, beide Enden zur Mitte und dann zusammenklappen. 30 min kühlen, um 90° drehen und wiederholen [Q7, Q23].
     warum: >-
       Jede doppelte Tour vervierfacht die Schichten. Die Butter aussen wird schnell weich, darum zügig arbeiten.
   - titel: Zwei einfache Touren geben
@@ -100,13 +100,13 @@ unterschiede_produktion:
   - >-
     Nur in kühlem Raum arbeiten. Renan Zacchi nennt rund 21 °C [Q7]. Ist es wärmer, kleinere Blöcke nehmen und nach jeder Bewegung kühlen.
   - >-
-    Buttermasse nur kurz mischen. In der grossen Maschine wird sie sonst weich und schmierig.
+    4 Blöcke in Übungsgrösse machen, dann gelten die gleichen Masse und Dicken. Buttermasse nur kurz mischen. In der grossen Maschine wird sie sonst weich und schmierig.
   - >-
     Auf der Ausrollmaschine beidseitig sparsam bemehlen und das Mehl vor jedem Falten abbürsten.
   - >-
     Bleche im Ofen nach der Hälfte der Zeit drehen, damit alle Platten gleich braun werden.
 profitipp: >-
-  Bestäube die Platte kurz vor dem Ende dünn mit Puderzucker und gib nochmals starke Hitze. Es entsteht eine glänzende Karamellschicht, die auch vor Feuchtigkeit schützt. Bleibe dabei, Zucker verbrennt in Sekunden.
+  Bestäube die Platte kurz vor dem Ende dünn mit Puderzucker und gib nochmals wenige Minuten 220 °C Oberhitze (Erfahrung ohne Quelle). Es entsteht eine glänzende Karamellschicht, die auch vor Feuchtigkeit schützt. Bleibe dabei, Zucker verbrennt in Sekunden.
 haltbarkeit:
   status: offen
   kuehlung: >-
@@ -134,5 +134,6 @@ geschmack:
 allergene:
   - Gluten (Weizen)
   - Milch
+  - Eier (mit Cremefüllung)
   - Sulfite (im Essig möglich, Etikett prüfen)
 quellen: [Q7, Q10, Q20, Q23, Q26]

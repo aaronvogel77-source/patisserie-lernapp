@@ -23,6 +23,8 @@ Der Konflikt: Hefe liebt Wärme, Butter braucht Kälte. Fast alle Fehler entsteh
 6. **Garen**, bis die Stücke deutlich grösser sind und beim Rütteln am Blech wackeln.
 7. **Bestreichen und backen**, im vorgeheizten Ofen. Ei nur auf die Oberfläche geben, nicht auf die Schnittkanten [Q19]. *Warum?* Das Ei klebt die Schichten zusammen.
 
+![Zeitstrahl von oben nach unten. Kneten: Teig 22 bis 24 °C. Über Nacht kühlen: 12 bis 14 Stunden bei 2 bis 4 °C. Butter einschlagen: Teig 2 bis 4 °C, Butter 13 bis 15 °C. Tourieren: dazwischen 20 bis 30 Minuten kühlen. Ausrollen, schneiden, formen. Garen: 2 bis 3 Stunden bei 26 bis 27 °C. Backen: Heissluft 210 °C, ab 10 Minuten prüfen.](croissant-ablauf.svg "Vom Teig zum Croissant, mit Richtwerten [Q7, Q19, Q20, Q29]")
+
 ### Gipfeli, Croissant, Plunder
 
 | Gebäck | Merkmal |
@@ -35,7 +37,7 @@ Der Konflikt: Hefe liebt Wärme, Butter braucht Kälte. Fast alle Fehler entsteh
 
 > Warnung: Beim Backen mit Dampf schlägt dir beim Öffnen des Ofens heisser Dampf entgegen. Zuerst einen Spalt öffnen, einen Schritt zurücktreten und Handschuhe tragen.
 
-> Hygiene: Plunder mit Creme ist ein Tagesprodukt. Nach dem Merkblatt muss er nicht gekühlt werden [Q10]. Graubünden verlangt für Patisserie mit Cremefüllung kühle Lagerung oder eine zeitlich beschränkte Abgabe [Q17]. Im Zweifel kühlst du.
+> Hygiene: Plunder mit Creme ist immer ein Tagesprodukt [Q10]. In Graubünden gilt: kühl lagern oder nur zeitlich beschränkt abgeben [Q17]. Wir kühlen auf höchstens 5 °C. Das Aargauer Merkblatt verlangt für Plunder mit Creme keine Kühlung [Q10]. Croissantteig gart 2 bis 3 Stunden warm. Er enthält kein Ei; unsere 3-Stunden-Regel gilt für Teige mit Ei. Für Teig mit Milch haben wir keine behördliche Angabe gefunden.
 
 ## Profiwissen
 ### Zahlen für jeden Schritt
@@ -45,7 +47,7 @@ Der Konflikt: Hefe liebt Wärme, Butter braucht Kälte. Fast alle Fehler entsteh
 | Mehl | rund 12 % Protein; zu viel Kleber macht das Gebäck zäh [Q7] |
 | Teig nach dem Kneten | 22 bis 24 °C [Q7, Q20, Q29] |
 | Kalte Ruhe | 12 bis 14 Stunden bei 2 bis 4 °C [Q7] |
-| Einschlagen | Teig 2 bis 4 °C [Q7], Butter 13 bis 15 °C [Q29] |
+| Einschlagen | Teig 2 bis 4 °C [Q7], Butter 13 bis 15 °C [Q29]; die Kombination ist unsere Festlegung, die gleiche Festigkeit entscheidet |
 | Tourierbutter | 25 bis 30 % vom Teiggewicht [Q7] |
 | Enddicke | rund 4 mm für Gipfeli [Q27]; 8 mm in einem Versuch mit Croissants [Q29] |
 | Stückgare mit Butter | 26 bis 27 °C bei 75 bis 80 % Luftfeuchtigkeit, 2 bis 3 Stunden [Q7] |
@@ -65,6 +67,6 @@ Swissmilk touriert **Plunderteig** mit einer einfachen, einer doppelten und noch
 | Heissluft, Croissants, Mitte des Ofens [Q19] | 210 °C, 12 bis 15 min |
 | Ober- und Unterhitze, Gipfeli [Q27] | 200 °C, 17 bis 20 min, mit Dampf |
 
-Jede Zeit gilt für das genannte Gebäck. Prüfe darum früher und entscheide nach der Farbe: rundum goldbraun, auch an den Seiten.
+Jede Zeit gilt für das genannte Gebäck. Prüfe darum früher und entscheide nach der Farbe: rundum goldbraun, auch an den Seiten und unten. Die 12 bis 15 min gelten für Croissants von rund 98 g (berechnet) [Q19]; kleinere prüfst du ab 10 min.
 
 **Zum Video:** Laut Titel zeigt es das Schneiden und Formen klassischer Croissants. Mengen und Temperaturen können abweichen. Es gelten die Angaben im Rezept.

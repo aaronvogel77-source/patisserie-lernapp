@@ -73,12 +73,12 @@ geraete:
 schritte:
   - titel: Mischen
     text: >-
-      Mehl, Zucker, Hefe, Milch und Ei auf kleiner Stufe mischen. Danach das Salz zugeben. Rohen Teig nicht probieren, rohes Mehl ist nicht keimfrei [Q26].
+      Mehl, Zucker, Hefe, Milch und Ei auf kleiner Stufe mischen. Danach das Salz zugeben. Uhrzeit notieren: Vom Mischen bis zum Ofen dauern alle warmen Phasen zusammen weniger als 3 Stunden (vorsichtige eigene Festlegung, angelehnt an [Q10]). Wird es knapp, den Teig kühlen. Rohen Teig nicht probieren, rohes Mehl ist nicht keimfrei [Q26].
     warum: >-
       Salz bremst die Hefe und soll nicht direkt mit ihr in Kontakt kommen [Q2].
   - titel: Kneten
     text: >-
-      Kneten, bis der Teig glatt ist und sich vom Kessel löst.
+      Rund 10 min kneten (eigene Festlegung), bis der Teig glatt ist und sich vom Kessel löst. Von Hand nennt Swissmilk mindestens 10 min [Q19].
     warum: >-
       Der Kleber bildet das Netz, das später das Gas hält.
   - titel: Butter zugeben
@@ -98,7 +98,7 @@ schritte:
       Gleich schwere Stücke backen gleichzeitig. Feuchte Luft hält die Oberfläche dehnbar.
   - titel: Bestreichen und backen
     text: >-
-      Ofen rechtzeitig auf 170 °C Umluft vorheizen, damit reife Stücke nicht warten. Dünn mit Ei bestreichen und in der Mitte backen. Ab 12 min prüfen; Temperatur und Zeit stammen von einer kleinen Brioche [Q7], die Ofenart ist unsere Festlegung. Fertig bei 92 °C im Kern (eigene Festlegung). Achtung, heisses Blech: trockene Handschuhe verwenden. Auf dem Gitter auskühlen lassen.
+      Ofen rechtzeitig auf 170 °C Umluft vorheizen, damit reife Stücke nicht warten. Dünn mit Ei bestreichen und in der Mitte backen. Ab 12 min prüfen; Temperatur und Zeit stammen von einer kleinen Brioche von 30 g [Q7], unsere Stücke von 60 g brauchen eher länger. Die Ofenart ist unsere Festlegung. Fertig bei 92 °C im Kern (eigene Festlegung). Achtung, heisses Blech: trockene Handschuhe verwenden. Auf dem Gitter auskühlen lassen.
     warum: >-
       Im Kern muss die Stärke verkleistert und das Eiweiss fest sein. Sonst fällt das Gebäck zusammen und bleibt teigig.
 unterschiede_produktion:
@@ -137,7 +137,7 @@ geschmack:
   textur: >-
     Weich, feinporig und elastisch.
 allergene:
-  - Gluten (Weizen)
+  - Gluten (Weizen, bei Zopfmehl auch Dinkel)
   - Eier
   - Milch
 quellen: [Q2, Q7, Q10, Q19, Q20, Q26, Q27]

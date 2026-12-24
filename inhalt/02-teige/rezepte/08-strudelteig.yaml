@@ -5,12 +5,12 @@ status: entwurf
 beschreibung: >-
   Ein kräftig gekneteter Teig, der sich hauchdünn ausziehen lässt. An ihm lernst du, den Kleber ganz auszunutzen.
 
-  Eigene Festlegungen: 5 g Salz in der Übungsmenge, weil das Original es nicht in Gramm nennt, das Ei zu 50 g gerechnet, das Streumehl und die Aufteilung in zwei Teigstücke. Das übrige Verhältnis folgt Swissmilk [Q19].
+  Eigene Festlegungen: 5 g Salz in der Übungsmenge, weil das Original es nicht in Gramm nennt, das Ei zu 50 g gerechnet, das Streumehl, die Knetzeit, die Bröselmenge und die Aufteilung der Teigstücke. Das übrige Verhältnis folgt Swissmilk [Q19].
 ergibt:
   uebung: >-
-    585 g mit Streumehl, reicht für 2 Teigstücke zu rund 275 g, je auf rund 45 × 60 cm ausgezogen.
+    585 g mit Streumehl, reicht für 2 grosse Teigstücke zu rund 275 g, je rund 75 × 100 cm, oder für 5 kleine zu rund 110 g, je rund 45 × 60 cm. Dünn ausgezogen, rund 0.3 mm (berechnet, nicht erprobt).
   produktion: >-
-    3510 g mit Streumehl, reicht für 12 Teigstücke zu rund 275 g, je auf rund 45 × 60 cm ausgezogen.
+    3510 g mit Streumehl, reicht für 12 grosse Teigstücke zu rund 275 g, je rund 75 × 100 cm, oder für 30 kleine zu rund 110 g, je rund 45 × 60 cm (berechnet, nicht erprobt).
 zutaten:
   - name: Weissmehl Typ 550
     gruppe: Teig
@@ -59,7 +59,7 @@ geraete:
 schritte:
   - titel: Mischen und kneten
     text: >-
-      Alle Zutaten mischen und kneten, bis der Teig weich, glatt und elastisch ist [Q19]. Rohen Teig nicht probieren, rohes Mehl ist nicht keimfrei [Q26].
+      Alle Zutaten ohne das Streumehl mischen und rund 10 min kneten (eigene Festlegung), bis der Teig weich, glatt und elastisch ist [Q19]. Rohen Teig nicht probieren, rohes Mehl ist nicht keimfrei [Q26].
     warum: >-
       Hier ist Kleber erwünscht. Ein zu wenig gekneteter Teig reisst beim Ziehen.
   - titel: Ruhen lassen
@@ -74,17 +74,17 @@ schritte:
       Je gleichmässiger der Teig vorgerollt ist, desto weniger Löcher entstehen beim Ziehen.
   - titel: Ausziehen
     text: >-
-      Schmuck ablegen. Mit den Handrücken unter den Teig greifen und ihn von der Mitte nach aussen ziehen, bis man eine Zeitung hindurch lesen kann, rund 45 × 60 cm [Q19].
+      Schmuck ablegen. Mit den Handrücken unter den Teig greifen und ihn von der Mitte nach aussen ziehen, bis man eine Zeitung hindurch lesen kann [Q19]. 275 g Teig ergeben dann rund 75 × 100 cm. Hast du nur Platz für 45 × 60 cm, nimm rund 110 g (berechnet, nicht erprobt).
     warum: >-
       Der breite Handrücken verteilt den Zug. Fingerspitzen würden den Teig durchstechen.
   - titel: Füllen und einrollen
     text: >-
-      Dicke Ränder abschneiden. Teig mit flüssiger Butter bestreichen und füllen, dabei rundum 1.5 cm frei lassen [Q19]. Die kurzen Ränder einschlagen und mit Hilfe des Tuchs einrollen. Butter und Füllung stecken nicht in der Teigmenge; separat abwägen.
+      Dicke Ränder abschneiden. Teig mit flüssiger Butter bestreichen, geröstete Brösel aufstreuen und dann füllen, dabei rundum 1.5 cm frei lassen [Q19]. Die kurzen Ränder einschlagen und mit Hilfe des Tuchs einrollen. Anhalt für ein Teigstück von 275 g: 500 g Äpfel und insgesamt 25 g Butter zum Bestreichen, das ist die halbe Menge von Swissmilk [Q19], dazu 20 g Brösel (eigene Festlegung). Für 110 g Teig: 200 g Äpfel, 10 g Butter und 8 g Brösel (berechnet). Diese Mengen stecken nicht in der Teigsumme.
     warum: >-
-      Die Butter trennt die Lagen, darum werden sie knusprig. Das Tuch schont den Teig.
+      Die Butter trennt die Lagen, darum werden sie knusprig. Die Brösel saugen Saft auf. Das Tuch schont den Teig.
   - titel: Backen
     text: >-
-      Ofen schon vor dem Ausziehen auf 180 °C Heissluft oder 200 °C Ober- und Unterhitze vorheizen. Strudel mit der Naht nach unten auf ein Blech mit Backpapier rollen und mit flüssiger Butter bestreichen. In der Mitte 35 bis 40 min backen; die Zeit gilt für einen Apfelstrudel [Q19]. Achtung: Die Füllung ist sehr heiss, vor dem Schneiden etwas auskühlen lassen.
+      Ofen schon vor dem Ausziehen auf 180 °C Heissluft oder 200 °C Ober- und Unterhitze vorheizen. Strudel mit der Naht nach unten auf ein Blech mit Backpapier rollen und mit flüssiger Butter bestreichen. In der Mitte 35 bis 40 min backen; die Zeit gilt für einen ganzen Strudel mit 1000 g Äpfeln [Q19]. Unsere sind kleiner, darum ab 25 min prüfen (eigene Festlegung): Er ist rundum goldbraun und knusprig. Achtung: Die Füllung ist sehr heiss, vor dem Schneiden etwas auskühlen lassen.
     warum: >-
       Die Hitze trocknet die dünnen Lagen. Die Naht unten hält den Strudel zusammen.
 unterschiede_produktion:

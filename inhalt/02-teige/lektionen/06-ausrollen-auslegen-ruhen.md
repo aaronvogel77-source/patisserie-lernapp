@@ -29,6 +29,8 @@ Viele Böden misslingen nicht beim Mischen, sondern beim Ausrollen. Gedehnter Te
 5. Rand überstehen lassen, kühlen und erst dann mit dem Messer bündig schneiden. *Warum erst kalt?* Fester Teig lässt sich sauber schneiden.
 6. Boden mit der Gabel einstechen und die Form kalt stellen.
 
+![Ring im Schnitt, 8 cm Durchmesser und 2 cm hoch, Teig 3 mm dick, Rand bündig geschnitten. Der Teig sinkt locker bis in die Ecke. Falsch ist gezogener Teig: Er liegt nicht in der Ecke an und schnellt im Ofen zurück.](form-auslegen.svg "Den Ring auslegen, Teigdicke vergrössert dargestellt [Q19, Q23]")
+
 ### Zwei Ruhezeiten
 - **Nach dem Mischen:** Der Kleber entspannt sich, und die Butter wird fest [Q22].
 - **Nach dem Auslegen:** Der Teig entspannt sich von der Bewegung, und der Rand bleibt im Ofen eher stehen.

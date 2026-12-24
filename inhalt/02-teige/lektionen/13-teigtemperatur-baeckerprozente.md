@@ -23,6 +23,10 @@ Beispiel (berechnet, Knetwärme der Küchenmaschine aus [Q22]):
 3. Knetwärme 11 °C abziehen: 30 − 11 = 19.
 4. Das Wasser braucht 19 °C (berechnet nach [Q22]).
 
+Die 24 °C stammen aus der Quelle: Sie rechnet für Brot mit 75 °F, das sind rund 24 °C [Q22].
+
+![Balken von oben nach unten: 3 mal 24 °C Zieltemperatur ergibt 72. Davon ab: Raum 22, Mehl 20, Knetwärme 11. Es bleiben 19 °C für das Wasser.](wassertemperatur.svg "Das Beispiel als Balken, berechnet nach [Q22]")
+
 *Warum mal 3?* Weil Raum, Mehl und Wasser als drei gleich starke Einflüsse gerechnet werden. Kommt ein Vorteig dazu, sind es vier: Du rechnest mit 4 und ziehst auch dessen Temperatur ab [Q22].
 
 ### Deine Maschine kennenlernen

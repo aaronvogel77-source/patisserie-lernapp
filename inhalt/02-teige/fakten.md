@@ -243,7 +243,7 @@ Bäckerprozente aus zehn Rezepten (berechnet). Mandeln sind nicht im Mehl enthal
 - Zu wenig Schichten: Dampf entweicht, der Teig steigt nicht. Zu viele Touren: Fett und Teig vermischen sich, der Teig steigt ebenfalls nicht. [Q21]
 - Durchbrochene Fettschichten halten den Dampf nicht zurück, das Gebäck bleibt niedriger. [Q29] (Ergebnisse)
 - Üblich sind 48 bis 256 Fettschichten. [Q30] (Einleitung)
-- Im Versuch war Blätterteig mit 81 Fettschichten und 2.5 mm Enddicke lockerer und weniger hart als mit 144 Schichten bei gleicher Dicke. [Q30] (Abschnitt 3.4)
+- Im Versuch war Blätterteig mit 81 Fettschichten und 2.5 mm Enddicke lockerer und weniger hart als mit 144 Schichten bei gleicher Dicke. [Q30] (Abschnitt 3.4) **Der Versuch lief mit Pflanzenfett (66 % Palmstearin, 34 % Rapsöl), nicht mit Butter.** Für Butter nur ein Hinweis.
 
 ## 9. Touren und Schichten
 - Einfache Tour: dreifach gelegt, Faktor 3. Doppelte Tour: vierfach gelegt, Faktor 4. [Q30] (Abschnitt 2), [Q19] (Q19-Blätterteig)
@@ -293,6 +293,8 @@ Bäckerprozente (berechnet, Mehl in der Butter mitgezählt):
 - Sehr lange Ruhe: je mindestens 3 h. [Q7] (Q7-Sun)
 
 ## 12. Blätterteig backen
+Die Werte aus [Q30] stammen aus dem Versuch mit Pflanzenfett statt Butter.
+
 | Beispiel | Temperatur | Zeit | Fundstelle |
 |---|---|---|---|
 | Etagenofen, Ober- und Unterhitze, 1.5 mm | 210 °C | 9.5 min | [Q30] (Abschnitt 2) |
@@ -590,7 +592,7 @@ Zu tiefe und zu hohe Backtemperaturen beschreibt keine gelesene Quelle mit Zahle
 9. **Bezeichnung «französisch»:** Valrhona nennt den Teig mit Butter **aussen** «französischer Blätterteig» [Q23]. Die Studie nennt die Methode mit Butter **innen** «French method» [Q29]. Der Auftrag setzt französisch gleich invers. **Festlegung der Leitung:** immer die Lage der Butter nennen: «deutsch (Butter innen)», «französisch oder invers (Butter aussen)».
 10. **Ruhezeiten:** 20 min bis über Nacht. **Empfehlung:** 30 min zwischen den Touren, Mürbeteig mindestens 60 min, bei Zug im Teig länger.
 11. **Backen von Blätterteig:** 160, 176 bis 180 und 210 °C. Unterschied vor allem durch Umluft, Dicke und Beschweren. **Empfehlung:** immer Ofenart und Dicke angeben.
-12. **Zahl der Schichten:** Die Studie fand 81 besser als 144 [Q30], Profis arbeiten mit 36 bis 729. Swissmilk legt abwechselnd 3 einfache und 3 doppelte Touren, das wären 1728 Schichten (berechnet). **Empfehlung:** 81 oder 144 für die Übung. Der Versuch lief mit einer Rezeptur und Maschine.
+12. **Zahl der Schichten:** Die Studie fand 81 besser als 144 [Q30], Profis arbeiten mit 36 bis 729. Swissmilk legt abwechselnd 3 einfache und 3 doppelte Touren, das wären 1728 Schichten (berechnet). **Empfehlung:** 81 oder 144 für die Übung. 81 ist wegen weniger Touren ein sinnvoller Übungsweg, aber nicht als besser bewiesen. Der Versuch lief mit einer Rezeptur und Maschine und mit Pflanzenfett statt Butter.
 13. **Halbweissmehl und Ruchmehl:** Der Verband nennt Typ 720 und 1100 (Q27-Typen); das Gesetz nennt keine Typen, nur Bereiche [Q24]. Kein echter Widerspruch.
 14. **Gewicht beim Blindbacken:** ATK bevorzugt Keramikkugeln [Q22], Swissmilk Hülsenfrüchte oder ein zweites Blech [Q19]. Beides geht.
 15. **Touren bei Gipfeli und Croissant:** Der Verband ordnet dem Gipfeli 3 einfache und dem Croissant 2 doppelte Touren zu (Q27-Gipfeltreffen); Swissmilk macht Croissants ebenso mit 2 doppelten (Q19-Croissants). International sind für Croissants 3 einfache oder 1 doppelte und 1 einfache üblich (Thema 9). **Empfehlung:** Gipfeli mit 3 einfachen Touren lehren, beim Croissant beide Wege nennen.

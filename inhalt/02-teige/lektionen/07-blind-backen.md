@@ -18,6 +18,8 @@ Manche Füllungen backen kürzer als der Boden, andere kommen nie in den Ofen. D
 ### Warum braucht es Gewicht?
 Im heissen Teig entsteht Dampf. Er hebt den Boden, und es bilden sich Blasen. Gleichzeitig wird die Butter weich, und der Rand rutscht. Gewicht verhindert beides [Q22].
 
+![Oben Teig in der Form, darauf Backpapier und Gewicht bis an den Rand: Boden flach, Wand gestützt. Unten ohne Gewicht: Dampf wölbt den Boden zu einer Blase, und der Rand rutscht ab.](blind-backen.svg "Blind backen mit und ohne Gewicht, schematisch [Q22]")
+
 ### Schritt für Schritt
 1. Den Ofen rechtzeitig auf die angegebene Temperatur vorheizen. *Warum?* Im lauwarmen Ofen schmilzt die Butter, bevor der Teig fest wird, und der Rand rutscht.
 2. Die ausgelegte Form bleibt gekühlt, bis der Ofen heiss ist. *Warum?* Kalte Butter gibt dem Teig etwas Zeit, bevor er weich wird.
