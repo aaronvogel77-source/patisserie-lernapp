@@ -1,0 +1,166 @@
+- id: staerke-verkleistern
+  stufe: 1
+  lernziel: staerke-verstehen
+  titel: >-
+    Maisstärke erhitzen
+  einleitung: >-
+    Stell die Temperatur einer Creme mit Maisstärke ein. Achte darauf, wann sie dick wird und wann die Stärke fertig gebunden hat.
+  einheit: °C
+  von: 20
+  bis: 100
+  start: 20
+  bereiche:
+    - bis: 59
+      zustand: neutral
+      titel: >-
+        Dünn wie Milch
+      text: >-
+        Die Stärkekörner schwimmen klein in der Flüssigkeit und sinken ohne Rühren ab. Es bindet noch nichts.
+    - bis: 66
+      zustand: neutral
+      titel: >-
+        Die ersten Körner quellen
+      text: >-
+        Rund hier beginnt die Verkleisterung. Ein Lehrbuch nennt etwa 60 °C [Q2], im Labor waren es in reinem Wasser 66.2 °C [Q5b]. In einer süssen Creme beginnt es später, weil Zucker die Temperatur nach oben verschiebt [Q5c].
+    - bis: 93
+      zustand: achtung
+      titel: >-
+        Dicker, aber nicht fertig
+      text: >-
+        Ab rund hier quellen immer mehr Körner. In einer süssen Creme kann es einige Grad später beginnen. Dann dickt sie ein. Siehst du noch keine Blasen, ist sie nicht fertig. Nimmst du sie jetzt vom Herd, ist die Maisstärke noch nicht vollständig verkleistert [Q2]. Rühre weiter, sonst setzt die Creme am Boden an.
+    - bis: 100
+      zustand: gut
+      titel: >-
+        Rund um den Siedepunkt
+      text: >-
+        Wann die Creme kocht, hängt von der Höhe ab: in Chur bei rund 98 °C, in Davos schon bei rund 95 °C (berechnet für Wasser). Achte auf die Blasen, nicht auf die Zahl. Erst beim Siedepunkt bindet Maisstärke vollständig [Q2]. Koche ab den ersten Blasen unter Rühren noch 1 min weiter (eigene Festlegung). Zu lange Hitze macht die Creme wieder dünn [Q1]. Richtig fest wird sie erst beim Abkühlen.
+  quellen: [Q1, Q2, Q5b, Q5c]
+- id: eigelb-erhitzen
+  stufe: 1
+  lernziel: eigerinnung-steuern
+  titel: >-
+    Eine Crème anglaise erhitzen
+  einleitung: >-
+    Stell die Temperatur der Creme aus Milch, Rahm, Eigelb und Zucker ein. Finde den schmalen Bereich, in dem sie bindet und nicht gerinnt.
+  einheit: °C
+  von: 20
+  bis: 100
+  start: 20
+  bereiche:
+    - bis: 69
+      zustand: neutral
+      titel: >-
+        Noch dünn
+      text: >-
+        Die Creme fliesst wie Milch, das Eigelb bindet noch nicht. Für die Sicherheit fehlt ebenfalls Hitze: Ein Merkblatt nennt mindestens 70 °C im Kern [Q10]. Rühre ständig weiter.
+    - bis: 79
+      zustand: neutral
+      titel: >-
+        Kurz vor dem Binden
+      text: >-
+        Die 70 °C im Kern sind erreicht [Q10], aber die Creme ist noch nicht richtig gebunden. Bleib am Herd. Bei kleinen Mengen steigt die Temperatur jetzt sehr schnell.
+    - bis: 85
+      zustand: gut
+      titel: >-
+        Die Creme bindet
+      text: >-
+        Zwischen 80 und 85 °C dickt die Mischung [Q1]. Sie überzieht den Gummischaber. Unser Ziel sind 82 °C (eigene Festlegung). Nimm die Pfanne vom Herd und passiere sofort, denn die Pfanne gart weiter.
+    - bis: 87
+      zustand: achtung
+      titel: >-
+        Keine Reserve mehr
+      text: >-
+        Du bist über unserer Grenze von 85 °C. Bis zum Gerinnen fehlt fast nichts mehr [Q1]. Sofort durch das Sieb in ein kühles Gefäss giessen und auf Flocken prüfen.
+    - bis: 100
+      zustand: fehler
+      titel: >-
+        Das Eigelb beginnt zu gerinnen
+      text: >-
+        Bei 88 bis 90 °C beginnt die Mischung zu gerinnen [Q1]. Es bilden sich feste Flocken, die Creme wird griesig. Siehst du Flocken, ist sie nicht zu retten. Mixen macht sie nur für das Auge glatt, der Geschmack nach gekochtem Ei bleibt [Q7]. Neu ansetzen.
+  quellen: [Q1, Q7, Q10]
+- id: gelatine-kuehlen-schmelzen
+  stufe: 2
+  lernziel: gelatine-einsetzen
+  titel: >-
+    Gelatine kühlen und schmelzen
+  einleitung: >-
+    Stell die Temperatur einer Creme mit Gelatine von Schwein oder Rind ein. Beginne warm und kühle ab. Schiebe danach wieder nach oben: Schmelzen und Gelieren liegen auseinander.
+  einheit: °C
+  von: 5
+  bis: 45
+  start: 40
+  bereiche:
+    - bis: 19
+      zustand: gut
+      titel: >-
+        Das Gel steht
+      text: >-
+        Die Fäden der Gelatine bilden ein Netz und halten das Wasser fest. Bis es ganz fest ist, dauert es Stunden. Rühre jetzt nicht mehr, sonst zerstörst du das Netz.
+    - bis: 25
+      zustand: achtung
+      titel: >-
+        Die Gelatine geliert
+      text: >-
+        Beim Abkühlen geliert sie bei etwa 20 bis 25 °C [Q5h]. Mischst du erst jetzt, gibt es Fäden und Klümpchen. Kommst du von unten, ist das Gel in diesem Bereich noch fest.
+    - bis: 27
+      zustand: neutral
+      titel: >-
+        Es kommt auf die Richtung an
+      text: >-
+        Beim Abkühlen ist die Gelatine hier noch flüssig. Beim Erwärmen ist das Gel noch fest, denn es schmilzt erst bei etwa 28 bis 31 °C [Q5h].
+    - bis: 31
+      zustand: neutral
+      titel: >-
+        Beim Erwärmen schmilzt das Gel
+      text: >-
+        Das Gel schmilzt bei etwa 28 bis 31 °C [Q5h]. Eine fertige Creme verliert so ihren Stand. Beim Abkühlen ist die Gelatine hier noch flüssig: Bei 28 °C hebst du den Rahm unter die Bavaroise [Q7]. Viel Zeit bleibt dir dabei nicht.
+    - bis: 45
+      zustand: neutral
+      titel: >-
+        Flüssig
+      text: >-
+        Die Fäden schwimmen frei, die Gelatine lässt sich gut verteilen. Für geschlagenen Rahm wird es bald zu warm, er verliert Luft. Unsere Beispielrezepte mischen bei 26 bis 35 °C [Q6, Q7]. Koche Gelatine nie, starke Hitze schwächt die Gelierkraft.
+  quellen: [Q5h, Q6, Q7]
+- id: mousseline-butter
+  stufe: 2
+  lernziel: cremen-ableiten
+  titel: >-
+    Butter für die Mousseline
+  einleitung: >-
+    Stell die Temperatur der Butter ein. Bring danach auch die Crème pâtissière auf denselben Wert (eigene Festlegung). Suche den Bereich, in dem die Butter Luft aufnimmt. Die Übergänge sind fliessend.
+  einheit: °C
+  von: 5
+  bis: 35
+  start: 5
+  bereiche:
+    - bis: 10
+      zustand: fehler
+      titel: >-
+        Zu hart
+      text: >-
+        Bei 10 °C ist Butter fast zu hart zum Verarbeiten [Q2]. Sie bleibt in Stücken und nimmt kaum Luft auf. Warte, bis sie wärmer ist.
+    - bis: 17
+      zustand: achtung
+      titel: >-
+        Noch zu kalt
+      text: >-
+        Die Butter gibt nach, ist aber noch zu fest. Triffst du sie mit ebenso kalter Creme, erstarrt sie zu Körnchen, und die Mousseline wirkt griesig. Abhilfe: den Kessel aussen kurz anwärmen (Erfahrung ohne Quelle).
+    - bis: 20
+      zustand: gut
+      titel: >-
+        Geschmeidig
+      text: >-
+        Mit 18 bis 20 °C lässt sich Butter hell und schaumig schlagen [Q2, Q7]. Hat die Creme dieselbe Temperatur, verbindet sich beides zu einer glatten Masse.
+    - bis: 26
+      zustand: achtung
+      titel: >-
+        Sie wird weich
+      text: >-
+        Die Butter verliert an Halt und stützt die Luft schlechter. Wird die Mousseline weich, den Kessel kurz kühlen und weiterschlagen (Erfahrung ohne Quelle).
+    - bis: 35
+      zustand: fehler
+      titel: >-
+        Zu weich
+      text: >-
+        Bei 27 °C ist Butter zu weich zum Verarbeiten [Q2]. Sie hält keine Luft, und Rosetten verlaufen. Beides kühlen und neu aufschlagen (Erfahrung ohne Quelle).
+  quellen: [Q2, Q7]

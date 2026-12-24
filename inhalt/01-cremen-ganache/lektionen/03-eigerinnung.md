@@ -3,6 +3,7 @@ titel: Wie Eigelb bindet und gerinnt
 stufe: 1
 art: grundlagen
 lernziele: [eigerinnung-steuern]
+regler: [eigelb-erhitzen]
 videos: [V8]
 quellen: [Q1, Q5d, Q6, Q7, Q10]
 ---

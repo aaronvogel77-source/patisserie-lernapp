@@ -3,6 +3,7 @@ titel: Wie Stärke bindet
 stufe: 1
 art: grundlagen
 lernziele: [staerke-verstehen]
+regler: [staerke-verkleistern]
 quellen: [Q1, Q2, Q5b, Q5c, Q5e]
 ---
 ## Merksatz

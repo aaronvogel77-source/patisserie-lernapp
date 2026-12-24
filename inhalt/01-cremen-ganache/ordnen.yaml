@@ -1,0 +1,206 @@
+- id: creme-patissiere-ordnen
+  stufe: 1
+  lernziel: creme-patissiere-kochen
+  titel: >-
+    Crème pâtissière kochen
+  einleitung: >-
+    Bringe die Schritte in die richtige Reihenfolge. Ein kleiner Teil der Milch steht schon kalt bereit, Zucker und Stärke sind trocken gemischt.
+  schritte:
+    - text: >-
+        Milch mit Vanille erhitzen
+      warum: >-
+        Wärme verteilt das Aroma. Das Eigelb wartet noch, denn mit Zucker darf es nicht lange stehen.
+    - text: >-
+        Eigelb und kalte Milch in die Zucker-Stärke-Mischung rühren
+      warum: >-
+        Jetzt ist die Milch heiss. So bleiben Eigelb und Zucker nur kurz zusammen, und es bilden sich keine festen Körnchen [Q7].
+    - text: >-
+        Einen Teil der heissen Milch unter Rühren zur Eigelbmasse giessen
+      warum: >-
+        Das Angleichen erwärmt das Eigelb langsam. In der heissen Pfanne würde es sonst in Fäden stocken [Q7].
+    - text: >-
+        Die ganze Masse in der Pfanne rühren, bis Blasen aufsteigen
+      warum: >-
+        Das angeglichene Eigelb verträgt die Hitze in der Pfanne. Die Stärke beginnt zu binden.
+    - text: >-
+        1 min unter kräftigem Rühren kochen lassen
+      warum: >-
+        Maisstärke bindet erst beim Siedepunkt vollständig [Q2]. Die 1 min zählt ab den ersten Blasen (eigene Festlegung).
+    - text: >-
+        Creme durch das Sieb flach auf ein Blech streichen
+      warum: >-
+        Solange die Creme heiss ist, läuft sie gut durch das Sieb. Die dünne Schicht kühlt rasch: höchstens 1 cm im gewöhnlichen Kühlschrank, höchstens 2 cm mit Umluft oder im Schnellkühler (eigene Festlegung).
+    - text: >-
+        Folie auf die Oberfläche legen und das Blech kühl stellen
+      warum: >-
+        Die Folie braucht die ausgestrichene Creme als Unterlage. Ohne Luftkontakt gibt es keine Haut [Q7].
+  quellen: [Q2, Q7]
+- id: creme-anglaise-ordnen
+  stufe: 1
+  lernziel: eigerinnung-steuern
+  titel: >-
+    Crème anglaise erhitzen und abkühlen
+  einleitung: >-
+    Bringe die Schritte in die richtige Reihenfolge. Eisbad, Schüssel und Sieb stehen schon bereit.
+  schritte:
+    - text: >-
+        Milch, Rahm und Vanille erhitzen
+      warum: >-
+        Die Flüssigkeit braucht am längsten. Das Eigelb soll nicht mit Zucker auf sie warten.
+    - text: >-
+        Eigelb und Zucker verrühren
+      warum: >-
+        Erst wenn die Milch fast heiss ist: Steht Eigelb lange mit Zucker, bilden sich feste Körnchen.
+    - text: >-
+        Einen Teil der heissen Flüssigkeit zum Eigelb rühren
+      warum: >-
+        So erwärmt sich das Eigelb langsam und stockt nicht [Q1, Q7].
+    - text: >-
+        Alles in der Pfanne unter Rühren auf 82 °C bringen
+      warum: >-
+        Mit dem angeglichenen Eigelb darf die Creme auf den Herd. Sie bindet zwischen 80 und 85 °C [Q1].
+    - text: >-
+        Durch das Sieb in die Schüssel im Eisbad giessen
+      warum: >-
+        Bei 82 °C zählt jede Sekunde, denn die heisse Pfanne gart weiter.
+    - text: >-
+        Im Eisbad rühren, bis die Creme unter 10 °C hat
+      warum: >-
+        Rühren bringt immer neue Creme an die kalte Wand. Den Bereich von 50 bis 10 °C durchläuft sie in höchstens 2 Stunden [Q10].
+    - text: >-
+        Direkt abdecken und im Kühlschrank lagern
+      warum: >-
+        Die Creme ist jetzt kalt genug und muss nicht mehr gerührt werden. Lagere sie bei höchstens 5 °C [Q10].
+  quellen: [Q1, Q7, Q10]
+- id: bavaroise-ordnen
+  stufe: 2
+  lernziel: bavaroise-mousse-herstellen
+  titel: >-
+    Vanillebavaroise herstellen
+  einleitung: >-
+    Bringe die Schritte in die richtige Reihenfolge. Die Gelatine ist gequollen, der Rahm weich geschlagen und kalt gestellt.
+  schritte:
+    - text: >-
+        Milch, Rahm und Vanille für die Eiercreme erhitzen
+      warum: >-
+        Die heisse Flüssigkeit brauchst du, um das Eigelb anzugleichen.
+    - text: >-
+        Eigelb und Zucker verrühren und mit der heissen Milch angleichen
+      warum: >-
+        Das Eigelb erwärmt sich langsam und stockt nicht.
+    - text: >-
+        Unter ständigem Rühren auf 82 °C erhitzen
+      warum: >-
+        Jetzt bindet das Eigelb. Ab 88 °C beginnt die Mischung zu gerinnen [Q1].
+    - text: >-
+        Durch das Sieb auf die Gelatine giessen und rühren
+      warum: >-
+        Die Resthitze schmilzt die Gelatine ohne zweiten Topf.
+    - text: >-
+        Im Eisbad unter Rühren auf 28 °C abkühlen
+      warum: >-
+        Die Gelatine ist geschmolzen, aber die Creme noch zu warm für den Rahm. Bei 28 °C passt beides [Q7].
+    - text: >-
+        Rahm in Teilen unterheben, in Formen füllen und kühlen
+      warum: >-
+        Bald geliert die Gelatine. Dann würde jedes Rühren ihr Netz zerstören.
+  quellen: [Q1, Q7]
+- id: aufgeschlagene-ganache-ordnen
+  stufe: 2
+  lernziel: ganache-aufschlagen
+  titel: >-
+    Helle Ganache ansetzen und aufschlagen
+  einleitung: >-
+    Bringe die Schritte in die richtige Reihenfolge. Die Gelatine ist schon gequollen, die Couverture gehackt.
+  schritte:
+    - text: >-
+        Rahm mit Glucosesirup, Zucker und Vanille aufkochen
+      warum: >-
+        Der Zucker löst sich. Die Hitze brauchst du für die Gelatine und die Couverture.
+    - text: >-
+        Pfanne vom Herd nehmen und die Gelatine einrühren
+      warum: >-
+        Im heissen Rahm schmilzt sie, ohne zu kochen. Starke Hitze schwächt ihre Gelierkraft.
+    - text: >-
+        Über die Couverture giessen und 1 min warten
+      warum: >-
+        Die Wärme dringt in die Stücke ein. Vorher lohnt sich das Mixen nicht.
+    - text: >-
+        Mit dem Stabmixer glatt mixen und den Mascarpone einmixen
+      warum: >-
+        Die geschmolzene Couverture und der Rahm verbinden sich zu einer Emulsion. Der Mascarpone kommt in die glatte Masse und kühlt sie ab.
+    - text: >-
+        Flach einfüllen, abdecken und mindestens 6 Stunden kühlen
+      warum: >-
+        Das Milchfett muss wieder fest werden, sonst hält es keine Luft. Davon braucht der Ansatz mindestens 4 Stunden mit höchstens 5 °C. Die Zeiten sind eine eigene Festlegung und noch nicht erprobt.
+    - text: >-
+        Aufschlagen, bis klare Spuren stehen bleiben
+      warum: >-
+        Nur kaltes, festes Fett stützt die Luftblasen. Die Spuren zeigen dir den richtigen Moment [Q7].
+  quellen: [Q7]
+- id: bilanz-ordnen
+  stufe: 3
+  lernziel: ganache-bilanzieren
+  titel: >-
+    Eine Ganache bilanzieren
+  einleitung: >-
+    Bringe die Rechenschritte in die richtige Reihenfolge.
+  schritte:
+    - text: >-
+        Zutaten in Gramm und ihre Zusammensetzung laut Datenblatt notieren
+      warum: >-
+        Ohne diese beiden Angaben gibt es nichts zu rechnen.
+    - text: >-
+        Gramm mal Anteil rechnen, für jede Zutat und jeden Bestandteil
+      warum: >-
+        So weisst du, wie viel Gramm Wasser, Zucker und Fett jede Zutat mitbringt.
+    - text: >-
+        Gramm je Bestandteil über alle Zutaten zusammenzählen
+      warum: >-
+        Ein Bestandteil steckt oft in mehreren Zutaten, Wasser zum Beispiel in Rahm und Sirup.
+    - text: >-
+        Jede Summe durch die Gesamtmenge teilen
+      warum: >-
+        Erst als Anteil lässt sich der Wert mit anderen Rezepten vergleichen.
+    - text: >-
+        Anteile mit den Zielbereichen vergleichen
+      warum: >-
+        Jetzt siehst du, was ausserhalb liegt, zum Beispiel weniger als 30 % Zucker [Q7, Q12].
+    - text: >-
+        Eine Zutat ändern und die Bilanz neu rechnen
+      warum: >-
+        Der Vergleich zeigt dir die Richtung. Änderst du nur eine Zutat, kennst du die Wirkung.
+  quellen: [Q7, Q12]
+- id: rahmenganache-ordnen
+  stufe: 3
+  lernziel: haltbarkeit-einschaetzen
+  titel: >-
+    Rahmenganache herstellen und prüfen
+  einleitung: >-
+    Bringe die Schritte in die richtige Reihenfolge. Der Rahmen steht bereit, die Couverture ist temperiert und wird flüssig gehalten.
+  schritte:
+    - text: >-
+        Rahm mit allen Zuckern erhitzen, bis er fast kocht
+      warum: >-
+        In der Hitze lösen sich die Zucker. Ungelöst machen sie die Ganache sandig.
+    - text: >-
+        Rahm auf 32 bis 35 °C abkühlen
+      warum: >-
+        Zu warmer Rahm würde die stabilen Kristalle der Couverture schmelzen (Temperatur: eigene Festlegung).
+    - text: >-
+        Rahm in Teilen in die Couverture rühren, weiche Butter einmixen
+      warum: >-
+        Beide haben jetzt die passende Temperatur. Die Butter kommt in eine bereits stabile Emulsion.
+    - text: >-
+        In den Rahmen giessen, glätten und abdecken
+      warum: >-
+        Die Masse fliesst noch. Die Folie schützt sie vor Luft.
+    - text: >-
+        Bei rund 16 °C ruhen lassen, bis ein Randstück sauber schneidet
+      warum: >-
+        Das Fett baut sein Netz nur langsam auf [Q5a]. Diese Ruhe braucht eine dokumentierte Selbstkontrolle.
+    - text: >-
+        Schneiden und eine Probe aus der Mitte auf Wasseraktivität messen
+      warum: >-
+        Gemessen wird die fertig kristallisierte Ganache. Der Wert allein belegt noch keine Haltbarkeit. Die Probecharge wird nicht abgegeben und nach dem Test entsorgt.
+  quellen: [Q5a]

@@ -1,0 +1,453 @@
+- id: creme-auf-dem-tisch
+  stufe: 1
+  lernziel: creme-patissiere-kochen
+  titel: >-
+    Die vergessene Creme
+  szenen:
+    - id: start
+      text: >-
+        Samstag, 17.30 Uhr, Bankett mit 80 Gästen in Chur. Das Dessert geht um 20.30 Uhr hinaus. Auf dem Tisch steht ein Blech Crème pâtissière für die Törtchen. Du hast es um 14 Uhr aus dem Kühlschrank geholt und dann vergessen. Die Creme sieht gut aus. Was machst du?
+      wahl:
+        - text: >-
+            Zuerst ausrechnen, wie lange die Creme ungekühlt war
+          weiter: zeit
+        - text: >-
+            Das Blech sofort zurück in den Kühlschrank stellen
+          weiter: gekuehlt
+        - text: >-
+            Die Creme in der Pfanne nochmals aufkochen
+          weiter: aufgekocht
+    - id: zeit
+      text: >-
+        Von 14 Uhr bis 17.30 Uhr sind es dreieinhalb Stunden. Die Küchenchefin fragt, ob die Törtchen pünktlich fertig werden. Was sagst du?
+      wahl:
+        - text: >-
+            Die Creme muss weg. Ich koche sofort neue.
+          weiter: neu
+        - text: >-
+            Es sind nur 30 min zu viel. Ich kühle sie rasch und fülle ab.
+          weiter: serviert
+    - id: neu
+      text: >-
+        Du entsorgst die Creme und kochst neue. Um 18 Uhr ist sie fertig und heiss. Bis zum Anrichten bleiben gut zwei Stunden. Wie kühlst du sie?
+      wahl:
+        - text: >-
+            Flach auf Bleche streichen, abdecken und in den Schnellkühler
+          weiter: gut-gekuehlt
+        - text: >-
+            Im Kessel zugedeckt in den Kühlraum stellen, das spart Bleche
+          weiter: kessel
+    - id: gekuehlt
+      text: >-
+        Um 18 Uhr fühlt sich die Creme wieder kühl an. Ein Kollege will die Törtchen füllen und fragt, ob mit ihr alles in Ordnung sei. Was antwortest du?
+      wahl:
+        - text: >-
+            Nein, sie stand über 3 Stunden warm. Wir entsorgen sie.
+          weiter: spaet-entsorgt
+        - text: >-
+            Ja, sie ist wieder kühl. Du kannst anfangen.
+          weiter: serviert
+    - id: aufgekocht
+      text: >-
+        Die Creme hat gekocht, riecht gut und ist wieder heiss. Es ist 17.45 Uhr. Wie geht es weiter?
+      wahl:
+        - text: >-
+            Doch entsorgen, denn das Kochen macht die lange Zeit nicht ungeschehen
+          weiter: spaet-entsorgt
+        - text: >-
+            Abkühlen und verwenden, denn das Kochen hat das Problem gelöst
+          weiter: serviert
+    - id: gut-gekuehlt
+      text: >-
+        Du misst in der Mitte und notierst die Zeiten. Die Creme ist rechtzeitig kalt, und die Törtchen gehen um 20.30 Uhr hinaus.
+      ende: gut
+      lehre: >-
+        Leicht verderbliche Creme gehört nach 3 Stunden ohne Kühlung in den Abfall [Q10]. Neue Creme kühlst du im Schnellkühler höchstens 2 cm hoch (eigene Festlegung) und misst nach: von 50 auf 10 °C in höchstens 2 Stunden [Q10].
+    - id: kessel
+      text: >-
+        Um 20.15 Uhr misst du in der Mitte noch 45 °C. Bis 10 °C dauert es noch Stunden, die Grenze von 2 Stunden ist nicht einzuhalten. Auch diese Creme musst du entsorgen, und die Törtchen fallen aus.
+      ende: schlecht
+      lehre: >-
+        In einem tiefen Kessel kühlt die Mitte zu langsam. Die Creme muss den Bereich von 50 bis 10 °C in höchstens 2 Stunden durchlaufen [Q10]. Streiche sie darum flach aus. Entsorgen, wenn das nicht gelingt, ist unsere vorsichtige Regel.
+    - id: spaet-entsorgt
+      text: >-
+        Du entsorgst die Creme und setzt neue an. Du hast Zeit verloren und musst um eine Viertelstunde Aufschub bitten. Aber kein Gast isst eine unsichere Creme.
+      ende: teilweise
+      lehre: >-
+        Der Entscheid war richtig, kam aber spät. Prüfe zuerst die Zeit ohne Kühlung: Nach 3 Stunden wird leicht verderbliche Ware entsorgt [Q10].
+    - id: serviert
+      text: >-
+        Die Törtchen gehen pünktlich hinaus. Du siehst ihnen nichts an. Trotzdem hast du 80 Gästen eine Creme gegeben, die zu lange ungekühlt stand.
+      ende: schlecht
+      lehre: >-
+        Kühlen macht die Zeit in der Wärme nicht ungeschehen. Auch Kochen hilft nicht sicher, denn manche Keime bilden Giftstoffe, die Hitze überstehen (Fachwissen ohne Quelle). Nach 3 Stunden ohne Kühlung: entsorgen [Q10].
+  quellen: [Q10]
+- id: anglaise-griesig
+  stufe: 1
+  lernziel: eigerinnung-steuern
+  titel: >-
+    Griesige Sauce vor dem Service
+  szenen:
+    - id: start
+      text: >-
+        Freitag, 19.45 Uhr, Restaurant in Davos. Um 20.30 Uhr brauchst du kalte Crème anglaise für 12 Teller. Du warst kurz am Telefon. Das Thermometer zeigt 90 °C, und die Creme ist griesig. Was machst du?
+      wahl:
+        - text: >-
+            Creme weggeben und neue ansetzen
+          weiter: neu
+        - text: >-
+            Mit dem Stabmixer glatt mixen und schauen, ob es reicht
+          weiter: gemixt
+    - id: gemixt
+      text: >-
+        Du hast den Becher nur halb gefüllt und den Mixer erst eingetaucht eingeschaltet, denn die heisse Creme spritzt. Sie sieht jetzt wieder glatt aus. Die Kollegin will sie schon ins Eisbad stellen. Was machst du zuerst?
+      wahl:
+        - text: >-
+            Eine kleine, abgekühlte Menge probieren, bevor sie weitergeht
+          weiter: probiert
+        - text: >-
+            Kühlen, denn auf dem Teller merkt es niemand
+          weiter: gemixt-serviert
+    - id: neu
+      text: >-
+        Alles ist abgewogen, das Eigelb ist angeglichen und in der Pfanne. Die Uhr läuft. Wie erhitzt du?
+      wahl:
+        - text: >-
+            Mit voller Hitze, damit ich die verlorene Zeit aufhole
+          weiter: volle-hitze
+        - text: >-
+            Mit mittlerer Hitze, ständig rühren und messen
+          weiter: ziel
+    - id: ziel
+      text: >-
+        Die Creme hat 82 °C und überzieht den Gummischaber. Die Kollegin ruft: «Kannst du rasch die Teller holen?» Was machst du?
+      wahl:
+        - text: >-
+            Zuerst durch das Sieb ins Eisbad giessen
+          weiter: gut
+        - text: >-
+            Pfanne vom Herd ziehen und zuerst die Teller holen
+          weiter: nachgegart
+    - id: gut
+      text: >-
+        Du hältst die heisse Pfanne mit trockenen Tüchern und giesst um. Die Creme ist glatt. Du rührst sie im Eisbad kalt, misst und stellst sie abgedeckt kühl. Um 20.30 Uhr steht sie bereit.
+      ende: gut
+      lehre: >-
+        Geronnenes Eigelb lässt sich nicht retten, neu ansetzen spart am Ende Zeit. Ziel 82 °C, höchstens 85 °C, dann sofort passieren [Q1, Q7].
+    - id: nachgegart
+      text: >-
+        Als du zurückkommst, schwimmen feine Flocken in der Creme. Die heisse Pfanne hat weitergegart. Für einen dritten Versuch fehlt die Zeit.
+      ende: schlecht
+      lehre: >-
+        Vom Herd ist nicht aus der Hitze. Zwischen Binden und Gerinnen liegen nur wenige Grad [Q1]. Passiere sofort in ein kühles Gefäss.
+    - id: volle-hitze
+      text: >-
+        Am Pfannenboden stockt das Eigelb, während die Mitte noch kühl ist. Die Creme ist wieder griesig, und die Zeit reicht nicht mehr.
+      ende: schlecht
+      lehre: >-
+        Zu viel Hitze kostet mehr Zeit, als sie bringt. Eigelb bindet durch sanfte Hitze und ständiges Rühren. Ab 88 °C beginnt die Mischung zu gerinnen [Q1].
+    - id: probiert
+      text: >-
+        Die Creme schmeckt nach gekochtem Ei. Du gibst sie weg und setzt neu an. Die Sauce wird knapp fertig, die ersten Teller gehen etwas später hinaus.
+      ende: teilweise
+      lehre: >-
+        Probieren hat die Gäste vor dieser Sauce bewahrt. Schneller wäre es gewesen, gleich neu zu beginnen: Mixen macht die Creme glatt, der Geschmack nach Ei bleibt [Q7].
+    - id: gemixt-serviert
+      text: >-
+        Die Sauce sieht gut aus. Zwei Teller kommen zurück, weil das Dessert nach Rührei schmeckt.
+      ende: schlecht
+      lehre: >-
+        Mixen täuscht nur das Auge. Der Geschmack nach gekochtem Ei bleibt [Q7]. Geronnene Creme setzt du neu an.
+  quellen: [Q1, Q7]
+- id: mousseline-griesig-bankett
+  stufe: 2
+  lernziel: cremen-ableiten
+  titel: >-
+    Griesige Mousseline vor dem Bankett
+  szenen:
+    - id: start
+      text: >-
+        Samstag, 16 Uhr, Hotelküche in St. Moritz. In einer Stunde sollen 40 Paris-Brest gefüllt sein. Die Creme kam in der Eile direkt aus dem Kühlschrank zur Butter. Jetzt siehst du kleine Butterkörnchen in der Mousseline. Was machst du?
+      wahl:
+        - text: >-
+            Den Kessel aussen kurz anwärmen und weiterschlagen
+          weiter: warm
+        - text: >-
+            Mehr weiche Butter zugeben, damit sie besser bindet
+          weiter: mehr-butter
+        - text: >-
+            Den Kessel kalt stellen, damit die Masse fester wird
+          weiter: kalt
+    - id: warm
+      text: >-
+        Nach kurzer Zeit wird die Masse glatt und hell. Sie ist gerade richtig. Dein Kollege will den Kessel noch weiter wärmen, damit sie schön glänzt. Was machst du?
+      wahl:
+        - text: >-
+            Wärme weg, weiterschlagen und die Festigkeit prüfen
+          weiter: gut
+        - text: >-
+            Noch etwas wärmen, denn warm lässt sie sich leichter spritzen
+          weiter: fluessig
+    - id: mehr-butter
+      text: >-
+        Die Masse ist reicher, aber immer noch griesig. Es ist 16.15 Uhr. Was jetzt?
+      wahl:
+        - text: >-
+            Den Kessel aussen kurz anwärmen und weiterschlagen
+          weiter: zu-reich
+        - text: >-
+            So füllen, im Paris-Brest sieht man die Körnchen nicht
+          weiter: griesig-serviert
+    - id: kalt
+      text: >-
+        Nach 10 min sind die Körnchen härter. Was jetzt?
+      wahl:
+        - text: >-
+            Den Kessel aussen anwärmen und wieder aufschlagen
+          weiter: verspaetet
+        - text: >-
+            Trotzdem füllen, die Zeit reicht nicht mehr
+          weiter: griesig-serviert
+    - id: gut
+      text: >-
+        Die Mousseline ist glatt und hält ihre Spuren. Du füllst die Paris-Brest, stellst sie sofort kühl und bist rechtzeitig fertig.
+      ende: gut
+      lehre: >-
+        Griesig heisst meist zu kalt. Leichte Wärme von aussen hilft (Erfahrung ohne Quelle). Besser ist Vorbeugen: Butter mit 18 bis 20 °C [Q2, Q7] und die Creme auf dieselbe Temperatur bringen (eigene Festlegung).
+    - id: fluessig
+      text: >-
+        Die Masse glänzt, wird aber weich und verläuft. Die Rosetten halten nicht. Du musst den Kessel kühlen und nochmals aufschlagen. Zehn Paris-Brest fehlen beim Service.
+      ende: teilweise
+      lehre: >-
+        Zu viel Wärme ist der nächste Fehler: Bei 27 °C ist Butter zu weich [Q2]. Kurz kühlen und weiterschlagen hilft meist (Erfahrung ohne Quelle). Wärme nur, bis die Masse glatt ist.
+    - id: zu-reich
+      text: >-
+        Die Masse wird glatt. Durch die zusätzliche Butter schmeckt sie schwerer, und die Vanille tritt zurück.
+      ende: teilweise
+      lehre: >-
+        Das Problem war die Temperatur, nicht die Menge. Mehr Butter gibt mehr Stand und mehr Fettgeschmack. Ändere kein Rezept, bevor du die Ursache kennst.
+    - id: verspaetet
+      text: >-
+        Die Mousseline wird glatt, aber du hast eine Viertelstunde verloren. Die letzten Paris-Brest kommen verspätet.
+      ende: teilweise
+      lehre: >-
+        Kälte macht die Butterkörnchen nur härter. Griesige Mousseline braucht leichte Wärme von aussen (Erfahrung ohne Quelle).
+    - id: griesig-serviert
+      text: >-
+        Die Gäste spüren die Butterkörnchen im Mund. Die Creme wirkt fettig statt zart.
+      ende: schlecht
+      lehre: >-
+        Die Körnchen verschwinden in der Kälte nicht. Nimm dir die Zeit, den Kessel kurz anzuwärmen und die Masse glatt zu schlagen (Erfahrung ohne Quelle).
+  quellen: [Q2, Q7]
+- id: bavaroise-im-tiefen-behaelter
+  stufe: 2
+  lernziel: bavaroise-mousse-herstellen
+  titel: >-
+    Bavaroise im tiefen Behälter
+  szenen:
+    - id: start
+      text: >-
+        Donnerstag, Anlass in Klosters, Dessert um 20 Uhr. Die Bavaroise-Creme hatte um 14.40 Uhr noch 50 °C. Dein Kollege hat Rahm untergehoben und alles 10 cm hoch in einen Behälter gefüllt, weil die Formen fehlten. Um 15.30 Uhr misst du im Kühlraum in der Mitte 25 °C. Was machst du?
+      wahl:
+        - text: >-
+            In flache Formen umfüllen und in den Schnellkühler stellen
+          weiter: umgefuellt
+        - text: >-
+            Mit Folie abdecken und das Kühlgerät kälter stellen
+          weiter: spaet
+        - text: >-
+            Stehen lassen und später nochmals messen
+          weiter: spaet
+    - id: umgefuellt
+      text: >-
+        Beim Umfüllen verliert die Masse Luft. Um 16.15 Uhr misst du 9 °C in der Mitte. Der Kollege findet die Bavaroise zu flach und will sie wieder erwärmen und neu aufschlagen. Was machst du?
+      wahl:
+        - text: >-
+            Verlauf notieren, weiter kühlen und als Dessert im Glas planen
+          weiter: gut
+        - text: >-
+            Erwärmen und aufschlagen, damit sie wieder luftig wird
+          weiter: neu-aufgeschlagen
+    - id: spaet
+      text: >-
+        Um 16.50 Uhr misst du in der Mitte 18 °C. Seit 50 °C sind mehr als 2 Stunden vergangen. Aussen ist die Bavaroise fest und sieht perfekt aus. Was machst du?
+      wahl:
+        - text: >-
+            Entsorgen und ein Ersatzdessert vorbereiten
+          weiter: ersatz
+        - text: >-
+            In den Schnellkühler stellen und am Abend servieren
+          weiter: serviert
+    - id: gut
+      text: >-
+        Du schichtest die Bavaroise mit Früchten im Glas. Sie ist weniger luftig, schmeckt aber gut. Von 50 auf 10 °C brauchte sie weniger als 2 Stunden, das hast du notiert.
+      ende: gut
+      lehre: >-
+        Sicherheit kommt vor Volumen. Den Bereich von 50 bis 10 °C durchläuft die Creme in höchstens 2 Stunden [Q10]. Plane flache Formen ein, bevor du kochst.
+    - id: neu-aufgeschlagen
+      text: >-
+        Das Netz der Gelatine ist zerstört, die Luft entweicht. Die Masse war zudem ein zweites Mal warm. Für den Service ist sie nicht mehr zu gebrauchen.
+      ende: schlecht
+      lehre: >-
+        Geschlagene Bavaroise lässt sich nicht nochmals schmelzen und aufschlagen. Akzeptiere weniger Volumen und halte die Creme kalt.
+    - id: ersatz
+      text: >-
+        Die Bavaroise ist verloren. Du servierst Früchte mit frisch geschlagenem Rahm. Die Gäste bekommen ein einfaches, sicheres Dessert.
+      ende: teilweise
+      lehre: >-
+        Der letzte Entscheid war richtig. Das Merkblatt nennt für 50 bis 10 °C höchstens 2 Stunden [Q10]. Bei Überschreitung zu entsorgen ist unsere vorsichtige Regel. Um 15.30 Uhr wäre die Creme noch zu retten gewesen.
+    - id: serviert
+      text: >-
+        Der Teller sieht perfekt aus. Die Creme war aber zu lange in dem Bereich, in dem sich Keime rasch vermehren. Das kann Gäste krank machen.
+      ende: schlecht
+      lehre: >-
+        Schnelles Kühlen am Schluss holt die verlorene Zeit nicht auf. Dauert es von 50 bis 10 °C länger als 2 Stunden [Q10], entsorgen wir die Creme. Miss immer in der Mitte, nicht am Rand.
+  quellen: [Q10]
+- id: probecharge-verkaufen
+  stufe: 3
+  lernziel: haltbarkeit-einschaetzen
+  titel: >-
+    Pralinen für den Weihnachtsmarkt
+  szenen:
+    - id: start
+      text: >-
+        Donnerstagabend in Chur. Morgen beginnt der Weihnachtsmarkt, und der Lieferant der Pralinen ist ausgefallen. Im Raum steht deine erste Probecharge der Rahmenganache, sauber geschnitten. Ihre Wasseraktivität ist nicht gemessen. Dein Chef sagt: «Die verkaufen wir.» Was machst du?
+      wahl:
+        - text: >-
+            Nein sagen, den Grund erklären und eine Alternative suchen
+          weiter: alternative
+        - text: >-
+            Zuerst die Wasseraktivität messen
+          weiter: gemessen
+        - text: >-
+            Zusagen, aber «kühl lagern» auf das Etikett schreiben
+          weiter: etikett
+    - id: alternative
+      text: >-
+        Der Chef versteht die Bedenken, will den Stand aber nicht leer lassen. Was schlägst du vor?
+      wahl:
+        - text: >-
+            Ein Produkt, dessen Frist im Hygienekonzept schon geregelt ist
+          weiter: gut
+        - text: >-
+            Die Probecharge gratis als Muster verteilen, also nicht verkaufen
+          weiter: abgegeben
+    - id: gemessen
+      text: >-
+        Das Gerät zeigt aw 0.84. Der Chef hat gelesen, dass Hefen unter 0.85 in der Regel nicht wachsen, und ist zufrieden. Was sagst du?
+      wahl:
+        - text: >-
+            Der Wert allein genügt nicht. Wir geben die Charge nicht ab.
+          weiter: geprueft
+        - text: >-
+            Dann passt es. Wir verkaufen sie an einem Tag.
+          weiter: abgegeben
+    - id: etikett
+      text: >-
+        Die Schachteln sind gepackt. Beim Beschriften fehlt dir das Datum, denn niemand hat eine Haltbarkeit geprüft. Was machst du?
+      wahl:
+        - text: >-
+            Die Schachteln zurückziehen und mit dem Chef sprechen
+          weiter: zurueckgezogen
+        - text: >-
+            Eine Frist aus dem Internet übernehmen
+          weiter: abgegeben
+    - id: gut
+      text: >-
+        Ihr verkauft ein bewährtes Produkt mit geregelter Frist. Die Probecharge bleibt im Haus, wird gemessen und danach entsorgt.
+      ende: gut
+      lehre: >-
+        Eine Probecharge dient nur dem Test. Der Hersteller belegt die Haltbarkeit mit einer eigenen Studie [Q11]. Gut aussehen reicht nicht.
+    - id: geprueft
+      text: >-
+        Du zeigst dem Chef die Grenze für Staphylococcus aureus: Wachstum ab aw 0.83. Er sucht ein anderes Produkt, und du planst die Prüfung der Rezeptur.
+      ende: gut
+      lehre: >-
+        Die Grenzwerte sind Faustregeln, keine Sicherheitsgrenzen [Q11]. Mit aw 0.84 liegt die Ganache noch im Bereich, in dem Staphylococcus aureus wachsen kann [Q11]. Die Messung ist ein Teil der Prüfung, nicht ihr Ersatz.
+    - id: zurueckgezogen
+      text: >-
+        Der Chef ärgert sich über die verlorene Zeit, hört dir aber zu. Der Stand öffnet mit weniger Auswahl. Die Probecharge wird nicht abgegeben.
+      ende: teilweise
+      lehre: >-
+        Kühlen bremst das Wachstum nur [Q5a]. Es ersetzt keine geprüfte Haltbarkeit. Sag beim nächsten Mal gleich zu Beginn Nein.
+    - id: abgegeben
+      text: >-
+        Die Pralinen sind bei den Gästen, und niemand weiss, ob und wie lange sie sicher sind. Auch eine Ganache, die gut aussieht und riecht, kann Krankheitserreger enthalten.
+      ende: schlecht
+      lehre: >-
+        Ob verkauft oder verschenkt: Du gibst ein ungeprüftes Produkt ab. Fremde Fristen und ein einzelner Messwert belegen keine Haltbarkeit [Q11]. Als wichtigste Keime nennt eine Übersichtsarbeit Salmonellen und Listerien [Q5a].
+  quellen: [Q5a, Q11]
+- id: andere-couverture
+  stufe: 3
+  lernziel: ganache-bilanzieren
+  titel: >-
+    Plötzlich eine andere Couverture
+  szenen:
+    - id: start
+      text: >-
+        Montag, Eventküche in Landquart. In zwei Stunden willst du die Probecharge der Rahmenganache giessen. Der Lieferant hat eine andere dunkle Couverture gebracht, wieder mit 64 %. Was machst du?
+      wahl:
+        - text: >-
+            Datenblätter vergleichen und die Bilanz neu rechnen
+          weiter: bilanz
+        - text: >-
+            Gleich weiterarbeiten, denn die Prozentzahl stimmt
+          weiter: gleich-gegossen
+        - text: >-
+            Vorsichtshalber weniger Rahm nehmen, damit sie sicher fest wird
+          weiter: trocken
+    - id: bilanz
+      text: >-
+        Die neue Couverture hat weniger Kakaobutter und mehr fettfreie Kakaotrockenmasse. In deiner Bilanz sinkt die Kakaobutter von 21.1 auf rund 19 %, der fettfreie Kakao steigt von 15.6 auf rund 17 % (erfundene Beispielwerte, deine stehen auf dem Datenblatt). Der Kollege drängt. Was machst du?
+      wahl:
+        - text: >-
+            Eine Zutat ändern, neu rechnen und dann erst giessen
+          weiter: gut
+        - text: >-
+            Rahm, Zucker und Butter gleichzeitig anpassen, das geht schneller
+          weiter: drei-aenderungen
+    - id: gleich-gegossen
+      text: >-
+        Am nächsten Tag ist die Ganache trocken und fest statt zart. Beim Schneiden bröckelt der Rand. Der Kollege will die Ruhezeit verlängern. Was machst du?
+      wahl:
+        - text: >-
+            Beide Datenblätter holen und die Bilanz nachrechnen
+          weiter: spaete-bilanz
+        - text: >-
+            Weiter ruhen lassen, bis sie von selbst zart wird
+          weiter: gewartet
+    - id: trocken
+      text: >-
+        Am nächsten Tag ist die Ganache zu fest und bröckelt. Du weisst nicht, ob es am Rahm oder an der Couverture liegt. Was machst du?
+      wahl:
+        - text: >-
+            Beide Datenblätter holen und die Bilanz nachrechnen
+          weiter: spaete-bilanz
+        - text: >-
+            Beim nächsten Versuch nach Gefühl mehr Rahm nehmen
+          weiter: gewartet
+    - id: gut
+      text: >-
+        Du siehst in der neuen Bilanz genau, was sich verändert hat. Du giesst später als geplant, aber das Protokoll zeigt klar, was du testest.
+      ende: gut
+      lehre: >-
+        Gleiche Prozentzahl heisst nicht gleiche Zusammensetzung [Q2]. Callebaut nennt für fettfreien Kakao 10 bis 16 % [Q9, Q12], Pastry Arts mindestens 21 % Kakaobutter [Q7]. Vergleiche vor dem Giessen, ändere eine Zutat und rechne neu.
+    - id: drei-aenderungen
+      text: >-
+        Die Ganache gelingt halbwegs. Aber du weisst nicht, welche der drei Änderungen geholfen oder geschadet hat.
+      ende: teilweise
+      lehre: >-
+        Die Bilanz war richtig. Änderst du mehrere Zutaten auf einmal, lernst du nichts über die Ursache. Ändere eine Zutat und rechne neu.
+    - id: spaete-bilanz
+      text: >-
+        Jetzt erkennst du den Grund: Die neue Couverture bringt mehr fettfreien Kakao mit. Die nächste Charge planst du mit der richtigen Bilanz.
+      ende: teilweise
+      lehre: >-
+        Eine Charge ist verloren, aber du kennst die Ursache. Das Bröckeln ist ein angenommenes Beispiel. Mehr fettfreie Kakaotrockenmasse macht die Ganache fester [Q5a]. Vergleiche die Datenblätter vor dem Giessen, nicht nachher.
+    - id: gewartet
+      text: >-
+        Auch die nächste Ganache gelingt nicht. Ihr habt teure Couverture verbraucht und kennt die Ursache noch immer nicht.
+      ende: schlecht
+      lehre: >-
+        Ruhezeit und Gefühl ändern nichts an einer unbekannten Zusammensetzung. Zwei Couverturen mit gleicher Prozentzahl können verschieden viel Kakaobutter enthalten [Q2]. Rechne die Bilanz.
+  quellen: [Q2, Q5a, Q7, Q9, Q12]

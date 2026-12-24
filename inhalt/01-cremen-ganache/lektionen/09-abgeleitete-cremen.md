@@ -3,6 +3,7 @@ titel: Diplomat und Mousseline ableiten
 stufe: 2
 art: technik
 lernziele: [cremen-ableiten]
+regler: [mousseline-butter]
 quellen: [Q2, Q5h, Q6, Q7, Q10]
 ---
 ## Merksatz

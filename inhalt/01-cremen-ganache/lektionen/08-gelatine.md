@@ -3,6 +3,7 @@ titel: Gelatine verstehen und einsetzen
 stufe: 2
 art: grundlagen
 lernziele: [gelatine-einsetzen]
+regler: [gelatine-kuehlen-schmelzen]
 quellen: [Q1, Q2, Q5h, Q5i, Q6, Q7, Q15]
 ---
 ## Merksatz

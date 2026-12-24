@@ -1004,3 +1004,347 @@
       begruendung: >-
         Zucker verschiebt die Temperatur, bei der Stärke bindet [Q5c]. Er muss darum gleich bleiben.
   quellen: [Q5c]
+- id: staerke-restmilch-klumpen
+  stufe: 1
+  lernziel: staerke-verstehen
+  nur_pruefung: ja
+  frage: >-
+    Deine Creme kocht schon. Da merkst du, dass du nur die Hälfte der Stärke abgewogen hast. Wie gibst du den Rest zu?
+  antworten:
+    - text: >-
+        Zuerst in kalter Milch verrühren, dann unter Rühren zugeben
+      richtig: ja
+      begruendung: >-
+        So sind die Körner verteilt, bevor die Hitze sie erreicht. Das verhindert Klumpen [Q1]. Danach muss die Creme nochmals kochen.
+    - text: >-
+        Trocken über die Creme streuen und danach kräftig rühren
+      richtig: nein
+      begruendung: >-
+        Aussen verkleistert die Stärke sofort, innen bleibt das Pulver trocken. Es gibt Klumpen.
+    - text: >-
+        Trocken einstreuen und die Creme gleich vom Herd nehmen
+      richtig: nein
+      begruendung: >-
+        Hier drohen Klumpen, und ohne weitere Hitze bindet die Stärke nicht fertig.
+  quellen: [Q1]
+- id: ei-kleine-menge
+  stufe: 1
+  lernziel: eigerinnung-steuern
+  nur_pruefung: ja
+  frage: >-
+    Du kochst nur eine kleine Menge Crème anglaise. Das Thermometer zeigt 78 °C und steigt schnell. Was machst du?
+  antworten:
+    - text: >-
+        Weiterrühren und kurz vor 82 °C vom Herd nehmen
+      richtig: ja
+      begruendung: >-
+        Kleine Mengen erwärmen sich am Schluss sehr schnell, und die Pfanne gart nach. Höchstens 85 °C [Q1, Q7].
+    - text: >-
+        Auf höchster Stufe bleiben, damit die Creme sicher bindet
+      richtig: nein
+      begruendung: >-
+        So überschiesst die Temperatur. Bei 88 bis 90 °C beginnt die Mischung zu gerinnen [Q1].
+    - text: >-
+        Sofort passieren, denn über 78 °C gerinnt jede Eiercreme
+      richtig: nein
+      begruendung: >-
+        Die Mischung dickt erst bei 80 bis 85 °C [Q1]. Bei 78 °C ist sie noch zu dünn.
+  quellen: [Q1, Q7]
+- id: rahm-lagern-uht
+  stufe: 1
+  lernziel: rahm-aufschlagen
+  nur_pruefung: ja
+  frage: >-
+    Auf dem Regal stehen zehn Packungen UHT-Rahm bei Raumtemperatur. Morgen schlägst du sie für ein Bankett. Wohin gehören sie laut Merkblatt des Kantons Graubünden?
+  antworten:
+    - text: >-
+        In den Kühlschrank, unter 5 °C, auch ungeöffnet
+      richtig: ja
+      begruendung: >-
+        Das Merkblatt verlangt für Schlag- und Halbrahm eine Lagerung unter 5 °C, auch für UHT-Rahm [Q18]. Kalt lässt er sich zudem besser schlagen.
+    - text: >-
+        Auf dem Regal lassen, denn UHT-Rahm braucht bis zum Öffnen keine Kühlung
+      richtig: nein
+      begruendung: >-
+        Das Merkblatt nennt UHT-Rahm ausdrücklich bei den Produkten, die unter 5 °C lagern [Q18].
+    - text: >-
+        Bis morgen auf dem Regal lassen und dann 10 min kühlen
+      richtig: nein
+      begruendung: >-
+        So lagert er zu warm, und das Fett wird in 10 min kaum fest genug.
+  quellen: [Q18]
+- id: patissiere-abkuehlverlauf
+  stufe: 1
+  lernziel: creme-patissiere-kochen
+  nur_pruefung: ja
+  frage: >-
+    Du misst in der Mitte der Creme um 10.00 Uhr 50 °C und um 12.30 Uhr 10 °C. Was bedeutet das?
+  antworten:
+    - text: >-
+        Es dauerte zu lange. Ich entsorge die Creme und fülle nächstes Mal flacher ein.
+      richtig: ja
+      begruendung: >-
+        Der Bereich von 50 bis 10 °C soll höchstens 2 Stunden dauern [Q10]. Das Entsorgen ist unsere vorsichtige Regel.
+    - text: >-
+        Alles in Ordnung. Entscheidend ist nur, dass die Creme am Ende kalt genug ist.
+      richtig: nein
+      begruendung: >-
+        Auch der Weg zählt. In der Wärme vermehren sich Keime rasch.
+    - text: >-
+        Die Creme ist noch gut, wenn ich sie jetzt nochmals aufkoche und schnell kühle.
+      richtig: nein
+      begruendung: >-
+        Aufkochen ist keine sichere Rettung. Die zu lange Zeit bleibt.
+  quellen: [Q10]
+- id: ganache-stabmixer-kalt
+  stufe: 1
+  lernziel: ganache-herstellen
+  nur_pruefung: ja
+  frage: >-
+    Die fertig gemixte Ganache hat 45 °C. Du willst sie möglichst fein kristallisieren lassen. Was machst du?
+  antworten:
+    - text: >-
+        Ab und zu umrühren, bei rund 30 °C abdecken und kühlen
+      richtig: ja
+      begruendung: >-
+        So bilden sich viele feine Fettkristalle. Der Wert stammt aus einem Versuch mit Fruchtganache [Q5a].
+    - text: >-
+        Mit dem Stabmixer ohne Pause weitermixen, bis sie ganz kalt ist
+      richtig: nein
+      begruendung: >-
+        Mixen kühlt nicht, und mit jeder Minute kann Luft in die Ganache kommen.
+    - text: >-
+        Nochmals bis fast zum Kochen erhitzen und stehen lassen
+      richtig: nein
+      begruendung: >-
+        Grosse Hitze schmilzt die stabilen Kristalle [Q5a] und kann die Emulsion trennen.
+  quellen: [Q5a]
+- id: gelatine-fertige-creme-faeden
+  stufe: 2
+  lernziel: gelatine-einsetzen
+  nur_pruefung: ja
+  frage: >-
+    In der Bavaroise-Creme siehst du Gelatinefäden. Der Rahm ist noch nicht drin. Was hilft?
+  antworten:
+    - text: >-
+        Im Wasserbad sanft erwärmen, passieren und neu abkühlen
+      richtig: ja
+      begruendung: >-
+        Das Gel schmilzt bei etwa 28 bis 31 °C [Q5h]. Ohne Rahm geht dabei keine Luft verloren. Die Zeit für das Abkühlen läuft weiter.
+    - text: >-
+        Den Rahm rasch unterheben, dann verteilen sich die Fäden
+      richtig: nein
+      begruendung: >-
+        Die Fäden bleiben. Ist der Rahm drin, kannst du die Creme nicht mehr erwärmen.
+    - text: >-
+        Mehr gequollene Gelatine zugeben und im Eisbad rühren
+      richtig: nein
+      begruendung: >-
+        In der zu kalten Creme geliert auch die neue Gelatine sofort.
+  quellen: [Q5h]
+- id: ableiten-diplomat-stand
+  stufe: 2
+  lernziel: cremen-ableiten
+  nur_pruefung: ja
+  frage: >-
+    Deine Diplomat ist nach dem Kühlen luftig, aber zu weich zum Dressieren. Die Gelatine hast du vergessen. Was erklärt das Ergebnis?
+  antworten:
+    - text: >-
+        Der Rahm lockert nur. Den zusätzlichen Stand gibt erst die Gelatine.
+      richtig: ja
+      begruendung: >-
+        Das Beispielrezept enthält rund 1.0 % Gelatine [Q7]. Ohne sie fehlt der lockeren Creme die Stütze.
+    - text: >-
+        Der Rahm war zu weich geschlagen, fester Rahm ersetzt die Gelatine.
+      richtig: nein
+      begruendung: >-
+        Zum Unterheben gehört weich geschlagener Rahm. Fester Rahm wird körnig.
+    - text: >-
+        Die Stärke hat gefehlt, denn eine Diplomat enthält keine.
+      richtig: nein
+      begruendung: >-
+        Die Diplomat beginnt mit Crème pâtissière, und die enthält Stärke.
+  quellen: [Q7]
+- id: mousse-reihenfolge-rahm
+  stufe: 2
+  lernziel: bavaroise-mousse-herstellen
+  nur_pruefung: ja
+  frage: >-
+    Deine Schokoladenmasse hat 30 °C, und der Rahm steht noch flüssig im Kühlschrank. Welches Problem hast du?
+  antworten:
+    - text: >-
+        Bis der Rahm geschlagen ist, wird die Masse zu kalt zum Mischen.
+      richtig: ja
+      begruendung: >-
+        Das Rezept mischt bei 30 °C [Q6]. Ist die Masse kälter, drohen Schokoladenstückchen. Schlage den Rahm vorher und stelle ihn kalt.
+    - text: >-
+        Keines, denn die Masse wird beim Warten nur aromatischer.
+      richtig: nein
+      begruendung: >-
+        Beim Warten kühlt die Masse ab. Dann erstarrt die Kakaobutter am kalten Rahm.
+    - text: >-
+        Der Rahm wird zu kalt und lässt sich dann nicht mehr schlagen.
+      richtig: nein
+      begruendung: >-
+        Kälte ist gut für den Rahm. Nur kaltes Fett stützt die Luftblasen.
+  quellen: [Q6]
+- id: aufgeschlagen-probe
+  stufe: 2
+  lernziel: ganache-aufschlagen
+  nur_pruefung: ja
+  frage: >-
+    Der Ansatz der hellen Ganache hat geruht. Deine kleine Probe bleibt beim Schlagen flüssig. Der Service ist am Abend. Was machst du?
+  antworten:
+    - text: >-
+        Den Ansatz weiter kühlen und später nochmals eine Probe schlagen
+      richtig: ja
+      begruendung: >-
+        Das Milchfett ist noch zu weich. Der Ansatz bleibt ein Tagesprodukt und wird heute verbraucht [Q10].
+    - text: >-
+        Den ganzen Ansatz schlagen, denn die grosse Menge wird sicher fester
+      richtig: nein
+      begruendung: >-
+        Weiches Fett hält auch in der grossen Menge keine Luft.
+    - text: >-
+        Den Ansatz bis morgen kühlen und dann ohne weitere Prüfung verkaufen
+      richtig: nein
+      begruendung: >-
+        Am Folgetag ist er kein Tagesprodukt mehr [Q10]. Das geht nur mit dokumentierter Selbstkontrolle.
+  quellen: [Q10]
+- id: gelatine-sommeranlass
+  stufe: 2
+  lernziel: gelatine-einsetzen
+  nur_pruefung: ja
+  frage: >-
+    Sommeranlass im Zelt, die Luft hat 32 °C. Die Bavaroise mit Schweinegelatine soll lange auf dem Buffet stehen. Was erwartest du?
+  antworten:
+    - text: >-
+        Sie wird weich und verläuft, sobald sie selbst etwa 28 °C erreicht.
+      richtig: ja
+      begruendung: >-
+        Das Gel schmilzt bei etwa 28 bis 31 °C [Q5h]. Serviere sie gekühlt und in kleinen Mengen. Nach 3 Stunden ohne Kühlung wird sie entsorgt [Q10].
+    - text: >-
+        Sie bleibt fest, denn einmal geliertes Gel schmilzt erst beim Kochen.
+      richtig: nein
+      begruendung: >-
+        Gelatine schmilzt schon bei etwa 28 bis 31 °C [Q5h]. Gekocht wird sie nie.
+    - text: >-
+        Sie wird fester, denn Gelatine geliert in der Wärme schneller.
+      richtig: nein
+      begruendung: >-
+        Gelatine geliert beim Abkühlen, bei etwa 20 bis 25 °C [Q5h].
+  quellen: [Q5h, Q10]
+- id: bilanz-zucker-rechnen
+  stufe: 3
+  lernziel: ganache-bilanzieren
+  nur_pruefung: ja
+  frage: >-
+    800 g Ganache bestehen aus 500 g Couverture mit 35 % Zucker, 50 g Invertzucker mit 76 % Zucker und 250 g Rahm. Den Milchzucker lässt du weg. Wie hoch ist der Zuckeranteil?
+  antworten:
+    - text: >-
+        Rund 26.6 %
+      richtig: ja
+      begruendung: >-
+        500 mal 0.35 ergibt 175 g, 50 mal 0.76 ergibt 38 g [Q2]. Zusammen 213 g, geteilt durch 800 g. Das liegt unter dem Ziel von 30 % [Q7, Q12].
+    - text: >-
+        Rund 21.9 %
+      richtig: nein
+      begruendung: >-
+        Hier fehlt der Invertzucker. Gerechnet sind nur 175 g aus der Couverture.
+    - text: >-
+        Rund 55.5 %
+      richtig: nein
+      begruendung: >-
+        Das ist der Durchschnitt der beiden Prozentzahlen. Die Mengen der Zutaten fehlen in der Rechnung.
+  quellen: [Q2, Q7, Q12]
+- id: bilanz-rahmen-umrechnen
+  stufe: 3
+  lernziel: ganache-bilanzieren
+  nur_pruefung: ja
+  frage: >-
+    Dein Rahmen misst 40 x 20 cm und ist 1 cm hoch. Du rechnest mit einer angenommenen Dichte von 1.2 g je Kubikzentimeter. Wie viel Ganache brauchst du?
+  antworten:
+    - text: >-
+        960 g
+      richtig: ja
+      begruendung: >-
+        40 mal 20 mal 1 ergibt 800 Kubikzentimeter. Mal 1.2 sind das 960 g. Wäge die erste Füllung und korrigiere die Dichte.
+    - text: >-
+        800 g
+      richtig: nein
+      begruendung: >-
+        Das ist das Volumen. Die Dichte fehlt in der Rechnung.
+    - text: >-
+        667 g
+      richtig: nein
+      begruendung: >-
+        Hier ist durch 1.2 geteilt statt damit multipliziert.
+- id: aw-messwert-deuten
+  stufe: 3
+  lernziel: haltbarkeit-einschaetzen
+  nur_pruefung: ja
+  frage: >-
+    Deine Ganache hat aw 0.84. Ein Kollege sagt: «Unter 0.85, also sicher.» Was antwortest du?
+  antworten:
+    - text: >-
+        Nein, manche Keime wachsen auch darunter, und der Wert allein genügt nicht.
+      richtig: ja
+      begruendung: >-
+        Staphylococcus aureus wächst ab aw 0.83. Die Grenzen sind Faustregeln, keine Sicherheitsgrenzen [Q11].
+    - text: >-
+        Ja, denn unter aw 0.85 kann in einer Ganache kein einziger Keim mehr wachsen.
+      richtig: nein
+      begruendung: >-
+        Schimmel wächst in der Regel noch bis aw 0.80, Staphylococcus aureus bis 0.83 [Q11].
+    - text: >-
+        Nein, denn erst ab aw 0.90 ist eine Ganache vor Keimen geschützt.
+      richtig: nein
+      begruendung: >-
+        Umgekehrt: Je höher aw, desto mehr freies Wasser haben Keime.
+  quellen: [Q11]
+- id: probecharge-rest
+  stufe: 3
+  lernziel: haltbarkeit-einschaetzen
+  nur_pruefung: ja
+  frage: >-
+    Von der Probecharge der Rahmenganache bleiben Randstücke. Die Haltbarkeit ist nicht geprüft. Was geschieht damit?
+  antworten:
+    - text: >-
+        Ich notiere die Messwerte und entsorge danach alle Stücke.
+      richtig: ja
+      begruendung: >-
+        Eine Probecharge dient nur dem Test. Die Haltbarkeit belegt der Hersteller erst mit einer eigenen Studie [Q11].
+    - text: >-
+        Ich gebe sie dem Service als Gratismuster für die Gäste.
+      richtig: nein
+      begruendung: >-
+        Auch gratis abgegeben ist abgegeben. Die Sicherheit ist nicht geprüft.
+    - text: >-
+        Ich hacke sie für das Dessert von morgen in einen Teig.
+      richtig: nein
+      begruendung: >-
+        Reste stammen nur aus einer geprüften Charge. Hier fehlt diese Prüfung.
+  quellen: [Q11]
+- id: wahl-versuch-auswerten
+  stufe: 3
+  lernziel: staerke-waehlen
+  nur_pruefung: ja
+  frage: >-
+    Im Versuch füllst du 200 g Creme ein. Nach der Lagerung giesst du 6 g Wasser ab. Wie hoch ist der Wasserverlust, und wie heisst der Vorgang?
+  antworten:
+    - text: >-
+        3 %, Synärese
+      richtig: ja
+      begruendung: >-
+        6 g geteilt durch 200 g ergibt 0.03, also 3 %. Der Austritt von Wasser aus dem Gel heisst Synärese [Q5c].
+    - text: >-
+        6 %, Synärese
+      richtig: nein
+      begruendung: >-
+        6 g ist die Menge, nicht der Anteil. Teile durch die 200 g Creme.
+    - text: >-
+        3 %, Verkleisterung
+      richtig: nein
+      begruendung: >-
+        Die Zahl stimmt. Verkleisterung heisst aber das Quellen der Stärke in der Hitze.
+  quellen: [Q5c]
