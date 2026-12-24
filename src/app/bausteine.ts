@@ -8,6 +8,7 @@ import { nichtGenannt } from '../inhalt/text.ts';
 import type { Kapitel, Quelle, Stufe, Uebersetzbar } from '../inhalt/typen.ts';
 import { setzeSprache, sprache, t, type Sprache } from '../sprache/index.ts';
 import { absaetze, h, quellenVerweis, type Kind } from './dom.ts';
+import { TESTSEITE } from '../testseite.ts';
 
 /** Inhalt in der aktuellen Sprache */
 export let inhalt = inhalte.de;
@@ -85,7 +86,12 @@ export function video(id: string): Kind {
   if (!v) return null;
   const geladen = merke('videos', () => new Set<string>());
   const angaben = [v.kanal, v.sprache, v.dauer].filter(Boolean).join(', ');
-  const hinweisText = h('p', { role: 'status' }, `${angaben ? `${angaben}. ` : ''}${t.videoHinweis}`);
+  const hinweisText = h('p', { role: 'status' }, `${angaben ? `${angaben}. ` : ''}${TESTSEITE ? t.videoExtern : t.videoHinweis}`);
+  if (TESTSEITE) {
+    return h('div', { class: 'video-rahmen' },
+      h('a', { class: 'knopf', href: `https://www.youtube.com/watch?v=${v.youtube}&cc_load_policy=1&cc_lang_pref=en`, target: '_blank', rel: 'noopener' }, t.videoOeffnen(v.titel)),
+      hinweisText);
+  }
   const einbettung = () => h('iframe', {
     src: `https://www.youtube-nocookie.com/embed/${v.youtube}?rel=0&cc_load_policy=1&cc_lang_pref=en`,
     title: v.titel,

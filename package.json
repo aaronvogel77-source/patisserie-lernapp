@@ -11,6 +11,7 @@
     "dev:beispiel": "vite --mode beispiel",
     "build": "tsc && vite build",
     "build:beispiel": "vite build --mode beispiel",
+    "build:testseite": "tsc && vite build --mode testseite",
     "vorschau": "vite preview",
     "vorschau:beispiel": "vite preview --mode beispiel",
     "typen": "tsc",

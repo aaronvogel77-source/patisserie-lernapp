@@ -3,6 +3,7 @@ import { sprache, t, type Sprache } from '../../sprache/index.ts';
 import { allergen, fortschritt, inhalt, knopf, merke, speicher, wegVon, type Ansicht } from '../bausteine.ts';
 import { ausHtml, h, ohneFormat, type Kind } from '../dom.ts';
 import { suche, suchmuster, suchwoerter, vereinfache, type SuchEintrag } from '../suche.ts';
+import { sichereUeberPlattform, TESTSEITE } from '../../testseite.ts';
 
 const verzeichnisse = new Map<Sprache, SuchEintrag[]>();
 function suchIndex(): SuchEintrag[] {
@@ -95,10 +96,17 @@ export function fortschrittAnsicht(): Ansicht {
       h('h2', {}, t.sichernTitel),
       h('p', {}, t.sichernText),
       h('p', { class: 'knopf-reihe' },
-        knopf(t.sichern, () => {
-          const url = URL.createObjectURL(new Blob([exportiere(speicher.eintraege)], { type: 'application/json' }));
-          h('a', { href: url, download: `patisserie-fortschritt-${new Date().toISOString().slice(0, 10)}.json` }).click();
-          window.setTimeout(() => URL.revokeObjectURL(url), 10_000);
+        knopf(t.sichern, async () => {
+          const name = `patisserie-fortschritt-${new Date().toISOString().slice(0, 10)}.json`;
+          const daten = new Blob([exportiere(speicher.eintraege)], { type: 'application/json' });
+          if (TESTSEITE) {
+            try { await sichereUeberPlattform(name, daten); }
+            catch { melde(() => t.sichernFehler); return; }
+          } else {
+            const url = URL.createObjectURL(daten);
+            h('a', { href: url, download: name }).click();
+            window.setTimeout(() => URL.revokeObjectURL(url), 10_000);
+          }
           const anzahl = Object.keys(speicher.eintraege).length;
           melde(() => t.gesichert(anzahl));
         }, 'primaer'),

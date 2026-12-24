@@ -6,6 +6,7 @@ import { hinweis, inhalt, knopf, neueSeite, speicher, wechsleSprache, type Ansic
 import { h, haenge, type Kind } from './app/dom.ts';
 import { leiste, starteTimerAnzeige, zeichneTimer } from './app/timer.ts';
 import { ersteSprache, SPRACHEN, sprache, t, type Sprache } from './sprache/index.ts';
+import { TESTSEITE } from './testseite.ts';
 
 // Als Glob eingebunden, damit die App auch ohne Stylesheet baut.
 import.meta.glob('./styles/index.css', { eager: true });
@@ -140,7 +141,7 @@ const meldeStoerung = () => melde('speicher', () => hinweis('warnung', h('p', {}
 const meldeNeueVersion = () => melde('version', () => hinweis('tipp', h('p', {}, t.neueVersion), knopf(t.jetztLaden, () => location.reload())));
 
 async function registriereOffline() {
-  if (!import.meta.env.PROD || !('serviceWorker' in navigator)) return;
+  if (TESTSEITE || !import.meta.env.PROD || !('serviceWorker' in navigator)) return;
   const hatteVersion = navigator.serviceWorker.controller !== null;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
     if (hatteVersion) meldeNeueVersion();

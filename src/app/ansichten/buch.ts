@@ -7,6 +7,7 @@ import {
   type Ansicht,
 } from '../bausteine.ts';
 import { absaetze, ausHtml, h, haenge, quellenVerweis, zeile } from '../dom.ts';
+import { TESTSEITE } from '../../testseite.ts';
 
 const gramm = (n: number | null) => (n === null ? '–' : `${formatZahl(n)}\u00a0g`);
 
@@ -254,7 +255,7 @@ export function lizenzAnsicht(): Ansicht {
       h('h2', {}, t.schriften), h('p', {}, t.schriftenText),
       h('ul', {}, Object.entries(LIZENZTEXTE).map(([datei, url]) => {
         const name = datei.match(/OFL-(.+)\.txt$/)![1]!;
-        return h('li', {}, h('a', { href: url, target: '_blank', rel: 'noopener' }, `${SCHRIFTEN[name] ?? name}: ${t.lizenztext}`));
+        return h('li', {}, h('a', { href: TESTSEITE ? 'https://openfontlicense.org/open-font-license-official-text/' : url, target: '_blank', rel: 'noopener' }, `${SCHRIFTEN[name] ?? name}: ${t.lizenztext}`));
       })))],
   };
 }

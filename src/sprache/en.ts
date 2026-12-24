@@ -43,6 +43,8 @@ export const en: Texte = {
   eigeneZeichnung: 'Own illustration',
   videoLaden: (titel) => `Load video: ${titel}`,
   videoHinweis: 'The video comes from YouTube and needs an internet connection. English subtitles appear if the video has them.',
+  videoOeffnen: (titel) => `Open video on YouTube: ${titel}`,
+  videoExtern: 'The video opens on YouTube. You can switch on English subtitles there if the video has them.',
   videoOffline: 'No internet. The video can only be loaded with a connection.',
 
   quelle: 'Source',
@@ -160,6 +162,7 @@ export const en: Texte = {
   sichernText: 'Your progress is stored on this device only. Save it as a file to keep it or to move it to another device. When importing, the more recent state of each entry wins.',
   sichern: 'Save as file',
   einlesen: 'Import from file',
+  sichernFehler: 'The file was not saved. Please try again.',
   gesichert: (n) => `${n} ${n === 1 ? 'entry' : 'entries'} saved.`,
   eingelesen: (n) => `Import complete: ${n} ${n === 1 ? 'entry' : 'entries'} added.`,
   schonVorhanden: 'Import complete: this state was already present.',

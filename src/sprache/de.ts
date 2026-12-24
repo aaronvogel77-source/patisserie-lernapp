@@ -41,6 +41,8 @@ export const de = {
   eigeneZeichnung: 'Eigene Zeichnung',
   videoLaden: (titel: string) => `Video laden: ${titel}`,
   videoHinweis: 'Das Video kommt von YouTube und braucht Internet. Englische Untertitel erscheinen, falls das Video welche hat.',
+  videoOeffnen: (titel: string) => `Video bei YouTube öffnen: ${titel}`,
+  videoExtern: 'Das Video öffnet sich bei YouTube. Englische Untertitel lassen sich dort einschalten, falls das Video welche hat.',
   videoOffline: 'Kein Internet. Das Video lässt sich erst mit Verbindung laden.',
 
   quelle: 'Quelle',
@@ -158,6 +160,7 @@ export const de = {
   sichernText: 'Der Fortschritt liegt nur auf diesem Gerät. Sichere ihn als Datei, um ihn zu behalten oder auf ein anderes Gerät zu übertragen. Beim Einlesen gilt je Eintrag der neuere Stand.',
   sichern: 'Als Datei sichern',
   einlesen: 'Aus Datei einlesen',
+  sichernFehler: 'Die Datei wurde nicht gesichert. Versuche es nochmals.',
   gesichert: (n: number) => `${n} ${n === 1 ? 'Eintrag' : 'Einträge'} gesichert.`,
   eingelesen: (n: number) => `Import fertig: ${n} ${n === 1 ? 'Eintrag' : 'Einträge'} übernommen.`,
   schonVorhanden: 'Import fertig: Dieser Stand war schon vorhanden.',
