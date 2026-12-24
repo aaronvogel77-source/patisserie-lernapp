@@ -1,0 +1,106 @@
+titel: Danish pastries with crème pâtissière and raspberries
+beschreibung: >-
+  Sweet Danish pastries that bring two chapters together: croissant dough from this chapter and crème pâtissière from chapter 1.
+
+  Our own choices: the use of croissant dough instead of a separate Danish pastry dough, all quantities of the filling and the shape. For comparison: Swissmilk laminates Danish pastry dough to 36 fat layers (calculated) [Q19].
+ergibt:
+  uebung: >-
+    1,470 g, enough for 12 pieces from squares of 11 × 11 cm, about 73 g dough per piece. The rest is trimmings (calculated, not tested yet).
+  produktion: >-
+    5,880 g, enough for 48 pieces from squares of 11 × 11 cm, about 73 g dough per piece, trimmings allowed for (not tested yet).
+zutaten:
+  - name: Croissant dough, fully laminated
+    gruppe: Dough
+    hinweis: >-
+      from the recipe in level 3, weighed without dusting flour, 2 to 4 °C [Q7]; one practice batch of croissant dough is enough for this practice batch
+  - name: Crème pâtissière
+    gruppe: Filling
+    hinweis: >-
+      from the recipe in chapter 1, cooked on the same day and chilled to 5 °C at most [Q10]
+  - name: Raspberries
+    gruppe: Filling
+    hinweis: >-
+      fresh, only after baking
+  - name: Egg for glazing
+    gruppe: To finish
+    hinweis: >-
+      weighed without shell, stored at 5 °C at most; packaged whole egg at 4 °C at most [Q10]
+geraete:
+  - Digital scale
+  - Dough sheeter or rolling pin
+  - Knife and ruler
+  - Piping bag
+  - Proving cabinet
+  - Probe thermometer
+  - Tray lined with baking paper
+  - Pastry brush
+schritte:
+  - titel: Roll out and cut
+    text: >-
+      Roll the cold dough to about 5 mm (our own choice) and cut 12 squares of 11 × 11 cm. For this you need a sheet of exactly 33 × 44 cm plus a narrow edge (calculated, not tested yet). Then chill for 15 min. Do not taste raw dough: raw flour is not free of germs [Q26].
+    warum: >-
+      This is a little thicker than our croissant dough at 4 mm, so that the base can carry the custard. The cold keeps the edges sharp.
+  - titel: Shape
+    text: >-
+      Fold all four corners to the centre, press them down firmly and place the pieces on a tray lined with baking paper.
+    warum: >-
+      Without firm pressure, the corners open during proving.
+  - titel: Prove
+    text: >-
+      Prove at 26 to 27 °C and 75 to 80% humidity until the pieces wobble when you shake the tray. For croissants this takes 2 to 3 hours [Q7]; check these flat pieces earlier.
+    warum: >-
+      At this warmth the yeast works, and the butter still stays firm enough.
+  - titel: Fill
+    text: >-
+      Press the centre down with your finger and pipe in the cold custard, stirred smooth. Brush the edge thinly with egg and leave the cut edges free.
+    warum: >-
+      Only fill now, so that the custard does not stand in the warm for the whole proof. The hollow stops it running out.
+  - titel: Bake
+    text: >-
+      Preheat the oven in good time to 200 °C top and bottom heat, so that filled pieces do not have to wait. Bake in the middle for 10 to 20 min, depending on shape and filling [Q19]. The pieces are done when the edge and bottom are golden brown. The dough under the custard reaches 92 °C (our own choice, as for the yeast dough), the custard at least 70 °C [Q10]. Cut through a test piece. Caution: the custard stays very hot for a long time.
+    warum: >-
+      The edge needs strong heat to turn flaky. In the centre, several layers of dough lie under the custard and easily stay raw. This is why you measure there too.
+  - titel: Finish
+    text: >-
+      Leave to cool on the wire rack and top with raspberries.
+    warum: >-
+      Raw berries keep their colour and acidity. On hot custard they would fall apart.
+unterschiede_produktion:
+  - >-
+    Roll the dough out in several blocks and stack the cut squares in the cold, with paper in between.
+  - >-
+    Keep the custard chilled and ready in small piping bags, and take out only the bag you need at that moment.
+  - >-
+    Prove the trays in stages. Bake filled pieces at once and do not let them wait.
+  - >-
+    When the oven is full, measure the custard on several trays, not only at the edge.
+profitipp: >-
+  Brush the edges thinly with warmed apricot jam while they are still hot. This gives shine and keeps them crisp for longer.
+haltbarkeit:
+  dauer: >-
+    Same-day product: use on the day it is made [Q10].
+  kuehlung: >-
+    In the Canton of Graubünden the rule is: store chilled or supply only for a limited time [Q17]. We chill to 5 °C at most. The guidance sheet from the Canton of Aargau does not require chilling for Danish pastries with custard [Q10].
+resteverwertung: >-
+  Stack the trimmings, chill, sprinkle with cinnamon sugar and bake until golden brown. Do not use filled pieces from the day before.
+anrichten: >-
+  Serve with a light dusting of icing sugar on the edge, leaving the raspberries free. A small mint leaf adds a dot of green.
+geschmack:
+  saeure: >-
+    Fresh, from the raspberries.
+  suesse: >-
+    Medium, from the custard and dough.
+  salz: >-
+    Fine, from the dough.
+  bitterkeit: >-
+    Roasted notes at the edge.
+  umami: >-
+    Slight, from yeast and egg.
+  schaerfe: >-
+    None.
+  textur: >-
+    Crisp edge, soft centre, juicy berries.
+allergene:
+  - Gluten (wheat)
+  - Eggs
+  - Milk

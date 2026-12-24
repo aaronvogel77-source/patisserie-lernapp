@@ -4,7 +4,7 @@ stufe: 2
 art: technik
 lernziele: [strudelteig-ziehen, kleber-steuern]
 videos: [V15]
-quellen: [Q19, Q27]
+quellen: [Q10, Q19, Q27]
 ---
 ## Merksatz
 Strudelteig ist das Gegenteil von Mürbeteig: kräftig kneten, ruhen lassen und dann hauchdünn ziehen.
@@ -25,6 +25,8 @@ Beim Mürbeteig hältst du den Kleber klein. Beim **Strudelteig** baust du ihn g
 Bestreiche den Teig mit flüssiger Butter und streue geröstete Brösel darauf. *Warum Brösel?* Sie saugen Saft auf. Lege die Füllung an die lange Seite, hebe das Tuch an und lass den Strudel damit einrollen. So musst du den Teig kaum anfassen. Rolle den Strudel direkt vom Tuch auf ein Blech mit Backpapier.
 
 > Tipp: Entsteht ein Loch, ziehe an einer anderen Stelle weiter. Lege die Seite mit dem Loch beim Einrollen nach innen. Dann sieht es niemand.
+
+> Hygiene: Der Teig enthält rohes Ei. Halte die Ruhe kurz und stelle Teig, den du nicht gleich ausziehst, zugedeckt in den Kühlschrank. Alle warmen Phasen zusammen dauern weniger als 3 Stunden. Das ist unsere vorsichtige Festlegung, angelehnt an die Regel für leicht verderbliche Ware [Q10].
 
 > Warnung: Die Füllung bleibt lange sehr heiss. Vor dem Schneiden abkühlen lassen und Gäste darauf hinweisen.
 

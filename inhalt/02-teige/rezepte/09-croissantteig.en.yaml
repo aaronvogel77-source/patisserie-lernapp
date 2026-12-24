@@ -1,0 +1,127 @@
+titel: Croissant dough, butter inside
+beschreibung: >-
+  A laminated yeast dough for croissants and Danish pastries. Plan two days: knead and chill on the first, laminate, prove and bake on the second.
+
+  Our own choices: the rounded quantities, the thickness of 4 mm, taken from the Gipfeli (Swiss crescents) by Schweizer Brot [Q27], and one double and one single turn, which gives 12 fat layers (calculated). Several professionals also use this order [Q7]. All proportions lie within the ranges of our recipe collection. The laminating butter makes up about 30% of the dough weight (calculated) [Q7, Q29].
+ergibt:
+  uebung: >-
+    1,220 g including dusting flour and egg for glazing, of which 1,160 g is dough. Enough for about 16 croissants of about 58 g; about 20% is trimmings (calculated, not tested yet).
+  produktion: >-
+    4,880 g including dusting flour and egg for glazing, of which 4,640 g is dough. Enough for about 64 croissants of about 58 g, plus trimmings (calculated, not tested yet).
+zutaten:
+  - name: White flour with about 12% protein
+    gruppe: Dough
+    hinweis: >-
+      check the protein content on the packet
+  - name: Water
+    gruppe: Dough
+    hinweis: >-
+      cold
+  - name: Milk
+    gruppe: Dough
+    hinweis: >-
+      cold
+  - name: Sugar
+    gruppe: Dough
+  - name: Fresh yeast
+    gruppe: Dough
+  - name: Salt
+    gruppe: Dough
+  - name: Butter
+    gruppe: Dough
+    hinweis: >-
+      18 to 20 °C [Q2]
+  - name: Laminating butter
+    gruppe: Butter block
+    hinweis: >-
+      cold; worked before you enclose it
+  - name: Dusting flour
+    gruppe: To finish
+    hinweis: >-
+      brush off the excess
+  - name: Egg for glazing
+    gruppe: To finish
+    hinweis: >-
+      weighed without shell, stored at 5 °C at most; packaged whole egg at 4 °C at most [Q10]
+geraete:
+  - Digital scale and precision scale
+  - Dough mixer
+  - Dough sheeter
+  - Probe thermometer
+  - Long, sharp knife and ruler
+  - Proving cabinet
+  - Trays lined with baking paper
+  - Pastry brush
+schritte:
+  - titel: Knead the dough
+    text: >-
+      Knead all the dough ingredients to a smooth dough. The target is 22 to 24 °C [Q7, Q20, Q29]. Do not taste raw dough: raw flour is not free of germs [Q26].
+    warum: >-
+      If the dough were warmer, the yeast would work hard too early. Gluten that is too strong makes the bake tough.
+  - titel: Rest flat and cold
+    text: >-
+      Press flat to 12 to 15 mm, wrap and rest for 12 to 14 hours at 2 to 4 °C [Q7]. Do not freeze.
+    warum: >-
+      When flat, the dough cools through evenly. Cold slows the yeast down and relaxes the gluten.
+  - titel: Enclose the butter
+    text: >-
+      Work the laminating butter and shape it into a block of 14 × 20 cm, about 1 cm thick. Roll the dough out to 32 × 24 cm, which is twice the size plus a 2 cm border (calculated, not tested yet). Butter 13 to 15 °C [Q29], dough 2 to 4 °C [Q7]; the combination is our own choice, equal firmness is what counts. Lay the butter on one half of the dough, fold over and seal.
+    warum: >-
+      Both should be equally firm. Broken butter leaves holes, soft butter disappears into the dough.
+  - titel: Make the turns
+    text: >-
+      Roll to about 25 × 50 cm and 8 mm thick (calculated, not tested yet) and make one double turn. Chill for 30 min, rotate by 90° and make one single turn. Chill for another 30 min.
+    warum: >-
+      This gives 12 fat layers. During the break the butter firms up, and the yeast stays quiet.
+  - titel: Roll out and shape
+    text: >-
+      Cut the dough in half and chill one half. Roll each half to about 55 × 20 cm and 4 mm thick. From it, cut 8 triangles 12 cm wide and 20 cm high, pointing up and down in turn (triangles from [Q27], strips calculated, not tested yet). Roll up loosely from the wide side to the point and place on a tray lined with baking paper, with the point underneath and plenty of space between them.
+    warum: >-
+      If rolled too tightly, the croissant tears during proving. The point underneath keeps it closed.
+  - titel: Prove
+    text: >-
+      Prove at 26 to 27 °C and 75 to 80% humidity for 2 to 3 hours, until the pieces wobble when you shake the tray [Q7]. This dough contains no egg. Our 3-hour rule applies to doughs with egg; for dough with milk we have found no official figure.
+    warum: >-
+      If it is warmer, the butter turns oily and the layers stick together. If proved for too short a time, the inside stays dense and sticky [Q7].
+  - titel: Glaze and bake
+    text: >-
+      Preheat the oven in good time: 210 °C fan or 230 °C top and bottom heat [Q19]. Brush only the surface thinly with egg, not the cut edges [Q19]. Bake in the middle and check from 10 min (our own choice). Swissmilk gives 12 to 15 min for croissants of about 98 g (calculated) [Q19]; ours weigh about 58 g. They are done when the sides and bottom are golden brown and a test piece is not sticky inside. If your deck oven can produce steam, add it at the start; Schweizer Brot bakes Gipfeli this way at 200 °C top and bottom heat for 17 to 20 min [Q27]. Leave to cool on the wire rack. Caution: hot steam comes out when you open the oven.
+    warum: >-
+      Strong heat quickly makes steam between the layers. Egg on the cut edge would glue the layers together.
+unterschiede_produktion:
+  - >-
+    Allow for the friction heat of the machine and use colder water. If necessary, chill part of the flour beforehand.
+  - >-
+    Make 4 blocks of practice size, about 1,160 g each, and chill each one flat. Then the same dimensions and thicknesses apply. A thick block stays warm inside and carries on fermenting.
+  - >-
+    On the dough sheeter, work in small steps. Take only one block out of the cold at a time.
+  - >-
+    Start the proof in stages so that not all trays are ready at the same time. Chill shaped pieces that have to wait at once.
+profitipp: >-
+  Cut through one croissant from every batch. An open, even honeycomb shows good layers. A dense strip at the bottom usually means too little proving, a bread-like crumb means smeared butter.
+haltbarkeit:
+  kuehlung: >-
+    Store the raw dough at 2 to 4 °C [Q7]. No shelf life is documented; your food safety plan sets it. Unfilled croissants taste best on the day they are baked (kitchen experience, no source).
+resteverwertung: >-
+  Knead chilled dough trimmings into the next dough, as Edan Leshnick does [Q7]. Halve baked leftovers from the same day, fill them with almond cream and bake them through again; almonds are an additional allergen.
+anrichten: >-
+  Serve fresh and still slightly warm in a basket with a cloth napkin. Set single croissants at an angle on the plate so that the layers can be seen.
+geschmack:
+  saeure: >-
+    Slight, from the long cold rest.
+  suesse: >-
+    Mild, mainly in the crust.
+  salz: >-
+    Balanced, carries the butter.
+  bitterkeit: >-
+    Roasted notes from the dark crust.
+  umami: >-
+    Slight, from yeast and browning.
+  schaerfe: >-
+    None.
+  textur: >-
+    Flaky outside, soft and honeycombed inside.
+allergene:
+  - Gluten (wheat)
+  - Eggs
+  - Milk

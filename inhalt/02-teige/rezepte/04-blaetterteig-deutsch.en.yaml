@@ -1,0 +1,107 @@
+titel: Classic puff pastry, butter inside
+beschreibung: >-
+  The classic way into laminating. The butter lies inside, and the dough protects it. Four single turns give 81 fat layers (calculated).
+
+  Our own choices: the rounded quantities and the use of four single turns. Measured against the flour, water (45%), salt (2.4%), butter in the dough (30%) and laminating butter (54%) lie between or close to the figures of documented recipes with butter inside [Q7, Q30].
+ergibt:
+  uebung: >-
+    1,187 g including dusting flour, enough for about 32 squares of 10 × 10 cm, 2.5 mm thick, about 30 g each. About 15% is allowed for trimmings (calculated, not tested yet).
+  produktion: >-
+    4,748 g including dusting flour, enough for about 128 squares of 10 × 10 cm, 2.5 mm thick, about 30 g each, trimmings allowed for (not tested yet).
+zutaten:
+  - name: White flour, Swiss type 550 (approximately plain flour)
+    gruppe: Dough
+  - name: Water
+    gruppe: Dough
+    hinweis: >-
+      very cold
+  - name: Butter
+    gruppe: Dough
+    hinweis: >-
+      18 to 20 °C [Q2]
+  - name: Salt
+    gruppe: Dough
+  - name: Laminating butter
+    gruppe: Butter block
+    hinweis: >-
+      cold; worked before you enclose it
+  - name: Dusting flour
+    gruppe: For rolling out
+    hinweis: >-
+      no more than this; brush off the excess
+geraete:
+  - Digital scale and precision scale
+  - Dough mixer
+  - Dough sheeter or rolling pin
+  - Probe thermometer
+  - Flour brush and ruler
+  - Baking paper and cling film
+  - Baking tray
+schritte:
+  - titel: Knead the dough
+    text: >-
+      Knead flour, salt, butter and water only until you have a smooth dough. Press flat, cover and chill for at least 60 min [Q20]. Do not taste raw dough: raw flour is not free of germs [Q26].
+    warum: >-
+      The dough needs enough gluten to stop the layers tearing. During the rest it relaxes and gets as cool as it needs to be.
+  - titel: Shape the butter block
+    text: >-
+      Beat the laminating butter between sheets of paper and roll it into a block of 14 × 20 cm, about 1 cm thick (calculated, not tested yet). Target 13 to 15 °C [Q29].
+    warum: >-
+      Worked butter is pliable. If it is too cold it breaks, if it is too warm it leaks out.
+  - titel: Enclose the butter
+    text: >-
+      Roll the dough out to 32 × 24 cm, which is twice the size of the butter plus a 2 cm border (calculated, not tested yet). Lay the butter on one half, fold the other half over it and seal the edges. The dough should be 5 to 8 °C [Q7] and just as firm as the butter.
+    warum: >-
+      Only layers of equal firmness stretch together. The sealed edge keeps the butter in.
+  - titel: Make four single turns
+    text: >-
+      Roll to about 25 × 50 cm and 8 mm thick (calculated, not tested yet), brush off the flour and fold into three layers. Chill for 30 min, rotate by 90° and repeat until you have made four turns [Q21, Q30].
+    warum: >-
+      Each turn triples the layers. The break makes the butter firm again and relaxes the dough.
+  - titel: Roll out and cut
+    text: >-
+      After the last turn, chill again for at least 60 min (our own choice). Roll to 2.5 mm [Q30] and cut with a sharp knife. Place on a tray lined with baking paper and chill for 30 min.
+    warum: >-
+      A blunt knife squashes the layers together, and the piece rises crooked. The rest reduces shrinking.
+  - titel: Bake
+    text: >-
+      Preheat the oven to 210 °C top and bottom heat; the pieces stay chilled until it is hot. Bake in the middle for about 15 min. Temperature and time come from a trial in a deck oven with dough 2.5 mm thick and vegetable fat instead of butter [Q30]; so decide by the colour. They are done when the sides are golden brown too. Caution: hot steam comes out when you open the oven. Leave to cool on the wire rack.
+    warum: >-
+      The heat makes steam, which lifts the layers. Pieces with pale sides are still moist inside and collapse.
+unterschiede_produktion:
+  - >-
+    Knead the dough only briefly. A large machine warms it more, so use colder water and measure the temperature.
+  - >-
+    Make 4 blocks of practice size, then the same dimensions and thicknesses apply. A single large block cools too slowly inside.
+  - >-
+    On the dough sheeter, reduce the thickness in small steps. Big jumps tear the butter.
+  - >-
+    Label every block with the number of turns and the time. When the oven is full, bake for longer and go by the colour.
+profitipp: >-
+  Place the cut pieces upside down on the tray. The edge that was pressed during cutting is then on top, and the pastry rises straighter.
+haltbarkeit:
+  kuehlung: >-
+    Store raw dough in the fridge in airtight wrapping. None of our sources documents how long it keeps in a business; your food safety plan sets the limit. Keep baked pastry dry and preferably use it on the same day, because it takes up moisture (kitchen experience, no source).
+resteverwertung: >-
+  Stack the trimmings flat, do not knead them together, and chill. Use them for cheese straws or palmiers, which do not have to rise straight. Bake in a preheated oven until golden brown, do not taste raw.
+anrichten: >-
+  Halve a baked square horizontally, fill it with diplomat cream from chapter 1 and top with fresh berries.
+geschmack:
+  saeure: >-
+    None. Fruit adds the contrast to the butter.
+  suesse: >-
+    None added.
+  salz: >-
+    Clearly noticeable, carries the butter flavour.
+  bitterkeit: >-
+    Roasted notes from the dark layers.
+  umami: >-
+    Hardly any.
+  schaerfe: >-
+    None.
+  textur: >-
+    Flaky, airy, dry and tender.
+allergene:
+  - Gluten (wheat)
+  - Milk
+  - Eggs (with a custard filling)

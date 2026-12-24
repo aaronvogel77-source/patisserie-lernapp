@@ -1,0 +1,55 @@
+titel: Doughs and pastry
+beschreibung: >-
+  From rubbed-in pastry to croissants. First you learn how flour, fat and water work together. With this knowledge you decide whether a bake turns out short, flaky or airy.
+lernziele:
+  - id: teigzutaten-erklaeren
+    text: I can explain what flour, fat, sugar, egg, water and salt do in a dough.
+  - id: kleber-steuern
+    text: I can explain what gluten is, and encourage it or hold it back to suit the dough.
+  - id: teig-mischen
+    text: I can use the rubbing-in method and the creaming method and give the reason for the difference.
+  - id: geriebenen-teig-herstellen
+    text: I can make rubbed-in pastry without kneading it.
+  - id: muerbeteig-herstellen
+    text: I can make and compare sweet shortcrust pastry and sweet almond pastry.
+  - id: teig-ausrollen
+    text: I can roll out pastry evenly, line a tin with it and rest it correctly.
+  - id: blind-backen
+    text: I can blind bake a pastry case without it shrinking or bulging.
+  - id: blaetterteig-verstehen
+    text: I can explain why puff pastry rises without yeast, and calculate its layers.
+  - id: blaetterteig-tourieren
+    text: I can make single and double turns, and I always say whether the butter is inside or outside.
+  - id: hefeteig-fuehren
+    text: I can knead a sweet yeast dough, do the windowpane test and judge the proof.
+  - id: strudelteig-ziehen
+    text: I can knead strudel dough, rest it and stretch it until thin.
+  - id: croissant-herstellen
+    text: I can laminate croissant dough, prove it safely and use it to make Danish pastries.
+  - id: teig-berechnen
+    text: I can calculate the water temperature for a dough, and quantities with baker's percentages.
+  - id: rezeptur-beurteilen
+    text: I can choose a pre-ferment and compare a recipe of my own with documented ranges.
+geraete:
+  - name: Digital scale and precision scale
+    wozu: to weigh all ingredients in grams, with salt and yeast weighed precisely
+  - name: Probe thermometer
+    wozu: to measure butter, dough, liquid and the centre of a bake
+  - name: Dough mixer or stand mixer with dough hook and paddle attachment
+    wozu: to knead yeast dough and rub butter into flour
+  - name: Rolling pin and dough sheeter
+    wozu: to roll dough evenly and thinly
+  - name: Baking paper, ruler and flour brush
+    wozu: to work with little dusting flour, measure thickness and brush off flour
+  - name: Fridge and freezer
+    wozu: to rest dough and keep butter firm
+  - name: Baking rings, tartlet tins and trays
+    wozu: to shape and bake pastry cases
+  - name: Baking weights
+    wozu: to weigh down pastry cases during blind baking
+  - name: Deck oven or fan oven
+    wozu: to bake; temperature and time depend on the type of oven
+  - name: Proving cabinet
+    wozu: to prove yeast dough at controlled warmth and humidity
+  - name: Large cloth
+    wozu: to stretch strudel dough

@@ -1,0 +1,116 @@
+titel: Sweet yeast dough
+beschreibung: >-
+  A soft, slightly sweet dough for small buns, spirals and filled pieces.
+
+  Our own choices: milk and egg together instead of milk only, 5% yeast, the baking temperature with a fan oven and a core temperature of 92 °C. Sugar (13%) and butter (20%) follow Swissmilk [Q19]; the salt, at 2%, lies within the range of the professional recipes [Q7].
+ergibt:
+  uebung: >-
+    1,000 g including dusting flour and egg for glazing, enough for about 15 pieces of 60 g dough. A small loss in the mixer bowl is allowed for (not tested yet).
+  produktion: >-
+    4,000 g including dusting flour and egg for glazing, enough for about 60 pieces of 60 g dough (not tested yet).
+zutaten:
+  - name: White flour, Swiss type 550 (approximately plain flour)
+    gruppe: Dough
+    hinweis: >-
+      or Zopf flour, a Swiss white flour that contains spelt
+  - name: Milk
+    gruppe: Dough
+    hinweis: >-
+      cold if you use the machine
+  - name: Egg
+    gruppe: Dough
+    hinweis: >-
+      weighed without shell, stored at 5 °C at most; packaged whole egg at 4 °C at most [Q10]
+  - name: Sugar
+    gruppe: Dough
+  - name: Fresh yeast
+    gruppe: Dough
+    hinweis: >-
+      or about 8 g instant yeast for the practice batch and 33 g for production [Q2]
+  - name: Salt
+    gruppe: Dough
+  - name: Butter
+    gruppe: Dough
+    hinweis: >-
+      in small pieces; from the fridge for the machine [Q27], 18 to 20 °C by hand [Q2]
+  - name: Dusting flour
+    gruppe: To finish
+  - name: Egg for glazing
+    gruppe: To finish
+    hinweis: >-
+      weighed without shell, stored at 5 °C at most; packaged whole egg at 4 °C at most [Q10]
+geraete:
+  - Digital scale and precision scale
+  - Dough mixer with hook
+  - Dough scraper
+  - Probe thermometer
+  - Proving cabinet or covered trays
+  - Pastry brush
+schritte:
+  - titel: Mix
+    text: >-
+      Mix flour, sugar, yeast, milk and egg at low speed. Then add the salt. Note the time: from mixing to the oven, all warm phases together last less than 3 hours (our own cautious choice, based on [Q10]). If time gets short, chill the dough. Do not taste raw dough: raw flour is not free of germs [Q26].
+    warum: >-
+      Salt slows the yeast down and should not come into direct contact with it [Q2].
+  - titel: Knead
+    text: >-
+      Knead for about 10 min (our own choice) until the dough is smooth and comes away from the mixer bowl. For kneading by hand, Swissmilk gives at least 10 min [Q19].
+    warum: >-
+      The gluten forms the network that later holds the gas.
+  - titel: Add the butter
+    text: >-
+      Add the butter in pieces and knead until the windowpane test works: a thin film without a tear [Q20]. The dough should be 24 to 26 °C [Q7, Q20].
+    warum: >-
+      If fat goes in too early, it disturbs the gluten. If the dough gets too warm, it turns sticky and loses its hold.
+  - titel: Bulk fermentation
+    text: >-
+      Cover and leave to rise at room temperature for about 60 min, until about twice the size [Q19].
+    warum: >-
+      The yeast forms gas and flavour. The cover stops a skin forming.
+  - titel: Shape and final proof
+    text: >-
+      Weigh out equal pieces, shape them into balls and place them, spaced apart, on a tray lined with baking paper. Prove at 26 to 27 °C in a humid proving cabinet. For a brioche, Romain Dufour gives 90 min at 26 °C [Q7]; check with the poke test from 60 min [Q27]. Our upper limit is 70 min, so that all warm phases together stay under 3 hours (our own choice). If the pieces are not ready by then, bake them anyway.
+    warum: >-
+      Pieces of equal weight are done at the same time. Humid air keeps the surface stretchy.
+  - titel: Glaze and bake
+    text: >-
+      Preheat the oven in good time to 170 °C fan, so that ready pieces do not have to wait. Brush thinly with egg and bake in the middle. Check from 12 min; temperature and time come from a small brioche of 30 g [Q7], and our pieces of 60 g are likely to take longer. The type of oven is our own choice. Done at 92 °C in the core (our own choice). Caution, hot tray: use dry gloves. Leave to cool on the wire rack.
+    warum: >-
+      In the core, the starch must have gelatinised and the protein must be set. Otherwise the bake collapses and stays doughy.
+unterschiede_produktion:
+  - >-
+    A large machine warms the dough more. Use cold milk and egg, measure the temperature while kneading and note the friction heat.
+  - >-
+    Large quantities of dough ferment faster because they stay warm. Divide the dough, press it flat and end the bulk fermentation earlier.
+  - >-
+    Dividing and shaping take longer. Keep part of the dough chilled so that the last tray does not overprove.
+  - >-
+    Full ovens lose heat when you load them. Set the baking time by colour and core temperature.
+profitipp: >-
+  Brush thinly with egg twice: once after shaping, once before the oven. Divide the weighed egg into two parts for this. This gives more shine than one thick coat, which runs off. Keep the egg chilled in between.
+haltbarkeit:
+  kuehlung: >-
+    Store raw dough with egg covered at 5 °C at most; this figure applies to chilled eggs, and we apply it to the dough [Q10]. No time limit is documented for the dough or for baked yeast goods without a filling. With a custard filling, the rule is: same-day product [Q10].
+resteverwertung: >-
+  Cut stale pieces into cubes and bake them with a custard mixture as a bread pudding. Or slice them, dry them and use them as sweet breadcrumbs.
+anrichten: >-
+  Serve lukewarm on a wooden board with butter and jam. For a plated dessert, cut into slices, fry in butter and serve with compote.
+geschmack:
+  saeure: >-
+    None to slight, from the fermentation.
+  suesse: >-
+    Mild, carries sweet and fruity fillings.
+  salz: >-
+    Balanced, keeps the dough from tasting flat.
+  bitterkeit: >-
+    Delicate, only in the crust.
+  umami: >-
+    Slight, from yeast and egg.
+  schaerfe: >-
+    None.
+  textur: >-
+    Soft, elastic, with a fine crumb.
+allergene:
+  - Gluten (wheat, and also spelt if you use Zopf flour)
+  - Eggs
+  - Milk

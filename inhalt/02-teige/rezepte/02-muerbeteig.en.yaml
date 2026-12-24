@@ -1,0 +1,111 @@
+titel: Sweet shortcrust pastry
+beschreibung: >-
+  A moderately sweet pastry for tarts and tartlets that is easy to shape, made with the rubbing-in method.
+
+  Our own choices: icing sugar, amount of salt, resting time and baking time for tartlets. Butter, sugar and egg have the same ratio as Swissmilk's orange tart (calculated) [Q19]; the salt, at 0.8%, matches École Valrhona [Q23].
+ergibt:
+  uebung: >-
+    1,004 g, enough for about 24 cases in rings 8 cm in diameter and 2 cm high, about 40 g dough per case. The number is only right if you roll out the trimmings again (calculated, not tested yet).
+  produktion: >-
+    6,024 g, enough for about 144 cases in rings 8 cm in diameter and 2 cm high, about 40 g dough per case, trimmings rolled out again (calculated, not tested yet).
+zutaten:
+  - name: White flour
+    hinweis: >-
+      Swiss type 400 or 550; outside Switzerland, approximately plain flour
+  - name: Butter
+    hinweis: >-
+      cold, in small cubes
+  - name: Icing sugar
+    hinweis: >-
+      sifted
+  - name: Egg
+    hinweis: >-
+      weighed without shell, stored at 5 °C at most; packaged whole egg at 4 °C at most [Q10]
+  - name: Salt
+geraete:
+  - Digital scale and precision scale
+  - Stand mixer with paddle attachment, or a bowl
+  - Dough scraper
+  - Baking paper and rolling pin
+  - Tartlet rings, 8 cm in diameter, 2 cm high
+  - Tray lined with baking paper
+  - Wire rack
+  - Baking weights
+schritte:
+  - titel: Mix the dry ingredients
+    text: >-
+      Mix flour, icing sugar and salt.
+    warum: >-
+      Dry ingredients spread evenly without forming gluten.
+  - titel: Rub in the butter
+    text: >-
+      Add the cold butter and rub it in finely until it looks like sand.
+    warum: >-
+      Finely spread fat slows down the uptake of water. The pastry turns short and sandy [Q20].
+  - titel: Add the egg
+    text: >-
+      Beat the egg, add it and mix only until the dough holds together [Q7, Q23]. Do not taste raw dough: raw flour is not free of germs [Q26].
+    warum: >-
+      The egg brings water with it. Long mixing would build gluten, and the pastry would be tough.
+  - titel: Chill
+    text: >-
+      Press flat, wrap and chill for at least 60 min (our own choice).
+    warum: >-
+      The butter turns firm and the gluten relaxes [Q22]. When flat, the dough cools evenly.
+  - titel: Roll out
+    text: >-
+      If the dough is hard, wait 15 to 30 min and knead it once, as Swissmilk advises for biscuit dough [Q19]. Roll out to 3 mm between sheets of baking paper [Q23].
+    warum: >-
+      Butter that is too cold breaks, and the dough cracks. Between sheets of paper you need hardly any dusting flour.
+  - titel: Line the rings
+    text: >-
+      Grease the rings thinly with butter and place them on a tray lined with baking paper. Cut out discs about 13 cm in diameter (calculated, not tested yet), let them sink loosely into the rings and press them into the corner. Prick the base and chill for another 30 min. Trim the cold edge flush with a knife.
+    warum: >-
+      Stretched dough springs back in the oven. When cold, the edge cuts cleanly and stays up during baking.
+  - titel: Blind bake
+    text: >-
+      Preheat the oven to 160 °C fan or 180 °C top and bottom heat [Q19]. The rings stay chilled until it is hot. Put in baking paper and weights and bake in the lower half of the oven [Q22]. Large cases: 10 min with weights, then about 10 min without [Q19]. Tartlets: remove the weights after about 8 min, as soon as the dough no longer looks wet, and check from 12 min total time (our own choice). The case is done when it is golden yellow in the middle too. Caution: the weights are very hot.
+    warum: >-
+      The weights keep the base flat. Without them, it then turns dry and crisp.
+  - titel: Cool and remove from the rings
+    text: >-
+      Leave to cool in the ring on the wire rack, then lift off the ring. Fill the case only when it is cold.
+    warum: >-
+      A warm case breaks easily. On a warm case the filling melts.
+unterschiede_produktion:
+  - >-
+    In the machine, rub in the butter only until you can see no more cubes. In large quantities it warms up quickly.
+  - >-
+    Switch the machine off as soon as the dough comes together. Dry flour often stays at the bottom of the mixer bowl; fold it in by hand.
+  - >-
+    Press the dough flat in portions and chill them side by side. A thick block takes many hours.
+  - >-
+    Work on the dough sheeter, freeze the sheets of dough on trays and cut them out cold. Full trays make the baking time longer.
+profitipp: >-
+  Roll the dough out between paper straight after mixing and chill the sheet. It gets firm much faster than a block.
+haltbarkeit:
+  kuehlung: >-
+    Rest raw dough with egg covered at 5 °C at most; this figure applies to chilled eggs, and we apply it to the dough [Q10]. For biscuit dough at home, Swissmilk gives 3 days at most in the fridge and 3 months at most in the freezer [Q19]. No time limit for a business is documented; your food safety plan sets it.
+resteverwertung: >-
+  Press clean trimmings together once, chill them and cut out biscuits. Bake in a preheated oven until golden yellow, do not taste raw. Crumble broken baked pieces and use them as a crunchy base on a plated dessert.
+anrichten: >-
+  Fill the cases with crème pâtissière from chapter 1 and set berries closely on top. Leave a narrow edge of pastry visible.
+geschmack:
+  saeure: >-
+    None. Citrus zest adds a fresh note.
+  suesse: >-
+    Moderate, leaves room for the filling.
+  salz: >-
+    Fine, rounds off butter and sugar.
+  bitterkeit: >-
+    Light roasted notes.
+  umami: >-
+    Hardly any.
+  schaerfe: >-
+    None.
+  textur: >-
+    Short, breaks cleanly and melts in the mouth.
+allergene:
+  - Gluten (wheat)
+  - Eggs
+  - Milk

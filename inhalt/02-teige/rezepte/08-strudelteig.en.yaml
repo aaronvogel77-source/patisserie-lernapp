@@ -1,0 +1,106 @@
+titel: Strudel dough
+beschreibung: >-
+  A dough that is kneaded hard and can be stretched paper-thin. It teaches you to use gluten to the full.
+
+  Our own choices: 5 g salt in the practice batch, because the original does not give it in grams, the egg counted as 50 g, the dusting flour, the kneading time, the amount of breadcrumbs and the way the dough is divided. The rest of the ratio follows Swissmilk [Q19].
+ergibt:
+  uebung: >-
+    585 g including dusting flour, enough for 2 large pieces of dough of about 275 g, about 75 × 100 cm each, or for 5 small ones of about 110 g, about 45 × 60 cm each. Stretched thin, about 0.3 mm (calculated, not tested yet).
+  produktion: >-
+    3,510 g including dusting flour, enough for 12 large pieces of dough of about 275 g, about 75 × 100 cm each, or for 30 small ones of about 110 g, about 45 × 60 cm each (calculated, not tested yet).
+zutaten:
+  - name: White flour, Swiss type 550 (approximately plain flour)
+    gruppe: Dough
+  - name: Milk
+    gruppe: Dough
+    hinweis: >-
+      lukewarm
+  - name: Egg
+    gruppe: Dough
+    hinweis: >-
+      weighed without shell, stored at 5 °C at most; packaged whole egg at 4 °C at most [Q10]
+  - name: Butter
+    gruppe: Dough
+    hinweis: >-
+      melted, only just lukewarm
+  - name: Salt
+    gruppe: Dough
+  - name: Dusting flour
+    gruppe: For stretching
+    hinweis: >-
+      for the cloth
+geraete:
+  - Digital scale and precision scale
+  - Dough mixer or bowl
+  - Bowl for covering
+  - Large cloth
+  - Rolling pin
+  - Pastry brush
+  - Scissors
+  - Tray lined with baking paper
+schritte:
+  - titel: Mix and knead
+    text: >-
+      Mix all ingredients except the dusting flour and knead for about 10 min (our own choice) until the dough is soft, smooth and elastic [Q19]. Do not taste raw dough: raw flour is not free of germs [Q26].
+    warum: >-
+      Here you want gluten. Dough that is not kneaded enough tears when you stretch it.
+  - titel: Rest
+    text: >-
+      Shape into balls and rest for 30 min under a bowl [Q19].
+    warum: >-
+      The gluten relaxes. The bowl stops the dough drying out.
+  - titel: Roll out
+    text: >-
+      Flour the cloth thinly and roll a piece of dough out on it as far as you can.
+    warum: >-
+      The more evenly the dough is rolled first, the fewer holes appear when you stretch it.
+  - titel: Stretch
+    text: >-
+      Take off any jewellery. Reach under the dough with the backs of your hands and stretch it from the centre outwards until you can read a newspaper through it [Q19]. 275 g dough then gives about 75 × 100 cm. If you only have room for 45 × 60 cm, take about 110 g (calculated, not tested yet).
+    warum: >-
+      The broad back of the hand spreads the pull. Fingertips would poke through the dough.
+  - titel: Fill and roll up
+    text: >-
+      Cut off thick edges. Brush the dough with melted butter, scatter toasted breadcrumbs on it and then add the filling, leaving 1.5 cm free all round [Q19]. Fold in the short edges and roll up with the help of the cloth. As a guide for a piece of dough of 275 g: 500 g apples and 25 g butter in total for brushing, which is half the quantity Swissmilk gives [Q19], plus 20 g breadcrumbs (our own choice). For 110 g dough: 200 g apples, 10 g butter and 8 g breadcrumbs (calculated). These quantities are not included in the total dough weight.
+    warum: >-
+      The butter separates the layers, so they turn crisp. The breadcrumbs soak up juice. The cloth protects the dough.
+  - titel: Bake
+    text: >-
+      Preheat the oven to 180 °C fan or 200 °C top and bottom heat before you start stretching. Roll the strudel onto a tray lined with baking paper, seam side down, and brush with melted butter. Bake in the middle for 35 to 40 min; this time applies to a whole strudel with 1,000 g apples [Q19]. Ours are smaller, so check from 25 min (our own choice): the strudel is golden brown and crisp all round. Caution: the filling is very hot, let it cool a little before cutting.
+    warum: >-
+      The heat dries the thin layers. With the seam underneath, the strudel holds together.
+unterschiede_produktion:
+  - >-
+    The large dough warms up more during kneading. Do not knead beyond the smooth stage.
+  - >-
+    Before the rest, brush all the balls with butter and cover them one by one. Otherwise the last ones wait too long and dry out.
+  - >-
+    Stretch in pairs, one person on each side. Stretch only one piece at a time and fill it at once.
+profitipp: >-
+  Let the filling cool completely before you roll it up. Warm filling makes the thin dough soggy while it is still on the table.
+haltbarkeit:
+  kuehlung: >-
+    Store raw dough with egg covered at 5 °C at most; this figure applies to chilled eggs, and we apply it to the dough [Q10]. For home use, Swissmilk gives about 3 days in the fridge and 3 months in the freezer, wrapped [Q19]. No time limit for a business is documented. For the finished strudel, it depends on the filling.
+resteverwertung: >-
+  Do not stretch the cut-off edges again. Cut them into strips, bake in a preheated oven until golden yellow and use as a crunchy garnish.
+anrichten: >-
+  Cut the strudel at an angle, lean two pieces against each other and pour crème anglaise from chapter 1 beside them. Add the allergens of the filling and the sauce.
+geschmack:
+  saeure: >-
+    None. Apples and lemon in the filling provide it.
+  suesse: >-
+    None added.
+  salz: >-
+    Subtle.
+  bitterkeit: >-
+    Light roasted notes.
+  umami: >-
+    Hardly any.
+  schaerfe: >-
+    None. Cinnamon in the filling adds warmth.
+  textur: >-
+    Paper-thin, crisp, in many layers.
+allergene:
+  - Gluten (wheat)
+  - Eggs
+  - Milk

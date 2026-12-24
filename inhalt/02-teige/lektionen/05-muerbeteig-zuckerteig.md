@@ -54,6 +54,6 @@ So liest du die Tabelle: Steigt der Zucker, steigt meist auch die Butter. Der Te
 
 **Mandeln** bilden keinen Kleber und bringen Fett und Geschmack mit. **Ganz ohne Ei** geht es auch: Für Shortbread nennt BAKERpedia 100 % Weizenmehl, 33 % Hafer- oder Reismehl, 83 % Butter und 50 % Zucker [Q20].
 
-**Kakaovariante** von Cedric Barbaret: 250 g Mehl, 40 g Kakao, 180 g Butter, 115 g Puderzucker, 50 g Ei und 2 g Salz (Ei nach unserer Annahme gewogen). Er kühlt den Teig mindestens 6 Stunden [Q7].
+**Kakaovariante** von Cedric Barbaret: 250 g Mehl, 40 g Kakao, 180 g Butter, 115 g Puderzucker, 50 g Ei und 2 g Salz (das Eigewicht ist unsere Annahme). Er kühlt den Teig mindestens 6 Stunden [Q7].
 
 Eine Farbe in Zahlen oder eine Kerntemperatur für gebackenen Mürbeteig nennen unsere Quellen nicht. Verlass dich auf dein Auge: Der Boden ist auch in der Mitte goldgelb und sieht trocken aus.

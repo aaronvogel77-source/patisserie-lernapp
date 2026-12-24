@@ -1,0 +1,106 @@
+titel: Rough puff pastry, butter in pieces
+beschreibung: >-
+  The quick version: cubes of butter go straight into the dough. It rises less than laminated dough with a continuous layer of butter, but saves a lot of time [Q20].
+
+  Our own choices: the rounded quantities and 30 min of chilling between the turns. Butter (80%), water (50%), salt (1.8%) and lemon juice (1%) lie within the ranges given by BAKERpedia [Q20].
+ergibt:
+  uebung: >-
+    1,194 g including dusting flour, enough for about 3 sheets of 30 × 35 cm, 2.5 mm thick, about 315 g per sheet. The rest is trimmings (calculated, not tested yet).
+  produktion: >-
+    4,776 g including dusting flour, enough for about 12 sheets of 30 × 35 cm, 2.5 mm thick, about 315 g per sheet (calculated, not tested yet).
+zutaten:
+  - name: White flour, Swiss type 550 (approximately plain flour)
+    gruppe: Dough
+  - name: Salt
+    gruppe: Dough
+  - name: Butter
+    gruppe: Dough
+    hinweis: >-
+      cold, in cubes of about 2 cm
+  - name: Water
+    gruppe: Dough
+    hinweis: >-
+      very cold
+  - name: Lemon juice
+    gruppe: Dough
+    hinweis: >-
+      our sources do not explain its effect; it is in the original recipe
+  - name: Dusting flour
+    gruppe: For rolling out
+    hinweis: >-
+      no more than this; brush off the excess
+geraete:
+  - Digital scale and precision scale
+  - Dough mixer
+  - Dough sheeter or rolling pin
+  - Probe thermometer
+  - Flour brush and ruler
+  - Baking paper and cling film
+  - Baking tray
+  - Dough scraper
+schritte:
+  - titel: Mix in the butter
+    text: >-
+      Mix flour and salt, add the cubes of butter and only coat them with flour. Do not rub them in.
+    warum: >-
+      When you roll, the whole pieces turn into flat flakes. Rubbed-in butter would give shortcrust pastry.
+  - titel: Add the water
+    text: >-
+      Add water and lemon juice and bring together briefly. The dough still looks rough and unfinished. Do not taste raw dough: raw flour is not free of germs [Q26].
+    warum: >-
+      Kneading would crush the butter. The dough joins together when you roll it out.
+  - titel: Rest
+    text: >-
+      Press into a flat rectangle and chill for 20 min [Q20].
+    warum: >-
+      The flour takes up the water, and the butter stays firm.
+  - titel: Make four single turns
+    text: >-
+      Roll to about 25 × 50 cm and 8 mm thick (calculated, not tested yet), brush off the flour, fold into three layers and rotate by 90° [Q20]. Chill for 30 min after every two turns, or earlier if the butter is soft. The first time, the dough is crumbly; push it together with the dough scraper. After the second turn it holds (kitchen experience, no source).
+    warum: >-
+      With each turn the pieces of butter get flatter and lie in better layers.
+  - titel: Final chill and rolling out
+    text: >-
+      Chill for at least 60 min (our own choice), roll to 2.5 mm and place on a tray lined with baking paper. Prick it if the base should stay flat, and chill for another 30 min.
+    warum: >-
+      The dough is made quickly and has a lot of tension. Without a rest it shrinks a lot.
+  - titel: Bake
+    text: >-
+      Preheat the oven to 210 °C top and bottom heat; the dough stays chilled until it is hot. Bake in the middle until the sheet is golden brown in the centre and underneath too. As a rough guide, use 15 min from a trial with laminated dough 2.5 mm thick and vegetable fat instead of butter [Q30]; large sheets are likely to take longer. Caution: hot steam comes out when you open the oven.
+    warum: >-
+      Steam lifts the layers, and the heat sets them.
+unterschiede_produktion:
+  - >-
+    Freeze the cubes of butter beforehand, but only for a short time. Otherwise they are quickly crushed in the large machine.
+  - >-
+    Let the paddle go round only a few times, and take the dough out as a rough mass.
+  - >-
+    Divide into 4 blocks of practice size and work them on the dough sheeter. Start with a wide roller gap so that no pieces of butter are torn out.
+profitipp: >-
+  Use this dough for tart bases and cheese pastries. For tall vol-au-vents, choose the dough with butter inside or outside.
+haltbarkeit:
+  kuehlung: >-
+    Store raw dough in the fridge in airtight wrapping. None of our sources documents how long it keeps in a business; your food safety plan sets the limit. Keep baked pastry dry and preferably use it on the same day, because it takes up moisture (kitchen experience, no source).
+resteverwertung: >-
+  Layer the trimmings, sprinkle with cinnamon sugar, twist and bake in a preheated oven until golden brown. Do not taste raw.
+anrichten: >-
+  Before baking, cover the pricked base with thin apple slices in a fan shape. Bake and serve lukewarm with a scoop of ice cream.
+geschmack:
+  saeure: >-
+    Hardly noticeable, from the lemon juice.
+  suesse: >-
+    None added.
+  salz: >-
+    Clear but rounded.
+  bitterkeit: >-
+    Roasted notes.
+  umami: >-
+    Hardly any.
+  schaerfe: >-
+    None.
+  textur: >-
+    Flaky and crisp, slightly uneven.
+allergene:
+  - Gluten (wheat)
+  - Milk
+  - Eggs (possible in the ice cream, check the label)

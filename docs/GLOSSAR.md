@@ -255,3 +255,25 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Ausrollmaschine, Gärschrank | dough sheeter, proving cabinet | |
 | Weissmehl, Halbweissmehl, Ruchmehl | Swiss white, semi-white and Ruchmehl flour | Schweizer Typenzahl stehen lassen |
 | Zopfmehl | Zopf flour (white flour with spelt) | |
+| Weissmehl Typ 400 oder 550 | Swiss type 400 or 550; outside Switzerland, approximately plain flour | Entsprechung ist nicht belegt, darum immer «approximately»; nie self-raising flour |
+| Mürb; blättrig | short; flaky | |
+| Boden, Tarteboden | pastry case, tartlet case; base | base nur für die Bodenfläche |
+| Rand, Wand der Form | sides, edge, rim | sides: Teigwand; edge: oberer Teigrand; rim: Formrand |
+| Auslegen | to line (a tin, a ring) | |
+| Auswallen, Wallholz | auswallen, Wallholz | nur in Lektion 6 als Schweizer Wort, sonst roll out, rolling pin |
+| Butter durcharbeiten, einschlagen | to work the butter, to enclose the butter | |
+| Eine Tour geben, legen | to make a turn | bei Maschinen nicht «turns» schreiben, sonst Verwechslung |
+| Buttermasse (invers) | butter mixture | |
+| Garen (Hefe), Gare | to prove, proof | nie «cook» |
+| Streumehl | dusting flour | |
+| Abschnitte | trimmings | |
+| Teigkarte, Flachrührer, Mehlbesen | dough scraper, paddle attachment, flour brush | |
+| Ober- und Unterhitze; Umluft, Heissluft | top and bottom heat; fan | Umluft und Heissluft gleich übersetzen: fan, fan oven |
+| Etagenofen | deck oven | |
+| Guss (Wähe) | egg custard topping | |
+| Guetzli | biscuits | |
+| Zopf | Zopf (Swiss plaited loaf) | |
+| Eiweissgehalt (Mehl) | protein content | |
+| Fettschicht, Teigschicht | fat layer, dough layer | |
+| Schweinsöhrchen, Pasteten, Cremeschnitte | palmiers, vol-au-vents, custard slice | |
+| Rohes Mehl ist nicht keimfrei | raw flour is not free of germs | fester Satz in allen Rezepten |

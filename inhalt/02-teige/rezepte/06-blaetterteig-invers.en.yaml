@@ -1,0 +1,114 @@
+titel: Inverted puff pastry, butter outside
+beschreibung: >-
+  Here the butter is outside and the dough inside. Many books also call it French puff pastry. It hardly shrinks [Q20] and is well suited to mille-feuille.
+
+  Our own choice: the rounded quantities. The ratio and the order of turns follow École Valrhona [Q23]: double, double, single, single, which gives 144 dough layers (calculated).
+ergibt:
+  uebung: >-
+    1,207 g including dusting flour, enough for about 3 sheets of 30 × 40 cm, 2 mm thick, about 290 g per sheet. The rest is trimmings (calculated, not tested yet).
+  produktion: >-
+    4,828 g including dusting flour, enough for about 12 sheets of 30 × 40 cm, 2 mm thick, about 290 g per sheet (calculated, not tested yet).
+zutaten:
+  - name: Laminating butter
+    gruppe: Butter mixture
+    hinweis: >-
+      cold; Valrhona uses laminating butter with 84% fat [Q23]
+  - name: White flour, Swiss type 550 (approximately plain flour), for the butter mixture
+    gruppe: Butter mixture
+  - name: White flour, Swiss type 550 (approximately plain flour), for the dough
+    gruppe: Inner dough
+  - name: Water
+    gruppe: Inner dough
+    hinweis: >-
+      very cold
+  - name: Butter, melted
+    gruppe: Inner dough
+    hinweis: >-
+      liquid and only just lukewarm
+  - name: Salt
+    gruppe: Inner dough
+  - name: White wine vinegar
+    gruppe: Inner dough
+    hinweis: >-
+      our sources do not explain its effect; it is in the original recipe
+  - name: Dusting flour
+    gruppe: For rolling out
+    hinweis: >-
+      no more than this; brush off the excess
+geraete:
+  - Digital scale and precision scale
+  - Dough mixer
+  - Dough sheeter or rolling pin
+  - Probe thermometer
+  - Flour brush and ruler
+  - Baking paper and cling film
+  - Second baking tray to weigh the pastry down
+schritte:
+  - titel: Mix the dough
+    text: >-
+      Briefly work water, vinegar, salt and melted butter into the flour to make a dough. Roll to 15 × 20 cm, about 17 mm thick (calculated, not tested yet), and chill. Do not taste raw dough: raw flour is not free of germs [Q26].
+    warum: >-
+      Later the dough lies inside, and it must be cool and relaxed.
+  - titel: Mix the butter mixture
+    text: >-
+      Briefly mix the cold butter with its flour until smooth. Roll between sheets of paper to 30 × 20 cm, about 9 mm thick (calculated, not tested yet), and chill.
+    warum: >-
+      The flour makes the butter firmer. On the outside it touches the table and rollers directly. You make it after the dough so that it does not get too hard, as Valrhona recommends [Q23].
+  - titel: Enclose the dough
+    text: >-
+      The butter mixture should be 12 to 15 °C, the dough 5 to 8 °C [Q7]. Lay the dough on one half of the butter mixture, fold the other half over it and press the edges together.
+    warum: >-
+      At these temperatures both are about equally firm and stretch together.
+  - titel: Make two double turns
+    text: >-
+      Roll to about 25 × 50 cm and 8 mm thick (calculated, not tested yet), brush off the flour, fold both ends to the centre and then fold together. Chill for 30 min, rotate by 90° and repeat [Q7, Q23].
+    warum: >-
+      Each double turn multiplies the layers by four. The butter on the outside softens fast, so work quickly.
+  - titel: Make two single turns
+    text: >-
+      After chilling for 30 min, make one single turn. Chill for at least 60 min and make the last single turn. Valrhona chills overnight before the last turn [Q23]; the shorter time is our own choice.
+    warum: >-
+      The long chill relaxes the dough. After that you can roll it out precisely and thinly.
+  - titel: Roll out and bake
+    text: >-
+      Roll to 2 mm, place on a tray lined with baking paper, prick and chill for 30 min. Preheat the oven to 180 °C fan; the dough stays chilled until it is hot. For a flat mille-feuille, lay baking paper and a second tray on top and bake for about 35 min until the sheet is golden brown all the way through; time and temperature come from a mille-feuille baked with a weight on top [Q7]. Leave to cool on the wire rack and cut only when cold. Caution: the trays and any fat that runs out are very hot.
+    warum: >-
+      The tray keeps the sheet flat and dense. This way it stays crisp and cuts cleanly.
+unterschiede_produktion:
+  - >-
+    Only work in a cool room. Renan Zacchi gives about 21 °C [Q7]. If it is warmer, use smaller blocks and chill after every working step.
+  - >-
+    Make 4 blocks of practice size, then the same dimensions and thicknesses apply. Mix the butter mixture only briefly. In the large machine it otherwise turns soft and greasy.
+  - >-
+    On the dough sheeter, flour both sides sparingly and brush the flour off before every fold.
+  - >-
+    Turn the trays around halfway through the baking time so that all sheets brown equally.
+profitipp: >-
+  Shortly before the end, dust the sheet thinly with icing sugar and give it a few more minutes at 220 °C top heat (kitchen experience, no source). This forms a shiny layer of caramel that also protects against moisture. Stay with it, sugar burns in seconds.
+haltbarkeit:
+  kuehlung: >-
+    Store raw dough in the fridge in airtight wrapping. None of our sources documents how long it keeps in a business; your food safety plan sets the limit. Keep baked pastry dry and preferably use it on the same day, because it takes up moisture (kitchen experience, no source).
+resteverwertung: >-
+  Stack raw trimmings flat, chill and roll out again. Crumble baked trimmings and press them around the edge of a custard slice as a crunchy garnish.
+anrichten: >-
+  Layer three narrow sheets with piped dots of crème pâtissière from chapter 1 and stand the slice on its side on the plate, so that the layers can be seen.
+geschmack:
+  saeure: >-
+    Hardly noticeable, from the vinegar.
+  suesse: >-
+    None added; with a sweet crust when caramelised.
+  salz: >-
+    Clear, brings out the butter.
+  bitterkeit: >-
+    Light, if baked dark.
+  umami: >-
+    Hardly any.
+  schaerfe: >-
+    None.
+  textur: >-
+    Very fine, even, short and flaky.
+allergene:
+  - Gluten (wheat)
+  - Milk
+  - Eggs (with a custard filling)
+  - Sulphites (possible in the vinegar, check the label)
