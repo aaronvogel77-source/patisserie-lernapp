@@ -54,12 +54,14 @@ texte:
     en: "École Valrhona, French puff pastry and plated desserts (in German)"
   - de: "EDI, Verordnung über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz (VLpH), SR 817.022.17, Stand 01.01.2026"
     en: "Swiss Federal Department of Home Affairs, Ordinance on foods of plant origin, mushrooms and edible salt (VLpH, in German), SR 817.022.17, as of 1 January 2026"
-  - de: "EDI, Verordnung betreffend die Information über Lebensmittel (LIV), SR 817.022.16, Stand 01.02.2024"
-    en: "Swiss Federal Department of Home Affairs, Ordinance on food information (LIV, in German), SR 817.022.16, as of 1 February 2024"
+  - de: "EDI, Verordnung betreffend die Information über Lebensmittel (LIV), SR 817.022.16, Stand 01.07.2025"
+    en: "Swiss Federal Department of Home Affairs, Ordinance on food information (LIV, in German), SR 817.022.16, as of 1 July 2025"
   - de: "BLV, Mikrobiologische Risikoevaluation, Shigatoxin produzierender E. coli (STEC) in Lebensmitteln, Version 6.2, 18.06.2020"
     en: "Swiss Federal Food Safety and Veterinary Office, microbiological risk evaluation of Shiga toxin-producing E. coli (STEC) in food (in German), version 6.2, 18 June 2020"
-  - de: "Verein Schweizer Brot, Mehlsorten und Fachberichte zu Nährwerten und Gluten"
-    en: "Schweizer Brot association, flour types and technical reports on nutritional values and gluten (in German)"
+  - de: "Verein Schweizer Brot, Mehlsorten, Zopf, Gipfeli und Fachberichte zu Nährwerten und Gluten"
+    en: "Schweizer Brot association, flour types, Zopf, Gipfeli and technical reports on nutritional values and gluten (in German)"
+  - de: "Richemont Fachschule, Diplomlehrgänge Bäckerei und Konditorei, Kursbeschriebe"
+    en: "Richemont Fachschule, diploma courses in bakery and confectionery, course descriptions (in German)"
 
   # Rechte
   - de: "© 2015 go2HR, CC BY 4.0, sofern nicht anders vermerkt. «Modern Pastry and Plated Dessert Techniques by The BC Cook Articulation Committee is used under a CC BY 4.0 International Licence.» Inhalte übersetzt und bearbeitet"
@@ -108,3 +110,5 @@ texte:
     en: English
   - de: Englisch (vermutet)
     en: English (assumed)
+  - de: Englisch oder Französisch, prüfen
+    en: English or French, to be checked
