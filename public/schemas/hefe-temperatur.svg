@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 404" width="400" height="404" lang="de" role="img" aria-labelledby="t d">
+<title id="t">Was die Hefe bei welcher Temperatur tut</title>
+<desc id="d">Senkrechte Temperaturachse von 10 bis 60 °C. 15 bis 20 °C: arbeitet langsam. 26 bis 29 °C: arbeitet normal. 32 bis 38 °C: arbeitet schnell, das Aroma leidet eher. 59 °C: ist tot. Dazwischen sind die Übergänge fliessend. Flüssigkeit für Hefe höchstens 37 °C.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="404" fill="#fff"/>
+<rect x="164" y="36" width="36" height="330" rx="0" fill="#fff" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="173" cy="352.8" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="182" cy="352.8" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="191" cy="352.8" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="173" cy="339.6" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="182" cy="339.6" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="191" cy="339.6" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="173" cy="286.8" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="182" cy="286.8" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="191" cy="286.8" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="173" cy="273.6" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="182" cy="273.6" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="191" cy="273.6" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="173" cy="234" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="182" cy="234" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="191" cy="234" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="173" cy="168" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="182" cy="168" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="191" cy="168" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="173" cy="154.8" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="182" cy="154.8" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="191" cy="154.8" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="173" cy="141.6" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="182" cy="141.6" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="191" cy="141.6" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="173" cy="128.4" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="182" cy="128.4" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="191" cy="128.4" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="173" cy="115.2" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="182" cy="115.2" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="191" cy="115.2" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="173" cy="102" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="182" cy="102" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="191" cy="102" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="173" cy="88.8" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="182" cy="88.8" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="191" cy="88.8" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="173" cy="75.6" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="182" cy="75.6" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="191" cy="75.6" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="173" cy="62.4" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="182" cy="62.4" r="1.3" fill="#56606a" stroke="none"/>
+<circle cx="191" cy="62.4" r="1.3" fill="#56606a" stroke="none"/>
+<rect x="164" y="300" width="36" height="33" rx="0" fill="#cfe2f0" stroke="none"/>
+<rect x="164" y="240.6" width="36" height="19.8" rx="0" fill="#cfe3d6" stroke="none"/>
+<rect x="164" y="181.2" width="36" height="39.6" rx="0" fill="#f1cfb6" stroke="none"/>
+<path class="s-verlauf" d="M164 42.6H200" style="stroke-width:5"/>
+<rect x="164" y="36" width="36" height="330" rx="0" fill="none" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<path class="s-achse" d="M158 366h6"/>
+<text class="s-text" x="152" y="371" text-anchor="end">10</text>
+<path class="s-achse" d="M158 300h6"/>
+<text class="s-text" x="152" y="305" text-anchor="end">20</text>
+<path class="s-achse" d="M158 234h6"/>
+<text class="s-text" x="152" y="239" text-anchor="end">30</text>
+<path class="s-achse" d="M158 168h6"/>
+<text class="s-text" x="152" y="173" text-anchor="end">40</text>
+<path class="s-achse" d="M158 102h6"/>
+<text class="s-text" x="152" y="107" text-anchor="end">50</text>
+<path class="s-achse" d="M158 36h6"/>
+<text class="s-text" x="152" y="41" text-anchor="end">60 °C</text>
+<path class="s-zeiger" d="M202 42.6H214"/>
+<text class="s-text-stark" x="220" y="47.6">59 °C</text>
+<text class="s-text" x="220" y="66.6">Hefe ist tot</text>
+<path class="s-zeiger" d="M202 201H214"/>
+<text class="s-text-stark" x="220" y="187">32 bis 38 °C</text>
+<text class="s-text" x="220" y="206">arbeitet schnell,</text>
+<text class="s-text" x="220" y="225">Aroma leidet eher</text>
+<path class="s-zeiger" d="M202 250.5H214"/>
+<text class="s-text-stark" x="220" y="255.5">26 bis 29 °C</text>
+<text class="s-text" x="220" y="274.5">arbeitet normal</text>
+<path class="s-zeiger" d="M202 316.5H214"/>
+<text class="s-text-stark" x="220" y="321.5">15 bis 20 °C</text>
+<text class="s-text" x="220" y="340.5">arbeitet langsam</text>
+<text class="s-text" x="16" y="173.8">Flüssigkeit</text>
+<text class="s-text" x="16" y="192.8">höchstens</text>
+<text class="s-text" x="16" y="211.8">37 °C</text>
+<path class="s-zeiger" d="M100 187.8L160 187.8M155.0 184.4L160 187.8L155.0 191.2"/>
+<text class="s-text" x="16" y="394">Gepunktet: fliessender Übergang</text>
+</svg>

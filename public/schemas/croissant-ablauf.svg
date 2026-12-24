@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480" lang="de" role="img" aria-labelledby="t d">
+<title id="t">Ablauf und Temperaturen beim Croissant</title>
+<desc id="d">Zeitstrahl von oben nach unten. Kneten: Teig 22 bis 24 °C. Über Nacht kühlen: 12 bis 14 Stunden bei 2 bis 4 °C. Butter einschlagen: Teig 2 bis 4 °C, Butter 13 bis 15 °C. Tourieren: dazwischen 20 bis 30 Minuten kühlen. Ausrollen, schneiden, formen. Garen: 2 bis 3 Stunden bei 26 bis 27 °C. Backen: Heissluft 210 °C, 12 bis 15 Minuten.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="480" fill="#fff"/>
+<path class="s-kontur" d="M88 34V442" style="stroke-width:3"/>
+<circle cx="88" cy="34" r="14" fill="#cfe3d6" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text-stark" x="88" y="39" text-anchor="middle">1</text>
+<text class="s-text" x="66" y="39" text-anchor="end">kühl</text>
+<text class="s-text-stark" x="114" y="31">Kneten</text>
+<text class="s-text" x="114" y="51">Teig 22 bis 24 °C</text>
+<circle cx="88" cy="102" r="14" fill="#cfe2f0" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text-stark" x="88" y="107" text-anchor="middle">2</text>
+<text class="s-text" x="66" y="107" text-anchor="end">kalt</text>
+<text class="s-text-stark" x="114" y="99">Über Nacht kühlen</text>
+<text class="s-text" x="114" y="119">2 bis 4 °C, 12 bis 14 Stunden</text>
+<circle cx="88" cy="170" r="14" fill="#cfe2f0" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text-stark" x="88" y="175" text-anchor="middle">3</text>
+<text class="s-text" x="66" y="175" text-anchor="end">kalt</text>
+<text class="s-text-stark" x="114" y="167">Butter einschlagen</text>
+<text class="s-text" x="114" y="187">Teig 2 bis 4 °C, Butter 13 bis 15 °C</text>
+<circle cx="88" cy="238" r="14" fill="#cfe2f0" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text-stark" x="88" y="243" text-anchor="middle">4</text>
+<text class="s-text" x="66" y="243" text-anchor="end">kalt</text>
+<text class="s-text-stark" x="114" y="235">Tourieren</text>
+<text class="s-text" x="114" y="255">dazwischen 20 bis 30 min kühlen</text>
+<circle cx="88" cy="306" r="14" fill="#cfe2f0" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text-stark" x="88" y="311" text-anchor="middle">5</text>
+<text class="s-text" x="66" y="311" text-anchor="end">kalt</text>
+<text class="s-text-stark" x="114" y="303">Ausrollen, schneiden, formen</text>
+<text class="s-text" x="114" y="323">mit scharfem Messer, nicht drücken</text>
+<circle cx="88" cy="374" r="14" fill="#f1cfb6" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text-stark" x="88" y="379" text-anchor="middle">6</text>
+<text class="s-text" x="66" y="379" text-anchor="end">warm</text>
+<text class="s-text-stark" x="114" y="371">Garen</text>
+<text class="s-text" x="114" y="391">26 bis 27 °C, 2 bis 3 Stunden</text>
+<circle cx="88" cy="442" r="14" fill="#e8a48f" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text-stark" x="88" y="447" text-anchor="middle">7</text>
+<text class="s-text" x="66" y="447" text-anchor="end">heiss</text>
+<text class="s-text-stark" x="114" y="439">Backen</text>
+<text class="s-text" x="114" y="459">Heissluft 210 °C, 12 bis 15 min</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" lang="en" role="img" aria-labelledby="t d">
+<title id="t">Gluten from low to high</title>
+<desc id="d">A wedge gets thicker from left to right and its network denser: little gluten in rubbed-in, sweet shortcrust and sweet almond pastry, medium in puff pastry, a lot in yeast dough and strudel dough. The transitions are gradual.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="300" fill="#fff"/>
+<text class="s-text-stark" x="16" y="24">Little gluten</text>
+<text class="s-text-stark" x="384" y="24" text-anchor="end">A lot of gluten</text>
+<path d="M16 104L384 40V120H16Z" fill="#e9e4da" stroke="none"/>
+<clipPath id="k"><path d="M16 104L384 40V120H16Z"/></clipPath><g clip-path="url(#k)">
+<path class="s-verlauf" d="M40 120L-20 36M-20 120L40 36M74 120L14 36M14 120L74 36M105 120L45 36M45 120L105 36M135 120L75 36M75 120L135 36M161 120L101 36M101 120L161 36M186 120L126 36M126 120L186 36M209 120L149 36M149 120L209 36M231 120L171 36M171 120L231 36M250 120L190 36M190 120L250 36M269 120L209 36M209 120L269 36M285 120L225 36M225 120L285 36M301 120L241 36M241 120L301 36M315 120L255 36M255 120L315 36M329 120L269 36M269 120L329 36M341 120L281 36M281 120L341 36M353 120L293 36M293 120L353 36M363 120L303 36M303 120L363 36M373 120L313 36M313 120L373 36M382 120L322 36M322 120L382 36M391 120L331 36M331 120L391 36M400 120L340 36M340 120L400 36M409 120L349 36M349 120L409 36M418 120L358 36M358 120L418 36M427 120L367 36M367 120L427 36M436 120L376 36M376 120L436 36" style="stroke-width:1.5"/>
+</g>
+<path class="s-kontur" d="M16 104L384 40V120H16Z"/>
+<path class="s-achse" d="M70 120v12"/>
+<path class="s-achse" d="M192 120v12"/>
+<path class="s-achse" d="M272 120v12"/>
+<path class="s-achse" d="M346 120v12"/>
+<text class="s-text-stark" x="16" y="152">Rubbed-in pastry</text>
+<text class="s-text-stark" x="16" y="171">Sweet shortcrust</text>
+<text class="s-text-stark" x="16" y="190">Sweet almond</text>
+<text class="s-text-stark" x="192" y="152" text-anchor="middle">Puff</text>
+<text class="s-text-stark" x="192" y="171" text-anchor="middle">pastry</text>
+<text class="s-text-stark" x="272" y="152" text-anchor="middle">Yeast</text>
+<text class="s-text-stark" x="272" y="171" text-anchor="middle">dough</text>
+<text class="s-text-stark" x="346" y="152" text-anchor="middle">Strudel</text>
+<text class="s-text-stark" x="346" y="171" text-anchor="middle">dough</text>
+<path class="s-raster" d="M16 210H384"/>
+<text class="s-text" x="16" y="234">mix briefly,</text>
+<text class="s-text" x="16" y="253">do not knead</text>
+<text class="s-text" x="192" y="234" text-anchor="middle">medium</text>
+<text class="s-text" x="272" y="234" text-anchor="middle">knead</text>
+<text class="s-text" x="346" y="234" text-anchor="middle">knead</text>
+<text class="s-text" x="346" y="253" text-anchor="middle">and rest</text>
+<text class="s-text" x="16" y="284">The transitions are gradual.</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 388" width="400" height="388" lang="de" role="img" aria-labelledby="t d">
+<title id="t">Drei Arten Blätterteig: wo die Butter liegt</title>
+<desc id="d">Drei Schnitte. Butter innen: Der Teig hüllt die Butterplatte ein. Butter aussen: Die Buttermasse hüllt den Teig ein. Blitz: Butterstücke im ganzen Teig verteilt.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="388" fill="#fff"/>
+<rect x="16" y="16" width="204" height="96" rx="10" fill="#e9e4da" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<rect x="40" y="40" width="156" height="48" rx="3" fill="#f5dc9a" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text" x="118" y="33" text-anchor="middle">Teig</text>
+<text class="s-text" x="118" y="69" text-anchor="middle">Butter</text>
+<text class="s-text-stark" x="236" y="34">Butter innen</text>
+<text class="s-text" x="236" y="58">deutsch</text>
+<text class="s-text" x="236" y="77">Teig schützt</text>
+<text class="s-text" x="236" y="96">die Butter</text>
+<rect x="16" y="136" width="204" height="96" rx="10" fill="#f5dc9a" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<rect x="40" y="160" width="156" height="48" rx="3" fill="#e9e4da" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text" x="118" y="153" text-anchor="middle">Buttermasse</text>
+<text class="s-text" x="118" y="189" text-anchor="middle">Teig</text>
+<text class="s-text-stark" x="236" y="154">Butter aussen</text>
+<text class="s-text" x="236" y="178">invers, Butter</text>
+<text class="s-text" x="236" y="197">mit Mehl</text>
+<text class="s-text" x="236" y="216">verknetet</text>
+<rect x="16" y="256" width="204" height="96" rx="10" fill="#e9e4da" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<rect x="32" y="270" width="26" height="15" rx="3" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5" transform="rotate(8 45 277)"/>
+<rect x="78" y="266" width="26" height="15" rx="3" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5" transform="rotate(-10 91 273)"/>
+<rect x="170" y="268" width="26" height="15" rx="3" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5" transform="rotate(12 183 275)"/>
+<rect x="28" y="318" width="26" height="15" rx="3" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5" transform="rotate(-12 41 325)"/>
+<rect x="66" y="326" width="26" height="15" rx="3" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5" transform="rotate(6 79 333)"/>
+<rect x="112" y="324" width="26" height="15" rx="3" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5" transform="rotate(-6 125 331)"/>
+<rect x="162" y="322" width="26" height="15" rx="3" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5" transform="rotate(9 175 329)"/>
+<rect x="182" y="296" width="26" height="15" rx="3" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5" transform="rotate(-15 195 303)"/>
+<rect x="24" y="294" width="26" height="15" rx="3" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5" transform="rotate(4 37 301)"/>
+<text class="s-text" x="118" y="309" text-anchor="middle">Teig</text>
+<text class="s-text" x="118" y="372" text-anchor="middle">gelb: Butter</text>
+<text class="s-text-stark" x="236" y="274">In Stücken</text>
+<text class="s-text" x="236" y="298">Blitz, schnell</text>
+<text class="s-text" x="236" y="317">gemacht, steigt</text>
+<text class="s-text" x="236" y="336">weniger</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 356" width="400" height="356" lang="de" role="img" aria-labelledby="t d">
+<title id="t">Wassertemperatur berechnen</title>
+<desc id="d">Balken von oben nach unten: 3 mal 24 °C Zieltemperatur ergibt 72. Davon ab: Raum 22, Mehl 20, Knetwärme 11. Es bleiben 19 °C für das Wasser.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="356" fill="#fff"/>
+<text class="s-text-stark" x="16" y="24">3 × 24 °C Zieltemperatur</text>
+<text class="s-text-stark" x="384" y="24" text-anchor="end">72</text>
+<rect x="16" y="34" width="368" height="26" rx="0" fill="#e9e4da" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text" x="16" y="88">Raum</text>
+<text class="s-text-stark" x="384" y="88" text-anchor="end">− 22</text>
+<rect x="271.556" y="98" width="112.444" height="26" rx="0" fill="#f1cfb6" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<path class="s-kontur" d="M271.556 125V161" stroke-dasharray="3 5" style="stroke-width:1.5"/>
+<text class="s-text" x="16" y="152">Mehl</text>
+<text class="s-text-stark" x="384" y="152" text-anchor="end">− 20</text>
+<rect x="169.333" y="162" width="102.222" height="26" rx="0" fill="#f1cfb6" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<path class="s-kontur" d="M169.333 189V225" stroke-dasharray="3 5" style="stroke-width:1.5"/>
+<text class="s-text" x="16" y="216">Knetwärme</text>
+<text class="s-text-stark" x="384" y="216" text-anchor="end">− 11</text>
+<rect x="113.111" y="226" width="56.2222" height="26" rx="0" fill="#f1cfb6" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<path class="s-kontur" d="M113.111 253V289" stroke-dasharray="3 5" style="stroke-width:1.5"/>
+<text class="s-text-stark" x="16" y="280">Wasser</text>
+<text class="s-text-stark" x="384" y="280" text-anchor="end">= 19 °C</text>
+<rect x="16" y="290" width="97.1111" height="26" rx="0" fill="#cfe2f0" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text" x="16" y="342">72 − 22 − 20 − 11 = 19</text>
+</svg>

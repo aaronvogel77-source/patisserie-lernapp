@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 516" width="400" height="516" lang="en" role="img" aria-labelledby="t d">
+<title id="t">Single and double turn</title>
+<desc id="d">Single turn: a rectangle in three parts, one third to the centre, the other on top, gives 3 layers. Double turn: both ends to the centre, then closed like a book, gives 4 layers. After chilling rotate by 90 degrees. Four single turns: 3 times 3 times 3 times 3 equals 81 fat layers.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="516" fill="#fff"/>
+<text class="s-text-stark" x="16" y="24">Single turn</text>
+<rect x="16" y="60" width="228" height="46" rx="2" fill="#e9e4da" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<path class="s-kontur" d="M92 60V106" stroke-dasharray="4 5" style="stroke-width:1.5"/>
+<path class="s-kontur" d="M168 60V106" stroke-dasharray="4 5" style="stroke-width:1.5"/>
+<path class="s-verlauf" d="M54 56Q92 22 130 56M121 47L130 56L119 57"/>
+<path class="s-verlauf" d="M206 56Q178 22 150 56M159 47L150 56L161 57"/>
+<path class="s-verlauf" d="M254 83L286 83M279.4 78.5L286 83L279.4 87.5"/>
+<rect x="304" y="94" width="72" height="12" rx="2" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<rect x="304" y="82" width="72" height="12" rx="2" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<rect x="304" y="70" width="72" height="12" rx="2" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text-stark" x="340" y="130" text-anchor="middle">3 layers</text>
+<text class="s-text" x="16" y="130">one third to the centre,</text>
+<text class="s-text" x="16" y="149">the other on top</text>
+<path class="s-raster" d="M16 168H384"/>
+<text class="s-text-stark" x="16" y="192">Double turn</text>
+<rect x="16" y="228" width="228" height="46" rx="2" fill="#e9e4da" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<path class="s-kontur" d="M73 228V274" stroke-dasharray="4 5" style="stroke-width:1.5"/>
+<path class="s-kontur" d="M130 228V274" stroke-dasharray="4 5" style="stroke-width:1.5"/>
+<path class="s-kontur" d="M187 228V274" stroke-dasharray="4 5" style="stroke-width:1.5"/>
+<path class="s-verlauf" d="M44 224Q84 190 124 224M115 215L124 224L113 225"/>
+<path class="s-verlauf" d="M216 224Q176 190 136 224M145 215L136 224L147 225"/>
+<path class="s-verlauf" d="M254 251L286 251M279.4 246.5L286 251L279.4 255.5"/>
+<rect x="304" y="264" width="72" height="12" rx="2" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<rect x="304" y="252" width="72" height="12" rx="2" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<rect x="304" y="240" width="72" height="12" rx="2" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<rect x="304" y="228" width="72" height="12" rx="2" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text-stark" x="340" y="300" text-anchor="middle">4 layers</text>
+<text class="s-text" x="16" y="300">both ends to the centre,</text>
+<text class="s-text" x="16" y="319">then close like a book</text>
+<path class="s-raster" d="M16 338H384"/>
+<text class="s-text-stark" x="16" y="362">Before the next turn</text>
+<rect x="20" y="392" width="76" height="30" rx="2" fill="#e9e4da" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<path class="s-verlauf" d="M106 407L138 407M131.4 402.5L138 407L131.4 411.5"/>
+<rect x="162" y="376" width="30" height="62" rx="2" fill="#e9e4da" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text" x="212" y="392">chill for 30 min,</text>
+<text class="s-text" x="212" y="411">rotate by 90°,</text>
+<text class="s-text" x="212" y="430">roll out again</text>
+<path class="s-raster" d="M16 454H384"/>
+<text class="s-text-stark" x="16" y="478">4 single turns</text>
+<text class="s-text" x="16" y="502">3 × 3 × 3 × 3 = 81 fat layers</text>
+</svg>

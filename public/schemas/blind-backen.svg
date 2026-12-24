@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" lang="de" role="img" aria-labelledby="t d">
+<title id="t">Blind backen mit und ohne Gewicht</title>
+<desc id="d">Oben Teig in der Form, darauf Backpapier und Gewicht bis an den Rand: Boden flach, Wand gestützt. Unten ohne Gewicht: Dampf wölbt den Boden zu einer Blase, und der Rand rutscht ab.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="400" fill="#fff"/>
+<text class="s-text-stark" x="16" y="24">Mit Gewicht bis an den Rand</text>
+<text class="s-text" x="60" y="56">Gewicht</text>
+<text class="s-text" x="262" y="56">Backpapier</text>
+<path d="M60 78V152H340V78H328V140H72V78Z" fill="#e9e4da" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="83.5" cy="128" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="101.4" cy="128" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="119.3" cy="128" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="137.2" cy="128" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="155.1" cy="128" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="173" cy="128" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="190.9" cy="128" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="208.8" cy="128" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="226.7" cy="128" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="244.6" cy="128" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="262.5" cy="128" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="280.4" cy="128" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="298.3" cy="128" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="316.2" cy="128" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="92.5" cy="111.5" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="110.4" cy="111.5" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="128.3" cy="111.5" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="146.2" cy="111.5" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="164.1" cy="111.5" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="182" cy="111.5" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="199.9" cy="111.5" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="217.8" cy="111.5" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="235.7" cy="111.5" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="253.6" cy="111.5" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="271.5" cy="111.5" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="289.4" cy="111.5" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="307.3" cy="111.5" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="83.5" cy="95" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="101.4" cy="95" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="119.3" cy="95" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="137.2" cy="95" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="155.1" cy="95" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="173" cy="95" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="190.9" cy="95" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="208.8" cy="95" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="226.7" cy="95" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="244.6" cy="95" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="262.5" cy="95" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="280.4" cy="95" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="298.3" cy="95" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<circle cx="316.2" cy="95" r="8" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<path class="s-verlauf-2" d="M74 68V138H326V68" stroke-dasharray="8 5"/>
+<rect x="54" y="78" width="6" height="74" rx="0" fill="#aeb6bc" stroke="#20262b" stroke-width="1.5"/>
+<rect x="340" y="78" width="6" height="74" rx="0" fill="#aeb6bc" stroke="#20262b" stroke-width="1.5"/>
+<path class="s-kontur" d="M30 153H370" style="stroke-width:3"/>
+<path class="s-zeiger" d="M90 62L96 90"/>
+<path class="s-zeiger" d="M320 65L327 72"/>
+<text class="s-text" x="60" y="178">Boden bleibt flach, Wand steht</text>
+<path class="s-raster" d="M16 198H384"/>
+<text class="s-text-stark" x="16" y="224">Ohne Gewicht</text>
+<text class="s-text" x="200" y="250" text-anchor="middle">Blase durch Dampf</text>
+<path d="M60 314Q62 306 74 312Q82 338 110 338C130 336 150 280 200 280S270 336 290 338Q318 338 326 312Q338 306 340 314V350H290C262 348 250 292 200 292S138 348 110 350H60Z" fill="#e9e4da" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<rect x="54" y="276" width="6" height="74" rx="0" fill="#aeb6bc" stroke="#20262b" stroke-width="1.5"/>
+<rect x="340" y="276" width="6" height="74" rx="0" fill="#aeb6bc" stroke="#20262b" stroke-width="1.5"/>
+<path class="s-kontur" d="M30 351H370" style="stroke-width:3"/>
+<path class="s-verlauf" d="M180 342L180 308M176.0 313.8L180 308L184.0 313.8"/>
+<path class="s-verlauf" d="M200 342L200 303M196.0 308.8L200 303L204.0 308.8"/>
+<path class="s-verlauf" d="M220 342L220 308M216.0 313.8L220 308L224.0 313.8"/>
+<path class="s-verlauf" d="M82 278L82 306M86.5 299.4L82 306L77.5 299.4"/>
+<path class="s-verlauf" d="M318 278L318 306M322.5 299.4L318 306L313.5 299.4"/>
+<text class="s-text" x="60" y="376">Rand rutscht ab</text>
+</svg>

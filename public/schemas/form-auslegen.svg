@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 404" width="400" height="404" lang="de" role="img" aria-labelledby="t d">
+<title id="t">Ring mit Teig auslegen</title>
+<desc id="d">Ring im Schnitt, 8 cm Durchmesser und 2 cm hoch, Teig 3 mm dick. Der Teig sinkt locker bis in die Ecke. Falsch ist gezogener Teig: Er liegt nicht in der Ecke an und schnellt im Ofen zurück.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="404" fill="#fff"/>
+<text class="s-text" x="180" y="22" text-anchor="middle">8 cm Ø</text>
+<path class="s-achse" d="M180 34L44 34M49.0 37.4L44 34L49.0 30.6"/>
+<path class="s-achse" d="M180 34L316 34M311.0 30.6L316 34L311.0 37.4"/>
+<path d="M44 52V120H316V52H306V110H54V52Z" fill="#e9e4da" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<rect x="38" y="52" width="6" height="68" rx="0" fill="#aeb6bc" stroke="#20262b" stroke-width="1.5"/>
+<rect x="316" y="52" width="6" height="68" rx="0" fill="#aeb6bc" stroke="#20262b" stroke-width="1.5"/>
+<path class="s-kontur" d="M20 121H340" style="stroke-width:3"/>
+<path class="s-achse" d="M350 86L350 52M346.6 57.0L350 52L353.4 57.0"/>
+<path class="s-achse" d="M350 86L350 120M353.4 115.0L350 120L346.6 115.0"/>
+<text class="s-text" x="358" y="91">2 cm</text>
+<text class="s-text" x="180" y="84" text-anchor="middle">Teig 3 mm</text>
+<path class="s-zeiger" d="M180 90V112"/>
+<text class="s-text" x="20" y="144">Ring auf Blech mit Backpapier</text>
+<path class="s-raster" d="M16 162H384"/>
+<text class="s-text-stark" x="16" y="186" style="fill:#1d5c43">Richtig</text>
+<rect x="24" y="200" width="12" height="112" rx="0" fill="#aeb6bc" stroke="#20262b" stroke-width="1.5"/>
+<path class="s-kontur" d="M16 314H176" style="stroke-width:3"/>
+<path d="M36 200V313H176V295H54V200Z" fill="#e9e4da" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text-stark" x="212" y="186" style="fill:#a5281b">Falsch</text>
+<rect x="220" y="200" width="12" height="112" rx="0" fill="#aeb6bc" stroke="#20262b" stroke-width="1.5"/>
+<path class="s-kontur" d="M212 314H372" style="stroke-width:3"/>
+<path d="M232 200V236Q238 313 316 313H372V301H320Q250 300 244 236V200Z" fill="#e9e4da" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<path class="s-verlauf" d="M84 214V268L64 288M64 277V288H75"/>
+<path class="s-verlauf" d="M300 268L344 226M336.1 227.3L344 226L342.3 233.8"/>
+<text class="s-text" x="16" y="340">sinkt locker</text>
+<text class="s-text" x="16" y="359">in die Ecke</text>
+<text class="s-text" x="212" y="340">gezogen: Ecke hohl,</text>
+<text class="s-text" x="212" y="359">Teig schnellt im</text>
+<text class="s-text" x="212" y="378">Ofen zurück</text>
+</svg>

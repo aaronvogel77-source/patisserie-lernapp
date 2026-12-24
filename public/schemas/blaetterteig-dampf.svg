@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 392" width="400" height="392" lang="de" role="img" aria-labelledby="t d">
+<title id="t">Dampf hebt den Blätterteig</title>
+<desc id="d">Links roher Blätterteig: dünne Teigschichten, dazwischen ganze Butterschichten. Rechts im Ofen: Dampf drückt die Teigschichten auseinander. Unten: Durch ein Loch in der Fettschicht entweicht der Dampf, das Gebäck bleibt niedrig.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="392" fill="#fff"/>
+<text class="s-text-stark" x="16" y="24">Vor dem Backen</text>
+<text class="s-text-stark" x="212" y="24">Im Ofen</text>
+<rect x="16" y="186" width="140" height="10" rx="0" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<rect x="16" y="176" width="140" height="10" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5"/>
+<rect x="16" y="166" width="140" height="10" rx="0" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<rect x="16" y="156" width="140" height="10" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5"/>
+<rect x="16" y="146" width="140" height="10" rx="0" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<rect x="16" y="136" width="140" height="10" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5"/>
+<rect x="16" y="126" width="140" height="10" rx="0" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<rect x="16" y="116" width="140" height="10" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5"/>
+<rect x="16" y="106" width="140" height="10" rx="0" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<path class="s-zeiger" d="M34 101V84"/>
+<text class="s-text" x="16" y="79">Teig</text>
+<path class="s-zeiger" d="M118 111V84"/>
+<text class="s-text" x="92" y="79">Butter</text>
+<path class="s-verlauf" d="M166 151L198 151M191.4 146.5L198 151L191.4 155.5"/>
+<path d="M212 186Q255 186 298 186T384 186V196Q341 196 298 196T212 196Z" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<path class="s-verlauf" d="M236 182L236 169M232.6 174.0L236 169L239.4 174.0"/>
+<path class="s-verlauf" d="M298 182L298 169M294.6 174.0L298 169L301.4 174.0"/>
+<path class="s-verlauf" d="M360 182L360 169M356.6 174.0L360 169L363.4 174.0"/>
+<path d="M212 154Q255 146 298 154T384 154V164Q341 172 298 164T212 164Z" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<path class="s-verlauf" d="M236 150L236 137M232.6 142.0L236 137L239.4 142.0"/>
+<path class="s-verlauf" d="M298 150L298 137M294.6 142.0L298 137L301.4 142.0"/>
+<path class="s-verlauf" d="M360 150L360 137M356.6 142.0L360 137L363.4 142.0"/>
+<path d="M212 122Q255 114 298 122T384 122V132Q341 140 298 132T212 132Z" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<path class="s-verlauf" d="M236 118L236 105M232.6 110.0L236 105L239.4 110.0"/>
+<path class="s-verlauf" d="M298 118L298 105M294.6 110.0L298 105L301.4 110.0"/>
+<path class="s-verlauf" d="M360 118L360 105M356.6 110.0L360 105L363.4 110.0"/>
+<path d="M212 90Q255 82 298 90T384 90V100Q341 108 298 100T212 100Z" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<path class="s-verlauf" d="M236 86L236 73M232.6 78.0L236 73L239.4 78.0"/>
+<path class="s-verlauf" d="M298 86L298 73M294.6 78.0L298 73L301.4 78.0"/>
+<path class="s-verlauf" d="M360 86L360 73M356.6 78.0L360 73L363.4 78.0"/>
+<path d="M212 58Q255 50 298 58T384 58V68Q341 76 298 68T212 68Z" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text" x="212" y="220">Dampf hebt</text>
+<text class="s-text" x="212" y="239">jede Schicht</text>
+<text class="s-text" x="16" y="220">Butterschichten</text>
+<text class="s-text" x="16" y="239">sind ganz</text>
+<path class="s-raster" d="M16 256H384"/>
+<text class="s-text-stark" x="16" y="280">Loch in der Fettschicht</text>
+<rect x="16" y="360" width="160" height="13" rx="0" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<rect x="16" y="347" width="58" height="13" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5"/>
+<rect x="118" y="347" width="58" height="13" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5"/>
+<rect x="16" y="334" width="160" height="13" rx="0" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<rect x="16" y="321" width="58" height="13" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5"/>
+<rect x="118" y="321" width="58" height="13" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5"/>
+<rect x="16" y="308" width="160" height="13" rx="0" fill="#e9e4da" stroke="#20262b" stroke-width="1.5"/>
+<path class="s-verlauf" d="M96 370L96 298M91.5 304.6L96 298L100.5 304.6"/>
+<text class="s-text" x="200" y="322">Dampf entweicht,</text>
+<text class="s-text" x="200" y="341">das Gebäck</text>
+<text class="s-text" x="200" y="360">bleibt niedrig</text>
+</svg>
