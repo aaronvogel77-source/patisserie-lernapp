@@ -11,6 +11,8 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Schnittganache | ganache for cutting | |
 | Rahm (allgemein) | cream | mit Fettgehalt, z. B. «cream with 20% fat» |
 | Rahm mit 35 % Fett (Zutat) | whipping cream, 35% fat | |
+| UHT-Rahm | UHT cream | |
+| Halbrahm | half cream | Schweizer Produkt, Fettgehalt kann vom britischen half cream abweichen |
 | Schlagrahm, geschlagener Rahm | whipped cream | weich geschlagen: softly whipped |
 | Fest geschlagen | whipped to firm peaks | |
 | Masse | mixture | |
@@ -201,6 +203,9 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Merksatz, Erklärung, Profiwissen | Key point, Explanation, Professional knowledge | feste Überschriften |
 | Tipp, Warnung, Hygiene | Tip, Caution, Hygiene | feste Wörter der Hinweisboxen |
 | Übungsmenge | practice batch | |
+| Regler | slider | |
+| Uhrzeit (17.30 Uhr, 14 Uhr) | 17.30, 14.00 | 24 Stunden mit Punkt, damit das Prüfskript die Zahlen vergleichen kann |
+| Faustregel | rule of thumb | |
 | Produktionsmenge | production batch | |
 | Eigene Festlegung | our own choice | nicht belegt |
 | Unsere vorsichtige Ableitung | our own cautious conclusion | nicht aus der Quelle |

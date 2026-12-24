@@ -7,6 +7,7 @@ bereiche:
       - titel: Cremen und Ganache
         ordner: 01-cremen-ganache
       - titel: Teige
+        ordner: 02-teige
       - titel: Massen
   - id: schokolade-konfiserie
     titel: Schokolade und Konfiserie

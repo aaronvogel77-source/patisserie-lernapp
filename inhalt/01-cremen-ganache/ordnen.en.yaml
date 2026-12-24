@@ -1,0 +1,188 @@
+- id: creme-patissiere-ordnen
+  titel: >-
+    Cooking crème pâtissière
+  einleitung: >-
+    Put the steps in the right order. A small part of the milk is already set aside cold, and the sugar and starch have been mixed dry.
+  schritte:
+    - text: >-
+        Heat the milk with the vanilla
+      warum: >-
+        Heat spreads the flavour. The egg yolk still has to wait, because it must not stand with sugar for long.
+    - text: >-
+        Stir the egg yolk and cold milk into the sugar and starch mixture
+      warum: >-
+        The milk is hot now. This way the egg yolk and sugar are only together for a short time, and no hard little grains form [Q7].
+    - text: >-
+        Pour part of the hot milk into the egg yolk mixture while stirring
+      warum: >-
+        Tempering warms the egg yolk slowly. Otherwise it would curdle into threads in the hot saucepan [Q7].
+    - text: >-
+        Stir the whole mixture in the saucepan until bubbles rise
+      warum: >-
+        The tempered egg yolk can take the heat of the saucepan. The starch starts to thicken.
+    - text: >-
+        Boil for 1 min while stirring vigorously
+      warum: >-
+        Cornflour only thickens fully at boiling point [Q2]. The 1 min counts from the first bubbles (our own choice).
+    - text: >-
+        Pass the custard through the sieve and spread it thinly on a tray
+      warum: >-
+        While the custard is hot, it runs through the sieve easily. The thin layer cools quickly: no more than 1 cm in an ordinary fridge, no more than 2 cm with air circulation or in the blast chiller (our own choice).
+    - text: >-
+        Press cling film onto the surface and chill the tray
+      warum: >-
+        The cling film has to lie on the custard you have spread out. Without contact with air, no skin forms [Q7].
+- id: creme-anglaise-ordnen
+  titel: >-
+    Heating and cooling crème anglaise
+  einleitung: >-
+    Put the steps in the right order. The ice bath, bowl and sieve are already in place.
+  schritte:
+    - text: >-
+        Heat the milk, cream and vanilla
+      warum: >-
+        The liquid takes the longest. The egg yolk should not have to wait for it together with the sugar.
+    - text: >-
+        Mix the egg yolk and sugar
+      warum: >-
+        Only when the milk is almost hot: if egg yolk stands with sugar for long, hard little grains form.
+    - text: >-
+        Stir part of the hot liquid into the egg yolk
+      warum: >-
+        This way the egg yolk warms up slowly and does not curdle [Q1, Q7].
+    - text: >-
+        Bring everything to 82 °C in the saucepan while stirring
+      warum: >-
+        With the tempered egg yolk, the custard can go on the hob. It thickens between 80 and 85 °C [Q1].
+    - text: >-
+        Pour through the sieve into the bowl in the ice bath
+      warum: >-
+        At 82 °C every second counts, because the hot saucepan carries on cooking the custard.
+    - text: >-
+        Stir in the ice bath until the custard is below 10 °C
+      warum: >-
+        Stirring keeps bringing new custard to the cold side of the bowl. The custard goes from 50 to 10 °C in 2 hours at most [Q10].
+    - text: >-
+        Cover the surface directly and store in the fridge
+      warum: >-
+        The custard is now cold enough and no longer needs stirring. Store it at 5 °C at most [Q10].
+- id: bavaroise-ordnen
+  titel: >-
+    Making vanilla bavarois
+  einleitung: >-
+    Put the steps in the right order. The gelatine has been soaked, the cream softly whipped and chilled.
+  schritte:
+    - text: >-
+        Heat the milk, cream and vanilla for the egg custard
+      warum: >-
+        You need the hot liquid to temper the egg yolk.
+    - text: >-
+        Mix the egg yolk and sugar and temper with the hot milk
+      warum: >-
+        The egg yolk warms up slowly and does not curdle.
+    - text: >-
+        Heat to 82 °C, stirring all the time
+      warum: >-
+        Now the egg yolk thickens the custard. From 88 °C the mixture starts to curdle [Q1].
+    - text: >-
+        Pour through the sieve onto the gelatine and stir
+      warum: >-
+        The remaining heat melts the gelatine without a second saucepan.
+    - text: >-
+        Cool to 28 °C in the ice bath while stirring
+      warum: >-
+        The gelatine has melted, but the custard is still too warm for the whipped cream. At 28 °C both are right [Q7].
+    - text: >-
+        Fold in the whipped cream in stages, fill into moulds and chill
+      warum: >-
+        The gelatine will soon set. After that, any stirring would destroy its network.
+- id: aufgeschlagene-ganache-ordnen
+  titel: >-
+    Preparing and whipping white ganache
+  einleitung: >-
+    Put the steps in the right order. The gelatine has already been soaked, and the couverture has been chopped.
+  schritte:
+    - text: >-
+        Bring the cream, glucose syrup, sugar and vanilla to the boil
+      warum: >-
+        The sugar dissolves. You need the heat for the gelatine and the couverture.
+    - text: >-
+        Take the saucepan off the hob and stir in the gelatine
+      warum: >-
+        It melts in the hot cream without boiling. Strong heat weakens its setting power.
+    - text: >-
+        Pour over the couverture and wait 1 min
+      warum: >-
+        The heat gets into the pieces. It is not worth blending before that.
+    - text: >-
+        Blend with the stick blender until smooth and blend in the mascarpone
+      warum: >-
+        The melted couverture and the cream combine into an emulsion. The mascarpone goes into the smooth mixture and cools it.
+    - text: >-
+        Fill in a shallow layer, cover and chill for at least 6 hours
+      warum: >-
+        The milk fat has to become solid again, otherwise it holds no air. For at least 4 of these hours, the ganache base itself has to be at 5 °C or below. The times are our own choice and have not been tested yet.
+    - text: >-
+        Whip until clear marks stay
+      warum: >-
+        Only cold, solid fat supports the air bubbles. The marks show you the right moment [Q7].
+- id: bilanz-ordnen
+  titel: >-
+    Balancing a ganache
+  einleitung: >-
+    Put the steps of the calculation in the right order.
+  schritte:
+    - text: >-
+        Note the ingredients in grams and their composition from the data sheets
+      warum: >-
+        Without these two pieces of information there is nothing to calculate.
+    - text: >-
+        Multiply grams by share, for every ingredient and every component
+      warum: >-
+        This tells you how many grams of water, sugar and fat each ingredient brings.
+    - text: >-
+        Add up the grams of each component across all ingredients
+      warum: >-
+        One component is often found in several ingredients, for example water in cream and syrup.
+    - text: >-
+        Divide each total by the total quantity
+      warum: >-
+        Only as a share can the value be compared with other recipes.
+    - text: >-
+        Compare the shares with the target ranges
+      warum: >-
+        Now you see what lies outside, for example less than 30% sugar [Q7, Q12].
+    - text: >-
+        Change one ingredient and calculate the balance again
+      warum: >-
+        The comparison shows you the direction. If you change only one ingredient, you know its effect.
+- id: rahmenganache-ordnen
+  titel: >-
+    Making and testing framed ganache
+  einleitung: >-
+    Put the steps in the right order. The frame is ready, and the couverture has been tempered and is being kept liquid.
+  schritte:
+    - text: >-
+        Heat the cream with all the sugars until it almost boils
+      warum: >-
+        The sugars dissolve in the heat. If they do not dissolve, they make the ganache gritty.
+    - text: >-
+        Cool the cream to 32 to 35 °C
+      warum: >-
+        Cream that is too warm would melt the stable crystals of the couverture (temperature: our own choice).
+    - text: >-
+        Stir the cream into the couverture in stages, blend in the soft butter
+      warum: >-
+        Both are now at the right temperature. The butter goes into an emulsion that is already stable.
+    - text: >-
+        Pour into the frame, smooth the surface and cover
+      warum: >-
+        The mixture still flows. The cling film protects it from the air.
+    - text: >-
+        Leave to rest at about 16 °C until a piece from the edge cuts cleanly
+      warum: >-
+        The fat only builds its network slowly [Q5a]. This rest requires documented self-monitoring.
+    - text: >-
+        Cut and measure the water activity of a sample from the middle
+      warum: >-
+        You measure the ganache once it has fully crystallised. The reading alone does not prove a shelf life. The trial batch is not supplied to anyone and is thrown away after the test.

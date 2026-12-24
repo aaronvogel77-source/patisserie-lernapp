@@ -734,3 +734,243 @@
         Nothing is wrong, because sugar does not affect how the starch thickens.
       begruendung: >-
         Sugar shifts the temperature at which starch thickens [Q5c]. So it has to stay the same.
+- id: staerke-restmilch-klumpen
+  frage: >-
+    Your custard is already boiling. You notice that you only weighed out half of the starch. How do you add the rest?
+  antworten:
+    - text: >-
+        Mix it with cold milk first and add it while stirring
+      begruendung: >-
+        This spreads the granules before the heat reaches them, which prevents lumps [Q1]. After that, the custard has to boil again.
+    - text: >-
+        Sprinkle it dry over the custard and stir vigorously
+      begruendung: >-
+        The starch gelatinises at once on the outside, and the powder inside stays dry. You get lumps.
+    - text: >-
+        Sprinkle it in dry and take the custard straight off the hob
+      begruendung: >-
+        Lumps are likely here, and without more heat the starch does not finish thickening.
+- id: ei-kleine-menge
+  frage: >-
+    You are cooking only a small quantity of crème anglaise. The thermometer shows 78 °C and is rising fast. What do you do?
+  antworten:
+    - text: >-
+        Keep stirring and take it off the hob just before 82 °C
+      begruendung: >-
+        Small quantities heat up very fast at the end, and the saucepan carries on cooking them. 85 °C at most [Q1, Q7].
+    - text: >-
+        Stay on the highest heat so that the custard is sure to thicken
+      begruendung: >-
+        This way the temperature goes too high. At 88 to 90 °C the mixture starts to curdle [Q1].
+    - text: >-
+        Pass it through the sieve at once, because every custard curdles above 78 °C
+      begruendung: >-
+        The mixture only thickens at 80 to 85 °C [Q1]. At 78 °C it is still too thin.
+- id: rahm-lagern-uht
+  frage: >-
+    Ten packs of UHT cream are on the shelf at room temperature. Tomorrow you will whip them for a banquet. Where do they belong according to the guidance sheet from the Canton of Graubünden?
+  antworten:
+    - text: >-
+        In the fridge, below 5 °C, even if they are unopened
+      begruendung: >-
+        The guidance sheet requires whipping cream and half cream to be stored below 5 °C, and this includes UHT cream [Q18]. Cold cream is also easier to whip.
+    - text: >-
+        On the shelf, because UHT cream needs no chilling until it is opened
+      begruendung: >-
+        The guidance sheet expressly lists UHT cream among the products that are stored below 5 °C [Q18].
+    - text: >-
+        On the shelf until tomorrow, and then in the fridge for 10 min
+      begruendung: >-
+        This way it is stored too warm, and in 10 min the fat hardly becomes solid enough.
+- id: patissiere-abkuehlverlauf
+  frage: >-
+    In the middle of the pastry cream you measure 50 °C at 10.00 and 10 °C at 12.30. What does this mean?
+  antworten:
+    - text: >-
+        It took too long. I throw the pastry cream away and spread it more thinly next time.
+      begruendung: >-
+        Going from 50 to 10 °C should take 2 hours at most [Q10]. Throwing it away is our own cautious rule.
+    - text: >-
+        Everything is fine. All that matters is that the pastry cream is cold enough at the end.
+      begruendung: >-
+        The way there counts too. Germs multiply quickly in the warmth.
+    - text: >-
+        The pastry cream is still good if I boil it again now and then cool it down quickly.
+      begruendung: >-
+        Boiling again is not a safe rescue. It does not undo the time that was too long.
+- id: ganache-stabmixer-kalt
+  frage: >-
+    The ganache has been blended and is at 45 °C. You want it to crystallise as finely as possible. What do you do?
+  antworten:
+    - text: >-
+        Stir now and then, cover and chill at about 30 °C
+      begruendung: >-
+        This way many fine fat crystals form. The value comes from an experiment with fruit ganache [Q5a].
+    - text: >-
+        Carry on blending without a break until it is completely cold
+      begruendung: >-
+        Blending does not cool it, and with every minute air can get into the ganache.
+    - text: >-
+        Heat it again until it almost boils and leave it to stand
+      begruendung: >-
+        Strong heat melts the stable crystals [Q5a] and can split the emulsion.
+- id: gelatine-fertige-creme-faeden
+  frage: >-
+    You see threads of gelatine in the bavarois custard. The whipped cream has not been added yet. What helps?
+  antworten:
+    - text: >-
+        Warming it gently over a bain-marie, sieving it and cooling it again
+      begruendung: >-
+        The gel melts at about 28 to 31 °C [Q5h]. Without the whipped cream, no air is lost. The time allowed for cooling keeps running.
+    - text: >-
+        Folding in the whipped cream quickly, because this spreads the threads
+      begruendung: >-
+        The threads stay. Once the whipped cream is in, you can no longer warm the custard.
+    - text: >-
+        Adding more soaked gelatine and stirring the custard in the ice bath
+      begruendung: >-
+        In custard that is too cold, the new gelatine also sets at once.
+- id: ableiten-diplomat-stand
+  frage: >-
+    After chilling, your diplomat cream is airy but too soft to pipe. You forgot the gelatine. What explains the result?
+  antworten:
+    - text: >-
+        Whipped cream only lightens. It is the gelatine that adds firmness.
+      begruendung: >-
+        The example recipe contains about 1.0% gelatine [Q7]. Without it, the light filling has no support.
+    - text: >-
+        The cream was whipped too softly. Firmer cream replaces the gelatine.
+      begruendung: >-
+        Softly whipped cream is right for folding in. Firm cream turns grainy.
+    - text: >-
+        The starch was missing, because a diplomat cream does not contain any.
+      begruendung: >-
+        Diplomat cream starts with crème pâtissière, and that contains starch.
+- id: mousse-reihenfolge-rahm
+  frage: >-
+    Your chocolate mixture is at 30 °C, and the cream is still liquid in the fridge. What problem do you have?
+  antworten:
+    - text: >-
+        By the time the cream is whipped, the mixture is too cold for mixing.
+      begruendung: >-
+        The recipe mixes at 30 °C [Q6]. If the mixture is colder, bits of chocolate can form. Whip the cream beforehand and keep it cold.
+    - text: >-
+        There is none, because waiting only gives the mixture more flavour.
+      begruendung: >-
+        The mixture cools while it waits. The cocoa butter then sets when it meets the cold cream.
+    - text: >-
+        The cream gets too cold in the fridge and can no longer be whipped.
+      begruendung: >-
+        Cold is good for the cream. Only cold fat supports the air bubbles.
+- id: aufgeschlagen-probe
+  frage: >-
+    The base for the white ganache has rested. Your small sample stays liquid when you whip it. Service is this evening. What do you do?
+  antworten:
+    - text: >-
+        Chill the ganache base for longer and whip another sample later
+      begruendung: >-
+        The milk fat is still too soft. The ganache base remains a same-day product and is used today [Q10].
+    - text: >-
+        Whip all of the ganache base, because a large quantity is sure to get firmer
+      begruendung: >-
+        Soft fat holds no air in a large quantity either.
+    - text: >-
+        Chill the ganache base until tomorrow and sell it without any more checks
+      begruendung: >-
+        On the next day it is no longer a same-day product [Q10]. This is only possible with documented self-monitoring.
+- id: gelatine-sommeranlass
+  frage: >-
+    A summer event in a tent, the air is at 32 °C. The bavarois made with pork gelatine is supposed to stand on the buffet for a long time. What do you expect?
+  antworten:
+    - text: >-
+        It turns soft and loses its shape once it reaches about 28 °C itself.
+      begruendung: >-
+        The gel melts at about 28 to 31 °C [Q5h]. Serve it chilled and in small quantities. After 3 hours without chilling it is thrown away [Q10].
+    - text: >-
+        It stays firm, because once it has set, a gel only melts when it boils.
+      begruendung: >-
+        Gelatine already melts at about 28 to 31 °C [Q5h]. It is never boiled.
+    - text: >-
+        It becomes firmer, because gelatine sets faster in warm surroundings.
+      begruendung: >-
+        Gelatine sets on cooling, at about 20 to 25 °C [Q5h].
+- id: bilanz-zucker-rechnen
+  frage: >-
+    800 g ganache consists of 500 g couverture with 35% sugar, 50 g invert sugar with 76% sugar and 250 g cream. You leave out the milk sugar. What is the share of sugar?
+  antworten:
+    - text: >-
+        About 26.6%
+      begruendung: >-
+        500 times 0.35 gives 175 g, 50 times 0.76 gives 38 g [Q2]. Together this is 213 g, divided by 800 g. This is below the target of 30% [Q7, Q12].
+    - text: >-
+        About 21.9%
+      begruendung: >-
+        The invert sugar is missing here. Only the 175 g from the couverture have been counted.
+    - text: >-
+        About 55.5%
+      begruendung: >-
+        This is the average of the two percentages. The quantities of the ingredients are missing from the calculation.
+- id: bilanz-rahmen-umrechnen
+  frage: >-
+    Your frame measures 40 x 20 cm and is 1 cm high. You calculate with an assumed density of 1.2 g per cubic centimetre. How much ganache do you need?
+  antworten:
+    - text: >-
+        960 g
+      begruendung: >-
+        40 times 20 times 1 gives 800 cubic centimetres. Times 1.2, this is 960 g. Weigh the first filling and correct the density.
+    - text: >-
+        800 g
+      begruendung: >-
+        This is the volume. The density is missing from the calculation.
+    - text: >-
+        667 g
+      begruendung: >-
+        Here the volume was divided by 1.2 instead of multiplied by it.
+- id: aw-messwert-deuten
+  frage: >-
+    Your ganache has an aw of 0.84. A colleague says: “Below 0.85, so it is safe.” What do you answer?
+  antworten:
+    - text: >-
+        No, some germs also grow below that, and the reading alone is not enough.
+      begruendung: >-
+        Staphylococcus aureus grows from an aw of 0.83. The limits are rules of thumb, not safety limits [Q11].
+    - text: >-
+        Yes, because below an aw of 0.85 not a single germ can grow in a ganache.
+      begruendung: >-
+        Mould usually still grows down to an aw of 0.80, Staphylococcus aureus down to 0.83 [Q11].
+    - text: >-
+        No, because a ganache is only protected from germs from an aw of 0.90.
+      begruendung: >-
+        It is the other way round: the higher the aw, the more free water germs have.
+- id: probecharge-rest
+  frage: >-
+    Some edge pieces are left over from the trial batch of the framed ganache. The shelf life has not been tested. What happens to them?
+  antworten:
+    - text: >-
+        I write down the readings and then throw all the pieces away.
+      begruendung: >-
+        A trial batch is for testing only. The manufacturer only proves the shelf life with its own study [Q11].
+    - text: >-
+        I give them to the service team as free samples for the guests.
+      begruendung: >-
+        Giving it away for free is still supplying it. The safety has not been tested.
+    - text: >-
+        I chop them up and put them in a batter for tomorrow’s dessert.
+      begruendung: >-
+        Leftovers may only come from a tested batch. Here, this test is missing.
+- id: wahl-versuch-auswerten
+  frage: >-
+    In the test you fill in 200 g custard. After storage you pour off 6 g water. How high is the water loss, and what is the process called?
+  antworten:
+    - text: >-
+        3%, syneresis
+      begruendung: >-
+        6 g divided by 200 g gives 0.03, so 3%. When water comes out of the gel, this is called syneresis [Q5c].
+    - text: >-
+        6%, syneresis
+      begruendung: >-
+        6 g is the quantity, not the share. Divide by the 200 g custard.
+    - text: >-
+        3%, gelatinisation
+      begruendung: >-
+        The number is right. But gelatinisation is the swelling of starch in the heat.

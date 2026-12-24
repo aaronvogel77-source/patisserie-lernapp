@@ -1,0 +1,356 @@
+- id: creme-auf-dem-tisch
+  titel: >-
+    The forgotten pastry cream
+  szenen:
+    - id: start
+      text: >-
+        Saturday, 17.30, a banquet for 80 guests in Chur. The dessert goes out at 20.30. On the table there is a tray of crème pâtissière for the tartlets. You took it out of the fridge at 14.00 and then forgot about it. The pastry cream looks good. What do you do?
+      wahl:
+        - text: >-
+            First work out how long the pastry cream was unchilled
+        - text: >-
+            Put the tray back in the fridge at once
+        - text: >-
+            Boil the pastry cream again in the saucepan
+    - id: zeit
+      text: >-
+        From 14.00 to 17.30 is three and a half hours. The head chef asks whether the tartlets will be ready on time. What do you say?
+      wahl:
+        - text: >-
+            The pastry cream has to go. I will cook a new batch at once.
+        - text: >-
+            It is only 30 min too long. I will chill it quickly and fill the tartlets.
+    - id: neu
+      text: >-
+        You throw the pastry cream away and cook a new batch. At 18.00 it is ready and hot. You have a good two hours until plating. How do you cool it?
+      wahl:
+        - text: >-
+            Spread it thinly on trays, cover it and put it in the blast chiller
+        - text: >-
+            Put it in the cold room in the covered bowl, which saves trays
+    - id: gekuehlt
+      text: >-
+        At 18.00 the pastry cream feels cool again. A colleague wants to fill the tartlets and asks whether it is all right to use. What do you answer?
+      wahl:
+        - text: >-
+            No, it stood warm for over 3 hours. We are throwing it away.
+        - text: >-
+            Yes, it is cool again. You can start.
+    - id: aufgekocht
+      text: >-
+        The pastry cream has boiled, smells good and is hot again. It is 17.45. What happens now?
+      wahl:
+        - text: >-
+            Throw it away after all, because boiling does not undo the long time in the warmth
+        - text: >-
+            Cool it and use it, because boiling has solved the problem
+    - id: gut-gekuehlt
+      text: >-
+        You measure in the middle and write down the times. The pastry cream is cold in time, and the tartlets go out at 20.30.
+      lehre: >-
+        Highly perishable pastry cream belongs in the bin after 3 hours without chilling [Q10]. Cool new pastry cream in the blast chiller, no more than 2 cm deep (our own choice), and check by measuring: from 50 to 10 °C in 2 hours at most [Q10].
+    - id: kessel
+      text: >-
+        At 20.15 you still measure 45 °C in the middle. It will take hours more to reach 10 °C, so the limit of 2 hours cannot be kept. You have to throw this pastry cream away too, and there are no tartlets.
+      lehre: >-
+        In a deep bowl the middle cools too slowly. The pastry cream has to go from 50 to 10 °C in 2 hours at most [Q10]. So spread it out thinly. Throwing it away if this does not work is our own cautious rule.
+    - id: spaet-entsorgt
+      text: >-
+        You throw the pastry cream away and start a new batch. You have lost time and have to ask for a quarter of an hour more. But no guest eats unsafe pastry cream.
+      lehre: >-
+        The decision was right, but it came late. Check the time without chilling first: after 3 hours, highly perishable food is thrown away [Q10].
+    - id: serviert
+      text: >-
+        The tartlets go out on time. You cannot see anything wrong with them. Even so, you have given 80 guests a pastry cream that stood unchilled for too long.
+      lehre: >-
+        Chilling does not undo the time in the warmth. Boiling is not a safe solution either, because some germs form toxins that survive heat (trade knowledge, no source). After 3 hours without chilling: throw it away [Q10].
+- id: anglaise-griesig
+  titel: >-
+    Grainy sauce just before service
+  szenen:
+    - id: start
+      text: >-
+        Friday, 19.45, a restaurant in Davos. At 20.30 you need cold crème anglaise for 12 plates. You were on the phone for a moment. The thermometer shows 90 °C, and the custard is grainy. What do you do?
+      wahl:
+        - text: >-
+            Throw the custard away and start a new one
+        - text: >-
+            Blend it smooth with the stick blender and see whether it will do
+    - id: gemixt
+      text: >-
+        You filled the jug only half full and switched the blender on only once it was immersed, because the hot custard spits. It now looks smooth again. Your colleague already wants to put it in the ice bath. What do you do first?
+      wahl:
+        - text: >-
+            Taste a small, cooled amount before it goes any further
+        - text: >-
+            Cool it, because nobody will notice on the plate
+    - id: neu
+      text: >-
+        Everything is weighed out, the egg yolk has been tempered and is in the saucepan. Time is running out. How do you heat it?
+      wahl:
+        - text: >-
+            Over full heat, so that I make up for the lost time
+        - text: >-
+            Over medium heat, stirring and measuring all the time
+    - id: ziel
+      text: >-
+        The custard is at 82 °C and coats the spatula. Your colleague calls: “Can you quickly get the plates?” What do you do?
+      wahl:
+        - text: >-
+            First pour it through the sieve into the ice bath
+        - text: >-
+            Pull the saucepan off the hob and get the plates first
+    - id: gut
+      text: >-
+        You hold the hot saucepan with dry cloths and pour. The custard is smooth. You stir it until cold in the ice bath, measure it and chill it, covered. At 20.30 it is ready.
+      lehre: >-
+        Curdled egg yolk cannot be saved; starting again saves time in the end. Target 82 °C, 85 °C at most, then pass it through the sieve at once [Q1, Q7].
+    - id: nachgegart
+      text: >-
+        When you come back, fine flakes are floating in the custard. The hot saucepan has carried on cooking it. There is no time for a third try.
+      lehre: >-
+        Off the hob does not mean out of the heat. Only a few degrees lie between thickening and curdling [Q1]. Pass the custard into a cool container at once.
+    - id: volle-hitze
+      text: >-
+        The egg yolk curdles on the base of the saucepan while the middle is still cool. The custard is grainy again, and there is no time left.
+      lehre: >-
+        Too much heat costs more time than it saves. Egg yolk thickens with gentle heat and constant stirring. From 88 °C the mixture starts to curdle [Q1].
+    - id: probiert
+      text: >-
+        The custard tastes of cooked egg. You throw it away and start again. The sauce is only just ready, and the first plates go out a little late.
+      lehre: >-
+        Tasting saved the guests from this sauce. It would have been faster to start again straight away: blending makes the custard smooth, but the taste of egg remains [Q7].
+    - id: gemixt-serviert
+      text: >-
+        The sauce looks good. Two plates come back because the dessert tastes of scrambled egg.
+      lehre: >-
+        Blending only fools the eye. The taste of cooked egg remains [Q7]. If a custard has curdled, start again.
+- id: mousseline-griesig-bankett
+  titel: >-
+    Grainy mousseline cream before the banquet
+  szenen:
+    - id: start
+      text: >-
+        Saturday, 16.00, a hotel kitchen in St. Moritz. In one hour, 40 Paris-Brest have to be filled. In the rush, the pastry cream went straight from the fridge into the butter. Now you see little grains of butter in the mousseline cream. What do you do?
+      wahl:
+        - text: >-
+            Warm the outside of the mixer bowl briefly and carry on whipping
+        - text: >-
+            Add more soft butter so that it holds together better
+        - text: >-
+            Put the mixer bowl in the cold so that the mixture gets firmer
+    - id: warm
+      text: >-
+        After a short time the mixture turns smooth and pale. It is just right. Your colleague wants to warm the bowl even more, so that it gets a nice gloss. What do you do?
+      wahl:
+        - text: >-
+            Take the heat away, carry on whipping and check the firmness
+        - text: >-
+            Warm it a little more, because it is easier to pipe when warm
+    - id: mehr-butter
+      text: >-
+        The mixture is richer but still grainy. It is 16.15. What now?
+      wahl:
+        - text: >-
+            Warm the outside of the mixer bowl briefly and carry on whipping
+        - text: >-
+            Fill them as it is; nobody sees the grains inside a Paris-Brest
+    - id: kalt
+      text: >-
+        After 10 min the grains are harder. What now?
+      wahl:
+        - text: >-
+            Warm the outside of the mixer bowl and whip again
+        - text: >-
+            Fill them anyway, because there is no time left
+    - id: gut
+      text: >-
+        The mousseline cream is smooth, and the marks stay. You fill the Paris-Brest, chill them at once and finish on time.
+      lehre: >-
+        Grainy usually means too cold. Gentle heat from outside helps (kitchen experience, no source). Prevention is better: bring the butter to 18 to 20 °C [Q2, Q7] and the pastry cream to the same temperature (our own choice).
+    - id: fluessig
+      text: >-
+        The mixture is glossy, but it turns soft and runs. The rosettes do not hold. You have to cool the mixer bowl and whip again. Ten Paris-Brest are missing at service.
+      lehre: >-
+        Too much heat is the next mistake: at 27 °C butter is too soft [Q2]. Cooling briefly and whipping again usually helps (kitchen experience, no source). Only warm it until the mixture is smooth.
+    - id: zu-reich
+      text: >-
+        The mixture turns smooth. The extra butter makes it taste heavier, and the vanilla is less clear.
+      lehre: >-
+        The problem was the temperature, not the quantity. More butter gives more firmness and a fattier taste. Do not change a recipe before you know the cause.
+    - id: verspaetet
+      text: >-
+        The mousseline cream turns smooth, but you have lost a quarter of an hour. The last Paris-Brest are late.
+      lehre: >-
+        Cold only makes the grains of butter harder. Grainy mousseline cream needs gentle heat from outside (kitchen experience, no source).
+    - id: griesig-serviert
+      text: >-
+        The guests feel the grains of butter in their mouths. The filling seems greasy instead of tender.
+      lehre: >-
+        The grains do not disappear in the cold. Take the time to warm the mixer bowl briefly and whip the mixture until smooth (kitchen experience, no source).
+- id: bavaroise-im-tiefen-behaelter
+  titel: >-
+    Bavarois in a deep container
+  szenen:
+    - id: start
+      text: >-
+        Thursday, an event in Klosters, dessert at 20.00. At 14.40 the bavarois custard was still at 50 °C. Your colleague folded in the whipped cream and filled everything 10 cm deep into one container, because there were no moulds. At 15.30, in the cold room, you measure 25 °C in the middle. What do you do?
+      wahl:
+        - text: >-
+            Move it into shallow moulds and put them in the blast chiller
+        - text: >-
+            Cover it with cling film and set the cold room to a lower temperature
+        - text: >-
+            Leave it to stand and measure again later
+    - id: umgefuellt
+      text: >-
+        The mixture loses air when you move it. At 16.15 you measure 9 °C in the middle. Your colleague finds the bavarois too flat and wants to warm it up and whip it again. What do you do?
+      wahl:
+        - text: >-
+            Write down the temperatures, carry on chilling and plan it as a dessert in a glass
+        - text: >-
+            Warm it and whip it so that it gets airy again
+    - id: spaet
+      text: >-
+        At 16.50 you measure 18 °C in the middle. More than 2 hours have passed since 50 °C. On the outside the bavarois is firm and looks perfect. What do you do?
+      wahl:
+        - text: >-
+            Throw it away and prepare a replacement dessert
+        - text: >-
+            Put it in the blast chiller and serve it in the evening
+    - id: gut
+      text: >-
+        You layer the bavarois with fruit in a glass. It is less airy but tastes good. It took less than 2 hours to go from 50 to 10 °C, and you have written this down.
+      lehre: >-
+        Safety comes before volume. The custard goes from 50 to 10 °C in 2 hours at most [Q10]. Plan shallow moulds before you start cooking.
+    - id: neu-aufgeschlagen
+      text: >-
+        The gelatine network is destroyed, and the air escapes. The mixture has also been warm for a second time. It can no longer be used for service.
+      lehre: >-
+        You cannot melt a bavarois that contains whipped cream and whip it again. Accept less volume and keep the custard cold.
+    - id: ersatz
+      text: >-
+        The bavarois is lost. You serve fruit with freshly whipped cream. The guests get a simple, safe dessert.
+      lehre: >-
+        The last decision was right. The guidance sheet gives 2 hours at most for 50 to 10 °C [Q10]. Throwing the product away if it takes longer is our own cautious rule. At 15.30 the custard could still have been saved.
+    - id: serviert
+      text: >-
+        The plate looks perfect. But the custard spent too long in the range in which germs multiply quickly. This can make guests ill.
+      lehre: >-
+        Fast chilling at the end does not make up for the lost time. If it takes longer than 2 hours to go from 50 to 10 °C [Q10], we throw the custard away. Always measure in the middle, not at the edge.
+- id: probecharge-verkaufen
+  titel: >-
+    Filled chocolates for the Christmas market
+  szenen:
+    - id: start
+      text: >-
+        Thursday evening in Chur. The Christmas market starts tomorrow, and the supplier of the filled chocolates has dropped out. In the room is your first trial batch of the framed ganache, neatly cut. Its water activity has not been measured. Your boss says: “We are going to sell these.” What do you do?
+      wahl:
+        - text: >-
+            Say no, explain the reason and look for an alternative
+        - text: >-
+            Measure the water activity first
+        - text: >-
+            Agree, but write “keep chilled” on the label
+    - id: alternative
+      text: >-
+        Your boss understands the concerns but does not want to leave the stall empty. What do you suggest?
+      wahl:
+        - text: >-
+            A product whose time limit is already set in the food safety plan
+        - text: >-
+            Giving the trial batch away as free samples, so not selling it
+    - id: gemessen
+      text: >-
+        The meter shows an aw of 0.84. Your boss has read that yeasts do not usually grow below 0.85 and is satisfied. What do you say?
+      wahl:
+        - text: >-
+            The reading alone is not enough. We do not supply the batch.
+        - text: >-
+            That is fine, then. We will sell it within one day.
+    - id: etikett
+      text: >-
+        The boxes are packed. When you write the labels, you have no date, because nobody has tested the shelf life. What do you do?
+      wahl:
+        - text: >-
+            Take the boxes back and talk to your boss
+        - text: >-
+            Use a time limit from the internet
+    - id: gut
+      text: >-
+        You sell a proven product with a set time limit. The trial batch stays in the business, is measured and then thrown away.
+      lehre: >-
+        A trial batch is for testing only. The manufacturer proves the shelf life with its own study [Q11]. Looking good is not enough.
+    - id: geprueft
+      text: >-
+        You show your boss the limit for Staphylococcus aureus: it grows from an aw of 0.83. Your boss looks for another product, and you plan how to test the recipe.
+      lehre: >-
+        The limits are rules of thumb, not safety limits [Q11]. With an aw of 0.84, the ganache is still in the range in which Staphylococcus aureus can grow [Q11]. Measuring is one part of the test, not a replacement for it.
+    - id: zurueckgezogen
+      text: >-
+        Your boss is annoyed about the lost time but listens to you. The stall opens with a smaller selection. The trial batch is not supplied to anyone.
+      lehre: >-
+        Chilling only slows growth [Q5a]. It does not replace a tested shelf life. Next time, say no right at the start.
+    - id: abgegeben
+      text: >-
+        The guests have the filled chocolates, and nobody knows whether they are safe, or for how long. Even a ganache that looks and smells good can contain pathogens.
+      lehre: >-
+        Sold or given away: you are supplying an untested product. Time limits from other people and a single reading do not prove a shelf life [Q11]. A review article names salmonella and listeria as the most important germs [Q5a].
+- id: andere-couverture
+  titel: >-
+    Suddenly a different couverture
+  szenen:
+    - id: start
+      text: >-
+        Monday, an event kitchen in Landquart. In two hours you want to pour the trial batch of the framed ganache. The supplier has brought a different dark couverture, again with 64%. What do you do?
+      wahl:
+        - text: >-
+            Compare the data sheets and calculate the balance again
+        - text: >-
+            Carry on straight away, because the percentage is right
+        - text: >-
+            Use less cream to be on the safe side, so that it is sure to set
+    - id: bilanz
+      text: >-
+        The new couverture has less cocoa butter and more non-fat cocoa solids. In your balance, the cocoa butter falls from 21.1 to about 19%, and the non-fat cocoa rises from 15.6 to about 17% (invented example values; yours are on the data sheet). Your colleague is in a hurry. What do you do?
+      wahl:
+        - text: >-
+            Change one ingredient, calculate again and only then pour
+        - text: >-
+            Adjust the cream, sugar and butter at the same time, because that is faster
+    - id: gleich-gegossen
+      text: >-
+        On the next day the ganache is dry and firm instead of tender. The edge crumbles when you cut it. Your colleague wants to extend the resting time. What do you do?
+      wahl:
+        - text: >-
+            Get both data sheets and recalculate the balance
+        - text: >-
+            Leave it to rest until it becomes tender by itself
+    - id: trocken
+      text: >-
+        On the next day the ganache is too firm and crumbles. You do not know whether the cream or the couverture is the reason. What do you do?
+      wahl:
+        - text: >-
+            Get both data sheets and recalculate the balance
+        - text: >-
+            Use more cream in the next trial, going by feel
+    - id: gut
+      text: >-
+        In the new balance you see exactly what has changed. You pour later than planned, but the record shows clearly what you are testing.
+      lehre: >-
+        The same percentage does not mean the same composition [Q2]. Callebaut gives 10 to 16% for non-fat cocoa [Q9, Q12], Pastry Arts at least 21% cocoa butter [Q7]. Compare before you pour, change one ingredient and calculate again.
+    - id: drei-aenderungen
+      text: >-
+        The ganache is a partial success. But you do not know which of the three changes helped and which did harm.
+      lehre: >-
+        Calculating the balance was right. If you change several ingredients at once, you learn nothing about the cause. Change one ingredient and calculate again.
+    - id: spaete-bilanz
+      text: >-
+        Now you see the reason: the new couverture brings more non-fat cocoa. You plan the next batch with the correct balance.
+      lehre: >-
+        One batch is lost, but you know the cause. The crumbling is an assumed example. More non-fat cocoa solids make the ganache firmer [Q5a]. Compare the data sheets before you pour, not afterwards.
+    - id: gewartet
+      text: >-
+        The next ganache fails too. You have used up expensive couverture and still do not know the cause.
+      lehre: >-
+        Resting time and going by feel do not change an unknown composition. Two couvertures with the same percentage can contain different amounts of cocoa butter [Q2]. Calculate the balance.

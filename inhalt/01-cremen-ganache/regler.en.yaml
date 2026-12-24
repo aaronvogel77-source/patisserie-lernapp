@@ -1,0 +1,100 @@
+- id: staerke-verkleistern
+  titel: >-
+    Heating cornflour
+  einleitung: >-
+    Set the temperature of a custard with cornflour. Watch when it becomes thick and when the starch has finished thickening.
+  bereiche:
+    - titel: >-
+        Thin like milk
+      text: >-
+        The starch granules float in the liquid, still small, and sink if you do not stir. Nothing is thickening yet.
+    - titel: >-
+        The first granules swell
+      text: >-
+        Gelatinisation starts around here. One textbook gives about 60 °C [Q2]; in the laboratory it was 66.2 °C in pure water [Q5b]. In a sweet custard it starts later, because sugar moves the temperature upwards [Q5c].
+    - titel: >-
+        Thicker, but not finished
+      text: >-
+        From around here, more and more granules swell. In a sweet custard this can start a few degrees later. After that, the custard thickens. If you do not see any bubbles yet, it is not finished. If you take it off the hob now, the cornflour has not fully gelatinised [Q2]. Keep stirring, otherwise the custard catches on the base.
+    - titel: >-
+        Around boiling point
+      text: >-
+        When the custard boils depends on the altitude: in Chur at about 98 °C, in Davos already at about 95 °C (calculated for water). Watch for the bubbles, not the number. Cornflour only thickens fully at boiling point [Q2]. From the first bubbles, boil for another 1 min while stirring (our own choice). Heating for too long makes the custard thin again [Q1]. It only becomes properly firm as it cools.
+- id: eigelb-erhitzen
+  titel: >-
+    Heating a crème anglaise
+  einleitung: >-
+    Set the temperature of the custard made of milk, cream, egg yolk and sugar. Find the narrow range in which it thickens and does not curdle.
+  bereiche:
+    - titel: >-
+        Still thin
+      text: >-
+        The custard flows like milk; the egg yolk is not thickening yet. There is not enough heat for safety either: a guidance sheet gives at least 70 °C in the core [Q10]. Keep stirring all the time.
+    - titel: >-
+        Just before thickening
+      text: >-
+        The 70 °C in the core have been reached [Q10], but the custard has not thickened properly yet. Stay at the hob. With small quantities, the temperature now rises very fast.
+    - titel: >-
+        The custard thickens
+      text: >-
+        Between 80 and 85 °C the mixture thickens [Q1]. It coats the spatula. Our target is 82 °C (our own choice). Take the saucepan off the hob and pass the custard through the sieve at once, because the saucepan carries on cooking it.
+    - titel: >-
+        No safety margin left
+      text: >-
+        You are above our limit of 85 °C. The custard is very close to curdling [Q1]. Pour it through the sieve into a cool container at once and check for flakes.
+    - titel: >-
+        The egg yolk starts to curdle
+      text: >-
+        At 88 to 90 °C the mixture starts to curdle [Q1]. Firm flakes form, and the custard turns grainy. If you see flakes, it cannot be saved. Blending only makes it look smooth; the taste of cooked egg remains [Q7]. Start again.
+- id: gelatine-kuehlen-schmelzen
+  titel: >-
+    Cooling and melting gelatine
+  einleitung: >-
+    Set the temperature of a custard with gelatine from pigs or cattle. Start warm and cool it down. Afterwards, move the slider up again: melting and setting happen at different temperatures.
+  bereiche:
+    - titel: >-
+        The gel is set
+      text: >-
+        The strands of the gelatine form a network and hold the water. It takes hours until the gel is completely firm. Do not stir any more now, or you will destroy the network.
+    - titel: >-
+        The gelatine is setting
+      text: >-
+        On cooling, it sets at about 20 to 25 °C [Q5h]. If you only mix now, you get threads and lumps. If you are coming from below, the gel is still firm in this range.
+    - titel: >-
+        It depends on the direction
+      text: >-
+        On cooling, the gelatine is still liquid here. On warming, the gel is still firm, because it only melts at about 28 to 31 °C [Q5h].
+    - titel: >-
+        On warming, the gel melts
+      text: >-
+        The gel melts at about 28 to 31 °C [Q5h]. A finished dessert loses its firmness this way. On cooling, the gelatine is still liquid here: at 28 °C you fold the whipped cream into the bavarois [Q7]. You do not have much time for this.
+    - titel: >-
+        Liquid
+      text: >-
+        The strands float freely, and the gelatine is easy to spread through the mixture. It will soon be too warm for whipped cream, which then loses air. Our example recipes mix at 26 to 35 °C [Q6, Q7]. Never boil gelatine; strong heat weakens its setting power.
+- id: mousseline-butter
+  titel: >-
+    Butter for mousseline cream
+  einleitung: >-
+    Set the temperature of the butter. Afterwards, bring the crème pâtissière to the same temperature too (our own choice). Look for the range in which the butter takes in air. The changes are gradual.
+  bereiche:
+    - titel: >-
+        Too hard
+      text: >-
+        At 10 °C butter is almost too hard to work with [Q2]. It stays in pieces and hardly takes in any air. Wait until it is warmer.
+    - titel: >-
+        Still too cold
+      text: >-
+        The butter gives a little but is still too firm. If you combine it with equally cold pastry cream, it sets into little grains, and the mousseline cream looks grainy. What helps: warm the outside of the mixer bowl briefly (kitchen experience, no source).
+    - titel: >-
+        Supple
+      text: >-
+        At 18 to 20 °C you can beat butter until pale and fluffy [Q2, Q7]. If the pastry cream is at the same temperature, the two combine into a smooth mixture.
+    - titel: >-
+        It is getting soft
+      text: >-
+        The butter loses its hold and supports the air less well. If the mousseline cream turns soft, cool the mixer bowl briefly and carry on whipping (kitchen experience, no source).
+    - titel: >-
+        Too soft
+      text: >-
+        At 27 °C butter is too soft to work with [Q2]. It holds no air, and rosettes lose their shape. Cool both and whip again (kitchen experience, no source).
