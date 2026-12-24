@@ -8,6 +8,13 @@ Stand 24.12.2026. Jede Aussage stammt aus einer geöffneten Seite. Lizenzen und 
 - Brandmasse und Biskuit gehören zu Kapitel 3.
 - Stufe 1: Themen 1 bis 7. Stufe 2: Themen 8 bis 15. Stufe 3: Themen 16 bis 21. Hygiene, Allergene und Fehlerbilder: Themen 22 bis 24. Zahlen für Regler: Thema 25.
 
+## Nachtrag vom 24.12.2026
+1. **Plunderteig und Gipfelteig** sind jetzt mit Schweizer Rezepten belegt (Thema 16).
+2. **Zopf:** Rezept in Gramm, Gare, Backzeit und Klopftest (Thema 13). Kerntemperatur weiterhin nicht belegt; 92 °C ist unsere Festlegung.
+3. **Schweizer Begriffe:** neue Tabelle am Anfang von Stufe 1.
+4. **Festlegungen der Leitung:** Zuckerteig steht vorläufig für süssen Mürbeteig. Bei Blätterteig steht immer die Lage der Butter dabei.
+5. **Allergene:** geltende Fassung vom 01.07.2025 gelesen, Liste unverändert (Thema 23).
+
 ## Fundstellen der Seiten
 | Kürzel | Seite |
 |---|---|
@@ -58,6 +65,7 @@ Stand 24.12.2026. Jede Aussage stammt aus einer geöffneten Seite. Lizenzen und 
 | Q19-Vorteig | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/SM2020_DIVE_34/butterzopf-mit-vorteig-und-hefewasser/ |
 | Q19-Gehtnicht | https://www.swissmilk.ch/de/rezepte-kochideen/tipps-tricks/der-hefeteig-geht-nicht-auf/ |
 | Q19-ÜberNacht | https://www.swissmilk.ch/de/rezepte-kochideen/tipps-tricks/hefeteig-vorbereiten-und-ueber-nacht-aufbewahren/ |
+| Q19-Plunderteig | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/SM2021_HEFE_11/plunderteig/ |
 | Q19-Croissants | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/SM2023_W-CH_02/croissants/ |
 | Q20-Puff | https://bakerpedia.com/processes/puff-pastry/ |
 | Q20-Croissant | https://bakerpedia.com/processes/croissant/ |
@@ -80,10 +88,29 @@ Stand 24.12.2026. Jede Aussage stammt aus einer geöffneten Seite. Lizenzen und 
 | Q23-Dessert | https://dam.valrhona.com/m/6c5f85c540b04975/original/TELLERDESSERTS.pdf |
 | Q27-Typen | https://schweizerbrot.ch/blog/was-ist-halb-am-halbweissmehl/ |
 | Q27-Tipps | https://schweizerbrot.ch/blog/mehl-tipps/ |
+| Q27-Zopf | https://schweizerbrot.ch/blog/zopf-und-zuepfe/ |
+| Q27-Butterzopf | https://schweizerbrot.ch/rezept/butterzopf/ |
+| Q27-Gipfeli | https://schweizerbrot.ch/rezept/gipfel/ |
+| Q27-Gipfeltreffen | https://schweizerbrot.ch/blog/gipfeltreffen/ |
+| Q27-Produkte | https://schweizerbrot.ch/blog/produktgruppen/ |
+| Q33-Bäckerei | https://richemont.swiss/wp-content/uploads/2019/06/diplomlehrgang-baeckerei_online_2019.pdf |
+| Q33-Konditorei | https://richemont.swiss/event/diplomlehrgang-konditorei-16/ |
 | Q27-Nährwerte | https://schweizerbrot.ch/app/uploads/2016/06/fakten_fachbericht_naehrwerte_de.pdf |
 | Q27-Gluten | https://schweizerbrot.ch/app/uploads/2016/06/fakten_fachbericht_gluten_de.pdf |
 
 # Stufe 1
+
+## Schweizer Begriffe
+| Begriff | Bedeutung und Beleg |
+|---|---|
+| Geriebener Teig | Kuchenteig aus Mehl, geriebener Butter und Wasser. [Q19] (Q19-Kuchenteig) Auch Richemont führt «geriebene Teige» neben Blätter- und Honigteigen. [Q33] (Q33-Konditorei) |
+| Mürbeteig, Mürbteig | mit Zucker und Ei. [Q19] (Q19-Mürbeteig) Im Fachbuch «Mürbteig», ein Feingebäckteig neben Hefesüssteig, Dänisch-Plunderteig und geriebenem Teig. [Q27] (Q27-Produkte) |
+| Zuckerteig | in keiner gelesenen Quelle definiert. Vorläufige Festlegung der Leitung: süsser Mürbeteig. |
+| Hefesüssteig | süsser Hefeteig, auch touriert. [Q27] (Q27-Produkte), [Q33] (Q33-Bäckerei) |
+| Tourierte Hefeteige | Gipfelteig, Hefesüssteig und Plunderteig. [Q33] (Q33-Bäckerei, Block 3) |
+| Gipfeli und Croissant | Gipfeli: gebogen, etwas weniger Butter, 3 einfache Touren. Croissant: gerade, 2 doppelte Touren. [Q27] (Q27-Gipfeltreffen) |
+| Stockgare, Stückgare | Gare des ganzen Teigs und Gare der geformten Stücke. Begriffe belegt in [Q33] (Q33-Bäckerei, Block 1), Erklärung von uns. |
+| Fermentierter Teig, Pouliche, Hebel | Vorteige mit Hefe. [Q33] (Q33-Bäckerei, Block 1) «Pouliche» entspricht unserem «Poolish». |
 
 ## 1. Mehl und Kleber
 - Kleber (Gluten) entsteht erst, wenn Mehl nass und gemischt wird. Er bildet sich aus den Weizenproteinen Gliadin und Glutenin. [Q2] (Kap. 9, S. 32)
@@ -110,7 +137,7 @@ Die Typenzahl ist der Aschegehalt der Trockenmasse in Prozent mal 1000. Typ 550 
 - Hinweis: Den Wert 1.70 % für Vollkornmehl nennt der Verband [Q27] (Q27-Nährwerte). Das Gesetz verlangt nur die Ausbeute von 98 %. [Q24] (Art. 63)
 - Die Typenzahl sagt nichts über die Klebermenge aus. Für den Teig zählt zusätzlich der Proteingehalt auf der Packung. (Folgerung aus der Definition oben)
 - Normalmehl ist im Schweizer Recht immer Weizenmehl. Dinkel-, Kuchen- und Biskuitmehl sind Spezialmehle. [Q24] (Art. 63 und 64)
-- Zopfmehl ist Weissmehl mit Dinkelanteil. Der Teig zieht sich beim Formen weniger zusammen. Der Verband empfiehlt es für fettreiche Teige wie Brioche und Zopf. [Q19] (Q19-Zopfmehl)
+- Zopfmehl ist Weissmehl mit Dinkelanteil, rund 15 %. [Q27] (Q27-Zopf) Der Teig zieht sich beim Formen weniger zusammen. Der Verband empfiehlt es für fettreiche Teige wie Brioche und Zopf. [Q19] (Q19-Zopfmehl)
 
 ## 2. Fett, Zucker, Ei, Wasser und Salz im Teig
 - **Fett** umhüllt Stärke und Protein. Darum wird Gebäck zart. [Q20] (Q20-Pastry) Es verkürzt den Kleber und macht den Teig geschmeidig. [Q2] (S. 81 und 83)
@@ -284,6 +311,7 @@ Bäckerprozente (berechnet):
 |---|---|---|---|---|---|---|---|
 | Süsser Hefeteig | 13 | 20 | – | 50 Milch | 7 | – | [Q19] (Q19-SüsserHefeteig) |
 | Hefeteig | – | 15 | – | 50 Milch | 4.2 | – | [Q19] (Q19-Hefeteig) |
+| Butterzopf Schweizer Brot | – | 12 | 5 | 30 Milch, 30 Wasser | 3 | 2 | [Q27] (Q27-Butterzopf) |
 | Babka | 10 | 12 | 20 | 52 Wasser | 5.4 | – | [Q7] (Q7-Babka) |
 | Brioche Dufour | 15 Ahornzucker, 5 Sirup | 35 | 55 | 15 Crème fraîche | 5 | 2 | [Q7] (Q7-Nun) |
 | Brioche Blaineau | 12 | 50 | 55, Ei zu 50 g gerechnet | – | 4 | 2 | [Q7] (Q7-Blaineau) |
@@ -296,6 +324,16 @@ Bäckerprozente (berechnet):
 - Teigtemperatur nach dem Kneten: 24 °C [Q20] (Q20-Brioche), 25 bis 26 °C [Q7] (Q7-Mindel), höchstens 24 °C bei Brioche feuilletée [Q7] (Q7-Bertoia).
 - Überkneteter Teig wird warm, klebrig und verliert Halt. In der letzten Phase ist er nicht mehr zu retten. [Q20] (Q20-DoughMixing)
 - Brioche-Teig 12 bis 15 h kühlen, dann formen. [Q7] (Q7-Nun)
+
+### Zopf nach Schweizer Brot
+- 1000 g Weiss- oder Zopfmehl, 20 g Salz, 30 g Frischhefe, 300 g Milch, 300 g Wasser, 120 g Butter, 1 Ei. [Q27] (Q27-Butterzopf; Milch und Wasser aus dl umgerechnet)
+- Salz und dann Butter erst nach dem Aufgreifen zugeben, rund 10 min kneten. [Q27] (Q27-Butterzopf) Von Hand dauert es rund 15 min. [Q27] (Q27-Zopf)
+- Bei Raumtemperatur 90 min garen, zusammenschlagen, 30 min garen, flechten, 15 min garen. [Q27] (Q27-Butterzopf) Geformt sind 15 bis 30 min üblich. [Q27] (Q27-Zopf)
+- Garort 22 bis 24 °C. [Q27] (Q27-Butterzopf, Fragen) Das ist die Umgebung, nicht die Teigtemperatur.
+- Mit der Maschine Butter, Milch und Eier direkt aus dem Kühlschrank nehmen, damit der Teig nicht zu warm wird. [Q27] (Q27-Zopf)
+- Fingerprobe: Schliesst sich die Vertiefung nur langsam, ist der Teig reif. [Q27] (Q27-Zopf)
+- Backen im unteren Ofenteil bei 200 °C Ober- und Unterhitze: 1000 g Mehl 40 bis 50 min, 500 g Mehl 30 bis 35 min. Klopftest: Unten klingt er hohl. [Q27] (Q27-Butterzopf)
+- Über Nacht im Kühlschrank: nur zwei Drittel der Hefe, 60 min vor dem Flechten herausnehmen. [Q27] (Q27-Butterzopf)
 
 ## 14. Hefe und Gärung
 - Hefe und Teigwasser: 15 bis 20 °C langsam, 26 bis 29 °C normal, 32 bis 38 °C schnell, 59 °C tödlich. Wasser nie über 50 °C. [Q2] (S. 91, Tabelle 10)
@@ -320,8 +358,9 @@ Bäckerprozente (berechnet):
 | Brioche | 190 °C | 15 bis 20 min | [Q20] (Q20-Brioche) |
 | Babka | 200 °C | 35 bis 40 min | [Q7] (Q7-Babka) |
 | Butterzopf | 200 °C Ober- und Unterhitze | 50 bis 60 min | [Q19] (Q19-Butterzopf) |
+| Butterzopf, 1000 g Mehl | 200 °C Ober- und Unterhitze | 40 bis 50 min | [Q27] (Q27-Butterzopf) |
 
-- Kerntemperatur Panettone: 90 bis 92 °C. [Q7] (Q7-DiCarlo) Bei Brot steigt das Innere auf 95 °C. [Q27] (Q27-Gluten) Für Zopf und Brioche nennt keine gelesene Quelle einen Wert.
+- Kerntemperatur Panettone: 90 bis 92 °C. [Q7] (Q7-DiCarlo) Bei Brot steigt das Innere auf 95 °C. [Q27] (Q27-Gluten) Für Zopf und Brioche nennt keine gelesene Quelle einen Wert. **Eigene Festlegung der Leitung: 92 °C.** Im Text so kennzeichnen.
 - Im Teig: Protein gerinnt bei 55 bis 70 °C, Stärke verkleistert bei 60 bis 88 °C. [Q27] (Q27-Nährwerte)
 
 ## 15. Strudelteig
@@ -343,11 +382,27 @@ Bäckerprozente (berechnet). «Anteil» ist Tourierbutter geteilt durch Teiggewi
 | Daubinet | 52 Milch | 12 | 3.9 frisch | 1.8 | 10 | 52 | 29 | [Q7] (Q7-Daubinet) |
 | Flour, Butter, and Ambition | 25 Wasser, 20 Milch | 12 | 6 frisch | 2 | 12 | 50 | 28 | [Q7] (Q7-FBA) |
 | Attali | 55 Milch | 12.5 | 2.4 instant | 2.2 | 10 | 60 | 33 | [Q7] (Q7-Attali) |
-| Swissmilk Gipfeli | 26 Wasser, 20 Milch | 12 | 5 frisch | – | 20 | 50 | 27 | [Q19] (Q19-Croissants) |
+| Schweizer Brot Gipfeli | 50 Milch, 6 Ei | 2, dazu 1 Malzextrakt | 7.4 frisch | 2.4 | 5 | 40 | 23 | [Q27] (Q27-Gipfeli) |
+| Swissmilk Plunderteig | 60 Milch | 3 EL | 2 frisch | 1½ TL | – | 50 | rund 30 | [Q19] (Q19-Plunderteig) |
+| Swissmilk Croissants | 26 Wasser, 20 Milch | 12 | 5 frisch | – | 20 | 50 | 27 | [Q19] (Q19-Croissants) |
 
 - Tourierbutter: 25 bis 30 % vom Teiggewicht für Croissants, rund 50 % für Kouign-amann. [Q7] (Q7-Wood) BAKERpedia nennt 25 % für Croissants [Q20] (Q20-Croissant), Armar 33 % für ein Kouign-amann [Q7] (Q7-Armar).
 - Mehl für Croissants: rund 12 % Protein. Zu viel Kleber macht das Gebäck zäh. [Q7] (Q7-Dufour)
 - Dufour sieht das Kneten als Schritt, in dem die meisten Fehler entstehen, zum Beispiel falsche Wassermenge. [Q7] (Q7-Dufour)
+
+### Schweizer Abläufe
+**Plunderteig** [Q19] (Q19-Plunderteig)
+- 500 g Mehl, 300 g Milch, 10 g Frischhefe, dazu 250 g Butter mit 4 EL Mehl verknetet als Platte. Kein Fett im Grundteig.
+- Teig 60 min kühlen, Butterplatte 50 min kühlen, einschlagen, 60 min kühlen.
+- Einfache Tour, 30 min; doppelte Tour, 60 min; einfache Tour, kühlen. Das sind 36 Fettschichten (berechnet).
+- Backen bei 200 °C Ober- und Unterhitze, je nach Form und Füllung 10 bis 20 min.
+
+**Gipfeli** [Q27] (Q27-Gipfeli)
+- 500 g Weissmehl, 250 g kalte Milch, 10 g Zucker, 30 g Ei, 12 g Salz, 5 g Malzextrakt, 37 g Frischhefe, 25 g Butter im Teig, 200 g Butter zum Tourieren.
+- Kneten: 5 min langsam, Butter zugeben, 5 min langsam, 5 min schneller. Teig flach 60 min in den Tiefkühler.
+- Drei einfache Touren auf 1 cm Dicke, dazwischen je 30 min kühlen, am Schluss 120 min. Das sind 27 Fettschichten (berechnet).
+- Auf rund 4 mm ausrollen, Dreiecke 12 × 20 cm. Rund 90 min bei Raumtemperatur garen.
+- Backen bei 200 °C Ober- und Unterhitze mit etwas Dampf, 17 bis 20 min.
 
 ### Ablauf mit Zahlen
 | Schritt | Werte | Fundstelle |
@@ -416,9 +471,9 @@ Spannen aus den gelesenen Quellen, als Prüfraster. Ausserhalb heisst nicht fals
 | Süsser Mürbeteig | 48 bis 62.5 % | 23 bis 62.5 % | 19 bis 25 % Ei | 0.8 bis 1.3 % |
 | Blätterteig | 80 bis 106 % gesamt | – | 29 bis 51 % Wasser | 2.1 bis 3 % |
 | Süsser Hefeteig und Brioche | 12 bis 67 % | 10 bis 22 % | je nach Ei | 2 bis 2.5 % |
-| Croissant | 50 bis 60 % Tourierbutter, 0 bis 20 % im Teig | 10 bis 12.5 % | 45 bis 55 % | 1.8 bis 2.2 % |
+| Croissant, Gipfeli, Plunder | 40 bis 60 % Tourierbutter, 0 bis 20 % im Teig | 2 bis 12.5 % | 45 bis 60 % | 1.8 bis 2.4 % |
 
-- Fundstellen: Themen 3, 4, 10, 13 und 16. Spannen berechnet aus [Q7], [Q19], [Q20], [Q23], [Q29] und [Q30].
+- Fundstellen: Themen 3, 4, 10, 13 und 16. Spannen berechnet aus [Q7], [Q19], [Q20], [Q23], [Q27], [Q29] und [Q30].
 - Salz in Hefeteig allgemein: 1.75 bis 2.25 % vom Mehl. [Q2] (S. 166)
 - Folgen einer Änderung: mehr Fett oder Zucker gibt mehr Zartheit und weniger Kleber (Thema 2); mehr Zucker verlangt mehr oder osmotolerante Hefe (Thema 14); mehr Protein verlangt mehr Wasser. [Q2] (S. 34)
 
@@ -436,6 +491,7 @@ Spannen aus den gelesenen Quellen, als Prüfraster. Ausserhalb heisst nicht fals
 
 ## 23. Allergene und Bezeichnung
 - Immer anzugeben sind unter anderem: glutenhaltiges Getreide (Weizen, Dinkel, Roggen, Gerste, Hafer), Eier, Milch samt Laktose, Hartschalenobst wie Mandeln. [Q25] (Anhang 6)
+- Geltende Fassung laut Fedlex: Stand 01.07.2025. Die Liste ist gegenüber dem Stand 01.02.2024 im Wortlaut gleich (verglichen am 24.12.2026).
 
 | Teig | Allergene in der Grundrezeptur |
 |---|---|
@@ -468,6 +524,7 @@ Spannen aus den gelesenen Quellen, als Prüfraster. Ausserhalb heisst nicht fals
 | Hefeteig klebt und zerfliesst | überknetet oder zu warm | früher stoppen, kälteres Wasser; ganz abgebauter Teig ist nicht zu retten | [Q20] (Q20-DoughMixing) |
 | Brioche oder Panettone wirkt fettig | Teig zu warm, Fett nicht aufgenommen | Teig höchstens 26 bis 27 °C | [Q7] (Q7-DiCarlo) |
 | Croissant ölig, Schichten weg | Gare über dem Schmelzpunkt der Butter | 26 bis 27 °C mit Butter | [Q7] (Q7-Griffin, Q7-Armar), [Q20] (Q20-Croissant) |
+| Zopf reisst seitlich auf | zu wenig Gare nach dem Flechten | 15 bis 30 min garen, dann backen | [Q27] (Q27-Butterzopf, Fragen) |
 | Croissant innen klebrig und dicht | zu wenig Gare | länger garen, nicht wärmer | [Q7] (Q7-Griffin) |
 | Croissant zäh | Mehl mit zu viel Kleber | rund 12 % Protein | [Q7] (Q7-Dufour) |
 | Blasen und Säure bei Croissants | geformte Stücke zu lange warm gestanden (45 min bei 18 °C) | sofort kühlen | [Q7] (Q7-Wood) |
@@ -530,12 +587,14 @@ Zu tiefe und zu hohe Backtemperaturen beschreibt keine gelesene Quelle mit Zahle
 6. **Hefe:** normal bei 26 bis 29 °C und tot bei 59 °C [Q2]; am aktivsten bei 40 bis 50 °C, inaktiv bei 60 °C (Q20-Yeast); inaktiv ab 45 bis 60 °C (Q27-Nährwerte); ideale Gärung 35 bis 45 °C (Q20-Fermentation, für Sauerteig und Hefe zusammen). **Empfehlung:** Werte aus [Q2] für den Teig. Die hohen Werte nicht als Zieltemperatur verwenden.
 7. **Wasser für Hefe:** höchstens 37 °C (Q19-Gehtnicht), nie über 50 °C [Q2]; aktive Trockenhefe 35 bis 38 °C [Q28] oder 42 bis 44 °C [Q2]. **Empfehlung:** höchstens 37 °C, für alle Hefearten sicher.
 8. **Tourierfett beim Blätterteig:** BAKERpedia 50 bis 60 % vom Teiggewicht; Rezepte mit Butter innen 29 bis 31 %, mit Butter aussen 49 bis 54 % (berechnet). **Empfehlung:** Butter innen rund 30 % vom Teig, wenn der Teig schon Butter enthält; invers rund 50 %.
-9. **Bezeichnung «französisch»:** Valrhona nennt den Teig mit Butter **aussen** «französischer Blätterteig» [Q23]. Die Studie nennt die Methode mit Butter **innen** «French method» [Q29]. Der Auftrag setzt französisch gleich invers. **Empfehlung:** immer die Lage der Butter nennen: «deutsch (Butter innen)», «französisch oder invers (Butter aussen)».
+9. **Bezeichnung «französisch»:** Valrhona nennt den Teig mit Butter **aussen** «französischer Blätterteig» [Q23]. Die Studie nennt die Methode mit Butter **innen** «French method» [Q29]. Der Auftrag setzt französisch gleich invers. **Festlegung der Leitung:** immer die Lage der Butter nennen: «deutsch (Butter innen)», «französisch oder invers (Butter aussen)».
 10. **Ruhezeiten:** 20 min bis über Nacht. **Empfehlung:** 30 min zwischen den Touren, Mürbeteig mindestens 60 min, bei Zug im Teig länger.
 11. **Backen von Blätterteig:** 160, 176 bis 180 und 210 °C. Unterschied vor allem durch Umluft, Dicke und Beschweren. **Empfehlung:** immer Ofenart und Dicke angeben.
 12. **Zahl der Schichten:** Die Studie fand 81 besser als 144 [Q30], Profis arbeiten mit 36 bis 729. Swissmilk legt abwechselnd 3 einfache und 3 doppelte Touren, das wären 1728 Schichten (berechnet). **Empfehlung:** 81 oder 144 für die Übung. Der Versuch lief mit einer Rezeptur und Maschine.
 13. **Halbweissmehl und Ruchmehl:** Der Verband nennt Typ 720 und 1100 (Q27-Typen); das Gesetz nennt keine Typen, nur Bereiche [Q24]. Kein echter Widerspruch.
 14. **Gewicht beim Blindbacken:** ATK bevorzugt Keramikkugeln [Q22], Swissmilk Hülsenfrüchte oder ein zweites Blech [Q19]. Beides geht.
+15. **Touren bei Gipfeli und Croissant:** Der Verband ordnet dem Gipfeli 3 einfache und dem Croissant 2 doppelte Touren zu (Q27-Gipfeltreffen); Swissmilk macht Croissants ebenso mit 2 doppelten (Q19-Croissants). International sind für Croissants 3 einfache oder 1 doppelte und 1 einfache üblich (Thema 9). **Empfehlung:** Gipfeli mit 3 einfachen Touren lehren, beim Croissant beide Wege nennen.
+16. **Backzeit Zopf aus 1000 g Mehl bei 200 °C:** 40 bis 50 min (Q27-Butterzopf) oder 50 bis 60 min (Q19-Butterzopf). **Empfehlung:** ab 40 min prüfen, Klopftest und Thermometer.
 
 ## Nicht verwendete Zahlen
 - BAKERpedia «Puff Pastry»: Butter im Teig «3.0–3.5 %», vermutlich Tippfehler.
@@ -545,13 +604,16 @@ Zu tiefe und zu hohe Backtemperaturen beschreibt keine gelesene Quelle mit Zahle
 
 ## Lücken
 **Stufe 1**
-- **Zuckerteig:** Den Begriff definiert keine gelesene Schweizer Quelle. In Thema 4 steht er für süssen Mürbeteig nach Auftrag. Bitte durch den Auftraggeber bestätigen.
+- **Zuckerteig:** Den Begriff definiert keine gelesene Schweizer Quelle. Vorläufige Festlegung der Leitung: süsser Mürbeteig.
+- **Butterteig:** Richemont nennt ihn als eigene Gruppe neben geriebenem Teig [Q33] (Q33-Konditorei), ohne Erklärung.
 - Salz in Gramm für die Swissmilk-Rezepte (dort TL). Belegt sind 0.5 bis 1 % aus Q20-Pastry.
 - Welcher Schweizer Mehltyp für Mürbeteig am besten ist (400 oder 550): nicht belegt.
 - Zielfarbe oder Kerntemperatur von gebackenem Mürbeteig: nicht belegt.
 
 **Stufe 2**
-- **Kerntemperatur** von Zopf, Brioche und süssem Hefeteig. Nur Panettone (90 bis 92 °C) und Brot (95 °C) sind belegt. Vorschlag: 92 °C als eigene Festlegung kennzeichnen.
+- **Kerntemperatur** von Zopf, Brioche und süssem Hefeteig. Nur Panettone (90 bis 92 °C) und Brot (95 °C) sind belegt. 92 °C gilt als eigene Festlegung der Leitung.
+- **Teigtemperatur von Zopf:** kein Zahlenwert gefunden, nur «nicht zu warm» und Garort 22 bis 24 °C (Thema 13).
+- **«Holländischer» Blätterteig:** Begriff in keiner gelesenen Quelle erklärt. Nicht mit Blitzblätterteig gleichsetzen, solange kein Beleg vorliegt.
 - Wissenschaft hinter dem Strudelteig (Fett, Säure, Ruhezeit bei Wärme) fehlt; belegt ist nur das Rezept.
 - Wirkung von Essig oder Zitrone im Blätterteig.
 - Blätterteig bei falscher Ofentemperatur: keine Zahlen.
@@ -559,7 +621,7 @@ Zu tiefe und zu hohe Backtemperaturen beschreibt keine gelesene Quelle mit Zahle
 **Stufe 3**
 - Eis statt Wasser berechnen: keine Quelle gelesen.
 - Knetwärme von Profimaschinen (Spiral, Hubkneter): keine Quelle. Selbst messen, Formel in Thema 18.
-- Plunder- im Vergleich zu Croissantteig: nur [Q2] (S. 26 und 87) nennt «Danish» am Rand. Eigene Verhältnisse für Plunderteig fehlen.
+- Plunderteig: nur ein Rezept (Q19-Plunderteig), ein Haushaltrezept. Ein Profirezept mit Ei und mehr Zucker fehlt.
 - Kleberkennzahlen (W-Wert, Farinogramm) mit Zielwerten: nicht belegt.
 
 **Hygiene**
