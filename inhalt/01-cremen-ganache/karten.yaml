@@ -130,7 +130,7 @@
   vorderseite: >-
     Wie schnell muss eine gekochte Creme von 50 auf 10 °C abkühlen?
   rueckseite: >-
-    In höchstens 2 Stunden [Q10]. Darum füllst du sie höchstens 2 cm hoch ein (eigene Festlegung) und misst die Temperatur.
+    In höchstens 2 Stunden [Q10]. Darum füllst du sie flach ein und misst: im gewöhnlichen Kühlschrank höchstens 1 cm, im Kühlraum mit Umluft oder im Schnellkühler höchstens 2 cm (eigene Festlegung).
   quellen: [Q10]
 - id: creme-lagertemperatur
   stufe: 1

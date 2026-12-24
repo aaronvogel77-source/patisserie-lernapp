@@ -4,8 +4,9 @@
   titel: Drei Rahmstufen sehen und fühlen
   ziel: >-
     Du schlägst Rahm weich, fest und absichtlich leicht zu lange. Danach erkennst du jede Stufe ohne Hilfe und weisst, wofür sie taugt.
+  rezept: schlagrahm
   mise_en_place:
-    - 640 g Rahm mit 35 % Fett abwägen, in drei Portionen zu 200 g und einen flüssigen Rest von 40 g teilen, alles gut gekühlt
+    - 640 g Rahm mit 35 % Fett abwägen, in drei Portionen zu 200 g und einen flüssigen Rest von 40 g teilen, alles gut gekühlt. Den Zucker aus dem Rezept «Schlagrahm» lässt du hier weg
     - Drei Schüsseln und einen Schwingbesen kalt stellen, trockene Tücher bereitlegen
     - Drei Etiketten mit «weich», «fest» und «überschlagen» schreiben
     - Allergen beachten, Rahm enthält Milch
@@ -41,6 +42,53 @@
     - Ich habe notiert, ob die Rettung gelungen ist und wie viel Gramm Rahm es brauchte.
     - Ich kann ohne Nachschlagen sagen, welche Stufe in eine Mousse gehört.
   quellen: [Q10]
+- id: creme-anglaise-ueben
+  stufe: 1
+  lernziel: eigerinnung-steuern
+  titel: Crème anglaise auf den Punkt
+  ziel: >-
+    Du führst eine Eiercreme mit dem Thermometer auf 82 °C, vergleichst den Messwert mit der Rosenprobe und kühlst die Creme im Eisbad rasch ab.
+  rezept: creme-anglaise
+  mise_en_place:
+    - Alle Zutaten der Übungsmenge nach Rezept in Gramm abwägen, das Eigelb gekühlt lassen
+    - Allergene beachten, die Creme enthält Eier und Milch
+    - Eisbad vorbereiten, eine trockene Schüssel hineinstellen und das Sieb darauflegen
+    - Pfanne mit dickem Boden, Schwingbesen, Gummischaber und Folie bereitstellen
+    - Trockene Tücher bereitlegen, Pfannenstiel nach innen drehen, denn heisse Milch und heisse Creme verbrühen die Haut
+    - Gereinigtes Einstechthermometer, Uhr und Notizblatt für Temperaturen und Zeiten bereitlegen
+  zeitplan:
+    - taetigkeit: Bereitstellen, abwägen und Eisbad vorbereiten
+      minuten: 15
+    - taetigkeit: Milch und Rahm erhitzen, Eigelb und Zucker verrühren
+      minuten: 8
+    - taetigkeit: Angleichen und unter Rühren auf 82 °C bringen
+      minuten: 8
+    - taetigkeit: Sofort passieren, danach Rosenprobe am Gummischaber
+      minuten: 2
+    - taetigkeit: Im Eisbad kalt rühren und Temperatur messen
+      minuten: 25
+    - taetigkeit: Direkt abdecken und im Kühlschrank weiterkühlen
+      minuten: 60
+    - taetigkeit: Beurteilen, kosten und notieren
+      minuten: 10
+    - taetigkeit: Aufräumen und reinigen
+      minuten: 10
+  checkliste:
+    - Ich verrühre Eigelb und Zucker erst, wenn die Milch fast heiss ist.
+    - Ich giesse die heisse Flüssigkeit langsam unter Rühren zum Eigelb, denn sie verbrüht die Haut.
+    - Ich rühre ständig über den ganzen Pfannenboden und lasse die Creme nie kochen.
+    - Ich nehme die Pfanne kurz vor dem Ziel vom Herd. Ziel sind 82 °C, 85 °C überschreite ich nie [Q1, Q7].
+    - Ich passiere zuerst und mache erst danach die Rosenprobe am Gummischaber. So gart die Creme nicht in der Pfanne weiter.
+    - Beim Daraufblasen halte ich den Gummischaber von der Creme weg und lege ihn danach zum Abwasch.
+    - Abkühlverlauf messen und notieren. Ich halte die Uhrzeit bei 50 °C und bei 10 °C fest [Q10].
+    - Ich decke die Creme direkt ab, kühle sie auf höchstens 5 °C und verbrauche sie am selben Tag [Q10].
+  kriterien:
+    - Die höchste gemessene Temperatur liegt zwischen 80 und 85 °C und steht auf dem Notizblatt.
+    - Im Sieb bleiben keine griesigen Flocken zurück.
+    - Die Creme überzieht den Gummischaber, und beim Daraufblasen bilden sich Wellen.
+    - Von 50 bis 10 °C brauchte die Creme höchstens 2 Stunden [Q10]. War es länger, habe ich sie entsorgt (unsere vorsichtige Regel).
+    - Kalt ist die Creme flüssig, seidig und glatt und schmeckt nicht nach gekochtem Ei.
+  quellen: [Q1, Q7, Q10]
 - id: creme-patissiere-ueben
   stufe: 1
   lernziel: creme-patissiere-kochen
@@ -51,7 +99,8 @@
   mise_en_place:
     - Alle Zutaten der Übungsmenge nach Rezept in Gramm abwägen
     - Allergene beachten, die Creme enthält Eier und Milch
-    - Pfanne, langen Schwingbesen, Gummischaber, Sieb, flaches Blech und Folie bereitstellen
+    - Pfanne, langen Schwingbesen, Gummischaber, Sieb und Folie bereitstellen
+    - Genug Bleche mit Rand bereitstellen. Bei 1 cm Höhe braucht die Übungsmenge rund 30 x 25 cm
     - Trockene Tücher bereitlegen, Pfannenstiel nach innen drehen
     - Gereinigtes Einstechthermometer, Uhr und Notizblatt für den Abkühlverlauf bereitlegen
     - Platz im Kühlschrank oder Schnellkühler freimachen
@@ -76,7 +125,8 @@
     - Ich mische Zucker und Stärke trocken, bevor das Eigelb dazukommt.
     - Ich gebe das Eigelb erst dazu, wenn die Milch heiss ist.
     - Ich rühre auch durch die Ecken der Pfanne und halte Abstand, denn die kochende Creme spritzt und klebt auf der Haut.
-    - Ich streiche die Creme höchstens 2 cm hoch aus (eigene Festlegung) und lege die Folie direkt auf die Oberfläche.
+    - Ich streiche die Creme flach aus, im gewöhnlichen Kühlschrank höchstens 1 cm hoch, im Kühlraum mit Umluft oder im Schnellkühler höchstens 2 cm (eigene Festlegung).
+    - Ich lege die Folie direkt auf die Oberfläche.
     - Abkühlverlauf messen und notieren. Ich halte die Uhrzeit bei 50 °C und bei 10 °C fest [Q10].
     - Ich notiere, wie die Creme heiss fliesst und wie sie kalt steht.
     - Ich beschrifte die Creme und verbrauche sie am selben Tag [Q10].
@@ -147,7 +197,9 @@
     - Butter rechtzeitig aus dem Kühlschrank nehmen, auf 18 bis 20 °C bringen
     - Allergene beachten, beide Cremen enthalten Eier und Milch
     - Herkunft der Gelatine prüfen, ihren Bloom-Wert ablesen und die Menge bei Bedarf umrechnen
-    - Zwei Spritzsäcke mit gleicher Tülle, Bleche, Thermometer und kleinen Rührkessel bereitstellen
+    - Pfanne, langen Schwingbesen und trockene Tücher bereitlegen, Pfannenstiel nach innen drehen, denn die kochende Creme spritzt und klebt auf der Haut
+    - Genug Bleche mit Rand für die Grundcreme bereitstellen, bei 1 cm Höhe rund 30 x 25 cm, dazu zwei Bleche für die Rosetten
+    - Zwei Spritzsäcke mit gleicher Tülle, Thermometer und kleinen Rührkessel bereitstellen
   zeitplan:
     - taetigkeit: Bereitstellen und abwägen
       minuten: 20
@@ -168,12 +220,13 @@
     - taetigkeit: Aufräumen und reinigen
       minuten: 15
   checkliste:
-    - Abkühlverlauf der Grundcreme messen und notieren. 50 bis 10 °C dauern höchstens 2 Stunden [Q10], die Schicht ist höchstens 2 cm hoch (eigene Festlegung).
+    - Ich koche die Grundcreme mit langem Schwingbesen und halte Abstand. Heisse Milch giesse ich langsam, denn sie verbrüht die Haut.
+    - Abkühlverlauf der Grundcreme messen und notieren. 50 bis 10 °C dauern höchstens 2 Stunden [Q10]. Schicht im gewöhnlichen Kühlschrank höchstens 1 cm, im Kühlraum mit Umluft oder im Schnellkühler höchstens 2 cm (eigene Festlegung).
     - Ich lasse den Teil für die Mousseline im Kühlschrank, bis die Butter geschlagen ist.
     - Ich messe die Creme für die Diplomat vor dem Einrühren der Gelatine, Ziel 26 bis 32 °C [Q7].
     - Ich hebe den Rahm in zwei Teilen unter.
     - Ich gebe die Creme in kleinen Portionen zur schaumigen Butter.
-    - Ich spritze von beiden Cremen gleich grosse Rosetten auf je ein Blech.
+    - Ich spritze von beiden Cremen gleich grosse Rosetten auf je ein Blech. Rosetten über 1 cm Höhe kühle ich nicht im gewöhnlichen Kühlschrank, über 2 cm nur im Schnellkühler (eigene Festlegung).
     - Ich verbrauche beide Cremen am selben Tag [Q10].
   kriterien:
     - Die Diplomat ist luftig und zeigt keine Fäden oder Klümpchen.
@@ -193,7 +246,8 @@
     - Übungsmengen der Rezepte «Vanillebavaroise» und «Schokoladenmousse auf Crème anglaise» getrennt abwägen und beschriften
     - Allergene beachten, beide enthalten Eier und Milch, die Couverture kann Soja und Spuren von Hartschalenobst enthalten
     - Herkunft der Gelatine prüfen und beide Mengen mit dem eigenen Bloom-Wert umrechnen
-    - Eisbad, Sieb, Thermometer, kleine Pfanne, Stabmixer mit hohem Becher und flache Formen bereitstellen. Formen über 2 cm Höhe gehören in den Schnellkühler (eigene Festlegung)
+    - Eisbad, Sieb, Thermometer, kleine Pfanne, Stabmixer mit hohem Becher bereitstellen
+    - Genug flache Formen bereitstellen und die Füllhöhe planen, im gewöhnlichen Kühlschrank höchstens 1 cm hoch, im Kühlraum mit Umluft oder im Schnellkühler höchstens 2 cm (eigene Festlegung). Höhere Formen nur im Schnellkühler kühlen
     - Trockene Tücher und Notizblatt für zwei Abkühlverläufe bereitlegen
     - Platz im Kühlschrank oder Schnellkühler freimachen
   zeitplan:
@@ -219,6 +273,7 @@
     - Der Mixbecher ist höchstens zur Hälfte gefüllt. Ich schalte den Mixer nur eingetaucht ein.
     - Ich messe die Masse direkt vor dem Unterheben, Ziel 28 °C bei der Bavaroise [Q7] und 30 °C bei der Mousse [Q6].
     - Abkühlverlauf beider Massen messen und notieren, auch nach dem Einfüllen. 50 bis 10 °C dauern zusammen höchstens 2 Stunden [Q10].
+    - Ich fülle nur so hoch ein, wie es meine Kühlung erlaubt.
     - Ich decke die Formen zu und kühle ohne Pause auf höchstens 5 °C [Q10].
     - Ich beschrifte die Formen und plane den Verbrauch am selben Tag [Q10].
   kriterien:
@@ -278,6 +333,7 @@
     - Rahmen auf Folie stellen, ohne Rahmen eine flache Form von bekanntem Mass verwenden
     - Alle Zutaten abwägen, für andere Masse zuerst umrechnen
     - Allergene beachten, die Ganache enthält Milch, die Couverture kann Soja und Spuren von Hartschalenobst enthalten
+    - Trockene Tücher für die heisse Pfanne bereitlegen, denn heisser Rahm verbrüht die Haut
     - Mixbecher mit genügend Reserve, Thermometer, Winkelpalette und Gitarre reinigen und trocknen
     - Messgerät für Wasseraktivität nach Anleitung vorbereiten
     - Etikett mit «Probecharge, nicht abgeben», Datum und Chargennummer schreiben
@@ -327,6 +383,7 @@
     - Zwei Übungsmengen Crème pâtissière abwägen, eine mit Maisstärke, eine mit gleich viel Wachsmaisstärke
     - Vor dem Kochen aufschreiben, welches Ergebnis du erwartest
     - Vier gleiche Gefässe leer wägen, beschriften und mit «Versuch, nicht essen» markieren
+    - Genug Bleche mit Rand für die übrige Creme bereitstellen, bei 1 cm Höhe rund 30 x 25 cm je Übungsmenge
     - Kleine Schälchen für die Kostprobe am selben Tag bereitstellen
     - Allergene beachten, beide Cremen enthalten Eier und Milch
     - Feinwaage, Thermometer, trockene Tücher und Protokollblatt bereitlegen
@@ -348,9 +405,9 @@
     - taetigkeit: Proben entsorgen und aufräumen
       minuten: 15
   checkliste:
-    - Ich ändere nur die Stärkesorte. Mengen, Kochzeit und Gefässe bleiben gleich.
+    - Ich ändere nur die Stärkesorte. Mengen, Kochzeit, Gefässe, Schichthöhe und Kühlort bleiben gleich.
     - Ich rühre mit langem Schwingbesen, denn die kochende Creme spritzt und klebt auf der Haut.
-    - Abkühlverlauf beider Cremen messen und notieren. 50 bis 10 °C dauern höchstens 2 Stunden [Q10], die Schicht ist höchstens 2 cm hoch (eigene Festlegung).
+    - Abkühlverlauf beider Cremen messen und notieren. 50 bis 10 °C dauern höchstens 2 Stunden [Q10]. Schicht im gewöhnlichen Kühlschrank höchstens 1 cm, im Kühlraum mit Umluft oder im Schnellkühler höchstens 2 cm (eigene Festlegung).
     - Ich fülle in jedes Gefäss gleich viel Creme und decke direkt ab.
     - Ich koste nur frische Creme am Herstellungstag, nie die Versuchsproben.
     - Ich teile das ausgetretene Wasser durch die Menge der Creme und notiere das Ergebnis in Prozent.
