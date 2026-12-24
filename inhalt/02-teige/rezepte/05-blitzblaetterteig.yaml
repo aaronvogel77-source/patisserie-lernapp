@@ -1,0 +1,125 @@
+titel: Blitzblätterteig, Butter in Stücken
+stufe: 2
+art: variante
+status: entwurf
+beschreibung: >-
+  Die schnelle Variante: Butterwürfel kommen direkt in den Teig. Er steigt weniger als tourierter Teig mit durchgehender Butter, spart aber viel Zeit [Q20].
+
+  Eigene Festlegungen: die gerundeten Mengen und 30 min Kühlung zwischen den Touren. Butter (80 %), Wasser (50 %), Salz (1.8 %) und Zitronensaft (1 %) liegen in den Spannen von BAKERpedia [Q20].
+ergibt:
+  uebung: >-
+    1194 g mit Streumehl, reicht für etwa 3 Platten von 30 × 35 cm, 2.5 mm dick, rund 315 g pro Platte. Der Rest sind Abschnitte (berechnet, nicht erprobt).
+  produktion: >-
+    4776 g mit Streumehl, reicht für etwa 12 Platten von 30 × 35 cm, 2.5 mm dick, rund 315 g pro Platte (berechnet, nicht erprobt).
+zutaten:
+  - name: Weissmehl Typ 550
+    gruppe: Teig
+    uebung: 500
+    produktion: 2000
+  - name: Salz
+    gruppe: Teig
+    uebung: 9
+    produktion: 36
+  - name: Butter
+    gruppe: Teig
+    uebung: 400
+    produktion: 1600
+    hinweis: >-
+      kalt, in Würfeln von rund 2 cm
+  - name: Wasser
+    gruppe: Teig
+    uebung: 250
+    produktion: 1000
+    hinweis: >-
+      sehr kalt
+  - name: Zitronensaft
+    gruppe: Teig
+    uebung: 5
+    produktion: 20
+    hinweis: >-
+      Wirkung in unseren Quellen nicht erklärt, steht im Vorbild
+  - name: Streumehl
+    gruppe: Zum Ausrollen
+    uebung: 30
+    produktion: 120
+    hinweis: >-
+      höchstens so viel; den Überschuss abbürsten
+summe:
+  uebung: 1194
+  produktion: 4776
+geraete:
+  - Digitalwaage und Feinwaage
+  - Knetmaschine
+  - Ausrollmaschine oder Rollholz
+  - Einstechthermometer
+  - Mehlbesen und Lineal
+  - Backpapier und Klarsichtfolie
+  - Backblech
+schritte:
+  - titel: Butter untermischen
+    text: >-
+      Mehl und Salz mischen, Butterwürfel zugeben und nur mit Mehl umhüllen. Nicht verreiben.
+    warum: >-
+      Die ganzen Stücke werden beim Rollen zu flachen Blättern. Verriebene Butter gäbe einen Mürbeteig.
+  - titel: Wasser zugeben
+    text: >-
+      Wasser und Zitronensaft zugeben und kurz zusammenfügen. Der Teig sieht noch grob und unfertig aus. Rohen Teig nicht probieren, rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Kneten würde die Butter zerdrücken. Die Verbindung entsteht beim Ausrollen.
+  - titel: Ruhen lassen
+    text: >-
+      Zu einem flachen Rechteck drücken und 20 min kühlen [Q20].
+    warum: >-
+      Das Mehl nimmt das Wasser auf, und die Butter bleibt fest.
+  - titel: Vier einfache Touren geben
+    text: >-
+      Ausrollen, Mehl abbürsten, dreifach falten und um 90° drehen [Q20]. Nach je zwei Touren 30 min kühlen, bei weicher Butter früher.
+    warum: >-
+      Mit jeder Tour werden die Butterstücke flacher und liegen besser geschichtet.
+  - titel: Fertig kühlen und ausrollen
+    text: >-
+      Mindestens 60 min kühlen (eigene Festlegung), auf 2.5 mm rollen und auf ein Blech mit Backpapier legen. Einstechen, wenn der Boden flach bleiben soll, und nochmals 30 min kühlen.
+    warum: >-
+      Der Teig ist schnell gemacht und hat viel Spannung. Ohne Ruhe zieht er sich stark zusammen.
+  - titel: Backen
+    text: >-
+      Ofen auf 210 °C Ober- und Unterhitze vorheizen; der Teig bleibt gekühlt, bis er heiss ist. In der Mitte backen, bis die Platte auch in der Mitte und unten goldbraun ist. Als Anhalt dienen 15 min aus einem Versuch mit touriertem Teig von 2.5 mm Dicke [Q30]; grosse Platten brauchen eher länger. Achtung: Beim Öffnen tritt heisser Dampf aus.
+    warum: >-
+      Dampf hebt die Schichten, die Hitze macht sie fest.
+unterschiede_produktion:
+  - >-
+    Butterwürfel vorher tiefkühlen, aber nur kurz. In der grossen Maschine werden sie sonst rasch zerdrückt.
+  - >-
+    Die Maschine nur wenige Umdrehungen laufen lassen und den Teig als grobe Masse herausnehmen.
+  - >-
+    In Blöcke teilen und auf der Ausrollmaschine verarbeiten. Am Anfang eine grosse Walzenöffnung wählen, damit keine Butterstücke herausreissen.
+profitipp: >-
+  Nimm diesen Teig für Tarteböden und Käsegebäck. Für hohe Pasteten verwendest du besser den Teig mit Butter innen oder aussen.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Rohen Teig luftdicht verpackt im Kühlschrank lagern. Wie lange er im Betrieb haltbar ist, belegt keine unserer Quellen; die Frist legt dein Hygienekonzept fest. Gebackenes trocken aufbewahren und am besten am selben Tag verwenden, weil es Feuchtigkeit zieht (Erfahrung ohne Quelle).
+  quellen: [Q10]
+resteverwertung: >-
+  Abschnitte schichten, mit Zimtzucker bestreuen, verdrehen und im vorgeheizten Ofen goldbraun backen. Nicht roh probieren.
+anrichten: >-
+  Den eingestochenen Boden vor dem Backen fächerförmig mit dünnen Apfelscheiben belegen, backen und lauwarm mit einer Kugel Glace servieren.
+geschmack:
+  saeure: >-
+    Kaum wahrnehmbar, vom Zitronensaft.
+  suesse: >-
+    Keine zugesetzt.
+  salz: >-
+    Deutlich, aber rund.
+  bitterkeit: >-
+    Röstnoten.
+  umami: >-
+    Kaum vorhanden.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Blättrig und knusprig, etwas unregelmässig.
+allergene:
+  - Gluten (Weizen)
+  - Milch
+quellen: [Q10, Q20, Q26, Q30]

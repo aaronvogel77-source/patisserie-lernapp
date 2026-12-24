@@ -1,0 +1,130 @@
+titel: Süsser Mürbeteig
+stufe: 1
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Ein mässig süsser, gut formbarer Boden für Tartes und Törtchen, hergestellt mit der Sandmethode.
+
+  Eigene Festlegungen: Puderzucker, Salzmenge, Ruhezeit und Backzeit für Törtchen. Butter, Zucker und Ei haben dasselbe Verhältnis wie die Orangen-Tarte von Swissmilk (berechnet) [Q19], das Salz entspricht mit 0.8 % der École Valrhona [Q23].
+ergibt:
+  uebung: >-
+    1004 g, reicht für etwa 24 Böden in Ringen von 8 cm Ø und 2 cm Höhe, rund 40 g Teig pro Boden. Die Zahl gilt nur, wenn du Abschnitte nochmals ausrollst (berechnet, nicht erprobt).
+  produktion: >-
+    6024 g, reicht für etwa 144 Böden in Ringen von 8 cm Ø und 2 cm Höhe, rund 40 g Teig pro Boden, Abschnitte nochmals ausgerollt (berechnet, nicht erprobt).
+zutaten:
+  - name: Weissmehl
+    uebung: 500
+    produktion: 3000
+    hinweis: >-
+      Typ 400 oder 550
+  - name: Butter
+    uebung: 250
+    produktion: 1500
+    hinweis: >-
+      kalt, in kleinen Würfeln
+  - name: Puderzucker
+    uebung: 150
+    produktion: 900
+    hinweis: >-
+      gesiebt
+  - name: Ei
+    uebung: 100
+    produktion: 600
+    hinweis: >-
+      ohne Schale gewogen, höchstens 5 °C gelagert; Vollei aus der Packung höchstens 4 °C [Q10]
+  - name: Salz
+    uebung: 4
+    produktion: 24
+summe:
+  uebung: 1004
+  produktion: 6024
+geraete:
+  - Digitalwaage und Feinwaage
+  - Rührmaschine mit Flachrührer oder Schüssel
+  - Teigkarte
+  - Backpapier und Rollholz
+  - Törtchenringe, 8 cm Ø, 2 cm hoch
+  - Blech mit Backpapier
+  - Gitter
+  - Backgewicht
+schritte:
+  - titel: Trockene Zutaten mischen
+    text: >-
+      Mehl, Puderzucker und Salz mischen.
+    warum: >-
+      Trocken verteilt sich alles, ohne dass Kleber entsteht.
+  - titel: Butter verreiben
+    text: >-
+      Kalte Butter zugeben und fein verreiben, bis es wie Sand aussieht.
+    warum: >-
+      Fein verteiltes Fett bremst die Wasseraufnahme. Der Teig wird mürb und sandig [Q20].
+  - titel: Ei zugeben
+    text: >-
+      Das Ei verrühren, zugeben und nur mischen, bis der Teig zusammenhält [Q7, Q23]. Rohen Teig nicht probieren, rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Das Ei bringt Wasser mit. Langes Mischen würde Kleber aufbauen, und der Boden würde zäh.
+  - titel: Kühlen
+    text: >-
+      Flach drücken, einpacken und mindestens 60 min kühlen (eigene Festlegung).
+    warum: >-
+      Die Butter wird fest, der Kleber entspannt sich [Q22]. Flach wird der Teig gleichmässig kalt.
+  - titel: Ausrollen
+    text: >-
+      Ist der Teig hart, 15 bis 30 min warten und einmal durchkneten, wie es Swissmilk für Guetzliteig nennt [Q19]. Zwischen Backpapieren auf 3 mm ausrollen [Q23].
+    warum: >-
+      Zu kalte Butter bricht, und der Teig bekommt Risse. Zwischen Papier brauchst du kaum Streumehl.
+  - titel: Auslegen
+    text: >-
+      Ringe dünn mit Butter ausstreichen und auf ein Blech mit Backpapier stellen. Scheiben von rund 12 cm Ø ausstechen (berechnet), locker in die Ringe sinken lassen und in die Ecke drücken. Boden einstechen und nochmals 30 min kühlen. Den kalten Rand mit dem Messer bündig schneiden.
+    warum: >-
+      Gezogener Teig schnellt im Ofen zurück. Kalt lässt sich der Rand sauber schneiden und bleibt beim Backen stehen.
+  - titel: Blind backen
+    text: >-
+      Ofen auf 160 °C Umluft oder 180 °C Ober- und Unterhitze vorheizen [Q19]. Die Ringe bleiben gekühlt, bis er heiss ist. Backpapier und Gewicht einlegen und in der unteren Ofenhälfte backen [Q22]. Grosse Böden 10 min mit Gewicht, dann rund 10 min ohne [Q19]. Törtchen: Gewicht nach etwa 8 min entfernen, sobald der Teig nicht mehr nass aussieht, und ab 12 min Gesamtzeit prüfen (eigene Festlegung). Fertig ist der Boden, wenn er auch in der Mitte goldgelb ist. Achtung: Das Gewicht ist sehr heiss.
+    warum: >-
+      Das Gewicht hält den Boden flach. Ohne Gewicht wird er danach trocken und knusprig.
+  - titel: Auskühlen und ausformen
+    text: >-
+      Im Ring auf dem Gitter auskühlen lassen, dann den Ring abheben. Erst den kalten Boden füllen.
+    warum: >-
+      Warm bricht der Boden leicht. Auf warmem Boden schmilzt die Füllung.
+unterschiede_produktion:
+  - >-
+    Die Butter in der Maschine nur so lange verreiben, bis keine Würfel mehr sichtbar sind. Bei grossen Mengen erwärmt sie sich rasch.
+  - >-
+    Die Maschine sofort ausschalten, wenn der Teig zusammenkommt. Am Kesselboden bleibt oft trockenes Mehl; dieses von Hand unterheben.
+  - >-
+    Teig in Portionen flach drücken und nebeneinander kühlen. Ein dicker Block braucht viele Stunden.
+  - >-
+    Auf der Ausrollmaschine arbeiten, Platten auf Blechen tiefkühlen und kalt ausstechen. Volle Bleche verlängern die Backzeit.
+profitipp: >-
+  Rolle den Teig direkt nach dem Mischen zwischen Papier aus und kühle die Platte. Sie ist viel schneller fest als ein Ziegel.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Rohen Teig mit Ei zugedeckt bei höchstens 5 °C ruhen lassen; dieser Wert gilt für gekühlte Eier, wir wenden ihn auf den Teig an [Q10]. Swissmilk nennt für Guetzliteig im Haushalt höchstens 3 Tage im Kühlschrank und höchstens 3 Monate im Tiefkühler [Q19]. Eine Frist für den Betrieb ist nicht belegt; sie legt dein Hygienekonzept fest.
+  quellen: [Q10, Q19]
+resteverwertung: >-
+  Saubere Abschnitte einmal zusammendrücken, kühlen und zu Guetzli ausstechen. Im vorgeheizten Ofen goldgelb backen, nicht roh probieren. Gebackene Bruchstücke zerkrümeln und als knusprige Unterlage auf dem Dessertteller verwenden.
+anrichten: >-
+  Böden mit Crème pâtissière aus Kapitel 1 füllen und Beeren dicht darauf setzen. Einen schmalen Teigrand sichtbar lassen.
+geschmack:
+  saeure: >-
+    Keine. Zitrusabrieb setzt eine frische Note.
+  suesse: >-
+    Mässig, lässt der Füllung Platz.
+  salz: >-
+    Fein, rundet Butter und Zucker ab.
+  bitterkeit: >-
+    Leichte Röstnoten.
+  umami: >-
+    Kaum vorhanden.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Mürb, bricht sauber und schmilzt im Mund.
+allergene:
+  - Gluten (Weizen)
+  - Eier
+  - Milch
+quellen: [Q7, Q10, Q19, Q20, Q22, Q23, Q26]

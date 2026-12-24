@@ -184,7 +184,7 @@ Bäckerprozente aus zehn Rezepten (berechnet). Mandeln sind nicht im Mehl enthal
 
 - Spanne der Profirezepte für Tartes: Butter 50 bis 62.5 %, Puderzucker 33 bis 62.5 %, Ei 19 bis 25 %, Mandeln 12.5 bis 25 % (berechnet aus der Tabelle).
 - Kakaovariante: 250 g Mehl, 40 g Kakao, 180 g Butter, 115 g Puderzucker, 1 Ei, 2 g Salz; mindestens 6 h kühlen. [Q7] (Q7-Barbaret)
-- Shortbread ohne Ei: 100 % Mehl, 83 % Butter, 50 % Zucker. [Q20] (Q20-Shortbread)
+- Shortbread ohne Ei: 100 % Weizenmehl, dazu 33.3 % Hafer- oder Reismehl, 83.3 % Butter, 50 % Zucker, 0.2 % Salz. Auf das ganze Mehl gerechnet 62.5 % Butter und 37.5 % Zucker (berechnet). [Q20] (Q20-Shortbread)
 
 ### Zwei Methoden
 - **Sandmethode (Reiben):** Trockene Zutaten und kalte Butter krümelig reiben, Ei zugeben, stoppen, sobald der Teig glatt ist. [Q23] (Q23-Dessert, «Kakao-Mürbeteig»), [Q7] (Q7-Toury), [Q19] (Q19-Mürbeteig)

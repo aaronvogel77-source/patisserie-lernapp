@@ -1,0 +1,123 @@
+titel: Plunder mit Crème pâtissière und Himbeeren
+stufe: 3
+art: variante
+status: entwurf
+beschreibung: >-
+  Süsse Plundertörtchen, die zwei Kapitel verbinden: Croissantteig aus diesem Kapitel und Crème pâtissière aus Kapitel 1.
+
+  Eigene Festlegungen: Verwendung von Croissantteig statt eines eigenen Plunderteigs, alle Mengen der Füllung und die Form. Zum Vergleich: Swissmilk touriert Plunderteig mit 36 Fettschichten (berechnet) [Q19].
+ergibt:
+  uebung: >-
+    1470 g, reicht für 12 Stück aus Quadraten von 11 × 11 cm, rund 73 g Teig pro Stück. Der Rest sind Abschnitte (berechnet, nicht erprobt).
+  produktion: >-
+    5880 g, reicht für 48 Stück aus Quadraten von 11 × 11 cm, rund 73 g Teig pro Stück, mit Abschnitten gerechnet (nicht erprobt).
+zutaten:
+  - name: Croissantteig, fertig touriert
+    gruppe: Teig
+    uebung: 960
+    produktion: 3840
+    hinweis: >-
+      nach dem Rezept in Stufe 3, ohne Streumehl gewogen, 2 bis 4 °C [Q7]; eine Übungsmenge des Croissantteigs reicht für diese Übungsmenge
+  - name: Crème pâtissière
+    gruppe: Füllung
+    uebung: 360
+    produktion: 1440
+    hinweis: >-
+      nach dem Rezept in Kapitel 1, am selben Tag gekocht und auf höchstens 5 °C gekühlt [Q10]
+  - name: Himbeeren
+    gruppe: Füllung
+    uebung: 120
+    produktion: 480
+    hinweis: >-
+      frisch, erst nach dem Backen
+  - name: Ei zum Bestreichen
+    gruppe: Fertigstellen
+    uebung: 30
+    produktion: 120
+    hinweis: >-
+      ohne Schale gewogen, höchstens 5 °C gelagert; Vollei aus der Packung höchstens 4 °C [Q10]
+summe:
+  uebung: 1470
+  produktion: 5880
+geraete:
+  - Digitalwaage
+  - Ausrollmaschine oder Rollholz
+  - Messer und Lineal
+  - Spritzsack
+  - Gärschrank
+  - Einstechthermometer
+  - Blech mit Backpapier
+  - Pinsel
+schritte:
+  - titel: Ausrollen und schneiden
+    text: >-
+      Den kalten Teig auf rund 5 mm rollen (eigene Festlegung) und Quadrate von 11 × 11 cm schneiden. Danach 15 min kühlen. Rohen Teig nicht probieren, rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Dünner als beim Croissant, weil die Stücke flach backen. Die Kälte hält die Kanten scharf.
+  - titel: Formen
+    text: >-
+      Alle vier Ecken zur Mitte klappen, fest andrücken und die Stücke auf ein Blech mit Backpapier setzen.
+    warum: >-
+      Ohne guten Druck öffnen sich die Ecken bei der Gare.
+  - titel: Garen
+    text: >-
+      Bei 26 bis 27 °C und 75 bis 80 % Luftfeuchtigkeit garen, bis die Stücke beim Rütteln wackeln. Für Croissants sind es 2 bis 3 Stunden [Q7]; die flachen Stücke früher prüfen.
+    warum: >-
+      Bei dieser Wärme arbeitet die Hefe, und die Butter bleibt noch fest genug.
+  - titel: Füllen
+    text: >-
+      Die Mitte mit dem Finger eindrücken und die glatt gerührte, kalte Creme hineinspritzen. Den Rand dünn mit Ei bestreichen, die Schnittkanten frei lassen.
+    warum: >-
+      Erst jetzt füllen, damit die Creme nicht während der ganzen Gare warm steht. Die Mulde verhindert, dass sie ausläuft.
+  - titel: Backen
+    text: >-
+      Ofen rechtzeitig auf 200 °C Ober- und Unterhitze vorheizen, damit gefüllte Stücke nicht warten. In der Mitte 10 bis 20 min backen, je nach Form und Füllung [Q19]. Die Creme muss mindestens 70 °C im Kern erreichen [Q10]. Achtung: Die Creme bleibt lange sehr heiss.
+    warum: >-
+      Der Rand braucht starke Hitze zum Blättern. Die Messung in der Creme zeigt, ob auch die Mitte durcherhitzt ist.
+  - titel: Fertigstellen
+    text: >-
+      Auf dem Gitter auskühlen lassen und mit Himbeeren belegen.
+    warum: >-
+      Rohe Beeren behalten Farbe und Säure. Auf heisser Creme würden sie zerfallen.
+unterschiede_produktion:
+  - >-
+    Den Teig in mehreren Blöcken ausrollen und die geschnittenen Quadrate gekühlt stapeln, mit Papier dazwischen.
+  - >-
+    Die Creme in kleinen Spritzsäcken gekühlt bereithalten und nur den Sack herausnehmen, den du gerade brauchst.
+  - >-
+    Bleche gestaffelt garen. Gefüllte Stücke sofort backen und nicht warten lassen.
+  - >-
+    Bei vollem Ofen die Creme auf mehreren Blechen messen, nicht nur am Rand.
+profitipp: >-
+  Bestreiche die noch heissen Ränder dünn mit erwärmter Aprikosenkonfitüre. Das gibt Glanz und hält sie länger knusprig.
+haltbarkeit:
+  status: belegt
+  dauer: >-
+    Tagesprodukt: am Herstellungstag verbrauchen [Q10].
+  kuehlung: >-
+    Nach dem Merkblatt des Kantons Aargau muss Plunder mit Creme nicht gekühlt werden [Q10]. Graubünden verlangt für Patisserie mit Cremefüllung kühle Lagerung oder eine zeitlich beschränkte Abgabe [Q17]. Wir empfehlen, was nicht bald verkauft wird, auf höchstens 5 °C zu kühlen.
+  quellen: [Q10, Q17]
+resteverwertung: >-
+  Abschnitte aufeinanderlegen, kühlen, mit Zimtzucker bestreuen und goldbraun backen. Gefüllte Stücke vom Vortag nicht mehr verwenden.
+anrichten: >-
+  Mit einem Hauch Puderzucker auf dem Rand servieren, die Himbeeren bleiben frei. Ein kleines Blatt Minze setzt einen grünen Punkt.
+geschmack:
+  saeure: >-
+    Frisch, durch die Himbeeren.
+  suesse: >-
+    Mittel, aus Creme und Teig.
+  salz: >-
+    Fein, aus dem Teig.
+  bitterkeit: >-
+    Röstnoten am Rand.
+  umami: >-
+    Leicht, durch Hefe und Ei.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Knuspriger Rand, weiche Mitte, saftige Beeren.
+allergene:
+  - Gluten (Weizen)
+  - Eier
+  - Milch
+quellen: [Q7, Q10, Q17, Q19, Q26]

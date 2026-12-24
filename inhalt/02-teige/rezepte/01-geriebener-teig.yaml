@@ -1,0 +1,119 @@
+titel: Geriebener Teig
+stufe: 1
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Der Schweizer Kuchenteig für Wähen: Mehl, kalte Butter, Wasser und Salz. An ihm lernst du, kalt zu arbeiten und rechtzeitig aufzuhören.
+
+  Eigene Festlegung: Salz mit 1 % der Mehlmenge, denn das Original nennt es nicht in Gramm. Der Wert liegt im belegten Bereich von 0.5 bis 1 % [Q20]. Das übrige Verhältnis folgt dem Verband der Schweizer Milchproduzenten [Q19].
+ergibt:
+  uebung: >-
+    704 g, reicht für etwa 2 Wähen im Blech von 24 cm Ø, rund 2 cm hoch, zu 350 g Teig [Q19].
+  produktion: >-
+    5632 g, reicht für etwa 16 Wähen im Blech von 24 cm Ø, rund 2 cm hoch, zu 350 g Teig [Q19].
+zutaten:
+  - name: Weissmehl
+    uebung: 400
+    produktion: 3200
+    hinweis: >-
+      Typ 400 oder 550
+  - name: Butter
+    uebung: 200
+    produktion: 1600
+    hinweis: >-
+      kalt, in kleinen Würfeln
+  - name: Wasser
+    uebung: 100
+    produktion: 800
+    hinweis: >-
+      sehr kalt
+  - name: Salz
+    uebung: 4
+    produktion: 32
+summe:
+  uebung: 704
+  produktion: 5632
+geraete:
+  - Digitalwaage und Feinwaage
+  - Schüssel und Teigkarte
+  - Backpapier
+  - Rollholz (Wallholz)
+  - Wähenblech, 24 cm Ø, rund 2 cm hoch
+  - Schere oder Messer
+  - Gabel
+schritte:
+  - titel: Kalt bereitstellen
+    text: >-
+      Butter würfeln und mit dem Wasser in den Kühlschrank stellen, bis alles andere bereit ist.
+    warum: >-
+      Beim Reiben geben deine Hände Wärme ab. Kalte Butter bleibt trotzdem fest.
+  - titel: Mehl und Butter reiben
+    text: >-
+      Mehl und Salz mischen. Butter zugeben und mit den Fingerspitzen krümelig reiben, bis die grössten Stücke etwa erbsengross sind.
+    warum: >-
+      Das Fett umhüllt das Mehl und macht den Boden zart [Q20]. Gröbere Stücke lassen ihn leicht blättrig werden.
+  - titel: Wasser zugeben
+    text: >-
+      Eine Mulde machen, das Wasser auf einmal hineingiessen und mit der Teigkarte zusammenfügen. Nicht kneten [Q19]. Aufhören, sobald kein trockenes Mehl mehr da ist. Rohen Teig nicht probieren, rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Wasser und Bewegung bilden Kleber. Zu viel davon macht den Boden zäh.
+  - titel: Ausrollen
+    text: >-
+      Teig für jedes Blech abwägen und sofort zwischen zwei Backpapieren rund ausrollen (auswallen), auf Blechgrösse plus Rand [Q19].
+    warum: >-
+      Frisch ist der Teig biegsam. Zwischen Papier brauchst du kein Streumehl, das ihn austrocknet.
+  - titel: Auslegen und ruhen lassen
+    text: >-
+      Mit dem unteren Papier ins Blech legen und den Rand formen. Überstehendes Papier samt Teig abschneiden. 30 min kühl stellen [Q19].
+    warum: >-
+      Eine kalte Platte würde beim Auslegen brechen. Im Blech entspannt sich der Kleber in der fertigen Form, und der Boden schrumpft weniger [Q22].
+  - titel: Vorheizen und füllen
+    text: >-
+      Ofen rechtzeitig auf 220 °C Ober- und Unterhitze oder 200 °C Umluft vorheizen [Q19]. Das Blech bleibt gekühlt, bis er heiss ist. Dann das obere Papier abziehen, Boden einstechen und mit Früchten oder Gemüse und dem Guss deiner Wahl füllen.
+    warum: >-
+      In einem lauwarmen Ofen schmilzt die Butter, bevor der Teig fest wird. Zu früh gefüllt, weicht der Boden auf.
+  - titel: Backen
+    text: >-
+      In der unteren Ofenhälfte backen. Richtwert sind 30 bis 35 min; er stammt von einer Apfelwähe mit Quarkteig im Blech von 28 cm Ø [Q19]. Prüfe darum früher: Der Rand ist goldbraun, der Boden beim Anheben gebräunt. Ein Guss mit Ei muss gestockt sein und mindestens 70 °C im Kern erreichen [Q10]. Achtung, heiss: Blech mit trockenen Handschuhen waagrecht halten.
+    warum: >-
+      Unten bekommt der Boden genug Hitze, um trotz feuchter Füllung durchzubacken.
+unterschiede_produktion:
+  - >-
+    Mit dem Flachrührer auf kleiner Stufe reiben. Die Maschine erwärmt die Butter rasch, darum früh anhalten und nur gut gekühlte Butter verwenden.
+  - >-
+    Wasser in einem Zug bei laufender Maschine zugeben und nach wenigen Umdrehungen stoppen. Den Rest von Hand zusammenfügen.
+  - >-
+    Den Teig sofort in flache Portionen teilen und kühlen. Ein grosser Block bleibt in der Mitte lange warm.
+  - >-
+    Mit der Ausrollmaschine die Dicke in kleinen Schritten senken und den Teig dazwischen drehen. Zwischen Papier arbeiten oder dünn bemehlen und abbürsten. Streumehl abwägen: Es steckt nicht in der Teigsumme.
+profitipp: >-
+  Streue eine dünne Schicht gemahlene Nüsse auf den Boden, bevor saftige Früchte daraufkommen. Sie saugen den Saft auf. Nüsse sind ein weiteres Allergen.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Zugedeckt im Kühlschrank aufbewahren. Für den Haushalt nennt Swissmilk rund 3 Monate im Tiefkühler, ausgerollt und in Backpapier gerollt [Q19]. Eine Frist für den Betrieb ist nicht belegt; sie legt dein Hygienekonzept fest.
+  quellen: [Q19]
+resteverwertung: >-
+  Abschnitte aufeinanderlegen statt zusammenkneten, kühlen und nochmals ausrollen. Mit Käse oder Zimtzucker bestreut werden daraus kleine Stangen. Im vorgeheizten Ofen goldgelb backen, nicht roh probieren.
+anrichten: >-
+  Die Wähe lauwarm in Stücke schneiden, mit der Spitze zum Gast stellen und eine Nocke Schlagrahm aus Kapitel 1 danebensetzen.
+geschmack:
+  saeure: >-
+    Keine. Säuerliche Früchte wie Äpfel ergänzen ihn gut.
+  suesse: >-
+    Keine zugesetzt, darum auch für salzige Füllungen geeignet.
+  salz: >-
+    Dezent, hebt den Buttergeschmack.
+  bitterkeit: >-
+    Leichte Röstnoten am Rand.
+  umami: >-
+    Kaum vorhanden.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Mürb mit feinen Blättern, knusprig am Rand.
+allergene:
+  - Gluten (Weizen)
+  - Milch
+  - Eier (mit Eierguss)
+quellen: [Q10, Q19, Q20, Q22, Q26]

@@ -1,0 +1,156 @@
+titel: Croissantteig, Butter innen
+stufe: 3
+art: profirezept
+status: entwurf
+beschreibung: >-
+  Ein tourierter Hefeteig für Croissants und Plunder. Du planst zwei Tage: am ersten kneten und kühlen, am zweiten tourieren, garen und backen.
+
+  Eigene Festlegungen: die gerundeten Mengen, die Dicke von 4 mm nach den Gipfeli von Schweizer Brot [Q27] und eine doppelte und eine einfache Tour, das sind 12 Fettschichten (berechnet). Diese Folge verwenden auch mehrere Profis [Q7]. Alle Anteile liegen in den Spannen unserer Rezeptsammlung. Die Tourierbutter macht rund 30 % des Teiggewichts aus (berechnet) [Q7, Q29].
+ergibt:
+  uebung: >-
+    1220 g mit Streumehl und Ei zum Bestreichen, davon 1160 g Teig. Reicht für etwa 16 Croissants zu rund 58 g; rund 20 % sind Abschnitte (berechnet, nicht erprobt).
+  produktion: >-
+    4880 g mit Streumehl und Ei zum Bestreichen, davon 4640 g Teig. Reicht für etwa 64 Croissants zu rund 58 g und Abschnitte (berechnet, nicht erprobt).
+zutaten:
+  - name: Weissmehl mit rund 12 % Protein
+    gruppe: Teig
+    uebung: 500
+    produktion: 2000
+    hinweis: >-
+      Eiweissgehalt auf der Packung prüfen
+  - name: Wasser
+    gruppe: Teig
+    uebung: 130
+    produktion: 520
+    hinweis: >-
+      kalt
+  - name: Milch
+    gruppe: Teig
+    uebung: 120
+    produktion: 480
+    hinweis: >-
+      kalt
+  - name: Zucker
+    gruppe: Teig
+    uebung: 60
+    produktion: 240
+  - name: Frischhefe
+    gruppe: Teig
+    uebung: 25
+    produktion: 100
+  - name: Salz
+    gruppe: Teig
+    uebung: 10
+    produktion: 40
+  - name: Butter
+    gruppe: Teig
+    uebung: 50
+    produktion: 200
+    hinweis: >-
+      18 bis 20 °C [Q2]
+  - name: Butter zum Tourieren
+    gruppe: Butterplatte
+    uebung: 265
+    produktion: 1060
+    hinweis: >-
+      kalt; wird vor dem Einschlagen durchgearbeitet
+  - name: Streumehl
+    gruppe: Fertigstellen
+    uebung: 30
+    produktion: 120
+    hinweis: >-
+      Überschuss abbürsten
+  - name: Ei zum Bestreichen
+    gruppe: Fertigstellen
+    uebung: 30
+    produktion: 120
+    hinweis: >-
+      ohne Schale gewogen, höchstens 5 °C gelagert; Vollei aus der Packung höchstens 4 °C [Q10]
+summe:
+  uebung: 1220
+  produktion: 4880
+geraete:
+  - Digitalwaage und Feinwaage
+  - Knetmaschine
+  - Ausrollmaschine
+  - Einstechthermometer
+  - Langes, scharfes Messer und Lineal
+  - Gärschrank
+  - Bleche mit Backpapier
+  - Pinsel
+schritte:
+  - titel: Teig kneten
+    text: >-
+      Alle Teigzutaten zu einem glatten Teig kneten. Ziel sind 22 bis 24 °C [Q7, Q20, Q29]. Rohen Teig nicht probieren, rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Wärmer würde die Hefe zu früh stark arbeiten. Zu starker Kleber macht das Gebäck zäh.
+  - titel: Flach und kalt ruhen lassen
+    text: >-
+      Auf 12 bis 15 mm flach drücken, einpacken und 12 bis 14 Stunden bei 2 bis 4 °C ruhen lassen [Q7]. Nicht gefrieren.
+    warum: >-
+      Flach kühlt der Teig gleichmässig durch. Kälte bremst die Hefe und entspannt den Kleber.
+  - titel: Butter einschlagen
+    text: >-
+      Die Tourierbutter durcharbeiten und zu einer Platte formen. Butter 13 bis 15 °C [Q29], Teig 2 bis 4 °C [Q7]. Butter auf eine Teighälfte legen, zuklappen und verschliessen.
+    warum: >-
+      Beide sollen gleich fest sein. Gebrochene Butter gibt Löcher, weiche Butter verschwindet im Teig.
+  - titel: Touren geben
+    text: >-
+      Ausrollen und eine doppelte Tour legen. 30 min kühlen, um 90° drehen und eine einfache Tour legen. Nochmals 30 min kühlen.
+    warum: >-
+      So entstehen 12 Fettschichten. In der Pause wird die Butter fest, und die Hefe bleibt ruhig.
+  - titel: Ausrollen und formen
+    text: >-
+      Zu einem Streifen von 20 cm Breite und 4 mm Dicke rollen. Dreiecke von 12 cm Breite und 20 cm Höhe schneiden [Q27]. Von der Breitseite zur Spitze locker aufrollen und mit der Spitze unten auf ein Blech mit Backpapier setzen, mit viel Abstand.
+    warum: >-
+      Zu fest gerollt, reisst das Croissant beim Garen. Die Spitze unten hält es geschlossen.
+  - titel: Garen
+    text: >-
+      Bei 26 bis 27 °C und 75 bis 80 % Luftfeuchtigkeit 2 bis 3 Stunden garen, bis die Stücke beim Rütteln wackeln [Q7].
+    warum: >-
+      Wärmer wird die Butter ölig und die Schichten verkleben. Zu kurz gegart, bleibt der Kern dicht und klebrig [Q7].
+  - titel: Bestreichen und backen
+    text: >-
+      Ofen rechtzeitig vorheizen: 210 °C Heissluft oder 230 °C Ober- und Unterhitze [Q19]. Nur die Oberfläche dünn mit Ei bestreichen, nicht die Schnittkanten [Q19]. In der Mitte 12 bis 15 min backen, bis auch die Seiten goldbraun sind [Q19]. Kann dein Etagenofen Dampf, gib ihn am Anfang zu; Schweizer Brot bäckt Gipfeli so bei 200 °C Ober- und Unterhitze 17 bis 20 min [Q27]. Auf dem Gitter auskühlen lassen. Achtung: Beim Öffnen tritt heisser Dampf aus.
+    warum: >-
+      Starke Hitze macht rasch Dampf zwischen den Schichten. Ei auf der Kante würde die Schichten zusammenkleben.
+unterschiede_produktion:
+  - >-
+    Knetwärme der Maschine berücksichtigen und das Wasser kälter nehmen, notfalls einen Teil des Mehls vorkühlen.
+  - >-
+    In Blöcke von rund 2300 g Teig mit Butter teilen und jeden flach kühlen. Ein dicker Block bleibt innen warm und gärt weiter.
+  - >-
+    Auf der Ausrollmaschine in kleinen Schritten arbeiten. Immer nur einen Block aus der Kälte nehmen.
+  - >-
+    Die Gare gestaffelt starten, damit nicht alle Bleche gleichzeitig reif sind. Geformte Stücke, die warten müssen, sofort kühlen.
+profitipp: >-
+  Schneide bei jeder Charge ein Croissant durch. Offene, gleichmässige Waben zeigen gute Schichten. Ein dichter Streifen unten bedeutet meist zu wenig Gare, eine brotartige Krume verschmierte Butter.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Den rohen Teig bei 2 bis 4 °C lagern [Q7]. Eine Haltbarkeitsfrist ist nicht belegt; sie legt dein Hygienekonzept fest. Ungefüllte Croissants schmecken am Backtag am besten (Erfahrung ohne Quelle).
+  quellen: [Q7]
+resteverwertung: >-
+  Teigabschnitte gekühlt in den nächsten Teig einkneten, wie es Edan Leshnick macht [Q7]. Gebackene Reste vom gleichen Tag halbieren, mit Mandelcreme füllen und nochmals durchbacken; Mandeln sind ein weiteres Allergen.
+anrichten: >-
+  Frisch und noch leicht warm in einem Korb mit Stoffserviette servieren. Einzelne Croissants auf dem Teller schräg legen, damit man die Schichten sieht.
+geschmack:
+  saeure: >-
+    Leicht, von der langen kalten Ruhe.
+  suesse: >-
+    Mild, vor allem in der Kruste.
+  salz: >-
+    Ausgewogen, trägt die Butter.
+  bitterkeit: >-
+    Röstnoten der dunklen Kruste.
+  umami: >-
+    Leicht, durch Hefe und Bräunung.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Aussen splittrig, innen weich und wabenartig.
+allergene:
+  - Gluten (Weizen)
+  - Eier
+  - Milch
+quellen: [Q2, Q7, Q10, Q19, Q20, Q26, Q27, Q29]

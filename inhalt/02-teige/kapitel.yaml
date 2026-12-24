@@ -1,0 +1,69 @@
+titel: Teige
+beschreibung: >-
+  Vom geriebenen Teig bis zum Croissant. Du lernst zuerst, wie Mehl, Fett und Wasser zusammenarbeiten, und steuerst damit, ob ein Gebäck mürb, blättrig oder luftig wird.
+lernziele:
+  - id: teigzutaten-erklaeren
+    stufe: 1
+    text: Ich kann erklären, welche Aufgabe Mehl, Fett, Zucker, Ei, Wasser und Salz in einem Teig haben.
+  - id: kleber-steuern
+    stufe: 1
+    text: Ich kann erklären, was Kleber ist, und ihn je nach Teig fördern oder bremsen.
+  - id: teig-mischen
+    stufe: 1
+    text: Ich kann die Sandmethode und die Creme-Methode anwenden und ihren Unterschied begründen.
+  - id: geriebenen-teig-herstellen
+    stufe: 1
+    text: Ich kann einen geriebenen Teig herstellen, ohne ihn zu kneten.
+  - id: muerbeteig-herstellen
+    stufe: 1
+    text: Ich kann einen süssen Mürbeteig und einen Zuckerteig herstellen und vergleichen.
+  - id: teig-ausrollen
+    stufe: 1
+    text: Ich kann einen Teig gleichmässig ausrollen, in eine Form legen und richtig ruhen lassen.
+  - id: blind-backen
+    stufe: 1
+    text: Ich kann einen Boden blind backen, ohne dass er schrumpft oder sich wölbt.
+  - id: blaetterteig-verstehen
+    stufe: 2
+    text: Ich kann erklären, warum Blätterteig ohne Hefe aufgeht, und seine Schichten berechnen.
+  - id: blaetterteig-tourieren
+    stufe: 2
+    text: Ich kann einfache und doppelte Touren legen und sage immer, ob die Butter innen oder aussen liegt.
+  - id: hefeteig-fuehren
+    stufe: 2
+    text: Ich kann einen süssen Hefeteig kneten, den Fenstertest machen und die Gare beurteilen.
+  - id: strudelteig-ziehen
+    stufe: 2
+    text: Ich kann einen Strudelteig kneten, ruhen lassen und dünn ausziehen.
+  - id: croissant-herstellen
+    stufe: 3
+    text: Ich kann einen Croissantteig tourieren, sicher garen und daraus Plunder herstellen.
+  - id: teig-berechnen
+    stufe: 3
+    text: Ich kann die Wassertemperatur für einen Teig und Mengen mit Bäckerprozenten berechnen.
+  - id: rezeptur-beurteilen
+    stufe: 3
+    text: Ich kann einen Vorteig auswählen und eine eigene Rezeptur mit belegten Spannen vergleichen.
+geraete:
+  - name: Digitalwaage und Feinwaage
+    wozu: alle Zutaten in Gramm abwägen, Salz und Hefe genau
+  - name: Einstechthermometer
+    wozu: Butter, Teig, Flüssigkeit und Kern messen
+  - name: Knetmaschine oder Rührmaschine mit Haken und Flachrührer
+    wozu: Hefeteig kneten, Butter und Mehl verreiben
+  - name: Rollholz und Ausrollmaschine
+    wozu: Teig gleichmässig dünn rollen
+  - name: Backpapier, Lineal und Mehlbesen
+    wozu: ohne viel Streumehl arbeiten, Dicke messen, Mehl abbürsten
+  - name: Kühlschrank und Tiefkühler
+    wozu: Teig ruhen lassen und Butter fest halten
+  - name: Backringe, Törtchenformen und Bleche
+    wozu: Böden formen und backen
+  - name: Backgewicht
+    wozu: Böden beim Blindbacken beschweren
+  - name: Etagenofen oder Umluftofen
+    wozu: backen; Temperatur und Zeit hängen von der Ofenart ab
+  - name: Gärschrank
+    wozu: Hefeteig bei geregelter Wärme und Feuchtigkeit garen
+  - name: Grosses Tuch
+    wozu: Strudelteig ausziehen

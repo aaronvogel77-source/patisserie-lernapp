@@ -225,3 +225,33 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Tupfen | piped mound | |
 | Gabelstrich | fork mark | |
 | Grundrezept, Variante, Profirezept | basic recipe, variation, professional recipe | |
+
+## Teige (Kapitel 2)
+| Deutsch | Englisch (britisch) | Hinweis |
+|---|---|---|
+| Teig | dough, pastry | dough für Hefeteige, pastry für mürbe und blättrige Teige |
+| Geriebener Teig | Swiss rubbed-in shortcrust pastry | ungesüsst; danach «rubbed-in pastry» |
+| Zuckerteig | sweet almond pastry (higher sugar) | unsere Verwendung des Worts, kein fester Fachbegriff; nie «sugar paste», das ist Rollfondant |
+| Blätterteig deutsch, Butter innen | classic puff pastry, butter inside | «deutsch» nicht wörtlich übersetzen |
+| Blätterteig invers, Butter aussen | inverted puff pastry, butter outside | |
+| Blitzblätterteig | rough puff pastry | |
+| Süsser Hefeteig | sweet yeast dough | |
+| Strudelteig | strudel dough | |
+| Plunder | Danish pastry | |
+| Gipfeli | Gipfeli (Swiss crescent) | nicht «croissant», der Text unterscheidet beide |
+| Wähe | Swiss tart (Wähe) | |
+| Kleber | gluten | |
+| Sandmethode | rubbing-in method | |
+| Creme-Methode | creaming method | |
+| Tourieren | laminating | |
+| Einfache Tour, doppelte Tour | single turn (three layers), double turn (four layers) | Lagen nennen, der Gebrauch ist je nach Land verschieden |
+| Tourierbutter, Butterplatte | laminating butter, butter block | |
+| Stockgare, Stückgare | bulk fermentation, final proof | |
+| Fenstertest, Fingerprobe | windowpane test, poke test | |
+| Vorteig, alter Teig | pre-ferment, old dough | |
+| Bäckerprozente | baker's percentages | |
+| Knetwärme | friction heat | in der Formel: friction factor |
+| Blind backen, Backgewicht | blind baking, baking weights | |
+| Ausrollmaschine, Gärschrank | dough sheeter, proving cabinet | |
+| Weissmehl, Halbweissmehl, Ruchmehl | Swiss white, semi-white and Ruchmehl flour | Schweizer Typenzahl stehen lassen |
+| Zopfmehl | Zopf flour (white flour with spelt) | |

@@ -1,0 +1,130 @@
+titel: Zuckerteig mit Mandeln
+stufe: 1
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Ein feiner, süsser Boden mit gemahlenen Mandeln, hergestellt mit der Creme-Methode. Mit «Zuckerteig» meinen wir in dieser App einen süssen Mürbeteig mit höherem Zuckeranteil.
+
+  Eigene Festlegungen: die Mengen, die Ruhezeit und die Backzeit. Butter (60 %), Zucker (45 %), Ei (22 %), Mandeln (20 %) und Salz (1 %) liegen, gemessen am Mehl, in den Spannen mehrerer Profirezepte (berechnet) [Q7, Q23].
+ergibt:
+  uebung: >-
+    1240 g, reicht für etwa 30 Böden in Ringen von 8 cm Ø und 2 cm Höhe, rund 40 g Teig pro Boden. Die Zahl gilt nur, wenn du Abschnitte nochmals ausrollst (berechnet, nicht erprobt).
+  produktion: >-
+    6200 g, reicht für etwa 150 Böden in Ringen von 8 cm Ø und 2 cm Höhe, rund 40 g Teig pro Boden, Abschnitte nochmals ausgerollt (berechnet, nicht erprobt).
+zutaten:
+  - name: Butter
+    uebung: 300
+    produktion: 1500
+    hinweis: >-
+      18 bis 20 °C [Q2]
+  - name: Puderzucker
+    uebung: 225
+    produktion: 1125
+    hinweis: >-
+      gesiebt
+  - name: Salz
+    uebung: 5
+    produktion: 25
+  - name: Ei
+    uebung: 110
+    produktion: 550
+    hinweis: >-
+      ohne Schale gewogen, höchstens 5 °C gelagert; Vollei aus der Packung höchstens 4 °C [Q10]
+  - name: Mandeln, geschält und fein gemahlen
+    uebung: 100
+    produktion: 500
+  - name: Weissmehl
+    uebung: 500
+    produktion: 2500
+    hinweis: >-
+      Typ 400 oder 550
+summe:
+  uebung: 1240
+  produktion: 6200
+geraete:
+  - Digitalwaage und Feinwaage
+  - Rührmaschine mit Flachrührer
+  - Gummischaber
+  - Backpapier und Rollholz
+  - Einstechthermometer
+  - Törtchenringe, 8 cm Ø, 2 cm hoch
+  - Blech mit Backpapier
+  - Gitter
+  - Backgewicht
+schritte:
+  - titel: Butter glatt rühren
+    text: >-
+      Butter, Puderzucker und Salz mit dem Flachrührer auf kleiner Stufe glatt rühren. Nicht schaumig schlagen.
+    warum: >-
+      Zu viel Luft lässt den Boden aufgehen und bröckeln (Erfahrung ohne Quelle).
+  - titel: Ei einrühren
+    text: >-
+      Das Ei erst kurz vor Gebrauch aus dem Kühlschrank nehmen, verrühren und in etwa 5 Portionen zugeben. Jedes Mal glatt rühren. Wird die Masse griesig, kurz weiterrühren. Bleibt sie griesig, 10 g vom abgewogenen Mehl einrühren, in der Produktion 50 g (Erfahrung ohne Quelle).
+    warum: >-
+      Butter und Ei bilden eine Emulsion. Zu schnell zugegeben, trennt sie sich leicht.
+  - titel: Mandeln und Mehl untermischen
+    text: >-
+      Mandeln zugeben, dann das Mehl. Langsam und kurz mischen, bis kein trockenes Mehl mehr sichtbar ist. Rohen Teig nicht probieren, rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Kommt das Mehl zuletzt, trifft es auf wenig Wasser. Es bildet sich wenig Kleber [Q31].
+  - titel: Kühlen
+    text: >-
+      Zwischen Backpapieren flach rollen und mindestens 60 min kühlen (eigene Festlegung).
+    warum: >-
+      Der Teig ist durch die weiche Butter noch eine Paste. Erst kalt lässt er sich ausstechen.
+  - titel: Auslegen
+    text: >-
+      Ringe dünn mit Butter ausstreichen und auf ein Blech mit Backpapier stellen. Teig auf 3 mm rollen [Q23]. Streifen von 2 cm Breite und 26 cm Länge schneiden (berechnet), an die Ringwand legen und die Naht andrücken. Böden von rund 7.5 cm Ø einlegen und am Rand andrücken. Boden einstechen, nochmals 30 min kühlen und den kalten Rand bündig schneiden. Wird der Teig weich, sofort zurück in die Kälte.
+    warum: >-
+      Der hohe Anteil an Butter und Zucker macht den Teig rasch weich. Kalt bleibt der Rand scharf.
+  - titel: Blind backen
+    text: >-
+      Ofen auf 160 °C Umluft oder 180 °C Ober- und Unterhitze vorheizen [Q19]. Die Ringe bleiben gekühlt, bis er heiss ist. Papier und Gewicht einlegen und in der unteren Ofenhälfte backen [Q22]. Das Gewicht nach etwa 8 min entfernen, sobald der Teig nicht mehr nass aussieht. Ab 10 min Gesamtzeit prüfen (eigene Festlegung) und goldgelb fertig backen. Achtung: Das Gewicht ist sehr heiss.
+    warum: >-
+      Zucker bräunt schnell. Mässige Hitze bäckt den Boden durch, bevor der Rand dunkel wird.
+  - titel: Auskühlen und ausformen
+    text: >-
+      Im Ring auf dem Gitter auskühlen lassen, dann den Ring abheben. Erst den kalten Boden füllen.
+    warum: >-
+      Der Teig ist warm sehr zerbrechlich. Auf warmem Boden schmilzt die Füllung.
+unterschiede_produktion:
+  - >-
+    Butter und Zucker nur glatt rühren. Im grossen Kessel kommt schnell zu viel Luft hinein, darum die kleinste Stufe wählen und den Rand abschaben.
+  - >-
+    Das Mehl in zwei Teilen zugeben, damit es nicht am Rand liegen bleibt. Die Maschine sofort stoppen.
+  - >-
+    Den weichen Teig direkt zwischen Papier zu Platten rollen und auf Blechen kühlen.
+  - >-
+    In kleinen Teilmengen auslegen und den Rest gekühlt lassen. Der Teig wird schneller weich als ein Mürbeteig.
+profitipp: >-
+  Röste die gemahlenen Mandeln vorher hell an: dünn auf dem Blech verteilen, oft wenden und dabeibleiben, denn sie verbrennen schnell. Danach ganz auskühlen lassen. Der Boden schmeckt dann deutlich nussiger. Warme Mandeln würden die Butter schmelzen.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Rohen Teig mit Ei zugedeckt bei höchstens 5 °C ruhen lassen; dieser Wert gilt für gekühlte Eier, wir wenden ihn auf den Teig an [Q10]. Swissmilk nennt für Guetzliteig im Haushalt höchstens 3 Tage im Kühlschrank und höchstens 3 Monate im Tiefkühler [Q19]. Eine Frist für den Betrieb ist nicht belegt; sie legt dein Hygienekonzept fest.
+  quellen: [Q10, Q19]
+resteverwertung: >-
+  Abschnitte kühlen, ausrollen und zu Guetzli ausstechen. Je öfter du sie bearbeitest, desto zäher werden sie, darum nur einmal. Im vorgeheizten Ofen goldgelb backen, nicht roh probieren.
+anrichten: >-
+  Mit der einfachen dunklen Ganache aus Kapitel 1 füllen, fest werden lassen und mit wenigen Salzflocken und gerösteten Mandeln vollenden. Allergene der Couverture auf der Packung prüfen, zum Beispiel Soja.
+geschmack:
+  saeure: >-
+    Keine. Zitrone oder Himbeere in der Füllung bringt Spannung.
+  suesse: >-
+    Deutlich, mit leichtem Karamellton vom Backen.
+  salz: >-
+    Fein, bremst die Süsse.
+  bitterkeit: >-
+    Zarte Röstnoten der Mandeln.
+  umami: >-
+    Kaum vorhanden.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Knusprig, feinsandig und zerbrechlich.
+allergene:
+  - Gluten (Weizen)
+  - Eier
+  - Milch
+  - Hartschalenobst (Mandel)
+quellen: [Q2, Q7, Q10, Q19, Q22, Q23, Q26, Q31]

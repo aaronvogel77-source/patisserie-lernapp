@@ -1,0 +1,143 @@
+titel: Süsser Hefeteig
+stufe: 2
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Ein weicher, leicht süsser Teig für kleine Brötchen, Schnecken und gefüllte Stücke.
+
+  Eigene Festlegungen: Milch und Ei zusammen statt nur Milch, 5 % Hefe, Backtemperatur mit Umluft und 92 °C Kerntemperatur. Zucker (13 %) und Butter (20 %) folgen Swissmilk [Q19], das Salz liegt mit 2 % im Bereich der Profirezepte [Q7].
+ergibt:
+  uebung: >-
+    1000 g mit Streumehl und Ei zum Bestreichen, reicht für etwa 15 Stück zu 60 g Teig. Ein kleiner Verlust am Kessel ist eingerechnet (nicht erprobt).
+  produktion: >-
+    4000 g mit Streumehl und Ei zum Bestreichen, reicht für etwa 60 Stück zu 60 g Teig (nicht erprobt).
+zutaten:
+  - name: Weissmehl Typ 550
+    gruppe: Teig
+    uebung: 500
+    produktion: 2000
+    hinweis: >-
+      oder Zopfmehl; Zopfmehl enthält Dinkel
+  - name: Milch
+    gruppe: Teig
+    uebung: 200
+    produktion: 800
+    hinweis: >-
+      kalt bei Maschinenarbeit
+  - name: Ei
+    gruppe: Teig
+    uebung: 75
+    produktion: 300
+    hinweis: >-
+      ohne Schale gewogen, höchstens 5 °C gelagert; Vollei aus der Packung höchstens 4 °C [Q10]
+  - name: Zucker
+    gruppe: Teig
+    uebung: 65
+    produktion: 260
+  - name: Frischhefe
+    gruppe: Teig
+    uebung: 25
+    produktion: 100
+    hinweis: >-
+      oder rund 8 g Instanthefe für die Übungsmenge und 33 g für die Produktion [Q2]
+  - name: Salz
+    gruppe: Teig
+    uebung: 10
+    produktion: 40
+  - name: Butter
+    gruppe: Teig
+    uebung: 100
+    produktion: 400
+    hinweis: >-
+      in kleinen Stücken; für die Maschine aus dem Kühlschrank [Q27], von Hand 18 bis 20 °C [Q2]
+  - name: Streumehl
+    gruppe: Fertigstellen
+    uebung: 5
+    produktion: 20
+  - name: Ei zum Bestreichen
+    gruppe: Fertigstellen
+    uebung: 20
+    produktion: 80
+    hinweis: >-
+      ohne Schale gewogen, höchstens 5 °C gelagert; Vollei aus der Packung höchstens 4 °C [Q10]
+summe:
+  uebung: 1000
+  produktion: 4000
+geraete:
+  - Digitalwaage und Feinwaage
+  - Knetmaschine mit Haken
+  - Teigkarte
+  - Einstechthermometer
+  - Gärschrank oder abgedeckte Bleche
+  - Pinsel
+schritte:
+  - titel: Mischen
+    text: >-
+      Mehl, Zucker, Hefe, Milch und Ei auf kleiner Stufe mischen. Danach das Salz zugeben. Rohen Teig nicht probieren, rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Salz bremst die Hefe und soll nicht direkt mit ihr in Kontakt kommen [Q2].
+  - titel: Kneten
+    text: >-
+      Kneten, bis der Teig glatt ist und sich vom Kessel löst.
+    warum: >-
+      Der Kleber bildet das Netz, das später das Gas hält.
+  - titel: Butter zugeben
+    text: >-
+      Butter in Stücken zugeben und kneten, bis der Fenstertest gelingt: ein dünner Film ohne Riss [Q20]. Der Teig soll 24 bis 26 °C haben [Q7, Q20].
+    warum: >-
+      Zu früh zugegeben, stört Fett den Kleber. Zu warm wird der Teig klebrig und verliert Halt.
+  - titel: Stockgare
+    text: >-
+      Zugedeckt bei Raumtemperatur rund 60 min gehen lassen, bis er etwa doppelt so gross ist [Q19].
+    warum: >-
+      Die Hefe bildet Gas und Aroma. Die Abdeckung verhindert eine Haut.
+  - titel: Formen und Stückgare
+    text: >-
+      Gleiche Stücke abwägen, rund formen und mit Abstand auf ein Blech mit Backpapier setzen. Bei 26 bis 27 °C im feuchten Gärschrank garen. Für eine Brioche nennt Romain Dufour 90 min bei 26 °C [Q7]; ab 60 min mit der Fingerprobe prüfen [Q27].
+    warum: >-
+      Gleich schwere Stücke backen gleichzeitig. Feuchte Luft hält die Oberfläche dehnbar.
+  - titel: Bestreichen und backen
+    text: >-
+      Ofen rechtzeitig auf 170 °C Umluft vorheizen, damit reife Stücke nicht warten. Dünn mit Ei bestreichen und in der Mitte backen. Ab 12 min prüfen; Temperatur und Zeit stammen von einer kleinen Brioche [Q7], die Ofenart ist unsere Festlegung. Fertig bei 92 °C im Kern (eigene Festlegung). Achtung, heisses Blech: trockene Handschuhe verwenden. Auf dem Gitter auskühlen lassen.
+    warum: >-
+      Im Kern muss die Stärke verkleistert und das Eiweiss fest sein. Sonst fällt das Gebäck zusammen und bleibt teigig.
+unterschiede_produktion:
+  - >-
+    Eine grosse Maschine wärmt den Teig stärker. Milch und Ei kalt verwenden, die Temperatur während des Knetens messen und die Knetwärme notieren.
+  - >-
+    Grosse Teigmengen gären schneller, weil sie warm bleiben. Teig teilen, flach drücken und die Stockgare früher beenden.
+  - >-
+    Die Aufarbeitung dauert länger. Einen Teil des Teigs kühl stellen, damit das letzte Blech nicht überreif wird.
+  - >-
+    Volle Öfen verlieren Hitze beim Einschiessen. Backzeit nach Farbe und Kerntemperatur festlegen.
+profitipp: >-
+  Bestreiche zweimal dünn mit Ei: einmal nach dem Formen, einmal vor dem Ofen. Rechne dafür das abgewogene Ei in zwei Teile. Das gibt mehr Glanz als eine dicke Schicht, die abläuft. Das Ei dazwischen kühl stellen.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Rohen Teig mit Ei zugedeckt bei höchstens 5 °C lagern; dieser Wert gilt für gekühlte Eier, wir wenden ihn auf den Teig an [Q10]. Eine Frist für Teig oder gebackenes Hefegebäck ohne Füllung ist nicht belegt. Mit Cremefüllung gilt: Tagesprodukt [Q10].
+  quellen: [Q10]
+resteverwertung: >-
+  Altbackene Stücke würfeln und mit einer Eiermilch zu einem gebackenen Brotauflauf verarbeiten. Oder in Scheiben schneiden, trocknen und als süsse Brösel verwenden.
+anrichten: >-
+  Lauwarm auf einem Holzbrett mit Butter und Konfitüre servieren. Für den Teller in Scheiben schneiden, in Butter rösten und mit Kompott anrichten.
+geschmack:
+  saeure: >-
+    Keine bis leicht, vom Gären.
+  suesse: >-
+    Mild, trägt süsse und fruchtige Füllungen.
+  salz: >-
+    Ausgewogen, macht den Teig nicht flach.
+  bitterkeit: >-
+    Zart, nur an der Kruste.
+  umami: >-
+    Leicht, durch Hefe und Ei.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Weich, feinporig und elastisch.
+allergene:
+  - Gluten (Weizen)
+  - Eier
+  - Milch
+quellen: [Q2, Q7, Q10, Q19, Q20, Q26, Q27]

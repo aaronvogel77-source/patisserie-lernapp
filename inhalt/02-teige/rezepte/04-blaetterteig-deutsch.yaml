@@ -1,0 +1,127 @@
+titel: Blätterteig deutsch, Butter innen
+stufe: 2
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Der klassische Einstieg ins Tourieren. Die Butter liegt innen, der Teig schützt sie. Vier einfache Touren ergeben 81 Fettschichten (berechnet).
+
+  Eigene Festlegungen: die gerundeten Mengen und die Wahl von vier einfachen Touren. Wasser (45 %), Salz (2.4 %), Butter im Teig (30 %) und Tourierbutter (54 %) liegen, gemessen am Mehl, zwischen oder bei den Werten belegter Rezepte mit Butter innen [Q7, Q30].
+ergibt:
+  uebung: >-
+    1187 g mit Streumehl, reicht für etwa 32 Quadrate von 10 × 10 cm, 2.5 mm dick, rund 30 g pro Stück. Rund 15 % sind als Abschnitte eingerechnet (berechnet, nicht erprobt).
+  produktion: >-
+    4748 g mit Streumehl, reicht für etwa 128 Quadrate von 10 × 10 cm, 2.5 mm dick, rund 30 g pro Stück, mit Abschnitten gerechnet (nicht erprobt).
+zutaten:
+  - name: Weissmehl Typ 550
+    gruppe: Teig
+    uebung: 500
+    produktion: 2000
+  - name: Wasser
+    gruppe: Teig
+    uebung: 225
+    produktion: 900
+    hinweis: >-
+      sehr kalt
+  - name: Butter
+    gruppe: Teig
+    uebung: 150
+    produktion: 600
+    hinweis: >-
+      18 bis 20 °C [Q2]
+  - name: Salz
+    gruppe: Teig
+    uebung: 12
+    produktion: 48
+  - name: Butter zum Tourieren
+    gruppe: Butterplatte
+    uebung: 270
+    produktion: 1080
+    hinweis: >-
+      kalt; wird vor dem Einschlagen durchgearbeitet
+  - name: Streumehl
+    gruppe: Zum Ausrollen
+    uebung: 30
+    produktion: 120
+    hinweis: >-
+      höchstens so viel; den Überschuss abbürsten
+summe:
+  uebung: 1187
+  produktion: 4748
+geraete:
+  - Digitalwaage und Feinwaage
+  - Knetmaschine
+  - Ausrollmaschine oder Rollholz
+  - Einstechthermometer
+  - Mehlbesen und Lineal
+  - Backpapier und Klarsichtfolie
+  - Backblech
+schritte:
+  - titel: Teig kneten
+    text: >-
+      Mehl, Salz, Butter und Wasser nur kneten, bis ein glatter Teig entsteht. Flach drücken und zugedeckt mindestens 60 min kühlen [Q20]. Rohen Teig nicht probieren, rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Der Teig braucht genug Kleber, damit die Schichten nicht reissen. In der Ruhe entspannt er sich und wird so kühl wie nötig.
+  - titel: Butterplatte formen
+    text: >-
+      Die Tourierbutter zwischen Papieren klopfen und zu einem gleichmässigen Rechteck rollen. Ziel 13 bis 15 °C [Q29].
+    warum: >-
+      Durchgearbeitete Butter ist biegsam. Zu kalt bricht sie, zu warm tritt sie aus.
+  - titel: Butter einschlagen
+    text: >-
+      Teig doppelt so gross ausrollen wie die Butter. Butter auflegen, Teig darüberklappen und Ränder verschliessen. Der Teig soll 5 bis 8 °C haben [Q7] und gleich fest sein wie die Butter.
+    warum: >-
+      Nur gleich feste Schichten dehnen sich gemeinsam. Der geschlossene Rand hält die Butter innen.
+  - titel: Vier einfache Touren geben
+    text: >-
+      Zu einem langen Rechteck rollen, Mehl abbürsten und dreifach falten. 30 min kühlen, um 90° drehen und wiederholen, bis vier Touren liegen [Q21, Q30].
+    warum: >-
+      Jede Tour verdreifacht die Schichten. Die Pause macht die Butter wieder fest und entspannt den Teig.
+  - titel: Ausrollen und schneiden
+    text: >-
+      Nach der letzten Tour nochmals mindestens 60 min kühlen (eigene Festlegung). Auf 2.5 mm rollen [Q30] und mit einem scharfen Messer schneiden. Auf ein Blech mit Backpapier legen und 30 min kühl stellen.
+    warum: >-
+      Ein stumpfes Messer drückt die Schichten zusammen, und das Stück geht schief auf. Die Ruhe vermindert das Schrumpfen.
+  - titel: Backen
+    text: >-
+      Ofen auf 210 °C Ober- und Unterhitze vorheizen; die Stücke bleiben gekühlt, bis er heiss ist. In der Mitte rund 15 min backen. Temperatur und Zeit stammen aus einem Versuch im Etagenofen mit 2.5 mm dickem Teig [Q30]. Fertig sind sie, wenn auch die Seiten goldbraun sind. Achtung: Beim Öffnen tritt heisser Dampf aus. Auf dem Gitter auskühlen lassen.
+    warum: >-
+      Die Hitze macht Dampf, der die Schichten hebt. Helle Seiten sind innen noch feucht und fallen zusammen.
+unterschiede_produktion:
+  - >-
+    Den Teig nur kurz kneten. Eine grosse Maschine erwärmt ihn stärker, darum das Wasser kälter nehmen und die Temperatur messen.
+  - >-
+    Zu mehreren gleichen Blöcken einschlagen. Ein einziger grosser Block kühlt innen zu langsam.
+  - >-
+    Auf der Ausrollmaschine die Dicke in kleinen Schritten senken. Grosse Sprünge zerreissen die Butter.
+  - >-
+    Alle Blöcke mit Zahl der Touren und Uhrzeit beschriften. Bei vollem Ofen die Backzeit verlängern und nach der Farbe gehen.
+profitipp: >-
+  Lege die geschnittenen Stücke umgedreht aufs Blech. Die beim Schneiden gedrückte Kante liegt dann oben, und der Teig steigt gerader.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Rohen Teig luftdicht verpackt im Kühlschrank lagern. Wie lange er im Betrieb haltbar ist, belegt keine unserer Quellen; die Frist legt dein Hygienekonzept fest. Gebackenes trocken aufbewahren und am besten am selben Tag verwenden, weil es Feuchtigkeit zieht (Erfahrung ohne Quelle).
+  quellen: [Q10]
+resteverwertung: >-
+  Abschnitte flach aufeinanderlegen, nicht zusammenkneten, und kühlen. Daraus werden Käsestangen oder Schweinsöhrchen, die nicht gerade aufgehen müssen. Im vorgeheizten Ofen goldbraun backen, nicht roh probieren.
+anrichten: >-
+  Ein gebackenes Quadrat waagrecht halbieren, mit Crème diplomat aus Kapitel 1 füllen und mit frischen Beeren belegen.
+geschmack:
+  saeure: >-
+    Keine. Früchte bringen den Gegenpol zur Butter.
+  suesse: >-
+    Keine zugesetzt.
+  salz: >-
+    Klar spürbar, trägt den Buttergeschmack.
+  bitterkeit: >-
+    Röstnoten der dunklen Schichten.
+  umami: >-
+    Kaum vorhanden.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Splittrig, luftig, trocken und zart.
+allergene:
+  - Gluten (Weizen)
+  - Milch
+quellen: [Q2, Q7, Q10, Q20, Q21, Q26, Q29, Q30]

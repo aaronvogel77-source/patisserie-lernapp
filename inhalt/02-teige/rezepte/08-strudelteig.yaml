@@ -1,0 +1,127 @@
+titel: Strudelteig
+stufe: 2
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Ein kräftig gekneteter Teig, der sich hauchdünn ausziehen lässt. An ihm lernst du, den Kleber ganz auszunutzen.
+
+  Eigene Festlegungen: 5 g Salz in der Übungsmenge, weil das Original es nicht in Gramm nennt, das Ei zu 50 g gerechnet, das Streumehl und die Aufteilung in zwei Teigstücke. Das übrige Verhältnis folgt Swissmilk [Q19].
+ergibt:
+  uebung: >-
+    585 g mit Streumehl, reicht für 2 Teigstücke zu rund 275 g, je auf rund 45 × 60 cm ausgezogen.
+  produktion: >-
+    3510 g mit Streumehl, reicht für 12 Teigstücke zu rund 275 g, je auf rund 45 × 60 cm ausgezogen.
+zutaten:
+  - name: Weissmehl Typ 550
+    gruppe: Teig
+    uebung: 300
+    produktion: 1800
+  - name: Milch
+    gruppe: Teig
+    uebung: 150
+    produktion: 900
+    hinweis: >-
+      lauwarm
+  - name: Ei
+    gruppe: Teig
+    uebung: 50
+    produktion: 300
+    hinweis: >-
+      ohne Schale gewogen, höchstens 5 °C gelagert; Vollei aus der Packung höchstens 4 °C [Q10]
+  - name: Butter
+    gruppe: Teig
+    uebung: 50
+    produktion: 300
+    hinweis: >-
+      geschmolzen, nur noch lauwarm
+  - name: Salz
+    gruppe: Teig
+    uebung: 5
+    produktion: 30
+  - name: Streumehl
+    gruppe: Zum Ausziehen
+    uebung: 30
+    produktion: 180
+    hinweis: >-
+      für das Tuch
+summe:
+  uebung: 585
+  produktion: 3510
+geraete:
+  - Digitalwaage und Feinwaage
+  - Knetmaschine oder Schüssel
+  - Schüssel zum Abdecken
+  - Grosses Tuch
+  - Rollholz
+  - Pinsel
+  - Schere
+  - Blech mit Backpapier
+schritte:
+  - titel: Mischen und kneten
+    text: >-
+      Alle Zutaten mischen und kneten, bis der Teig weich, glatt und elastisch ist [Q19]. Rohen Teig nicht probieren, rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Hier ist Kleber erwünscht. Ein zu wenig gekneteter Teig reisst beim Ziehen.
+  - titel: Ruhen lassen
+    text: >-
+      Zu Kugeln formen und unter einer Schüssel 30 min ruhen lassen [Q19].
+    warum: >-
+      Der Kleber entspannt sich. Die Schüssel verhindert, dass der Teig austrocknet.
+  - titel: Ausrollen
+    text: >-
+      Das Tuch dünn bemehlen und ein Teigstück darauf so weit wie möglich ausrollen.
+    warum: >-
+      Je gleichmässiger der Teig vorgerollt ist, desto weniger Löcher entstehen beim Ziehen.
+  - titel: Ausziehen
+    text: >-
+      Schmuck ablegen. Mit den Handrücken unter den Teig greifen und ihn von der Mitte nach aussen ziehen, bis man eine Zeitung hindurch lesen kann, rund 45 × 60 cm [Q19].
+    warum: >-
+      Der breite Handrücken verteilt den Zug. Fingerspitzen würden den Teig durchstechen.
+  - titel: Füllen und einrollen
+    text: >-
+      Dicke Ränder abschneiden. Teig mit flüssiger Butter bestreichen und füllen, dabei rundum 1.5 cm frei lassen [Q19]. Die kurzen Ränder einschlagen und mit Hilfe des Tuchs einrollen. Butter und Füllung stecken nicht in der Teigmenge; separat abwägen.
+    warum: >-
+      Die Butter trennt die Lagen, darum werden sie knusprig. Das Tuch schont den Teig.
+  - titel: Backen
+    text: >-
+      Ofen schon vor dem Ausziehen auf 180 °C Heissluft oder 200 °C Ober- und Unterhitze vorheizen. Strudel mit der Naht nach unten auf ein Blech mit Backpapier rollen und mit flüssiger Butter bestreichen. In der Mitte 35 bis 40 min backen; die Zeit gilt für einen Apfelstrudel [Q19]. Achtung: Die Füllung ist sehr heiss, vor dem Schneiden etwas auskühlen lassen.
+    warum: >-
+      Die Hitze trocknet die dünnen Lagen. Die Naht unten hält den Strudel zusammen.
+unterschiede_produktion:
+  - >-
+    Der grosse Teig erwärmt sich beim Kneten stärker. Nicht über den glatten Zustand hinaus kneten.
+  - >-
+    Alle Kugeln vor der Ruhe mit Butter bepinseln und einzeln abdecken. Die letzten warten sonst zu lange und trocknen aus.
+  - >-
+    Zu zweit ausziehen, je von einer Seite. Immer nur ein Stück ausziehen und sofort füllen.
+profitipp: >-
+  Kühle die Füllung vor dem Einrollen ganz aus. Warme Füllung weicht den dünnen Teig schon auf dem Tisch auf.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Rohen Teig mit Ei zugedeckt bei höchstens 5 °C lagern; dieser Wert gilt für gekühlte Eier, wir wenden ihn auf den Teig an [Q10]. Swissmilk nennt für den Haushalt rund 3 Tage im Kühlschrank und 3 Monate im Tiefkühler, eingepackt [Q19]. Eine Frist für den Betrieb ist nicht belegt. Beim fertigen Strudel richtet sie sich nach der Füllung.
+  quellen: [Q10]
+resteverwertung: >-
+  Abgeschnittene Ränder nicht nochmals ausziehen. In Streifen schneiden, im vorgeheizten Ofen goldgelb backen und als knusprige Garnitur verwenden.
+anrichten: >-
+  Den Strudel schräg schneiden, zwei Stücke gegeneinander lehnen und Crème anglaise aus Kapitel 1 daneben giessen. Allergene der Füllung und der Sauce ergänzen.
+geschmack:
+  saeure: >-
+    Keine. Äpfel und Zitrone in der Füllung sorgen dafür.
+  suesse: >-
+    Keine zugesetzt.
+  salz: >-
+    Dezent.
+  bitterkeit: >-
+    Leichte Röstnoten.
+  umami: >-
+    Kaum vorhanden.
+  schaerfe: >-
+    Keine. Zimt in der Füllung gibt Wärme.
+  textur: >-
+    Hauchdünn, knusprig, in vielen Lagen.
+allergene:
+  - Gluten (Weizen)
+  - Eier
+  - Milch
+quellen: [Q10, Q19, Q26]
