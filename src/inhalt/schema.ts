@@ -108,6 +108,7 @@ export const FEHLER = liste(objekt({
 export const PRAXIS = liste(objekt({
   id: kennung, stufe, lernziel: kennung, titel: text, ziel: text,
   rezept: { art: 'kennung', optional: true },
+  rezepte: listeOptional(kennung),
   mise_en_place: liste(text),
   zeitplan: liste(objekt({ taetigkeit: text, minuten: { art: 'minuten' } })),
   checkliste: liste(text),

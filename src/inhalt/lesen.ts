@@ -1,8 +1,9 @@
 /** Liest alle Inhaltsdateien (nur Node, beim Bauen und Prüfen). */
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { isNode, LineCounter, parseDocument } from 'yaml';
-import { alsQuelle, alsVideo, leseFreigaben, type Freigabe } from './freigaben.ts';
+import { isNode, LineCounter, parse, parseDocument } from 'yaml';
+import { leseEnglisch, quelleEnglisch, videoEnglisch, type Englisch } from './englisch.ts';
+import { alsQuelle, alsVideo, leseFreigaben, leseNennungen, type Freigabe } from './freigaben.ts';
 import { markdownZuHtml, teileLektion } from './markdown.ts';
 import * as schema from './schema.ts';
 import type { Feld, Pfad } from './schema.ts';
@@ -38,6 +39,8 @@ export interface Bestand {
   kapitel: KapitelDateien[];
   quellen: Map<string, Freigabe>;
   videos: Map<string, Freigabe>;
+  nennungen: Map<string, string>;
+  englisch: Englisch;
 }
 
 const englisch = (datei: string) => datei.replace(/(\.[a-z]+)$/, '.en$1');
@@ -104,11 +107,19 @@ const EINZELDATEIEN = {
 } as const;
 
 export function leseBestand(wurzel: string): Bestand {
-  const freigaben = (datei: string) => {
+  const doku = (datei: string) => {
     const pfad = join(wurzel, 'docs', datei);
-    return leseFreigaben(existsSync(pfad) ? readFileSync(pfad, 'utf8') : '');
+    return existsSync(pfad) ? readFileSync(pfad, 'utf8') : '';
   };
-  const bestand: Bestand = { wurzel, kapitel: [], quellen: freigaben('QUELLEN.md'), videos: freigaben('VIDEOS.md') };
+  const englischeAngaben = (): Englisch => {
+    try { return leseEnglisch(parse(doku('ENGLISCH.yaml'))); }
+    catch (e) { return { ...leseEnglisch(null), maengel: [`YAML nicht lesbar. (${(e as Error).message})`] }; }
+  };
+  const quellen = doku('QUELLEN.md');
+  const bestand: Bestand = {
+    wurzel, kapitel: [], quellen: leseFreigaben(quellen), videos: leseFreigaben(doku('VIDEOS.md')),
+    nennungen: leseNennungen(quellen), englisch: englischeAngaben(),
+  };
   if (existsSync(join(wurzel, 'inhalt/buch.yaml'))) bestand.buch = leseMitUebersetzung(wurzel, 'inhalt/buch.yaml', schema.BUCH);
 
   for (const ordner of ordnerInhalt(join(wurzel, 'inhalt')).filter((e) => e.isDirectory())) {
@@ -218,11 +229,16 @@ export function bereiteAuf(bestand: Bestand, sprache: Sprache = 'de'): Inhalt {
     bereiche.push({ id: 'weitere', titel: SPRACHEN[sprache].texte.weitereKapitel, eintraege: uebrige.map((k) => ({ titel: k.titel, kapitel: k.id })) });
   }
 
-  const videos = [...bestand.videos.values()].filter((v) => v.freigegeben).map(alsVideo).filter((v) => v !== null);
+  const videos = [...bestand.videos.values()].filter((v) => v.freigegeben).map(alsVideo).filter((v) => v !== null)
+    .map((v) => (sprache === 'en' ? videoEnglisch(v, bestand.englisch) : v));
+  const quelle = (f: Freigabe) => {
+    const q = alsQuelle(f, bestand.nennungen.get(f.id));
+    return sprache === 'en' ? quelleEnglisch(q, bestand.englisch) : q;
+  };
   return {
     bereiche,
     kapitel,
-    quellen: Object.fromEntries([...bestand.quellen.values()].map((q) => [q.id, alsQuelle(q)])),
+    quellen: Object.fromEntries([...bestand.quellen.values()].map((q) => [q.id, quelle(q)])),
     videos: Object.fromEntries(videos.map((v) => [v.id, v])),
   };
 }

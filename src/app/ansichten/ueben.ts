@@ -1,8 +1,9 @@
 import { lies, type PraxisStand } from '../../fortschritt/modell.ts';
 import { bewerteKarte, istFaellig } from '../../fortschritt/wiederholung.ts';
-import type { Kapitel, Karte, Praxisaufgabe, Stufe } from '../../inhalt/typen.ts';
+import type { Kapitel, Karte, Praxisaufgabe, Rezept, Stufe } from '../../inhalt/typen.ts';
+import { nichtGenannt } from '../../inhalt/text.ts';
 import { formatDatum, formatZahl, t } from '../../sprache/index.ts';
-import { blaettern, brotkrumen, erledigtKnopf, haupt, hinweis, inhalt, knopf, merke, mische, speicher, stufe, unuebersetzt, type Ansicht } from '../bausteine.ts';
+import { belege, blaettern, brotkrumen, erledigtKnopf, haupt, hinweis, inhalt, knopf, merke, mische, speicher, stufe, unuebersetzt, type Ansicht } from '../bausteine.ts';
 import { absaetze, h, ohneFormat, quellenVerweis, zeile, type Kind } from '../dom.ts';
 import { starteTimer } from '../timer.ts';
 
@@ -21,7 +22,7 @@ export function fehlerAnsicht(k: Kapitel, s: Stufe): Ansicht {
       h('dl', {},
         h('dt', {}, t.ursache), h('dd', {}, zeile(f.ursache, k.id)),
         h('dt', {}, t.rettung), h('dd', {}, !f.rettbar && h('strong', {}, `${t.nichtZuRetten} `), zeile(f.rettung, k.id)),
-        h('dt', {}, t.vorbeugung), h('dd', {}, zeile(f.vorbeugung, k.id), f.quellen.length > 0 && [' ', quellenVerweis(f.quellen, k.id)])),
+        h('dt', {}, t.vorbeugung), h('dd', {}, zeile(f.vorbeugung, k.id), ' ', quellenVerweis(nichtGenannt(f.quellen, f.fehlerbild, f.ursache, f.rettung, f.vorbeugung), k.id))),
       f.lektionen.length > 0 && h('p', {}, `${t.nachlesen}: `, f.lektionen.map((id, i) => {
         const l = k.lektionen.find((x) => x.id === id);
         return l && [i ? ', ' : '', h('a', { href: `#/kapitel/${k.id}/lektion/${l.id}` }, l.titel)];
@@ -57,7 +58,8 @@ export function praxisAnsicht(k: Kapitel, p: Praxisaufgabe): Ansicht {
       }),
       h('span', {}, zeile(punkt, k.id))));
   }));
-  const rezept = k.rezepte.find((r) => r.id === p.rezept);
+  const rezepte = [...new Set([p.rezept, ...p.rezepte])].map((id) => k.rezepte.find((r) => r.id === id)).filter((r) => r !== undefined);
+  const rezeptLink = (r: Rezept) => h('a', { href: `#/kapitel/${k.id}/rezept/${r.id}` }, r.titel);
   const total = p.zeitplan.reduce((n, z) => n + (z.minuten ?? 0), 0);
   return {
     titel: p.titel,
@@ -65,8 +67,9 @@ export function praxisAnsicht(k: Kapitel, p: Praxisaufgabe): Ansicht {
       h('article', { class: 'praxis' }, brotkrumen(k),
         stufe(p.stufe), h('h1', {}, p.titel), unuebersetzt(p),
         absaetze(p.ziel, k.id),
-        rezept && h('p', {}, `${t.arten.rezept}: `, h('a', { href: `#/kapitel/${k.id}/rezept/${rezept.id}` }, rezept.titel)),
-        rezept && rezept.status !== 'freigegeben' && hinweis('entwurf', h('p', {}, t.praxisEntwurf)),
+        rezepte.length === 1 && h('p', {}, `${t.arten.rezept}: `, rezeptLink(rezepte[0]!)),
+        rezepte.length > 1 && [h('p', {}, `${t.rezepte}:`), h('ul', {}, rezepte.map((r) => h('li', {}, rezeptLink(r))))],
+        rezepte.some((r) => r.status !== 'freigegeben') && hinweis('entwurf', h('p', {}, t.praxisEntwurf(rezepte.length))),
         h('h2', {}, t.miseEnPlace), hakenListe('mise', p.mise_en_place, de.mise_en_place),
         h('h2', {}, t.zeitplan(formatZahl(total))),
         h('ol', {}, p.zeitplan.map((z, i) => h('li', {}, h('p', {}, zeile(z.taetigkeit, k.id)),
@@ -84,7 +87,7 @@ export function praxisAnsicht(k: Kapitel, p: Praxisaufgabe): Ansicht {
               type: 'radio', name: `kriterium-${i}`, value: wert, checked: stand().bewertung[de.kriterien[i]!] === wert,
               onchange: () => sichere({ bewertung: { ...stand().bewertung, [de.kriterien[i]!]: wert } }),
             }), ` ${t.bewertungen[wert]} `)))),
-        p.quellen.length > 0 && h('p', {}, quellenVerweis(p.quellen, k.id)),
+        belege(p.quellen, k.id, p.ziel, ...p.mise_en_place, ...p.zeitplan.map((z) => z.taetigkeit), ...p.checkliste, ...p.kriterien),
         blaettern(k, pfad)),
     ],
   };
@@ -153,7 +156,7 @@ export function quizAnsicht(k: Kapitel, s: Stufe): Ansicht {
       };
       if (lauf.gewaehlt[q.id] !== undefined) loeseAuf();
       return h('fieldset', { class: 'quiz-frage' }, h('legend', {}, zeile(q.frage, k.id)), unuebersetzt(q),
-        zeilen.map((z) => [z.taste, z.grund]), ansage, q.quellen.length > 0 && h('p', {}, quellenVerweis(q.quellen, k.id)));
+        zeilen.map((z) => [z.taste, z.grund]), ansage, belege(q.quellen, k.id, q.frage, ...q.antworten.map((a) => a.begruendung)));
     }), ergebnis);
     werteAus();
   };
@@ -205,7 +208,7 @@ function lernstapel(alle: KarteImStapel[], abschluss: Kind): Kind[] {
         rahmen.replaceChildren(rest, hinweisText as Node | string,
           h('div', { class: 'karteikarte', 'data-seite': 'hinten', tabindex: -1 },
             h('p', {}, zeile(karte.vorderseite, kapitel.id)), h('hr'), h('div', {}, absaetze(karte.rueckseite, kapitel.id)),
-            karte.quellen.length > 0 && h('p', {}, quellenVerweis(karte.quellen, kapitel.id))),
+            belege(karte.quellen, kapitel.id, karte.vorderseite, karte.rueckseite)),
           h('p', { class: 'knopf-reihe' }, knopf(t.nichtGewusst, () => werte(false)), knopf(t.gewusst, () => werte(true), 'primaer')));
       } else {
         rahmen.replaceChildren(rest, hinweisText as Node | string,

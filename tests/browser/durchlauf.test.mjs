@@ -102,9 +102,11 @@ test('Gelatine umrechnen: Sorte, eigener Wert, beide Mengen, gemerkt, Ausdruck',
   assert.match(await text('.gelatine-wahl'), /Faustformel: zuerst einen Probeansatz machen\. Massgebend ist der Bloom-Wert auf der Packung\..*Q15/);
   await seite.getByRole('button', { name: 'Übung' }).click();
   assert.equal(await text('tfoot'), 'Total 100 g');
+  await seite.getByText('Ergibt: 1 Testportion').waitFor();
   await wahl.selectOption('silber');
-  assert.match(await text('.zutaten-tabelle'), /Umgerechnet von 225 auf 160 Bloom 11\.9 g im Rezept: 10 g.*71\.2 g im Rezept: 60 g.*Testzutat D 30 g/);
+  assert.match(await text('.zutaten-tabelle'), /Gelatine, 160 Bloom Umgerechnet, im Rezept: Testgelatine, 225 Bloom 11\.9 g im Rezept: 10 g.*Testwasser Umgerechnet von 225 auf 160 Bloom 71\.2 g im Rezept: 60 g.*Testzutat D 30 g/);
   assert.match(await text('tfoot'), /113\.1 g im Rezept: 100 g/);
+  await seite.getByText(/Ergibt im Originalrezept: 1 Testportion.*Mit deiner Gelatine gilt das Total der Tabelle: 113\.1\sg\./s).waitFor();
   await seite.getByRole('button', { name: 'Produktion' }).click();
   assert.match(await text('tfoot'), /1130\.1 g im Rezept: 1000 g/);
   await bild('gelatine');
@@ -139,12 +141,16 @@ test('Fehlerdiagnose: Auswahl nach Produkt', async () => {
   await seite.getByLabel('Produkt').selectOption('Testprodukt B');
   assert.equal(await seite.locator('.fehler-karte').count(), 1);
   await seite.getByText('Nicht zu retten.').waitFor();
+  await seite.getByLabel('Produkt').selectOption('Testprodukt A');
+  assert.match(await seite.locator('.fehler-karte dl').innerText(), /Testursache \[Q1\]\.[\s\S]*Testvorbeugung\. \[Q15\]/, 'am Ende nur die noch nicht genannte Quelle');
   await bild('fehler');
 });
 
 test('Praxis: Checkliste, Timer, Selbstbewertung', async () => {
   await gehe(`${KAP}/praxis/testpraxis`);
   await h1('Testaufgabe');
+  assert.deepEqual(await seite.locator('.praxis li a[href*="/rezept/"]').allInnerTexts(), ['Testrezept', 'Testrezept mit Gelatine']);
+  await seite.getByText('Mindestens ein Rezept zu dieser Aufgabe').waitFor();
   await seite.getByLabel('Erster Testpunkt').check();
   await seite.getByRole('group', { name: /Erstes Testkriterium/ }).getByLabel('Sicher').check();
   await seite.getByRole('group', { name: /Zweites Testkriterium/ }).getByLabel('Teilweise').check();
@@ -270,6 +276,26 @@ test('Umschalten bei Lektion, Karte, Fehlerdiagnose und Praxis', async () => {
   await seite.locator('.timer', { hasText: 'Langer Testschritt' }).waitFor();
 });
 
+test('Rechte und Lizenzen: Schriften, Namensnennung, Schemas, englische Quellenangaben', async () => {
+  await gehe('#/');
+  await seite.getByRole('link', { name: 'Rechte und Lizenzen' }).click();
+  await h1('Rechte und Lizenzen');
+  const links = await seite.getByRole('link', { name: /: Lizenztext$/ }).evaluateAll((a) => a.map((x) => x.href));
+  assert.equal(links.length, 2);
+  for (const l of links) assert.match(await seite.evaluate((x) => fetch(x).then((r) => r.text()), l), /SIL OPEN FONT LICENSE/);
+  await bild('lizenzen');
+  await gehe(`${KAP}/quellen`);
+  await seite.getByText('Namensnennung: Test source by Test Author').waitFor();
+  await schalte('EN');
+  const liste = await seite.locator('.quellen-liste').innerText();
+  assert.match(liste, /Test source one, test publisher[\s\S]*Rights: CC BY 4\.0, test rights/);
+  assert.equal(await seite.locator('.quellen-liste [lang="de"]').count(), 0);
+  await schalte('DE');
+  await gehe(`${KAP}/lektion/erste-lektion`);
+  await seite.locator('summary', { hasText: 'Erklärung' }).click();
+  await seite.getByText('Eigene Zeichnung').waitFor();
+});
+
 test('Fehlende Übersetzung: deutscher Text mit Hinweis', async () => {
   await schalte('EN');
   await gehe(`${KAP}/lektion/zweite-lektion`);
@@ -305,6 +331,40 @@ test('Fortschritt und Timer überstehen Neuladen', async () => {
   await seite.reload();
   await pruefeStand();
   assert.equal(await seite.locator('.timer', { hasText: 'Langer Testschritt' }).count(), 1);
+});
+
+test('Timer-Ton: nach dem Neuladen erst nach einem Antippen, dann auch bei Ablauf', async () => {
+  const eigenes = await browser.newContext({ viewport: { width: 390, height: 844 }, locale: 'de-CH' });
+  await eigenes.addInitScript(() => {
+    window.toene = 0;
+    const start = OscillatorNode.prototype.start;
+    OscillatorNode.prototype.start = function (...a) { window.toene++; return start.apply(this, a); };
+  });
+  const s = await eigenes.newPage();
+  s.setDefaultTimeout(8000);
+  beobachte(s);
+  const laufe = async (antippen) => {
+    await s.goto(adresse(`${KAP}/praxis/testpraxis`));
+    await s.reload();
+    await s.getByRole('button', { name: 'Timer 0.05 min starten' }).click();
+    await s.locator('.timer-hinweis', { hasText: /^App offen/ }).waitFor();
+    await s.waitForTimeout(300); // Der Timer muss gespeichert sein, bevor die Seite neu lädt
+    await s.reload();
+    await s.locator('.timer-hinweis', { hasText: 'Noch kein Ton: einmal auf die Seite tippen' }).waitFor();
+    if (bilder && antippen) await s.screenshot({ path: join(bilder, 'timer-ton.png') });
+    if (antippen) {
+      await s.locator('h1').click();
+      await s.locator('.timer-hinweis', { hasText: /^App offen/ }).waitFor();
+    }
+    await s.getByText('Zeit abgelaufen').waitFor();
+    assert.equal(await s.locator('.timer-hinweis').isVisible(), false);
+    const toene = await s.evaluate(() => window.toene);
+    await s.locator('.timer').getByRole('button', { name: 'Beenden' }).click();
+    return toene;
+  };
+  assert.equal(await laufe(true), 3);
+  assert.equal(await laufe(false), 0);
+  await eigenes.close();
 });
 
 test('Offline-Start: Server aus, neues Fenster, Kapitel und Bild da', async () => {
@@ -381,7 +441,7 @@ test('Kein waagrechtes Scrollen bei 390, 820 und 1440 px', async () => {
   for (const [width, sprache] of [[390, 'DE'], [390, 'EN'], [820, 'DE'], [820, 'EN'], [1440, 'DE'], [1440, 'EN']]) {
     await seite.setViewportSize({ width, height: 900 });
     await schalte(sprache);
-    for (const hash of ['#/', KAP, `${KAP}/lektion/erste-lektion`, `${KAP}/rezept/testrezept`, `${KAP}/rezept/testgelatine`, `${KAP}/praxis/testpraxis`, `${KAP}/quiz/1`, '#/suche', '#/fortschritt', '#/karten']) {
+    for (const hash of ['#/', KAP, `${KAP}/lektion/erste-lektion`, `${KAP}/rezept/testrezept`, `${KAP}/rezept/testgelatine`, `${KAP}/praxis/testpraxis`, `${KAP}/quiz/1`, '#/suche', '#/fortschritt', '#/karten', '#/lizenzen']) {
       await gehe(hash);
       const breite = await seite.evaluate(() => document.documentElement.scrollWidth);
       assert.ok(breite <= width, `${hash} ist bei ${width} px (${sprache}) ${breite} px breit`);
@@ -396,12 +456,12 @@ test('Erster Start mit fremdsprachigem Browser zeigt Englisch', async () => {
   await s.goto(adresse());
   await s.getByRole('heading', { level: 1, name: 'Table of contents' }).waitFor();
   // Kein deutscher Oberflächentext darf stehen bleiben.
-  for (const hash of ['#/', KAP, `${KAP}/lektion/erste-lektion`, `${KAP}/rezept/testrezept`, `${KAP}/rezept/testgelatine`, `${KAP}/fehler/1`, `${KAP}/praxis/testpraxis`, `${KAP}/quiz/1`, `${KAP}/karten/1`, `${KAP}/quellen`, '#/suche', '#/fortschritt', '#/karten', '#/weg']) {
+  for (const hash of ['#/', KAP, `${KAP}/lektion/erste-lektion`, `${KAP}/rezept/testrezept`, `${KAP}/rezept/testgelatine`, `${KAP}/fehler/1`, `${KAP}/praxis/testpraxis`, `${KAP}/quiz/1`, `${KAP}/karten/1`, `${KAP}/quellen`, '#/lizenzen', '#/suche', '#/fortschritt', '#/karten', '#/weg']) {
     await s.evaluate((x) => { location.hash = x; }, hash);
     await s.waitForTimeout(50);
     const text = await s.evaluate(() => {
       const kopie = document.body.cloneNode(true);
-      kopie.querySelectorAll('[lang="de"], .quellen-liste, script').forEach((x) => x.remove());
+      kopie.querySelectorAll('[lang="de"], script').forEach((x) => x.remove());
       return [kopie.textContent, ...[...kopie.querySelectorAll('[aria-label], [placeholder]')].map((x) => `${x.getAttribute('aria-label')} ${x.getAttribute('placeholder')}`)].join(' ').replace('DE, Deutsch', '').replace(/Zweite Testlektion/g, '');
     });
     assert.doesNotMatch(text, /[äöüÄÖÜ]|\b(und|der|die|das|nicht|ist|Lektion|Rezept|Inhalt|Suche|Stufe|Quelle)\b/, hash);

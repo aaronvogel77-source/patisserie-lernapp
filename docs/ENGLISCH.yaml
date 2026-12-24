@@ -1,0 +1,80 @@
+# Englische Fassung der Angaben aus QUELLEN.md und VIDEOS.md, so wie sie in der App stehen.
+# «de» ist der genaue deutsche Wortlaut ohne Adresse. Ändert er sich, meldet ihn npm run pruefe-inhalt.
+# «bereits_englisch»: genauer Wortlaut von Beschreibungen, die keine Übersetzung brauchen.
+bereits_englisch:
+  - "Modern Pastry and Plated Dessert Techniques, The BC Cook Articulation Committee, BCcampus, 2015"
+  - "Understanding Ingredients for the Canadian Baker, The BC Cook Articulation Committee, BCcampus, 2015"
+  - "Ice Cream Technology e-Book, H. D. Goff, University of Guelph"
+  - "Science and Cooking, Harvard"
+  - "Chocolate Ganaches: Formulation, Processing and Stability in View of the New Production Trends, Foods 2024, 13(16), 2543"
+  - "Effects of Sugars and Sugar Alcohols on the Gelatinization Temperatures of Wheat, Potato, and Corn Starches, Foods 2020, 9(6), 757"
+  - "Starch Selection in Sweet Food Systems, Journal of Texture Studies 2026, 57(5), e70117"
+  - "Exploring non-equilibrium processes and spatio-temporal scaling laws in heated egg yolk using coherent X-rays, Nature Communications 2023, 14, 5580"
+  - "Factors and modification techniques enhancing starch gel structure and their applications in foods: A review, Food Chemistry: X 2024, 24, 102045"
+  - "Microstructure and chemorheological behavior of whipped cream as affected by rice bran protein addition, Food Science & Nutrition 2019, 7(2), 875-881"
+  - "Development and Physicochemical Properties of Low Saturation Alternative Fat for Whipping Cream, Molecules 2021, 26(15), 4586"
+  - "3D Printing with Marine Gelatin: A Cross-Sector Review, Marine Drugs 2026, 24(6), 217"
+  - "Production of Plant Proteases and New Biotechnological Applications: An Updated Review, ChemistryOpen 2022, 11(3), e202200017"
+  - "Callebaut, Ideal Formulation and Balancing Example"
+  - "Callebaut, Extending Shelf Life, Controlling Moisture"
+  - "Eking Gelatin, Conversion Between Gelatine Sheets and Gelatin Powder"
+texte:
+  # Beschreibungen
+  - de: So Good Magazine, Rezepte von Antonio Bachour (Black Forest), Yann Duytsche (Suau), Nicolas Rouzaud (Hazelnut Paris Brest) und Sylvain Constans (Carré Chanel)
+    en: So Good Magazine, recipes by Antonio Bachour (Black Forest), Yann Duytsche (Suau), Nicolas Rouzaud (Hazelnut Paris Brest) and Sylvain Constans (Carré Chanel)
+  - de: "Pastry Arts Magazine, «Emulsions: A Togetherness Not Easily Achieved», «Leapin Lipids», «Water-Based Ganaches»; Rezepte von Sanjana Patel (Equinox), Aurelien Decaix (Red Fruit Charlotte), Emma Nemechek (Ube Paris-Brest), Shimrit Druskin (Golden Masala), Sally Camacho Mueller (Modern Marjolaine), Selina Progar (Honey and Corn Plated Petits Gateaux) und Nicolas Nikolakopoulos (Vanilla Oasis)"
+    en: "Pastry Arts Magazine, ‘Emulsions: A Togetherness Not Easily Achieved’, ‘Leapin Lipids’, ‘Water-Based Ganaches’; recipes by Sanjana Patel (Equinox), Aurelien Decaix (Red Fruit Charlotte), Emma Nemechek (Ube Paris-Brest), Shimrit Druskin (Golden Masala), Sally Camacho Mueller (Modern Marjolaine), Selina Progar (Honey and Corn Plated Petits Gateaux) and Nicolas Nikolakopoulos (Vanilla Oasis)"
+  - de: "Leitfaden zur Reduktion von Lebensmittelverlusten bei der Datierung von Lebensmitteln: Rechtliche Aspekte und Lebensmittelsicherheit (Grundlagenbericht), G. Spielmann-Prada et al., ZHAW im Auftrag des BLV, November 2021"
+    en: "Guide to reducing food losses through the date marking of food: legal aspects and food safety (background report, in German), G. Spielmann-Prada et al., ZHAW, commissioned by the Swiss Federal Food Safety and Veterinary Office (BLV), November 2021"
+  - de: OBC, Prüfungsunterlagen für Lernende
+    en: OBC, examination documents for apprentices (in German)
+  - de: Callebaut, Ganache-Bilanzierung
+    en: Callebaut, Ganache balancing
+  - de: "Kanton Aargau, Amt für Verbraucherschutz, Merkblätter zur Lebensmittelsicherheit: besonders Nr. 10 Kühllagerung, Nr. 12 Lagerung und Haltbarkeitsfristen, Nr. 15 Küchenhygiene"
+    en: "Canton of Aargau, Consumer Protection Office, food safety leaflets (in German): especially no. 10 on cold storage, no. 12 on storage and shelf life, no. 15 on kitchen hygiene"
+  - de: Kanton Graubünden, Veterinär- und Lebensmittelamt, Festwirtschaften, Märkte und Verkauf im Freien, 04.06.2026
+    en: Canton of Graubünden, Veterinary and Food Safety Office, leaflet on catering at events, markets and outdoor sales (in German), 4 June 2026
+  - de: Kanton Graubünden, Veterinär- und Lebensmittelamt, Verkauf von Lebensmitteln auf dem Bauernhof, dem Markt und im Internet, 15.06.2026
+    en: Canton of Graubünden, Veterinary and Food Safety Office, leaflet on selling food on the farm, at the market and online (in German), 15 June 2026
+  - de: Kanton Graubünden, Veterinär- und Lebensmittelamt, Handhabung von Rahm, Rahmbläsern und Rahmautomaten, 11.06.2026
+    en: Canton of Graubünden, Veterinary and Food Safety Office, leaflet on handling cream, cream whippers and cream dispensers (in German), 11 June 2026
+
+  # Rechte
+  - de: "© 2015 go2HR, CC BY 4.0, sofern nicht anders vermerkt. «Modern Pastry and Plated Dessert Techniques by The BC Cook Articulation Committee is used under a CC BY 4.0 International Licence.» Inhalte übersetzt und bearbeitet"
+    en: "© 2015 go2HR, CC BY 4.0, except where otherwise noted. ‘Modern Pastry and Plated Dessert Techniques by The BC Cook Articulation Committee is used under a CC BY 4.0 International Licence.’ Content translated and adapted"
+  - de: "© 2015 go2HR, CC BY 4.0, sofern nicht anders vermerkt. «Understanding Ingredients for the Canadian Baker by the BC Cook Articulation Committee is used under a CC BY 4.0 Licence.» Inhalte übersetzt und bearbeitet"
+    en: "© 2015 go2HR, CC BY 4.0, except where otherwise noted. ‘Understanding Ingredients for the Canadian Baker by the BC Cook Articulation Committee is used under a CC BY 4.0 Licence.’ Content translated and adapted"
+  - de: keine Lizenz angegeben, nur Fakten und Link; Merkblätter 10, 12 und 15 gelesen am 21.12.2026
+    en: no licence stated, facts and link only; leaflets 10, 12 and 15 read on 21 December 2026
+  - de: keine Lizenz angegeben, nur Fakten und Link; massgebende Kapitel gelesen am 21.12.2026
+    en: no licence stated, facts and link only; relevant chapters read on 21 December 2026
+  - de: CC BY-NC-ND 4.0, keine Bearbeitung und keine kommerzielle Nutzung
+    en: CC BY-NC-ND 4.0, no adaptations and no commercial use
+  - de: CC BY-NC-ND 4.0, nur Fakten
+    en: CC BY-NC-ND 4.0, facts only
+  - de: CC BY-NC 4.0, nur Fakten
+    en: CC BY-NC 4.0, facts only
+  - de: CC BY 4.0
+    en: CC BY 4.0
+  - de: CC BY
+    en: CC BY
+  - de: Nur verlinken oder einbetten
+    en: Link or embed only
+  - de: Nur Fakten und Link
+    en: Facts and link only
+  - de: gelesen, nur Fakten und Link
+    en: read, facts and link only
+  - de: Nur als Orientierung
+    en: For orientation only
+  - de: Nur Fakten und Link; Seite am 21.12.2026 gelesen
+    en: Facts and link only; page read on 21 December 2026
+  - de: vollständig gelesen am 24.12.2026; nur Fakten und Link
+    en: read in full on 24 December 2026; facts and link only
+  - de: Stellen zu Patisserie, Temperatur und Datierung gelesen am 24.12.2026; nur Fakten und Link
+    en: passages on pastry, temperature and date marking read on 24 December 2026; facts and link only
+
+  # Sprachangabe der Videos
+  - de: Englisch
+    en: English
+  - de: Englisch (vermutet)
+    en: English (assumed)

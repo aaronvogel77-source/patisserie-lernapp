@@ -1,6 +1,7 @@
 import { Marked } from 'marked';
 import { SPRACHEN, type Sprache } from '../sprache/index.ts';
 import type { Bild } from './typen.ts';
+import { haltZusammen } from './text.ts';
 
 export const QUELLEN_VERWEIS = /\[(Q\d+[a-z]*(?:\s*,\s*Q\d+[a-z]*)*)\]/;
 /** Erstes Wort einer Hinweisbox je Sprache */
@@ -58,6 +59,7 @@ export function markdownZuHtml(text: string, { kapitel, bilder, sprache = 'de', 
         const legende = [
           title ? sicher(title).replace(new RegExp(QUELLEN_VERWEIS.source, 'g'), (_, ids: string) => verweise(ids.split(/\s*,\s*/))) : '',
           nachweis ? `${texte.bild}: ${sicher(nachweis.urheber)}, ${sicher(nachweis.lizenz)}, <a href="${sicher(nachweis.link)}" target="_blank" rel="noopener">${texte.original}</a>` : '',
+          href.startsWith('bilder/') ? '' : texte.eigeneZeichnung,
         ].filter(Boolean).join('<br>');
         const englisch = bildPfad(englischerName(href));
         const pfad = sprache === 'en' && vorhanden(englisch) ? englisch : bildPfad(href);
@@ -75,7 +77,8 @@ export function markdownZuHtml(text: string, { kapitel, bilder, sprache = 'de', 
       },
     },
   });
-  return marked.parse(text, { async: false }).trim();
+  // Nur im Text zwischen den Tags, nicht in Attributen.
+  return marked.parse(text, { async: false }).trim().replace(/(^|>)([^<]+)/g, (_, vor: string, inhalt: string) => vor + haltZusammen(inhalt));
 }
 
 type Teil = 'merksatz' | 'erklaerung' | 'profiwissen';

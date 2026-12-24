@@ -2,11 +2,11 @@ import type { Kapitel, Lektion, Mengen, Rezept } from '../../inhalt/typen.ts';
 import { BLOOM_GRENZEN, BLOOM_SORTEN, GELATINE_QUELLE, leseBloom, rechneUm } from '../../inhalt/gelatine.ts';
 import { formatZahl, sprache, t } from '../../sprache/index.ts';
 import {
-  abschnitt, allergen, blaettern, brotkrumen, erledigtKnopf, fortschritt, hinweis, inhalt, knopf, merke, quellenListe, quellenVon, stufe,
+  abschnitt, allergen, belege, blaettern, brotkrumen, erledigtKnopf, fortschritt, hinweis, inhalt, knopf, merke, quellenListe, quellenVon, stufe,
   textSprache, unuebersetzt, video, wegVon,
   type Ansicht,
 } from '../bausteine.ts';
-import { absaetze, ausHtml, h, quellenVerweis, zeile } from '../dom.ts';
+import { absaetze, ausHtml, h, haenge, quellenVerweis, zeile } from '../dom.ts';
 
 const gramm = (n: number | null) => (n === null ? '–' : `${formatZahl(n)}\u00a0g`);
 
@@ -27,6 +27,7 @@ export function verzeichnis(): Ansicht {
       !inhalt.bereiche.length && h('p', {}, t.keineInhalte),
       inhalt.bereiche.map((b) => h('section', { class: 'bereich' },
         h('h2', {}, b.titel), h('ul', {}, b.eintraege.map((e) => h('li', {}, karte(e.titel, e.kapitel)))))),
+      h('p', {}, h('a', { href: '#/lizenzen' }, t.lizenzen)),
     ],
   };
 }
@@ -153,8 +154,8 @@ function zutatenTeil(r: Rezept, k: Kapitel): HTMLElement {
       [...new Set(r.zutaten.map((z) => z.gruppe))].map((g) => h('tbody', {},
         g && h('tr', {}, h('th', { colspan: 2, scope: 'rowgroup' }, h('strong', {}, g))),
         zeilen.filter((z) => z.zutat.gruppe === g).map(({ zutat, menge: neu, von }) => h('tr', {},
-          h('th', { scope: 'row' }, zutat.name,
-            von !== null && vermerk(t.gelatine.umgerechnet(formatZahl(von), formatZahl(eigen!))),
+          h('th', { scope: 'row' }, von !== null && zutat.bloom !== null ? t.gelatine.name(formatZahl(eigen!)) : zutat.name,
+            von !== null && vermerk(zutat.bloom !== null ? t.gelatine.vermerk(zutat.name, formatZahl(von)) : t.gelatine.umgerechnet(formatZahl(von), formatZahl(eigen!))),
             zutat.hinweis && h('div', {}, h('small', {}, zeile(zutat.hinweis, k.id)))),
           zelle(neu, zutat[menge], von !== null))))),
       h('tfoot', {}, h('tr', {},
@@ -164,7 +165,11 @@ function zutatenTeil(r: Rezept, k: Kapitel): HTMLElement {
   const ergibt = h('p', {});
   const zeichne = () => {
     for (const [m, b] of tasten) b.setAttribute('aria-pressed', String(m === menge));
-    ergibt.textContent = `${t.ergibt}: ${r.ergibt[menge]}`;
+    const zeilen = rechneUm(r.zutaten, menge, eigenerBloom());
+    const umgerechnet = zeilen.some((z) => z.von !== null);
+    ergibt.replaceChildren();
+    haenge(ergibt, [`${umgerechnet ? t.gelatine.ergibtOriginal : t.ergibt}: ${r.ergibt[menge]}`,
+      umgerechnet && [h('br'), t.gelatine.totalBeachten(gramm(summeVon(zeilen.map((z) => z.menge))))]]);
     ergibt.hidden = !r.ergibt[menge];
     rahmen.querySelector('table')?.replaceWith(tabelle());
   };
@@ -206,7 +211,7 @@ export function rezeptAnsicht(k: Kapitel, r: Rezept): Ansicht {
           r.haltbarkeit.status !== 'belegt' && h('p', {}, t.haltbarkeitOffen),
           r.haltbarkeit.dauer && absaetze(r.haltbarkeit.dauer, k.id),
           r.haltbarkeit.kuehlung && absaetze(r.haltbarkeit.kuehlung, k.id),
-          r.haltbarkeit.quellen.length > 0 && h('p', {}, quellenVerweis(r.haltbarkeit.quellen, k.id))),
+          belege(r.haltbarkeit.quellen, k.id, r.haltbarkeit.dauer, r.haltbarkeit.kuehlung)),
         abschnitt(t.resteverwertung, r.resteverwertung, k.id),
         abschnitt(t.anrichten, r.anrichten, k.id),
         r.bilder.map((datei) => {
@@ -232,5 +237,24 @@ export function quellenAnsicht(k: Kapitel, id?: string): Ansicht {
       ziel?.scrollIntoView({ block: 'center' });
       ziel?.focus({ preventScroll: true });
     },
+  };
+}
+
+const SCHRIFTEN: Record<string, string> = { 'hanken-grotesk': 'Hanken Grotesk', 'source-serif-4': 'Source Serif 4' };
+// no-inline: Die Lizenztexte liegen als eigene Dateien in der App, auch ohne Internet.
+const LIZENZTEXTE = import.meta.glob<string>('../../styles/schriften/OFL-*.txt', { query: '?url&no-inline', import: 'default', eager: true });
+
+export function lizenzAnsicht(): Ansicht {
+  return {
+    titel: t.lizenzen,
+    elemente: [h('article', { class: 'kapitel' }, brotkrumen(), h('h1', {}, t.lizenzen),
+      h('h2', {}, t.fachinhalte), h('p', {}, t.fachinhalteText),
+      h('ul', {}, inhalt.kapitel.map((k) => h('li', {}, h('a', { href: `#/kapitel/${k.id}/quellen` }, k.titel)))),
+      h('h2', {}, t.schemas), h('p', {}, t.schemasText),
+      h('h2', {}, t.schriften), h('p', {}, t.schriftenText),
+      h('ul', {}, Object.entries(LIZENZTEXTE).map(([datei, url]) => {
+        const name = datei.match(/OFL-(.+)\.txt$/)![1]!;
+        return h('li', {}, h('a', { href: url, target: '_blank', rel: 'noopener' }, `${SCHRIFTEN[name] ?? name}: ${t.lizenztext}`));
+      })))],
   };
 }

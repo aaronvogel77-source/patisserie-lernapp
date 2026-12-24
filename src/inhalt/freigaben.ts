@@ -42,6 +42,20 @@ export function leseFreigaben(markdown: string): Map<string, Freigabe> {
   return ergebnis;
 }
 
+/** Wortlaut der Namensnennung je ID: «Nennung: «…»» in einer beliebigen Tabelle mit Spalte «ID». */
+export function leseNennungen(markdown: string): Map<string, string> {
+  const ergebnis = new Map<string, string>();
+  let id = -1;
+  for (const zeile of markdown.split(/\r?\n/)) {
+    if (!zeile.trim().startsWith('|')) { id = -1; continue; }
+    const zellen = zellenVon(zeile);
+    if (id < 0) { id = zellen.findIndex((z) => ohneFormat(z).toLowerCase() === 'id'); continue; }
+    const nennung = zeile.match(/Nennung:\s*«([^»]+)»/)?.[1];
+    if (nennung) ergebnis.set(ohneFormat(zellen[id] ?? ''), nennung.trim());
+  }
+  return ergebnis;
+}
+
 const spalte = (f: Freigabe, ...namen: string[]) => {
   for (const name of namen) {
     const treffer = Object.entries(f.zellen).find(([kopf]) => kopf.split(/\s+/).some((wort) => wort.startsWith(name)));
@@ -51,15 +65,16 @@ const spalte = (f: Freigabe, ...namen: string[]) => {
 };
 const LINK = /https?:\/\/[^\s|<>)]+/g;
 
-export function alsQuelle(f: Freigabe): Quelle {
+export function alsQuelle(f: Freigabe, nennung = ''): Quelle {
   const text = spalte(f, 'quelle', 'titel');
   const links = Object.values(f.zellen).join(' ').match(LINK)?.map((l) => l.replace(/[.,;]$/, '')) ?? [];
   return {
     id: f.id,
     text: text.replace(LINK, '').replace(/[\s:,;]+$/, '').replace(/\s{2,}/g, ' ').trim(),
     links: [...new Set(links)],
-    rechte: spalte(f, 'rechte', 'lizenz'),
+    rechte: spalte(f, 'rechte', 'lizenz').replace(/\s*\(https?:[^)]*\)/g, ''),
     freigegeben: f.freigegeben,
+    nennung,
   };
 }
 

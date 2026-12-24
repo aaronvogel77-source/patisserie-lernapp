@@ -1,7 +1,8 @@
 /** Prüft alle Inhaltsdateien gegen Schema und Projektregeln. */
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { alsVideo } from './freigaben.ts';
+import { quelleEnglisch } from './englisch.ts';
+import { alsQuelle, alsVideo } from './freigaben.ts';
 import type { Bestand, Dokument, KapitelDateien } from './lesen.ts';
 import type { Sprache } from '../sprache/index.ts';
 import { bildPfad, englischerName, HINWEIS_ARTEN, QUELLEN_VERWEIS, TEILE, teileLektion } from './markdown.ts';
@@ -50,7 +51,7 @@ const REGELN_ZUTAT_EN: Regel[] = [
 ];
 const UNGENAU = new RegExp(`${VOR}etwas\\s+(?:mehr\\s+|weniger\\s+)?(?:Butter|Zucker|Salz|Milch|Rahm|Wasser|Mehl|Stärke|Gelatine|Schokolade|Kuvertüre|Eigelb|Eiweiss|Vanille)`, 'gu');
 const MESSWERT = /\d\s*(?:°C|%|g|min|Min\.|Minuten|Stunden?|h|Tagen?|Tage|Wochen?|Monaten?|aw)(?![\p{L}])/u;
-const OHNE_TEXTREGELN = new Set(['id', 'link', 'datei', 'ordner', 'lernziel', 'lernziele', 'quellen', 'videos', 'bilder', 'lektionen', 'rezept', 'urheber', 'lizenz']);
+const OHNE_TEXTREGELN = new Set(['id', 'link', 'datei', 'ordner', 'lernziel', 'lernziele', 'quellen', 'videos', 'bilder', 'lektionen', 'rezept', 'rezepte', 'urheber', 'lizenz']);
 
 /** Sammelt verbotene Angaben in einem Text. */
 export function verboteneAngaben(text: string, zutat = false, sprache: Sprache = 'de'): { index: number; text: string }[] {
@@ -203,6 +204,7 @@ export function pruefeBestand(bestand: Bestand, { vollstaendig = false } = {}): 
 
   for (const kap of bestand.kapitel) pruefeKapitel(kap);
   pruefeSchemas();
+  pruefeQuellenangaben();
 
   /** Vergleicht die englische Datei mit der deutschen. */
   function pruefeUebersetzung(dok: Dokument) {
@@ -243,6 +245,31 @@ export function pruefeBestand(bestand: Bestand, { vollstaendig = false } = {}): 
       unterschiede(de, enText).forEach(melde);
       if (bilderIn(de).join() !== bilderIn(enText).join()) melde(`Bilder weichen ab. Dieselben Dateinamen wie im Deutschen verwenden: ${bilderIn(de).join(', ') || 'keine'}. Die englische Fassung name.en.svg wählt die App selbst.`);
     }
+  }
+
+  /** Englische Fassung der Quellen- und Videoangaben, Wortlaut der Namensnennung */
+  function pruefeQuellenangaben() {
+    const datei = 'docs/ENGLISCH.yaml';
+    const { englisch } = bestand;
+    for (const text of englisch.maengel) befunde.push({ art: 'fehler', datei, text });
+    const quellen = [...bestand.quellen.values()].map((f) => alsQuelle(f, bestand.nennungen.get(f.id)));
+    const videos = [...bestand.videos.values()].map((f) => ({ f, v: alsVideo(f) }));
+    const fehlt = (id: string, was: string, text: string) =>
+      befunde.push({ art: fehltArt, datei, text: `Übersetzung fehlt für ${id}, ${was}: «${text}». Unter «texte» eintragen, der deutsche Wortlaut muss genau stimmen. Schon englische Beschreibungen gehören unter «bereits_englisch».` });
+    for (const q of quellen) {
+      if (quelleGueltig(q.id)) continue;
+      const { deutsch = [] } = quelleEnglisch(q, englisch);
+      if (deutsch.includes('text')) fehlt(q.id, 'Beschreibung', q.text);
+      if (deutsch.includes('rechte')) fehlt(q.id, 'Rechte', q.rechte);
+      if (/\bCC BY(?!-)/.test(q.rechte) && !/nur Fakten/i.test(q.rechte) && !q.nennung) {
+        befunde.push({ art: 'warnung', datei: 'docs/QUELLEN.md', zeile: bestand.quellen.get(q.id)!.zeile, text: `${q.id} steht unter CC BY, aber der Wortlaut der Namensnennung fehlt. In der Zeile zu ${q.id} «Nennung: «…»» ergänzen.` });
+      }
+    }
+    for (const { f, v } of videos) {
+      if (f.freigegeben && v?.sprache && !englisch.texte.has(v.sprache)) fehlt(f.id, 'Sprache', v.sprache);
+    }
+    const gebraucht = new Set([...quellen.flatMap((q) => [q.text, q.rechte]), ...videos.flatMap(({ v }) => [v?.sprache, v?.dauer])]);
+    for (const de of [...englisch.texte.keys(), ...englisch.bereitsEnglisch]) if (!gebraucht.has(de)) befunde.push({ art: 'warnung', datei, text: `«${de}» kommt nicht mehr vor. Der deutsche Text wurde wohl geändert: Übersetzung anpassen oder entfernen.` });
   }
 
   /** Schemas mit Beschriftung brauchen eine englische Fassung name.en.svg. */
@@ -332,6 +359,9 @@ export function pruefeBestand(bestand: Bestand, { vollstaendig = false } = {}): 
         if (name !== 'fehler') pruefeZiel(dok, [i, 'lernziel'], daten.lernziel);
         arr(daten.lektionen).forEach((id, j) => {
           if (typeof id === 'string' && !lektionen.has(id)) fehler(dok, [i, 'lektionen', j], `Lektion «${id}» gibt es nicht (Dateiname ohne Ziffern und Endung).`);
+        });
+        arr(daten.rezepte).forEach((id, j) => {
+          if (typeof id === 'string' && !rezepte.has(id)) fehler(dok, [i, 'rezepte', j], `Rezept «${id}» gibt es nicht (Dateiname ohne Ziffern und Endung).`);
         });
         if (str(daten.rezept) && !rezepte.has(str(daten.rezept))) fehler(dok, [i, 'rezept'], `Rezept «${str(daten.rezept)}» gibt es nicht (Dateiname ohne Ziffern und Endung).`);
         if (name === 'quiz' && Array.isArray(daten.antworten)) {

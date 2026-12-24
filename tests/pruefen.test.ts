@@ -5,6 +5,8 @@ import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { test } from 'node:test';
 import { alsQuelle, leseFreigaben } from '../src/inhalt/freigaben.ts';
+import { markdownZuHtml } from '../src/inhalt/markdown.ts';
+import { haltZusammen, nichtGenannt } from '../src/inhalt/text.ts';
 import { bereiteAlleAuf, bereiteAuf, leseBestand } from '../src/inhalt/lesen.ts';
 import { pruefeBestand, unterschiede, verboteneAngaben } from '../src/inhalt/pruefen.ts';
 
@@ -117,7 +119,10 @@ test('Messwert ohne Quelle ergibt eine Warnung', () => {
 test('Verweise auf Lernziel, Lektion, Rezept und Kapitelordner', () => {
   erwarte(mitAenderung(`${K}/quiz.yaml`, 'lernziel: ziel-eins', 'lernziel: ziel-neun'), /Lernziel «ziel-neun»/);
   erwarte(mitAenderung(`${K}/fehler.yaml`, '[erste-lektion]', '[neunte-lektion]'), /Lektion «neunte-lektion»/);
-  erwarte(mitAenderung(`${K}/praxis.yaml`, 'rezept: testrezept', 'rezept: anderes'), /Rezept «anderes»/);
+  const beide = 'rezepte: [testrezept, testgelatine]';
+  erwarte(mitAenderung(`${K}/praxis.yaml`, beide, 'rezept: anderes'), /Rezept «anderes»/);
+  assert.equal(erwarte(mitAenderung(`${K}/praxis.yaml`, beide, 'rezepte: [testrezept, anderes]'), /Rezept «anderes»/).stelle, 'Eintrag 1 › rezepte › Eintrag 2');
+  assert.deepEqual(mitAenderung(`${K}/praxis.yaml`, beide, 'rezept: testrezept'), [], 'das Einzelfeld bleibt gültig');
   erwarte(mitAenderung('inhalt/buch.yaml', 'ordner: 02-leer', 'ordner: 03-weg'), /inhalt\/03-weg gibt es nicht/);
 });
 test('Quiz: genau eine richtige Antwort, einmalige Kennungen', () => {
@@ -246,4 +251,35 @@ test('Englischer Inhalt: Texte übersetzt, alles andere aus der deutschen Datei'
   assert.match(de.lektionen[0]!.erklaerung, /schemas\/test-schema\.svg/);
   assert.match(en.lektionen[0]!.erklaerung, /data-art="warnung"><strong>Caution/);
   assert.equal(JSON.stringify(de).includes('unuebersetzt'), false);
+});
+
+test('Quellenangaben: englische Fassung, veraltete Übersetzung, Namensnennung', () => {
+  const E = 'docs/ENGLISCH.yaml';
+  erwarte(mitAenderung(E, /  - de: Testlizenz\n.*\n/, '', 'warnung'), /Übersetzung fehlt für Q15, Rechte: «Testlizenz»/, E);
+  erwarte(mitAenderung(E, 'bereits_englisch: [Testartikel]', 'bereits_englisch: []', 'warnung'), /fehlt für Q5a, Beschreibung/);
+  erwarte(mitAenderung(E, /  - de: Deutsch\n.*\n/, '', 'warnung'), /fehlt für V1, Sprache: «Deutsch»/);
+  const geaendert = mitAenderung('docs/QUELLEN.md', 'Testquelle Eins, Testverlag', 'Testquelle Eins, neu', 'warnung');
+  erwarte(geaendert, /fehlt für Q1, Beschreibung: «Testquelle Eins, neu»/);
+  erwarte(geaendert, /«Testquelle Eins, Testverlag» kommt nicht mehr vor/);
+  erwarte(mitAenderung('docs/QUELLEN.md', 'Nennung: «Test source', '«Test source', 'warnung'), /Q1 steht unter CC BY.*Namensnennung fehlt/);
+  erwarte(mitAenderung(E, 'en: German', 'en:'), /«de» und «en» müssen beide/);
+
+  const { de, en } = bereiteAlleAuf(leseBestand(BEISPIEL));
+  assert.equal(de.quellen.Q1!.text, 'Testquelle Eins, Testverlag');
+  assert.deepEqual([en.quellen.Q1!.text, en.quellen.Q1!.rechte, en.quellen.Q1!.deutsch], ['Test source one, test publisher', 'CC BY 4.0, test rights', undefined]);
+  assert.equal(de.quellen.Q1!.nennung, 'Test source by Test Author is used under a CC BY 4.0 Licence.');
+  assert.deepEqual(en.quellen.Q5!.deutsch, ['text', 'rechte'], 'ohne Übersetzung bleibt der deutsche Text gekennzeichnet stehen');
+  assert.equal(en.videos.V1!.sprache, 'German');
+});
+test('Zahl und Einheit bleiben zusammen, auch im Lehrtext', () => {
+  assert.equal(haltZusammen('höchstens 20 % bei 28 °C, 2 cm, 5 min und 12.5 g'), 'höchstens 20\u00a0% bei 28\u00a0°C, 2\u00a0cm, 5\u00a0min und 12.5\u00a0g');
+  assert.equal(haltZusammen('2 mal, 3 Lagen, 4 grosse, 5 hohe, Schritt 2 mit 3 Schalen'), '2 mal, 3 Lagen, 4 grosse, 5 hohe, Schritt 2 mit 3 Schalen');
+  const html = markdownZuHtml('Bei 28 °C.\n\n![Achse bis 40 °C](x.svg "Bis 40 °C")', { kapitel: 'k', bilder: [] });
+  assert.match(html, /Bei 28\u00a0°C/);
+  assert.match(html, /alt="Achse bis 40 °C"/);
+  assert.match(html, /Bis 40\u00a0°C<br>Eigene Zeichnung<\/figcaption>/);
+});
+test('Quellenangabe am Ende nur für IDs, die noch nicht im Text stehen', () => {
+  assert.deepEqual(nichtGenannt(['Q1', 'Q5a', 'Q10'], 'Text [Q10]', 'mehr [Q5, Q5a]'), ['Q1']);
+  assert.deepEqual(nichtGenannt(['Q1'], ''), ['Q1']);
 });

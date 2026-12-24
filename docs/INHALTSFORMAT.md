@@ -126,16 +126,18 @@ Jede Datei ist eine Liste. Jeder Eintrag hat eine einmalige `id` und eine `stufe
 | Datei | Weitere Felder |
 |---|---|
 | `fehler.yaml` | `produkt` (für die Auswahl), `fehlerbild`, `ursache`, `rettbar: ja/nein`, `rettung`, `vorbeugung`; freiwillig `lektionen`, `quellen` |
-| `praxis.yaml` | `lernziel`, `titel`, `ziel`, `mise_en_place`, `zeitplan` (Liste mit `taetigkeit` und `minuten`, jeder Punkt erhält einen Timer), `checkliste`, `kriterien` (beobachtbar, für die Selbstbewertung); freiwillig `rezept`, `quellen` |
+| `praxis.yaml` | `lernziel`, `titel`, `ziel`, `mise_en_place`, `zeitplan` (Liste mit `taetigkeit` und `minuten`, jeder Punkt erhält einen Timer), `checkliste`, `kriterien` (beobachtbar, für die Selbstbewertung); freiwillig `quellen` und die Verweise auf Rezepte: `rezept: name` für eines oder `rezepte: [name-eins, name-zwei]` für mehrere |
 | `quiz.yaml` | `lernziel`, `frage`, `antworten` (mindestens 2 mit `text`, `richtig: ja/nein`, `begruendung`; genau eine richtig); freiwillig `quellen`. Die App mischt die Reihenfolge, darum keine Antworten wie «alle oben genannten» |
 | `karten.yaml` | `lernziel`, `vorderseite`, `rueckseite`; freiwillig `quellen` |
 
-`lektionen` und `rezept` verweisen auf Kennungen, also Dateinamen ohne Ziffern und Endung.
+`quellen` am Ende eines Eintrags zeigt die App nur, soweit die ID nicht schon in seinem Text steht.
+
+`lektionen`, `rezept` und `rezepte` verweisen auf Kennungen, also Dateinamen ohne Ziffern und Endung.
 
 ## Englische Übersetzung
 Zu jeder deutschen Datei gehört eine mit `.en` vor der Endung im selben Ordner: `buch.en.yaml`, `kapitel.en.yaml`, `lektionen/01-name.en.md`, `rezepte/01-name.en.yaml`, `fehler.en.yaml`, `praxis.en.yaml`, `quiz.en.yaml`, `karten.en.yaml`. Vorlagen: `tests/fixtures/beispiel/inhalt/`.
 
-**Nur Texte übersetzen.** Die Feldnamen bleiben deutsch. Alles andere kommt aus der deutschen Datei und steht nicht in der englischen: Mengen, Summen, Minuten, `stufe`, `art`, `status`, `quellen`, `videos`, `bilder` im Rezept, `lernziel`, `lektionen`, `rezept`, `ordner`, `richtig`, `rettbar`.
+**Nur Texte übersetzen.** Die Feldnamen bleiben deutsch. Alles andere kommt aus der deutschen Datei und steht nicht in der englischen: Mengen, Summen, Minuten, `stufe`, `art`, `status`, `quellen`, `videos`, `bilder` im Rezept, `lernziel`, `lektionen`, `rezept`, `rezepte`, `ordner`, `richtig`, `rettbar`.
 
 Zuordnung:
 - Listen mit `id` (Lernziele, Fehler, Praxis, Quiz, Karten, Bereiche): Die `id` steht auch in der englischen Datei, die Reihenfolge ist frei. Bilder in `kapitel.yaml` werden über `datei` zugeordnet und brauchen nur `alt`.
@@ -178,6 +180,8 @@ titel: Lesson title
 
 **Schemas:** `name.svg` ist die deutsche Fassung, `name.en.svg` daneben die englische. In beiden Lektionstexten steht `name.svg`; die App wählt selbst. Ohne englische Fassung erscheint die deutsche. Schemas ohne Beschriftung brauchen nur `name.svg`.
 
+**Quellen und Videos:** Beschreibung, Rechte und Sprachangabe stehen englisch in `docs/ENGLISCH.yaml`, als Paare aus dem genauen deutschen Wortlaut (`de`, ohne Adresse) und `en`. Ein Paar gilt für alle Zeilen mit diesem Wortlaut. Ist eine Beschreibung schon englisch, steht ihr Wortlaut unter `bereits_englisch`. Wer in `docs/QUELLEN.md` oder `docs/VIDEOS.md` einen Text ändert, passt hier das Paar an; das Prüfskript meldet fehlende und überzählige.
+
 **Prüfen:** `npm run pruefe-inhalt` meldet fehlende Übersetzungen als Warnung. Für die Abnahme macht `npm run pruefe-inhalt -- --vollstaendig` Fehler daraus. Überzählige Einträge, ungleich lange Listen und abweichende Zahlen oder Quellen-IDs sind immer Fehler.
 
 **Nach einer Änderung am deutschen Text** die englische Datei mitprüfen. Das Prüfskript erkennt geänderte Zahlen und Quellen, aber keine geänderten Aussagen.
@@ -197,13 +201,14 @@ Zusätzlich verwendet:
 | `mengen-wahl` | `<div role="group">` mit zwei `knopf` (`aria-pressed`) für Übung und Produktion |
 | `gelatine-wahl` | `<div>` über der Zutatentabelle: Auswahl «Deine Gelatine» (`select`), Zahlenfeld für den eigenen Bloom-Wert, Meldung (`role="status"`) und Hinweis mit Q15. Der Hinweis gehört auch auf den Ausdruck |
 | `umgerechnet` | `<td>` in `zutaten-tabelle` mit umgerechneter Menge, darunter `<div><small>` mit der Menge im Rezept; auch beim Total |
-| `umrechnung` | `<div>` in der Zutatenzeile und beim Total: Vermerk «Umgerechnet von … auf … Bloom» |
+| `umrechnung` | `<div>` in der Zutatenzeile und beim Total. Bei Gelatine heisst die Zeile nach der eigenen Sorte, der Vermerk nennt den Namen im Rezept; beim Wasser «Umgerechnet von … auf … Bloom» |
 | `begruendung` | `<p>` direkt nach einer `antwort` |
 | `bewertung` | `<fieldset>` mit drei Auswahlfeldern je Kriterium der Selbstbewertung |
 | `blaettern` | `<nav>` am Ende der Seite mit «Weiter» zum nächsten empfohlenen Schritt |
 | `quellen-verweis` | `<span>` um Quellen-IDs im Text |
 | `tabelle-rahmen` | `<div>` um Tabellen im Lehrtext, waagrecht scrollbar |
 | `timer-leiste` | `<aside>` unter dem Kopf mit laufenden `timer`, auf jeder Seite sichtbar |
+| `timer-hinweis` | `<p role="status">` am Ende der `timer-leiste`: Ton erst nach einem Antippen, App offen lassen |
 | `erledigt` | Wort «Erledigt» hinter einem Eintrag im Inhaltsverzeichnis |
 | `uebersetzung-fehlt` | `<p>` unter dem Titel oder `<span>` im Inhaltsverzeichnis: «Not yet translated» |
 | `folgt` | Wort «folgt» bei nicht ausgearbeiteten Kapiteln |
@@ -211,6 +216,10 @@ Zusätzlich verwendet:
 ## Technik für Entwickler
 - Schema: `src/inhalt/schema.ts`, Datentypen: `src/inhalt/typen.ts`, Regeln: `src/inhalt/pruefen.ts`. Prüfskript und App lesen dieselbe Beschreibung.
 - `docs/QUELLEN.md` und `docs/VIDEOS.md` werden über die Spalten «ID» und «Status» gelesen. Tabellen ohne beide Spalten zählen nicht. Widersprechen sich zwei Zeilen, gilt die strengere.
+- Namensnennung: Steht in `docs/QUELLEN.md` in der Zeile einer ID «Nennung: «Wortlaut»», zeigt die App ihn bei dieser Quelle. Bei CC BY ohne Wortlaut warnt das Prüfskript.
+- Bilder aus `public/schemas/` erhalten in der Legende «Eigene Zeichnung», freie Bilder den Nachweis aus `kapitel.yaml`.
+- Zahl und Einheit hält `haltZusammen()` (`src/inhalt/text.ts`) beim Zeichnen zusammen. In den Inhaltsdateien normale Leerzeichen schreiben.
+- Schriftlizenzen: Jede Datei `src/styles/schriften/OFL-*.txt` kommt in den Build und erscheint unter `#/lizenzen`.
 - Oberflächentexte: `src/sprache/de.ts` legt die Schlüssel fest, `src/sprache/en.ts` muss dieselben haben, sonst bricht die Typprüfung ab. Keine sichtbaren Texte direkt in die Ansichten schreiben.
 - Zustand, der einen Sprachwechsel überstehen soll, liegt in `merke()` (`src/app/bausteine.ts`). Der Fortschritt benutzt immer Kennungen oder deutsche Texte als Schlüssel.
 - Beispielinhalt ansehen: `npm run dev:beispiel`.

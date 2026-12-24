@@ -4,9 +4,10 @@ import { Speicher } from '../fortschritt/speicher.ts';
 import { lernweg } from '../fortschritt/weg.ts';
 import { GELATINE_QUELLE } from '../inhalt/gelatine.ts';
 import { ALLERGENE, ALLERGENE_EN } from '../inhalt/schema.ts';
+import { nichtGenannt } from '../inhalt/text.ts';
 import type { Kapitel, Quelle, Stufe, Uebersetzbar } from '../inhalt/typen.ts';
 import { setzeSprache, sprache, t, type Sprache } from '../sprache/index.ts';
-import { absaetze, h, type Kind } from './dom.ts';
+import { absaetze, h, quellenVerweis, type Kind } from './dom.ts';
 
 /** Inhalt in der aktuellen Sprache */
 export let inhalt = inhalte.de;
@@ -83,7 +84,7 @@ export function video(id: string): Kind {
   const v = inhalt.videos[id];
   if (!v) return null;
   const geladen = merke('videos', () => new Set<string>());
-  const angaben = [v.kanal, t.videosprachen[v.sprache] ?? v.sprache, v.dauer].filter(Boolean).join(', ');
+  const angaben = [v.kanal, v.sprache, v.dauer].filter(Boolean).join(', ');
   const hinweisText = h('p', { role: 'status' }, `${angaben ? `${angaben}. ` : ''}${t.videoHinweis}`);
   const einbettung = () => h('iframe', {
     src: `https://www.youtube-nocookie.com/embed/${v.youtube}?rel=0&cc_load_policy=1&cc_lang_pref=en`,
@@ -110,10 +111,12 @@ export function video(id: string): Kind {
 
 const quelleText = (id: string, q: Quelle | undefined): Kind[] => [
   h('strong', {}, id), ' ',
-  q ? q.text || t.quelleOhneTitel : t.quelleFehlt,
+  q ? (q.deutsch?.includes('text') ? h('span', { lang: 'de' }, q.text) : q.text || t.quelleOhneTitel) : t.quelleFehlt,
   q && !q.freigegeben && ` (${t.quelleNichtFrei})`,
   q?.links[0] && ['. ', h('a', { href: q.links[0], target: '_blank', rel: 'noopener' }, t.quelleOeffnen)],
-  q?.rechte && h('p', {}, `${t.rechte}: `, h('span', { lang: 'de' }, q.rechte)),
+  q?.rechte && h('p', {}, q.deutsch?.includes('rechte') ? [`${t.rechteDeutsch}: `, h('span', { lang: 'de' }, q.rechte)] : `${t.rechte}: ${q.rechte}`,
+    /\bCC BY 4\.0/.test(q.rechte) && ['. ', h('a', { href: 'https://creativecommons.org/licenses/by/4.0/', target: '_blank', rel: 'noopener' }, t.lizenztext)]),
+  q?.nennung && !q.rechte.includes(q.nennung) && h('p', {}, `${t.namensnennung}: `, h('span', { lang: 'en' }, q.nennung)),
 ];
 export const quellenListe = (ids: string[]) =>
   h('ul', { class: 'quellen-liste' }, ids.map((id) => h('li', { id: `quelle-${id}`, tabindex: -1 }, quelleText(id, inhalt.quellen[id]))));
@@ -130,6 +133,12 @@ export const quellenVon = (teil: unknown): string[] => {
 /** Allergengruppen stehen immer in der gewählten Sprache da, auch wenn die Übersetzung des Rezepts fehlt. */
 export const allergen = (name: string) =>
   sprache === 'de' ? name : ALLERGENE.reduce<string>((s, gruppe, i) => (s === gruppe || s.startsWith(`${gruppe} (`) ? s.replace(gruppe, ALLERGENE_EN[i]!) : s), name);
+
+/** Quellenangabe am Ende eines Abschnitts, ohne die IDs, die schon in seinen Texten stehen. */
+export const belege = (ids: string[], kapitel: string, ...texte: string[]): Kind => {
+  const uebrig = nichtGenannt(ids, ...texte);
+  return uebrig.length > 0 && h('p', {}, quellenVerweis(uebrig, kapitel));
+};
 
 export const abschnitt = (titel: string, text: string, kapitel: string): Kind[] =>
   text ? [h('h3', {}, titel), ...absaetze(text, kapitel)] : [];

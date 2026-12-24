@@ -74,6 +74,13 @@ test('Suche: Akzente und Gross/Klein egal, alle Wörter nötig, Titel zuerst', (
   assert.deepEqual(suche(liste, 'creme hier').map((t) => t.titel), ['Anderes']);
   assert.deepEqual(suche(liste, '  '), []);
 });
+test('Suche: ae, oe, ue finden Umlaute, ohne neue Fehltreffer', () => {
+  const e = (titel: string) => ({ titel, text: '', ort: '', pfad: '' });
+  const liste = ['Stärke', 'Kühlen', 'Öl', 'Quellen', 'Neutral', 'Israel'].map(e);
+  const finde = (x: string) => suche(liste, x).map((t) => t.titel);
+  assert.deepEqual(['staerke', 'STÄRKE', 'starke', 'sta\u0308rke', 'kuehlen', 'oel', 'quellen', 'israel'].map((x) => finde(x)[0]), ['Stärke', 'Stärke', 'Stärke', 'Stärke', 'Kühlen', 'Öl', 'Quellen', 'Israel']);
+  assert.deepEqual(finde('neue'), []);
+});
 
 test('Erster Start: Deutsch bei deutschem Browser, sonst Englisch; die Wahl geht vor', () => {
   assert.deepEqual(['de', 'de-CH', 'DE-at', 'en-US', 'fr-CH', undefined].map((b) => ersteSprache(null, b)), ['de', 'de', 'de', 'en', 'en', 'en']);

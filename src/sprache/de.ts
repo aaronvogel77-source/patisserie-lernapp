@@ -38,6 +38,7 @@ export const de = {
   tabelle: 'Tabelle',
   bild: 'Bild',
   original: 'Original',
+  eigeneZeichnung: 'Eigene Zeichnung',
   videoLaden: (titel: string) => `Video laden: ${titel}`,
   videoHinweis: 'Das Video kommt von YouTube und braucht Internet. Englische Untertitel erscheinen, falls das Video welche hat.',
   videoOffline: 'Kein Internet. Das Video lässt sich erst mit Verbindung laden.',
@@ -50,6 +51,16 @@ export const de = {
   quelleFehlt: 'Nicht in der Quellenliste.',
   quelleNichtFrei: 'nicht freigegeben',
   rechte: 'Rechte',
+  rechteDeutsch: 'Rechte',
+  namensnennung: 'Namensnennung',
+  lizenztext: 'Lizenztext',
+  lizenzen: 'Rechte und Lizenzen',
+  schriften: 'Schriften',
+  schriftenText: 'Die Schriften stehen unter der SIL Open Font License 1.1. Der Lizenztext ist auf Englisch und liegt der App bei.',
+  schemas: 'Schemas',
+  schemasText: 'Alle Schemas sind eigene Zeichnungen. Unter jedem Schema stehen die Quellen der gezeigten Werte.',
+  fachinhalte: 'Fachinhalte',
+  fachinhalteText: 'Quellen, Rechte und Namensnennungen stehen bei jedem Kapitel:',
 
   mengeWaehlen: 'Menge wählen',
   mengen: { uebung: 'Übung', produktion: 'Produktion' },
@@ -64,6 +75,10 @@ export const de = {
     anderer: 'anderer Wert',
     bloomWert: 'Bloom-Wert',
     ungueltig: (min: number, max: number) => `Gib einen Bloom-Wert von ${min} bis ${max} ein. Bis dahin gelten die Mengen im Rezept.`,
+    name: (bloom: string) => `Gelatine, ${bloom} Bloom`,
+    vermerk: (name: string, bloom: string) => `Umgerechnet, im Rezept: ${/bloom/i.test(name) ? name : `${name} (${bloom} Bloom)`}`,
+    ergibtOriginal: 'Ergibt im Originalrezept',
+    totalBeachten: (total: string) => `Mit deiner Gelatine gilt das Total der Tabelle: ${total}.`,
     umgerechnet: (von: string, auf: string) => `Umgerechnet von ${von} auf ${auf} Bloom`,
     totalUmgerechnet: 'Mit umgerechneter Gelatine',
     imRezept: 'im Rezept',
@@ -91,7 +106,8 @@ export const de = {
   vorbeugung: 'Vorbeugung',
   nachlesen: 'Nachlesen',
 
-  praxisEntwurf: 'Das Rezept zu dieser Aufgabe ist noch nicht nachgekocht und freigegeben.',
+  rezepte: 'Rezepte',
+  praxisEntwurf: (n: number): string => (n > 1 ? 'Mindestens ein Rezept zu dieser Aufgabe ist noch nicht nachgekocht und freigegeben.' : 'Das Rezept zu dieser Aufgabe ist noch nicht nachgekocht und freigegeben.'),
   miseEnPlace: 'Mise en Place',
   zeitplan: (minuten: string) => `Zeitplan (total ${minuten} min)`,
   timerStarten: (minuten: string) => `Timer ${minuten} min starten`,
@@ -102,6 +118,9 @@ export const de = {
   timer: 'Timer',
   timerBeenden: 'Beenden',
   zeitAbgelaufen: 'Zeit abgelaufen',
+  tonAus: 'Noch kein Ton: einmal auf die Seite tippen.',
+  tonFehlt: 'Dieser Browser gibt keinen Ton aus. Behalte die Anzeige im Auge.',
+  offenLassen: 'App offen und Bildschirm an lassen, sonst kommt vielleicht kein Ton.',
 
   quiz: 'Quiz',
   quizStand: (richtig: number, total: number) => `Letzter Stand: ${richtig} von ${total} richtig`,
@@ -154,7 +173,4 @@ export const de = {
   speicherStoerung: 'Der Browser speichert den Fortschritt nicht. Beim Schliessen geht er verloren. Verlasse den privaten Modus oder sichere den Stand unter «Fortschritt» als Datei.',
   neueVersion: 'Eine neue Version ist bereit. Dein Fortschritt bleibt erhalten.',
   jetztLaden: 'Jetzt laden',
-
-  /** Sprachangaben aus docs/VIDEOS.md */
-  videosprachen: { Deutsch: 'Deutsch', Englisch: 'Englisch' } as Record<string, string>,
 };

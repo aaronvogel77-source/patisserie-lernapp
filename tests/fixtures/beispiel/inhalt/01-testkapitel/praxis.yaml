@@ -3,7 +3,7 @@
   lernziel: ziel-eins
   titel: Testaufgabe
   ziel: Die Testaufgabe zeigt alle Felder.
-  rezept: testrezept
+  rezepte: [testrezept, testgelatine]
   mise_en_place:
     - Testgerät bereitstellen
   zeitplan:

@@ -7,6 +7,7 @@
   rettung: Testrettung.
   vorbeugung: Testvorbeugung.
   lektionen: [erste-lektion]
+  quellen: [Q1, Q15]
 - id: testfehler-zwei
   stufe: 1
   produkt: Testprodukt B

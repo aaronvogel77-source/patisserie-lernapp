@@ -1,3 +1,4 @@
+import { haltZusammen } from '../inhalt/text.ts';
 import { t } from '../sprache/index.ts';
 
 export type Kind = Node | string | number | null | undefined | false | Kind[];
@@ -18,7 +19,7 @@ export function h<K extends keyof HTMLElementTagNameMap>(tag: K, attribute: Attr
 export function haenge(el: Element, kinder: Kind[]): void {
   for (const k of kinder) {
     if (Array.isArray(k)) haenge(el, k);
-    else if (k !== null && k !== undefined && k !== false) el.append(k instanceof Node ? k : String(k));
+    else if (k !== null && k !== undefined && k !== false) el.append(k instanceof Node ? k : haltZusammen(String(k)));
   }
 }
 

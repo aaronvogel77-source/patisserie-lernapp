@@ -66,7 +66,9 @@ export interface Fehlerbild extends Uebersetzbar {
   rettbar: boolean; rettung: string; vorbeugung: string; lektionen: string[]; quellen: string[];
 }
 export interface Praxisaufgabe extends Uebersetzbar {
-  id: string; stufe: Stufe; lernziel: string; titel: string; ziel: string; rezept: string;
+  id: string; stufe: Stufe; lernziel: string; titel: string; ziel: string;
+  /** Ein Rezept in «rezept», mehrere in «rezepte»; die Ansicht zeigt beide zusammen */
+  rezept: string; rezepte: string[];
   mise_en_place: string[]; zeitplan: { taetigkeit: string; minuten: number | null }[];
   checkliste: string[]; kriterien: string[]; quellen: string[];
 }
@@ -82,7 +84,13 @@ export interface Kapitel extends Uebersetzbar {
   lektionen: Lektion[]; rezepte: Rezept[]; fehler: Fehlerbild[]; praxis: Praxisaufgabe[]; quiz: Quizfrage[]; karten: Karte[];
 }
 
-export interface Quelle { id: string; text: string; links: string[]; rechte: string; freigegeben: boolean }
+export interface Quelle {
+  id: string; text: string; links: string[]; rechte: string; freigegeben: boolean;
+  /** Wortlaut der verlangten Namensnennung, immer im Original */
+  nennung: string;
+  /** Nur in der englischen Fassung: Felder, die noch deutsch dastehen */
+  deutsch?: ('text' | 'rechte')[];
+}
 export interface Video { id: string; titel: string; kanal: string; sprache: string; dauer: string; youtube: string }
 
 export interface VerzeichnisEintrag { titel: string; kapitel: string | null }

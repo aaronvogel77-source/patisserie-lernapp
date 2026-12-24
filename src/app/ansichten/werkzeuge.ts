@@ -2,7 +2,7 @@ import { exportiere, leseExport } from '../../fortschritt/modell.ts';
 import { sprache, t, type Sprache } from '../../sprache/index.ts';
 import { allergen, fortschritt, inhalt, knopf, merke, speicher, wegVon, type Ansicht } from '../bausteine.ts';
 import { ausHtml, h, ohneFormat, type Kind } from '../dom.ts';
-import { suche, suchwoerter, vereinfache, type SuchEintrag } from '../suche.ts';
+import { suche, suchmuster, suchwoerter, vereinfache, type SuchEintrag } from '../suche.ts';
 
 const verzeichnisse = new Map<Sprache, SuchEintrag[]>();
 function suchIndex(): SuchEintrag[] {
@@ -30,18 +30,12 @@ function suchIndex(): SuchEintrag[] {
 
 function markiere(text: string, woerter: string[]): Kind[] {
   const einfach = vereinfache(text);
+  const alle = new RegExp([...woerter].sort((a, b) => b.length - a.length).map((w) => suchmuster(w).source).join('|'), 'g');
   const teile: Kind[] = [];
   let i = 0;
-  while (i < text.length) {
-    let von = -1;
-    let laenge = 0;
-    for (const w of woerter) {
-      const s = einfach.indexOf(w, i);
-      if (s >= 0 && (von < 0 || s < von || (s === von && w.length > laenge))) { von = s; laenge = w.length; }
-    }
-    if (von < 0) break;
-    teile.push(text.slice(i, von), h('mark', {}, text.slice(von, von + laenge)));
-    i = von + laenge;
+  for (const fund of woerter.length ? einfach.matchAll(alle) : []) {
+    teile.push(text.slice(i, fund.index), h('mark', {}, text.slice(fund.index, fund.index + fund[0].length)));
+    i = fund.index + fund[0].length;
   }
   teile.push(text.slice(i));
   return teile;

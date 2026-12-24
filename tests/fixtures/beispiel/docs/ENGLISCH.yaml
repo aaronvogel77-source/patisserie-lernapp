@@ -1,0 +1,15 @@
+# Testdaten
+bereits_englisch: [Testartikel]
+texte:
+  - de: Testquelle Eins, Testverlag
+    en: Test source one, test publisher
+  - de: Testquelle Gelatine
+    en: Test source on gelatine
+  - de: CC BY 4.0, Testrechte
+    en: CC BY 4.0, test rights
+  - de: Testlizenz
+    en: Test licence
+  - de: CC BY 4.0
+    en: CC BY 4.0
+  - de: Deutsch
+    en: German

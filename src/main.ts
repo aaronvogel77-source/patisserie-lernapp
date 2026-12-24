@@ -1,5 +1,5 @@
 import type { Stufe } from './inhalt/typen.ts';
-import { kapitelAnsicht, lektionAnsicht, quellenAnsicht, rezeptAnsicht, verzeichnis } from './app/ansichten/buch.ts';
+import { kapitelAnsicht, lektionAnsicht, lizenzAnsicht, quellenAnsicht, rezeptAnsicht, verzeichnis } from './app/ansichten/buch.ts';
 import { fehlerAnsicht, kartenAnsicht, praxisAnsicht, quizAnsicht, wiederholenAnsicht } from './app/ansichten/ueben.ts';
 import { fortschrittAnsicht, suchAnsicht } from './app/ansichten/werkzeuge.ts';
 import { hinweis, inhalt, knopf, neueSeite, speicher, wechsleSprache, type Ansicht } from './app/bausteine.ts';
@@ -25,6 +25,7 @@ function waehle(adresse: string): Ansicht {
   const [pfad = '', parameter = ''] = adresse.replace(/^#\/?/, '').split('?');
   const [seite = '', id, art, teil] = pfad.split('/');
   if (seite === '') return verzeichnis();
+  if (seite === 'lizenzen') return lizenzAnsicht();
   if (seite === 'karten') return wiederholenAnsicht();
   if (seite === 'suche') return suchAnsicht(new URLSearchParams(parameter).get('q') ?? '');
   if (seite === 'fortschritt') return fortschrittAnsicht();
@@ -52,9 +53,10 @@ function fuelle(): Ansicht {
   haenge(main, ansicht.elemente);
   document.title = `${ansicht.titel} – ${t.app}`;
   const seite = `#/${location.hash.replace(/^#\/?/, '').split(/[/?]/)[0]}`;
+  const unterInhalt = seite === '#/kapitel' || seite === '#/lizenzen';
   for (const a of document.querySelectorAll('.app-nav a')) {
-    const aktiv = a.getAttribute('href') === (seite === '#/kapitel' ? '#/' : seite);
-    if (aktiv) a.setAttribute('aria-current', seite === '#/kapitel' ? 'true' : 'page');
+    const aktiv = a.getAttribute('href') === (unterInhalt ? '#/' : seite);
+    if (aktiv) a.setAttribute('aria-current', unterInhalt ? 'true' : 'page');
     else a.removeAttribute('aria-current');
   }
   return ansicht;
