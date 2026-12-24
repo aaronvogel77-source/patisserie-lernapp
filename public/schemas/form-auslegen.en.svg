@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 404" width="400" height="404" lang="en" role="img" aria-labelledby="t d">
 <title id="t">Lining a ring with pastry</title>
-<desc id="d">Cross-section of a ring, 8 cm in diameter and 2 cm high, pastry 3 mm thick. The pastry sinks loosely right into the corner. Stretched pastry is wrong: it does not reach the corner and springs back in the oven.</desc>
+<desc id="d">Cross-section of a ring, 8 cm in diameter and 2 cm high, pastry 3 mm thick, edge trimmed flush. The pastry sinks loosely right into the corner. Stretched pastry is wrong: it does not reach the corner and springs back in the oven.</desc>
 <style>
 .s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
@@ -27,7 +27,7 @@
 <text class="s-text" x="358" y="91">2 cm</text>
 <text class="s-text" x="180" y="84" text-anchor="middle">Pastry 3 mm</text>
 <path class="s-zeiger" d="M180 90V112"/>
-<text class="s-text" x="20" y="144">Ring on a tray with baking paper</text>
+<text class="s-text" x="20" y="144">Ring on a tray, edge trimmed flush</text>
 <path class="s-raster" d="M16 162H384"/>
 <text class="s-text-stark" x="16" y="186" style="fill:#1d5c43">Right</text>
 <rect x="24" y="200" width="12" height="112" rx="0" fill="#aeb6bc" stroke="#20262b" stroke-width="1.5"/>

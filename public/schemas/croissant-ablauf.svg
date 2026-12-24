@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480" lang="de" role="img" aria-labelledby="t d">
 <title id="t">Ablauf und Temperaturen beim Croissant</title>
-<desc id="d">Zeitstrahl von oben nach unten. Kneten: Teig 22 bis 24 °C. Über Nacht kühlen: 12 bis 14 Stunden bei 2 bis 4 °C. Butter einschlagen: Teig 2 bis 4 °C, Butter 13 bis 15 °C. Tourieren: dazwischen 20 bis 30 Minuten kühlen. Ausrollen, schneiden, formen. Garen: 2 bis 3 Stunden bei 26 bis 27 °C. Backen: Heissluft 210 °C, 12 bis 15 Minuten.</desc>
+<desc id="d">Zeitstrahl von oben nach unten. Kneten: Teig 22 bis 24 °C. Über Nacht kühlen: 12 bis 14 Stunden bei 2 bis 4 °C. Butter einschlagen: Teig 2 bis 4 °C, Butter 13 bis 15 °C. Tourieren: dazwischen 20 bis 30 Minuten kühlen. Ausrollen, schneiden, formen. Garen: 2 bis 3 Stunden bei 26 bis 27 °C. Backen: Heissluft 210 °C, ab 10 Minuten prüfen.</desc>
 <style>
 .s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
@@ -50,5 +50,5 @@
 <text class="s-text-stark" x="88" y="447" text-anchor="middle">7</text>
 <text class="s-text" x="66" y="447" text-anchor="end">heiss</text>
 <text class="s-text-stark" x="114" y="439">Backen</text>
-<text class="s-text" x="114" y="459">Heissluft 210 °C, 12 bis 15 min</text>
+<text class="s-text" x="114" y="459">Heissluft 210 °C, ab 10 min prüfen</text>
 </svg>

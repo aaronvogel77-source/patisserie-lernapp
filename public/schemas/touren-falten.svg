@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 516" width="400" height="516" lang="de" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 536" width="400" height="536" lang="de" role="img" aria-labelledby="t d">
 <title id="t">Einfache und doppelte Tour</title>
-<desc id="d">Einfache Tour: Rechteck in drei Teile, ein Drittel zur Mitte, das andere darüber, ergibt 3 Lagen. Doppelte Tour: beide Enden zur Mitte, dann wie ein Buch schliessen, ergibt 4 Lagen. Nach dem Kühlen um 90 Grad drehen. Vier einfache Touren: 3 mal 3 mal 3 mal 3 gleich 81 Fettschichten.</desc>
+<desc id="d">Einfache Tour: Rechteck in drei Teile, ein Drittel zur Mitte, das andere darüber, ergibt 3 Lagen. Doppelte Tour: beide Enden zur Mitte, dann wie ein Buch schliessen, ergibt 4 Lagen. Nach dem Kühlen um 90 Grad drehen. Vier einfache Touren: 3 mal 3 mal 3 mal 3 gleich 81 Fettschichten bei Butter innen.</desc>
 <style>
 .s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
@@ -14,7 +14,7 @@
 .s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
 .s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
 </style>
-<rect width="400" height="516" fill="#fff"/>
+<rect width="400" height="536" fill="#fff"/>
 <text class="s-text-stark" x="16" y="24">Einfache Tour</text>
 <rect x="16" y="60" width="228" height="46" rx="2" fill="#e9e4da" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
 <path class="s-kontur" d="M92 60V106" stroke-dasharray="4 5" style="stroke-width:1.5"/>
@@ -55,4 +55,5 @@
 <path class="s-raster" d="M16 454H384"/>
 <text class="s-text-stark" x="16" y="478">4 einfache Touren</text>
 <text class="s-text" x="16" y="502">3 × 3 × 3 × 3 = 81 Fettschichten</text>
+<text class="s-text" x="16" y="521">bei Butter innen</text>
 </svg>

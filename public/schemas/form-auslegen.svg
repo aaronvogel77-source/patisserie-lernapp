@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 404" width="400" height="404" lang="de" role="img" aria-labelledby="t d">
 <title id="t">Ring mit Teig auslegen</title>
-<desc id="d">Ring im Schnitt, 8 cm Durchmesser und 2 cm hoch, Teig 3 mm dick. Der Teig sinkt locker bis in die Ecke. Falsch ist gezogener Teig: Er liegt nicht in der Ecke an und schnellt im Ofen zurück.</desc>
+<desc id="d">Ring im Schnitt, 8 cm Durchmesser und 2 cm hoch, Teig 3 mm dick, Rand bündig geschnitten. Der Teig sinkt locker bis in die Ecke. Falsch ist gezogener Teig: Er liegt nicht in der Ecke an und schnellt im Ofen zurück.</desc>
 <style>
 .s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
@@ -27,7 +27,7 @@
 <text class="s-text" x="358" y="91">2 cm</text>
 <text class="s-text" x="180" y="84" text-anchor="middle">Teig 3 mm</text>
 <path class="s-zeiger" d="M180 90V112"/>
-<text class="s-text" x="20" y="144">Ring auf Blech mit Backpapier</text>
+<text class="s-text" x="20" y="144">Ring auf Blech, Rand bündig geschnitten</text>
 <path class="s-raster" d="M16 162H384"/>
 <text class="s-text-stark" x="16" y="186" style="fill:#1d5c43">Richtig</text>
 <rect x="24" y="200" width="12" height="112" rx="0" fill="#aeb6bc" stroke="#20262b" stroke-width="1.5"/>
