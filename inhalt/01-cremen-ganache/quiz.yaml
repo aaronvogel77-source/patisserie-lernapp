@@ -1,0 +1,1006 @@
+- id: zutat-rahm-wasser
+  stufe: 1
+  lernziel: zutaten-erklaeren
+  frage: >-
+    Ein Teammitglied gibt mehr Rahm in eine Ganache und erwartet nur mehr Cremigkeit. Was geschieht noch?
+  antworten:
+    - text: >-
+        Mit dem Rahm kommt mehr Wasser in die Masse, sie wird weicher und weniger haltbar.
+      richtig: ja
+      begruendung: >-
+        Rahm besteht zum grösseren Teil aus Wasser [Q7]. Mehr Rahm verändert darum Stand und Haltbarkeit.
+    - text: >-
+        Mit dem Rahm kommt vor allem Fett in die Masse, sie wird kalt fester und länger haltbar.
+      richtig: nein
+      begruendung: >-
+        Rahm fühlt sich fettig an, enthält aber mehr Wasser als Fett [Q7].
+    - text: >-
+        Der Rahm verändert nur den Geschmack, Stand und Haltbarkeit der Masse bleiben dabei gleich.
+      richtig: nein
+      begruendung: >-
+        Rahm bringt Wasser und Milchfett mit. Beides verändert die Struktur.
+  quellen: [Q7]
+- id: zutat-eigelb-aufgabe
+  stufe: 1
+  lernziel: zutaten-erklaeren
+  frage: >-
+    Du lässt in einer Creme aus Milch, Rahm, Eigelb und Zucker das Eigelb weg. Welche zwei Aufgaben fallen damit aus?
+  antworten:
+    - text: >-
+        Es bindet nicht mehr beim Erhitzen, und es hilft nicht mehr, Fett und Wasser zu verbinden.
+      richtig: ja
+      begruendung: >-
+        Eiweissstoffe binden in der Hitze. Lecithin und Eiweissstoffe halten Fett und Wasser zusammen [Q2, Q7].
+    - text: >-
+        Es bildet kein Netz mehr in der Kälte, und es schliesst beim Schlagen keine Luft mehr ein.
+      richtig: nein
+      begruendung: >-
+        Das Netz in der Kälte bildet Gelatine. Luft hält in unseren Cremen der geschlagene Rahm.
+    - text: >-
+        Es liefert keine fettfreie Kakaotrockenmasse mehr, und es senkt den Zuckergehalt nicht mehr.
+      richtig: nein
+      begruendung: >-
+        Fettfreie Kakaotrockenmasse kommt aus der Couverture, nicht aus dem Eigelb.
+  quellen: [Q2, Q7]
+- id: zutat-couverture-tausch
+  stufe: 1
+  lernziel: zutaten-erklaeren
+  frage: >-
+    Deine Couverture ist ausverkauft. Eine andere trägt dieselbe Prozentzahl. Was tust du vor dem Tausch?
+  antworten:
+    - text: >-
+        Ich vergleiche den Anteil Kakaobutter auf den Datenblättern beider Couverturen.
+      richtig: ja
+      begruendung: >-
+        Zwei Couverturen mit gleicher Prozentzahl können verschieden viel Kakaobutter enthalten [Q2]. Das ändert den Stand.
+    - text: >-
+        Nichts, denn gleiche Prozentzahl heisst gleiche Zusammensetzung.
+      richtig: nein
+      begruendung: >-
+        Die Prozentzahl fasst Kakaobutter und fettfreie Kakaotrockenmasse zusammen. Die Aufteilung kann verschieden sein.
+    - text: >-
+        Ich plane mehr Rahm ein, denn jede neue Couverture ist härter.
+      richtig: nein
+      begruendung: >-
+        Ob sie härter wird, weisst du ohne Datenblatt nicht. Mehr Rahm macht jede Ganache weicher.
+  quellen: [Q2]
+- id: staerke-heisse-milch
+  stufe: 1
+  lernziel: staerke-verstehen
+  frage: >-
+    Du streust Maisstärke direkt in heisse Milch. Was passiert?
+  antworten:
+    - text: >-
+        Es gibt Klumpen: aussen verkleistert die Stärke, innen bleibt das Pulver trocken.
+      richtig: ja
+      begruendung: >-
+        Die äusserste Schicht bindet sofort und schliesst das trockene Pulver ein. Darum verteilst du die Stärke zuerst in Zucker oder kalter Flüssigkeit [Q1].
+    - text: >-
+        Die Stärke verteilt sich besonders fein, weil die Milch schon heiss genug zum Binden ist.
+      richtig: nein
+      begruendung: >-
+        Gerade weil die Milch heiss ist, bindet die äussere Schicht zu früh.
+    - text: >-
+        Die Stärke sinkt ab und bleibt unverändert, bis die Milch wieder abgekühlt ist.
+      richtig: nein
+      begruendung: >-
+        Absinken gilt für kalte Milch. In heisser Milch quellen die Körner sofort.
+  quellen: [Q1]
+- id: staerke-heiss-weich
+  stufe: 1
+  lernziel: staerke-verstehen
+  frage: >-
+    Die Crème pâtissière ist fertig gekocht, aber noch fliessend. Ein Lernender will mehr Stärke zugeben. Was sagst du?
+  antworten:
+    - text: >-
+        Warte ab. Die Stärke bildet beim Abkühlen ein Netz, das Stand gibt.
+      richtig: ja
+      begruendung: >-
+        Beim Abkühlen lagern sich die Ketten der Stärke zu einem Netz zusammen. So entsteht das Gel [Q5e].
+    - text: >-
+        Gib Stärke nach. Was heiss fliesst, bleibt auch kalt flüssig.
+      richtig: nein
+      begruendung: >-
+        Die Creme ist heiss noch fliessend und kalt schnittfest. Trockene Stärke würde zudem klumpen.
+    - text: >-
+        Koch sie viel länger. Nur so wird sie später fest.
+      richtig: nein
+      begruendung: >-
+        Der Stand kommt vom Stärkenetz. Zu lange Hitze macht die Creme wieder dünn [Q1].
+  quellen: [Q1, Q5e]
+- id: staerke-mehr-zucker
+  stufe: 1
+  lernziel: staerke-verstehen
+  frage: >-
+    Jemand verdoppelt den Zucker in der Crème pâtissière und ändert sonst nichts. Womit musst du rechnen?
+  antworten:
+    - text: >-
+        Sie braucht mehr Hitze zum Binden und kann dünn und matt bleiben.
+      richtig: ja
+      begruendung: >-
+        Zucker hebt die Temperatur, bei der Stärke bindet [Q5c]. Zu viel Zucker hindert die Körner am Quellen [Q2].
+    - text: >-
+        Sie bindet schon bei tieferer Temperatur und wird dadurch viel fester.
+      richtig: nein
+      begruendung: >-
+        Zucker verschiebt die Verkleisterung nach oben, nicht nach unten [Q5c].
+    - text: >-
+        Sie wird süsser, aber Bindung und Konsistenz bleiben genau gleich.
+      richtig: nein
+      begruendung: >-
+        Zucker bindet Wasser und greift damit in die Bindung der Stärke ein.
+  quellen: [Q2, Q5c]
+- id: ei-zu-heiss
+  stufe: 1
+  lernziel: eigerinnung-steuern
+  frage: >-
+    Deine Crème anglaise zeigt 90 °C und fühlt sich griesig an. Was machst du?
+  antworten:
+    - text: >-
+        Ich setze sie neu an. Geronnenes Eigelb lässt sich nicht zurückholen.
+      richtig: ja
+      begruendung: >-
+        Bei 88 bis 90 °C beginnt die Mischung zu gerinnen [Q1]. Das lässt sich nicht zurücknehmen.
+    - text: >-
+        Ich mixe sie glatt. Danach ist sie in Aussehen und Geschmack wieder einwandfrei.
+      richtig: nein
+      begruendung: >-
+        Mixen macht sie nur für das Auge glatt. Der Geschmack nach gekochtem Ei bleibt [Q7].
+    - text: >-
+        Ich kühle sie im Eisbad. Dabei lösen sich die festen Flocken wieder auf.
+      richtig: nein
+      begruendung: >-
+        Kälte stoppt das Garen, macht geronnenes Eiweiss aber nicht wieder flüssig.
+  quellen: [Q1, Q7]
+- id: ei-sofort-passieren
+  stufe: 1
+  lernziel: eigerinnung-steuern
+  frage: >-
+    Die Crème anglaise hat 82 °C erreicht. Du stellst die Pfanne neben den Herd und beantwortest zuerst eine Frage. Was ist das Risiko?
+  antworten:
+    - text: >-
+        Die Creme gart weiter, weil die Pfanne Hitze speichert, und kann gerinnen.
+      richtig: ja
+      begruendung: >-
+        Zwischen dicker Creme und Gerinnung liegen nur wenige Grad [Q1]. Darum passierst du sofort in ein kühles Gefäss.
+    - text: >-
+        Die Creme bindet nicht zu Ende und bleibt auch nach dem Kühlen dünn.
+      richtig: nein
+      begruendung: >-
+        Bei 82 °C hat die Mischung bereits gedickt [Q1]. Das Problem ist die Hitze der Pfanne.
+    - text: >-
+        Es gibt keines, denn neben dem Herd kann die Temperatur nicht mehr steigen.
+      richtig: nein
+      begruendung: >-
+        Der heisse Boden gibt weiter Hitze ab, auch ohne Herd.
+  quellen: [Q1]
+- id: ei-angleichen
+  stufe: 1
+  lernziel: eigerinnung-steuern
+  frage: >-
+    Warum giesst du zuerst nur einen Teil der heissen Milch unter Rühren zum Eigelb?
+  antworten:
+    - text: >-
+        Damit sich das Eigelb langsam erwärmt und nicht stockt
+      richtig: ja
+      begruendung: >-
+        Dieser Schritt heisst Angleichen [Q1, Q7]. Danach kommt die Masse zurück in die Pfanne.
+    - text: >-
+        Damit das Eigelb sofort gerinnt und so die Creme bindet
+      richtig: nein
+      begruendung: >-
+        Geronnenes Eigelb bildet Flocken. Binden soll es fein verteilt und durch sanfte Hitze.
+    - text: >-
+        Damit die Milch danach nicht mehr auf den Herd muss
+      richtig: nein
+      begruendung: >-
+        Die Creme kommt danach zurück in die Pfanne und wird weiter erhitzt.
+  quellen: [Q1, Q7]
+- id: emulsion-fett-am-rand
+  stufe: 1
+  lernziel: emulsion-verstehen
+  frage: >-
+    Eine Ganache aus einem bewährten Rezept glänzt nicht mehr, und am Rand steht Fett. Was hilft zuerst?
+  antworten:
+    - text: >-
+        In den mittleren Temperaturbereich bringen und nochmals mixen
+      richtig: ja
+      begruendung: >-
+        Die Emulsion hat sich getrennt. Bei passender Temperatur zerteilt der Stabmixer das Fett wieder in feine Tröpfchen [Q7].
+    - text: >-
+        Abdecken und kühl stellen, denn Fett am Rand gehört zu einer guten Ganache
+      richtig: nein
+      begruendung: >-
+        Eine gute Emulsion glänzt und ist glatt. Fett am Rand zeigt eine Trennung.
+    - text: >-
+        Kräftig aufkochen, bis das Fett wieder im Wasser verschwindet
+      richtig: nein
+      begruendung: >-
+        In grosser Hitze treffen sich die Tröpfchen öfter und fliessen zusammen [Q7]. Das verschlimmert die Trennung.
+  quellen: [Q7]
+- id: emulsion-mixen-hilft-nicht
+  stufe: 1
+  lernziel: emulsion-verstehen
+  frage: >-
+    Du hast eine getrennte Masse bei passender Temperatur lange gemixt. Sie trennt sich immer wieder. Was prüfst du als Nächstes?
+  antworten:
+    - text: >-
+        Das Verhältnis von Fett und Wasser, denn es muss zueinander passen
+      richtig: ja
+      begruendung: >-
+        Stimmt das Verhältnis nicht, hilft auch langes Mixen nichts [Q7]. Dann muss das Rezept geändert werden.
+    - text: >-
+        Die Drehzahl des Stabmixers, denn mehr Kraft löst dieses Problem
+      richtig: nein
+      begruendung: >-
+        Kräftiges Mixen ist nur eine von mehreren Bedingungen. Ein unausgewogenes Rezept gleicht es nicht aus.
+    - text: >-
+        Die Dauer des Mixens, denn jede Masse verbindet sich irgendwann
+      richtig: nein
+      begruendung: >-
+        Mehr Zeit ändert nichts daran, wie viel Fett und Wasser die Masse enthält [Q7].
+  quellen: [Q7]
+- id: emulsion-mixer-luft
+  stufe: 1
+  lernziel: emulsion-verstehen
+  frage: >-
+    Du bewegst den laufenden Stabmixer auf und ab bis über die Oberfläche der heissen Ganache. Was ist die Folge?
+  antworten:
+    - text: >-
+        Er zieht Luft ein, und heisse Masse kann herausspritzen.
+      richtig: ja
+      begruendung: >-
+        Halte ihn ganz unten und bewege ihn kaum. Zuerst eintauchen, dann einschalten, vor dem Herausziehen ausschalten.
+    - text: >-
+        Er kühlt die Masse, und das Fett bildet schon im Becher ein festes Netz.
+      richtig: nein
+      begruendung: >-
+        Der Stabmixer erwärmt die Masse eher. Die Kristalle bilden sich beim ruhigen Auskühlen.
+    - text: >-
+        Er verteilt das Fett feiner als am Boden, und die Ganache glänzt stärker.
+      richtig: nein
+      begruendung: >-
+        Fein zerteilt er das Fett, wenn er ganz eingetaucht ist. Luftblasen stören die Struktur.
+- id: rahm-zum-unterheben
+  stufe: 1
+  lernziel: rahm-aufschlagen
+  frage: >-
+    Du hast den Rahm für eine Mousse fest geschlagen, die Spitze steht. Was passiert wahrscheinlich beim Unterheben?
+  antworten:
+    - text: >-
+        Er wird körnig, und die Mousse verliert Volumen.
+      richtig: ja
+      begruendung: >-
+        Unterheben bearbeitet den Rahm weiter. Darum verlangen die Profirezepte weich geschlagenen Rahm [Q6, Q7].
+    - text: >-
+        Er bleibt stabil, und die Mousse gewinnt mehr Volumen.
+      richtig: nein
+      begruendung: >-
+        Fester Rahm hat kaum noch Reserve. Weitere Bewegung kann ihn überschlagen.
+    - text: >-
+        Er wird flüssig, und die Mousse wird dünn.
+      richtig: nein
+      begruendung: >-
+        Zu viel Bearbeitung macht Rahm körnig und trennt am Ende das Fett ab.
+  quellen: [Q6, Q7]
+- id: rahm-warme-kueche
+  stufe: 1
+  lernziel: rahm-aufschlagen
+  frage: >-
+    Rahm mit 35 % Fett ist in der heissen Küche warm geworden. Beim Schlagen wird er nicht fest. Warum?
+  antworten:
+    - text: >-
+        Das Fett ist in der Wärme zu weich geworden und stützt die Luftblasen nicht.
+      richtig: ja
+      begruendung: >-
+        Mindestens 40 % des Fetts sollten fest sein [Q5f]. Weiches Fett lässt den Schaum zusammenfallen [Q7].
+    - text: >-
+        Der Fettgehalt ist zu tief und müsste für einen Schaum höher sein.
+      richtig: nein
+      begruendung: >-
+        Mindestens 30 % Fett sind nötig [Q5f]. Mit 35 % ist genug da.
+    - text: >-
+        Die Eiweissstoffe sind geronnen und nehmen keine Luft mehr auf.
+      richtig: nein
+      begruendung: >-
+        Entscheidend ist hier das Fett: Es muss zum Teil fest sein [Q7].
+  quellen: [Q5f, Q7]
+- id: rahm-koernig-retten
+  stufe: 1
+  lernziel: rahm-aufschlagen
+  frage: >-
+    Der Schlagrahm ist gerade leicht körnig geworden. Butter siehst du noch keine. Was versuchst du?
+  antworten:
+    - text: >-
+        Von Hand flüssigen, kalten Rahm in kleinen Mengen einrühren
+      richtig: ja
+      begruendung: >-
+        Das hilft oft, solange noch keine Butter da ist. Diese Rettung ist Erfahrung ohne Quelle.
+    - text: >-
+        Auf höchster Stufe weiterschlagen, bis die Körnchen verschwinden
+      richtig: nein
+      begruendung: >-
+        Weiteres Schlagen trennt das Fett ganz ab, und es entsteht Butter [Q2].
+    - text: >-
+        Den Rahm kurz erwärmen und sofort wieder schlagen
+      richtig: nein
+      begruendung: >-
+        Warmes Fett ist weich und stützt keine Luftblasen.
+  quellen: [Q2]
+- id: patissiere-erste-blase
+  stufe: 1
+  lernziel: creme-patissiere-kochen
+  frage: >-
+    Die Crème pâtissière wird dick, die erste Blase steigt auf. Jemand nimmt sie sofort vom Herd. Was fehlt?
+  antworten:
+    - text: >-
+        Das kurze Weiterkochen unter Rühren, damit die Stärke fertig bindet
+      richtig: ja
+      begruendung: >-
+        Maisstärke bindet erst beim Siedepunkt vollständig [Q2]. Köcheln nimmt ihr auch den Stärkegeschmack [Q1].
+    - text: >-
+        Nichts, denn jede weitere Hitze lässt das Eigelb wie bei der Crème anglaise gerinnen
+      richtig: nein
+      begruendung: >-
+        Die Grenze der Crème anglaise gilt für Cremen ohne Stärke. Diese Creme wird gekocht.
+    - text: >-
+        Eine möglichst lange Kochzeit, denn Maisstärke wird mit jeder Minute fester
+      richtig: nein
+      begruendung: >-
+        Zu lange Hitze macht eine Maisstärkecreme wieder dünn [Q1].
+  quellen: [Q1, Q2]
+- id: patissiere-folie
+  stufe: 1
+  lernziel: creme-patissiere-kochen
+  frage: >-
+    Du spannst die Folie über den Rand des Blechs, statt sie direkt auf die Creme zu legen. Was findest du später?
+  antworten:
+    - text: >-
+        Eine angetrocknete Haut, weil Luft an die Oberfläche kam
+      richtig: ja
+      begruendung: >-
+        Zwischen Folie und Creme war Luft. Folie direkt auf der Oberfläche verhindert die Haut [Q7].
+    - text: >-
+        Eine flüssige Creme, weil die Stärke nicht band
+      richtig: nein
+      begruendung: >-
+        Die Stärke hat schon beim Kochen gebunden. Die Folie schützt nur die Oberfläche.
+    - text: >-
+        Eine glattere Creme, weil Luft die Oberfläche geschmeidig hält
+      richtig: nein
+      begruendung: >-
+        Luft trocknet die Oberfläche aus.
+  quellen: [Q7]
+- id: patissiere-eigelb-voraus
+  stufe: 1
+  lernziel: creme-patissiere-kochen
+  frage: >-
+    Um Zeit zu sparen, verrührst du Eigelb und Zucker lange im Voraus. Was riskierst du?
+  antworten:
+    - text: >-
+        Feste Körnchen, weil der Zucker dem Eigelb Wasser entzieht
+      richtig: ja
+      begruendung: >-
+        Darum kommt das Eigelb erst dazu, wenn die Milch heiss ist. Auch eine Profiküche rät vom Vorbereiten ab [Q7].
+    - text: >-
+        Eine zu dünne Creme, weil der Zucker beim Warten verschwindet
+      richtig: nein
+      begruendung: >-
+        Der Zucker bleibt in der Mischung. Er zieht aber Wasser aus dem Eigelb.
+    - text: >-
+        Nichts, solange Eigelb und Zucker im richtigen Verhältnis stehen
+      richtig: nein
+      begruendung: >-
+        Das Verhältnis schützt nicht. Entscheidend ist, wie lange die Mischung steht.
+  quellen: [Q7]
+- id: patissiere-abkuehlen
+  stufe: 1
+  lernziel: creme-patissiere-kochen
+  frage: >-
+    Du hast eine grosse Menge Creme gekocht und keinen Schockkühler. Wie kühlst du sie?
+  antworten:
+    - text: >-
+        Flach auf mehrere Bleche verteilen, abdecken und die Temperatur messen
+      richtig: ja
+      begruendung: >-
+        Die Schicht soll höchstens 6 cm hoch sein. Den Bereich von 50 bis 10 °C muss die Creme in höchstens 2 Stunden durchlaufen [Q10].
+    - text: >-
+        Im tiefen Kessel zugedeckt in den Kühlraum stellen und am Abend prüfen
+      richtig: nein
+      begruendung: >-
+        In einem tiefen Kessel kühlt die Mitte zu langsam. Die Grenze von 2 Stunden ist so kaum einzuhalten [Q10].
+    - text: >-
+        Zuerst in der Küche auf Raumtemperatur auskühlen lassen, dann kühl stellen
+      richtig: nein
+      begruendung: >-
+        So bleibt die Creme lange im heiklen Bereich zwischen 50 und 10 °C [Q10].
+  quellen: [Q10]
+- id: patissiere-stehen-gelassen
+  stufe: 1
+  lernziel: creme-patissiere-kochen
+  frage: >-
+    Eine Schüssel Crème pâtissière steht seit mehr als 3 Stunden ungekühlt auf dem Tisch. Sie sieht gut aus. Was machst du?
+  antworten:
+    - text: >-
+        Entsorgen, denn die Zeit ohne Kühlung war zu lang
+      richtig: ja
+      begruendung: >-
+        Leicht verderbliche Ware wird nach 3 Stunden ohne Kühlung entsorgt. Das gilt auch für Mise en place [Q10].
+    - text: >-
+        Sofort kühlen und noch am selben Tag verwenden
+      richtig: nein
+      begruendung: >-
+        Nachträgliches Kühlen macht die lange Zeit in der Wärme nicht ungeschehen. Die Creme gehört entsorgt [Q10].
+    - text: >-
+        Probieren und nur bei fremdem Geschmack entsorgen
+      richtig: nein
+      begruendung: >-
+        Krankheitserreger schmeckst du nicht. Entscheidend sind Zeit und Temperatur [Q10].
+  quellen: [Q10]
+- id: ganache-ungeschmolzene-stuecke
+  stufe: 1
+  lernziel: ganache-herstellen
+  frage: >-
+    Nach dem Rühren liegen noch Couverturestücke in der Ganache. Was machst du?
+  antworten:
+    - text: >-
+        Im Wasserbad kurz und sanft erwärmen, trocken halten und nochmals mixen
+      richtig: ja
+      begruendung: >-
+        So schmelzen die Reste, ohne dass die Masse zu heiss wird. Achte darauf, dass kein Wasser hineinkommt.
+    - text: >-
+        Heisses Wasser hineingiessen und alles glatt rühren
+      richtig: nein
+      begruendung: >-
+        Zusätzliches Wasser verändert das Rezept. Schmelzende Couverture kann davon klumpen.
+    - text: >-
+        Stehen lassen, bis die Stücke von selbst schmelzen
+      richtig: nein
+      begruendung: >-
+        Beim Auskühlen fehlt die Wärme. Die Stücke bleiben in der Ganache.
+- id: ganache-mitte-fleckig
+  stufe: 1
+  lernziel: ganache-herstellen
+  frage: >-
+    Du beginnst, eine frische Ganache von der Mitte aus zu rühren. Sie wird fleckig und zäh. Was tust du?
+  antworten:
+    - text: >-
+        In der Mitte ruhig weiterrühren, bis ein glänzender Kern entsteht
+      richtig: ja
+      begruendung: >-
+        Dieser Zustand ist am Anfang normal. Der Kern nimmt das übrige Fett nach und nach auf.
+    - text: >-
+        Wegwerfen und neu beginnen, denn diese Ganache ist endgültig verloren
+      richtig: nein
+      begruendung: >-
+        Fleckig und zäh ist am Anfang nur ein Zwischenzustand.
+    - text: >-
+        In den Kühlschrank stellen, damit die Flecken fest werden
+      richtig: nein
+      begruendung: >-
+        In der Kälte erstarrt das Fett, bevor es fein verteilt ist.
+- id: ganache-koernig-ursache
+  stufe: 1
+  lernziel: ganache-herstellen
+  frage: >-
+    Die einfache Ganache war heiss glatt und glänzend. Kalt ist sie körnig, Fett steht keines am Rand. Welche Ursache passt?
+  antworten:
+    - text: >-
+        Beim Auskühlen fehlten der Kakaobutter stabile Kristalle.
+      richtig: ja
+      begruendung: >-
+        Kakaobutter kann in verschiedenen Formen erstarren. Fehlt die Form Beta-V, kann die Ganache körnig werden [Q5a].
+    - text: >-
+        Die Couverture war vorher zu fein gehackt.
+      richtig: nein
+      begruendung: >-
+        Feines Hacken ist richtig. Vollständiges Schmelzen ist das Ziel.
+    - text: >-
+        Das Eigelb ist im heissen Rahm geronnen.
+      richtig: nein
+      begruendung: >-
+        Die einfache Ganache enthält kein Eigelb, nur Couverture und Rahm.
+  quellen: [Q5a]
+- id: gelatine-kalte-creme
+  stufe: 2
+  lernziel: gelatine-einsetzen
+  frage: >-
+    Du giesst flüssige Gelatine direkt in eine Creme aus dem Kühlschrank. Was siehst du?
+  antworten:
+    - text: >-
+        Fäden und Klümpchen, weil die Gelatine sofort geliert
+      richtig: ja
+      begruendung: >-
+        Gelatine von Säugetieren geliert bei etwa 20 bis 25 °C [Q5h]. Erwärme zuerst einen kleinen Teil der Creme mit der Gelatine [Q7].
+    - text: >-
+        Eine glatte Creme, weil Gelatine sich in der Kälte gut verteilt
+      richtig: nein
+      begruendung: >-
+        In der Kälte bildet Gelatine sofort ihr Netz. Verteilen lässt sie sich nur flüssig.
+    - text: >-
+        Eine dünne Creme, weil Kälte die Gelierkraft der Gelatine zerstört
+      richtig: nein
+      begruendung: >-
+        Kälte lässt das Netz entstehen. Die Gelierkraft leidet unter starker Hitze.
+  quellen: [Q5h, Q7]
+- id: gelatine-anderer-bloom
+  stufe: 2
+  lernziel: gelatine-einsetzen
+  frage: >-
+    Das Rezept verlangt Gelatine mit 200 Bloom. Im Lager liegt nur eine mit 250 Bloom. Was gilt?
+  antworten:
+    - text: >-
+        Ich rechne die Menge um und mache zuerst einen Probeansatz.
+      richtig: ja
+      begruendung: >-
+        Der Bloom-Wert misst die Stärke des Gels [Q5h]. Gleiche Menge gäbe hier ein festeres Gel.
+    - text: >-
+        Die Menge bleibt gleich. Bloom beschreibt nur die Form, also Blatt oder Pulver.
+      richtig: nein
+      begruendung: >-
+        Bloom beschreibt die Gelstärke, nicht die Form [Q5h].
+    - text: >-
+        Ich nehme mehr davon. Ein höherer Wert steht für ein schwächeres Gel.
+      richtig: nein
+      begruendung: >-
+        Umgekehrt: Ein höherer Bloom-Wert steht für ein stärkeres Gel [Q5h].
+  quellen: [Q5h]
+- id: gelatine-umrechnen
+  stufe: 2
+  lernziel: gelatine-einsetzen
+  frage: >-
+    Ein Rezept verlangt 10 g Gelatine mit 160 Bloom. Du hast eine mit 250 Bloom. Welche Menge ergibt die Faustformel mit der Wurzel?
+  antworten:
+    - text: >-
+        8 g
+      richtig: ja
+      begruendung: >-
+        160 geteilt durch 250 ergibt 0.64. Die Wurzel daraus ist 0.8, mal 10 g ergibt 8 g [Q15]. Mache danach einen Probeansatz.
+    - text: >-
+        6.4 g
+      richtig: nein
+      begruendung: >-
+        Hier fehlt die Wurzel. Bei stärkerer Gelatine kommt so zu wenig heraus.
+    - text: >-
+        12.5 g
+      richtig: nein
+      begruendung: >-
+        Hier sind die Bloom-Werte vertauscht. Stärkere Gelatine braucht weniger, nicht mehr.
+  quellen: [Q15]
+- id: gelatine-ananas
+  stufe: 2
+  lernziel: gelatine-einsetzen
+  frage: >-
+    Eine Bavaroise mit rohen Ananaswürfeln wird trotz richtiger Gelatinemenge nicht fest. Warum?
+  antworten:
+    - text: >-
+        Ein Enzym der rohen Ananas zerschneidet die Gelatine.
+      richtig: ja
+      begruendung: >-
+        Das Enzym heisst Bromelain [Q5i]. Mische rohe Ananas darum nicht in ein Gelatinedessert.
+    - text: >-
+        Die Ananas bringt zu viel Fett in die Masse.
+      richtig: nein
+      begruendung: >-
+        Das Problem ist nicht Fett, sondern ein Enzym.
+    - text: >-
+        Die kalte Ananas verhindert, dass Gelatine geliert.
+      richtig: nein
+      begruendung: >-
+        Kälte lässt Gelatine gelieren.
+  quellen: [Q5i]
+- id: ableiten-welche-creme
+  stufe: 2
+  lernziel: cremen-ableiten
+  frage: >-
+    Für einen Paris-Brest brauchst du hohe Rosetten, die gut stehen. Welche Creme wählst du?
+  antworten:
+    - text: >-
+        Mousseline, denn Butter wird in der Kälte fest und gibt Stand
+      richtig: ja
+      begruendung: >-
+        Mousseline ist reich und formstabil. Beide Profirezepte des Kapitels arbeiten mit aufgeschlagener Butter [Q6, Q7].
+    - text: >-
+        Diplomat, denn geschlagener Rahm gibt mehr Stand als feste Butter
+      richtig: nein
+      begruendung: >-
+        Rahm macht die Diplomat leicht und luftig. Butter macht eine Creme fester.
+    - text: >-
+        Warme Crème pâtissière, denn heiss ist das Stärkenetz am festesten
+      richtig: nein
+      begruendung: >-
+        Heiss ist die Creme noch fliessend. Das Netz entsteht beim Abkühlen.
+  quellen: [Q6, Q7]
+- id: ableiten-kalte-creme-butter
+  stufe: 2
+  lernziel: cremen-ableiten
+  frage: >-
+    Du gibst Crème pâtissière direkt aus dem Kühlschrank zur schaumigen Butter. Was passiert?
+  antworten:
+    - text: >-
+        Die Butter erstarrt zu kleinen Körnchen, und die Masse wird griesig.
+      richtig: ja
+      begruendung: >-
+        Die Butter braucht 18 bis 20 °C [Q2, Q7]. Bringe die Creme vorher auf dieselbe Temperatur.
+    - text: >-
+        Die Butter schmilzt, die Masse wird flüssig und verliert Luft.
+      richtig: nein
+      begruendung: >-
+        Das droht bei zu warmer Creme. Kälte lässt Butter erstarren.
+    - text: >-
+        Die Butter bleibt weich, die Masse nimmt sogar mehr Luft auf.
+      richtig: nein
+      begruendung: >-
+        Kalte Butter wird hart. Harte Butter nimmt kaum Luft auf.
+  quellen: [Q2, Q7]
+- id: ableiten-rahm-in-teilen
+  stufe: 2
+  lernziel: cremen-ableiten
+  frage: >-
+    Warum hebst du den Rahm in zwei Teilen unter die Diplomat und nicht auf einmal?
+  antworten:
+    - text: >-
+        Der erste Teil lockert die Creme, der zweite behält dadurch seine Luft.
+      richtig: ja
+      begruendung: >-
+        Das Beispielrezept arbeitet mit zwei Teilen [Q7]. Der zweite Teil lässt sich in der lockeren Creme schonend mischen.
+    - text: >-
+        Der erste Teil lässt die Gelatine gelieren, der zweite kommt auf das feste Netz.
+      richtig: nein
+      begruendung: >-
+        Die Gelatine darf beim Mischen noch nicht gelieren. Danach zerstört Rühren ihr Netz.
+    - text: >-
+        Der erste Teil wird zu Butter, der zweite gibt danach die Luft.
+      richtig: nein
+      begruendung: >-
+        Butter im Rahm wäre ein Fehler. Der Rahm soll weich geschlagen bleiben.
+  quellen: [Q7]
+- id: mousse-schokostueckchen
+  stufe: 2
+  lernziel: bavaroise-mousse-herstellen
+  frage: >-
+    In der fertigen Schokoladenmousse spürst du kleine Schokoladenstückchen. Vor dem Rahm war die Masse glatt gemixt. Woran lag es?
+  antworten:
+    - text: >-
+        Die Schokoladenmasse war beim Unterheben zu kalt.
+      richtig: ja
+      begruendung: >-
+        Die Kakaobutter ist am kalten Rahm sofort erstarrt [Q7]. Miss die Temperatur direkt vor dem Mischen.
+    - text: >-
+        Die Schokoladenmasse war beim Unterheben zu warm.
+      richtig: nein
+      begruendung: >-
+        Zu warme Masse lässt den Rahm Luft verlieren. Stückchen entstehen dabei nicht.
+    - text: >-
+        Die Mousse stand nach dem Einfüllen zu lange kühl.
+      richtig: nein
+      begruendung: >-
+        Beim Kühlen wird die Masse gleichmässig fest. Die Stückchen entstanden schon beim Mischen.
+  quellen: [Q7]
+- id: bavaroise-zu-warm
+  stufe: 2
+  lernziel: bavaroise-mousse-herstellen
+  frage: >-
+    Unter Zeitdruck hebst du den Rahm unter die Bavaroise-Creme, als sie noch deutlich wärmer als 28 °C ist. Was passiert?
+  antworten:
+    - text: >-
+        Das Fett im Rahm wird weich, und die eingeschlagene Luft entweicht.
+      richtig: ja
+      begruendung: >-
+        Das Beispielrezept mischt bei 28 °C [Q7]. Deutlich wärmer hält das Fett die Blasen nicht mehr, und die Masse wird flüssig.
+    - text: >-
+        Die Gelatine geliert sofort, und es bleiben Fäden.
+      richtig: nein
+      begruendung: >-
+        Das geschieht bei zu kalter Creme. In warmer Creme bleibt die Gelatine flüssig.
+    - text: >-
+        Der Rahm wird fester, und die Bavaroise gewinnt Volumen.
+      richtig: nein
+      begruendung: >-
+        Wärme macht das Fett im Rahm weich. Volumen geht verloren.
+  quellen: [Q7]
+- id: cremeux-aufschlagen
+  stufe: 2
+  lernziel: bavaroise-mousse-herstellen
+  frage: >-
+    Ein Kollege will das kalte Crémeux vor dem Dressieren luftig aufschlagen. Was sagst du?
+  antworten:
+    - text: >-
+        Rühre es nur kurz geschmeidig, sonst verliert es seinen dichten Schmelz.
+      richtig: ja
+      begruendung: >-
+        Ein Crémeux ist dicht und enthält keinen geschlagenen Rahm. Der Schaber genügt.
+    - text: >-
+        Schlage es gut auf, denn ein Crémeux erhält seinen Stand erst durch Luft.
+      richtig: nein
+      begruendung: >-
+        Der Stand kommt aus Kakaobutter und Gelatine.
+    - text: >-
+        Wärme es zuerst auf, denn nur eine flüssige Masse lässt sich dressieren.
+      richtig: nein
+      begruendung: >-
+        Wärme löst das Netz der Gelatine und nimmt dem Crémeux den Stand.
+- id: aufgeschlagen-zu-frueh
+  stufe: 2
+  lernziel: ganache-aufschlagen
+  frage: >-
+    Der Ansatz der hellen Ganache ist nach kurzer Zeit im Kühlschrank noch lauwarm. Du schlägst ihn trotzdem auf. Was erwartest du?
+  antworten:
+    - text: >-
+        Er hält kaum Luft, weil das Milchfett noch weich ist und die Blasen nicht stützt.
+      richtig: ja
+      begruendung: >-
+        Das Fett muss wieder fest werden. Darum ruht der Ansatz viele Stunden in der Kälte.
+    - text: >-
+        Er wird besonders luftig, weil weiches Fett die Blasen besser umschliesst.
+      richtig: nein
+      begruendung: >-
+        Weiches Fett stützt keine Luftblasen.
+    - text: >-
+        Er wird genauso fest, weil allein die Gelatine den Schaum trägt.
+      richtig: nein
+      begruendung: >-
+        Gelatine gibt zusätzlich Stand. Die Luftblasen stützt vor allem festes Fett.
+- id: aufgeschlagen-stopp
+  stufe: 2
+  lernziel: ganache-aufschlagen
+  frage: >-
+    Die helle Ganache zeigt klare Spuren, wirkt aber noch minimal zu weich. Du willst sie dressieren. Was machst du?
+  antworten:
+    - text: >-
+        Anhalten und sofort abfüllen, im Spritzsack wird sie fester
+      richtig: ja
+      begruendung: >-
+        Die Creme zieht nach. Hältst du früh an, bleibt sie glatt.
+    - text: >-
+        Weiterschlagen, bis sie matt und ganz steif ist
+      richtig: nein
+      begruendung: >-
+        Matt und körnig heisst überschlagen. Die Creme zieht im Spritzsack ohnehin nach.
+    - text: >-
+        Kurz erwärmen und weiterschlagen, damit das Fett mehr Luft hält
+      richtig: nein
+      begruendung: >-
+        Warmes Fett ist weich und stützt die Luftblasen nicht.
+- id: aufgeschlagen-dunkel-tauschen
+  stufe: 2
+  lernziel: ganache-aufschlagen
+  frage: >-
+    Du tauschst in der hellen aufgeschlagenen Ganache die weisse Couverture gegen gleich viel dunkle. Was ist das Problem?
+  antworten:
+    - text: >-
+        Die Ganache wird fester und kann beim Schlagen rasch körnig werden.
+      richtig: ja
+      begruendung: >-
+        Dunkle Couverture bringt fettfreie Kakaotrockenmasse mit, und die festigt die Ganache [Q5a]. Ein belegtes Rezept dafür fehlt uns.
+    - text: >-
+        Die Ganache enthält dann kein Fett mehr und lässt sich nicht aufschlagen.
+      richtig: nein
+      begruendung: >-
+        Dunkle Couverture enthält Kakaobutter. Milchfett kommt ohnehin aus Rahm und Mascarpone.
+    - text: >-
+        Es gibt kein Problem, denn nur Farbe und Geschmack der Ganache ändern sich.
+      richtig: nein
+      begruendung: >-
+        Auch die Struktur ändert sich, weil die Zusammensetzung eine andere ist.
+  quellen: [Q5a]
+- id: bilanz-wasser-hoch
+  stufe: 3
+  lernziel: ganache-bilanzieren
+  frage: >-
+    Deine Bilanz einer dunklen Rahmenganache zeigt 24 % Wasser und 20 % Zucker. In welche Richtung änderst du das Rezept?
+  antworten:
+    - text: >-
+        Weniger Rahm, dafür mehr Glucosesirup und Invertzucker
+      richtig: ja
+      begruendung: >-
+        Ziel sind höchstens rund 20 % Wasser und mindestens 30 % Zucker [Q7, Q12]. Weniger Rahm senkt das Wasser, die beiden Zucker heben den Zuckerwert.
+    - text: >-
+        Mehr Rahm, dafür weniger Couverture und weniger Glucosesirup
+      richtig: nein
+      begruendung: >-
+        Mehr Rahm bringt noch mehr Wasser. Der Zucker sinkt zusätzlich.
+    - text: >-
+        Gleiche Mengen, dafür länger kristallisieren lassen
+      richtig: nein
+      begruendung: >-
+        Kristallisieren verändert die Struktur, nicht die Zusammensetzung.
+  quellen: [Q7, Q12]
+- id: bilanz-rechnen
+  stufe: 3
+  lernziel: ganache-bilanzieren
+  frage: >-
+    Eine Ganache wiegt 1000 g und enthält 300 g Rahm mit 57.7 % Wasser. Sonst bringt keine Zutat Wasser mit. Wie hoch ist der Wasseranteil?
+  antworten:
+    - text: >-
+        Rund 17.3 %
+      richtig: ja
+      begruendung: >-
+        300 g mal 0.577 ergibt 173.1 g Wasser. Geteilt durch 1000 g sind das rund 17.3 %. Der Wert für den Rahm stammt aus [Q9].
+    - text: >-
+        Rund 30.0 %
+      richtig: nein
+      begruendung: >-
+        Das ist der Anteil des Rahms. Rahm besteht aber nicht nur aus Wasser [Q9].
+    - text: >-
+        Rund 57.7 %
+      richtig: nein
+      begruendung: >-
+        Das ist der Wasseranteil im Rahm, nicht in der ganzen Ganache [Q9].
+  quellen: [Q9]
+- id: bilanz-fette-trennen
+  stufe: 3
+  lernziel: ganache-bilanzieren
+  frage: >-
+    Zwei Ganachen haben gleich viel Gesamtfett und sind sonst gleich. Eine enthält mehr Kakaobutter, die andere mehr Milchfett. Was erwartest du bei Raumtemperatur?
+  antworten:
+    - text: >-
+        Die mit mehr Kakaobutter ist fester.
+      richtig: ja
+      begruendung: >-
+        Kakaobutter wird bei Raumtemperatur hart, Milchfett bleibt weicher. Darum rechnest du beide getrennt [Q9].
+    - text: >-
+        Die mit mehr Milchfett ist fester.
+      richtig: nein
+      begruendung: >-
+        Milchfett bleibt weicher als Kakaobutter. Zu viel davon macht die Ganache weich.
+    - text: >-
+        Beide sind genau gleich fest.
+      richtig: nein
+      begruendung: >-
+        Gleich viel Fett heisst nicht gleicher Stand. Die Art des Fetts zählt.
+  quellen: [Q9]
+- id: aw-gleiches-wasser
+  stufe: 3
+  lernziel: haltbarkeit-einschaetzen
+  frage: >-
+    Zwei Ganachen enthalten je 20 % Wasser. Bei einer ist aw 0.75, bei der anderen 0.90. Was heisst das?
+  antworten:
+    - text: >-
+        In der ersten ist weniger Wasser für Keime frei verfügbar.
+      richtig: ja
+      begruendung: >-
+        Gelöste Stoffe wie Zucker halten Wasser fest. Darum kann aw bei gleicher Wassermenge verschieden sein [Q13].
+    - text: >-
+        In der ersten ist insgesamt weniger Wasser enthalten.
+      richtig: nein
+      begruendung: >-
+        Beide enthalten 20 % Wasser. Wassermenge und Wasseraktivität sind zwei verschiedene Grössen [Q13].
+    - text: >-
+        In der zweiten haben es Mikroorganismen schwerer.
+      richtig: nein
+      begruendung: >-
+        Umgekehrt: Je höher aw, desto mehr freies Wasser steht ihnen zur Verfügung.
+  quellen: [Q13]
+- id: aw-gutes-aussehen
+  stufe: 3
+  lernziel: haltbarkeit-einschaetzen
+  frage: >-
+    Eine Ganache riecht gut und sieht einwandfrei aus. Ihre Haltbarkeit wurde nie geprüft. Darfst du sie deshalb als sicher einstufen?
+  antworten:
+    - text: >-
+        Nein, auch eine solche Ganache kann Krankheitserreger enthalten.
+      richtig: ja
+      begruendung: >-
+        Gutes Aussehen und guter Geruch schliessen Salmonellen und Listerien nicht aus [Q5a]. Die Rezeptur muss geprüft werden.
+    - text: >-
+        Ja, denn Krankheitserreger verraten sich immer durch Geruch oder Schimmel.
+      richtig: nein
+      begruendung: >-
+        Solche Zeichen zeigen einen Verderb. Fehlen sie, ist das kein Beweis für Sicherheit [Q5a].
+    - text: >-
+        Ja, sofern sie immer gekühlt war, denn Kühlung tötet alle Keime ab.
+      richtig: nein
+      begruendung: >-
+        Kühlung bremst das Wachstum nur. Listerien wachsen auch unter 5 °C [Q11].
+  quellen: [Q5a, Q11]
+- id: aw-fremde-zahl
+  stufe: 3
+  lernziel: haltbarkeit-einschaetzen
+  frage: >-
+    Im Internet steht eine Haltbarkeit für eine ähnliche Rahmenganache. Jemand will die Zahl auf euer Etikett schreiben. Was antwortest du?
+  antworten:
+    - text: >-
+        Nein. Sie gilt für eine fremde Rezeptur, unsere müssen wir selbst prüfen.
+      richtig: ja
+      begruendung: >-
+        Schon bei ähnlichem aw widersprechen sich die Quellen [Q5a, Q7]. Laut Leitfaden belegt der Hersteller die Haltbarkeit mit einer eigenen Studie [Q11].
+    - text: >-
+        Ja. Gleicher Name heisst gleiche Zusammensetzung und gleiche Haltbarkeit.
+      richtig: nein
+      begruendung: >-
+        Der Name sagt nichts über Zucker, Wasser und Wasseraktivität aus.
+    - text: >-
+        Ja, sobald unsere Bilanz in allen Zielbereichen liegt.
+      richtig: nein
+      begruendung: >-
+        Die Bilanz beschreibt die Zusammensetzung. Über die Sicherheit sagt sie nichts aus.
+  quellen: [Q5a, Q7, Q11]
+- id: creme-tagesprodukt
+  stufe: 3
+  lernziel: haltbarkeit-einschaetzen
+  frage: >-
+    Am Abend bleibt Diplomat übrig, durchgehend bei 5 °C und zugedeckt gelagert. Dein Betrieb hat keine eigene geprüfte Frist. Was gilt laut Merkblatt des Kantons Aargau?
+  antworten:
+    - text: >-
+        Sie ist ein Tagesprodukt und wird am nächsten Tag nicht mehr verkauft.
+      richtig: ja
+      begruendung: >-
+        Das Merkblatt empfiehlt für leicht verderbliche Süssspeisen den Verbrauch am selben Tag [Q10]. Eine längere Frist braucht eine eigene, dokumentierte Selbstkontrolle.
+    - text: >-
+        Sie darf so lange verkauft werden, wie sie gut riecht und schmeckt.
+      richtig: nein
+      begruendung: >-
+        Geruch und Geschmack zeigen Krankheitserreger nicht an. Das Merkblatt empfiehlt eine Frist [Q10].
+    - text: >-
+        Sie wird nochmals aufgeschlagen und gilt danach wieder als frisch.
+      richtig: nein
+      begruendung: >-
+        Neues Aufschlagen macht nichts frisch. Es zerstört nur das Netz der Gelatine.
+  quellen: [Q10]
+- id: wahl-tiefkuehlen
+  stufe: 3
+  lernziel: staerke-waehlen
+  frage: >-
+    Eine Creme soll tiefgekühlt werden und danach möglichst kein Wasser verlieren. Welche Stärke prüfst du zuerst?
+  antworten:
+    - text: >-
+        Wachsmaisstärke, denn sie verträgt das Tiefkühlen gut
+      richtig: ja
+      begruendung: >-
+        Wachsmaisstärke verträgt das Tiefkühlen [Q1]. Sie besteht fast nur aus Amylopektin [Q5b] und hält das Wasser besser.
+    - text: >-
+        Maisstärke, denn ihr festes Gel hält das Wasser am besten
+      richtig: nein
+      begruendung: >-
+        Das feste Gel ordnet sich in der Kälte neu und stösst Wasser aus [Q5c].
+    - text: >-
+        Weizenstärke, denn sie enthält am meisten Amylose
+      richtig: nein
+      begruendung: >-
+        Den hohen Anteil hat sie [Q5b]. Gerade Amylose bildet aber feste Gele, und bei solchen Stärken droht Wasserverlust.
+  quellen: [Q1, Q5b, Q5c]
+- id: wahl-schnittfest
+  stufe: 3
+  lernziel: staerke-waehlen
+  frage: >-
+    Du ersetzt Maisstärke vollständig durch Wachsmaisstärke. Die Creme soll kalt schnittfest sein. Was ist das wahrscheinliche Ergebnis?
+  antworten:
+    - text: >-
+        Sie bleibt weich, weil Wachsmaisstärke in der Kälte kein festes Gel bildet.
+      richtig: ja
+      begruendung: >-
+        Wachsmaisstärke bleibt klar und dickt kalt nicht nach [Q1]. Für Schnittfestigkeit passt Maisstärke.
+    - text: >-
+        Sie wird fester, weil verzweigte Ketten sich enger zusammenlagern.
+      richtig: nein
+      begruendung: >-
+        Eng lagern sich die geraden Ketten der Amylose zusammen, nicht die verzweigten.
+    - text: >-
+        Sie bleibt flüssig, weil Wachsmaisstärke beim Kochen gar nicht bindet.
+      richtig: nein
+      begruendung: >-
+        Beide Stärken beginnen bei ähnlicher Temperatur zu verkleistern [Q5b]. Der Unterschied zeigt sich in der Kälte.
+  quellen: [Q1, Q5b]
+- id: wahl-versuch-planen
+  stufe: 3
+  lernziel: staerke-waehlen
+  frage: >-
+    Du vergleichst zwei Stärken. Bei der zweiten Creme nimmst du zusätzlich weniger Zucker. Was stimmt an deinem Versuch nicht?
+  antworten:
+    - text: >-
+        Ein Unterschied kann von der Stärke oder vom Zucker kommen, ich weiss es nicht.
+      richtig: ja
+      begruendung: >-
+        Ändere immer nur eine Zutat. Sonst kennst du die Ursache nicht.
+    - text: >-
+        Für ein klares Ergebnis müsste ich noch mehr Zutaten zugleich ändern.
+      richtig: nein
+      begruendung: >-
+        Je mehr du gleichzeitig änderst, desto weniger sagt das Ergebnis aus.
+    - text: >-
+        Er ist in Ordnung, denn Zucker beeinflusst die Bindung der Stärke nicht.
+      richtig: nein
+      begruendung: >-
+        Zucker verschiebt die Temperatur, bei der Stärke bindet [Q5c]. Er muss darum gleich bleiben.
+  quellen: [Q5c]

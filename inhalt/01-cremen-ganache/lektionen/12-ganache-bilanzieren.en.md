@@ -74,7 +74,7 @@ How to read the result: the water is below 20%, the sugar just above 30%, the mi
 
 The result depends on the couverture. With less cocoa butter or fewer non-fat cocoa solids, it falls below the values from Pastry Arts. So check the calculation with the data sheet of your own couverture.
 
-![Shares of the recipe in the total mass compared with the target ranges for water, sugar, cocoa butter, milk fat, total fat and non-fat cocoa solids.](ganache-bilanz.svg "The framed ganache compared with the target ranges [Q7, Q9]")
+![Shares of the recipe in the total mass compared with the target ranges: water 18.3%, target at most 20%; sugar 30.6%, at least 30%; cocoa butter 21.1%, 10 to 33%; milk fat 12.7%, at most 15%; total fat 33.8%, 25 to 40%; non-fat cocoa solids 15.6%, 10 to 16%.](ganache-bilanz.svg "The framed ganache compared with the target ranges [Q7, Q9, Q12, Q13]")
 
 ### Improving a ganache
 Callebaut shows how, using a framed ganache with too much water and too little sugar [Q12]:

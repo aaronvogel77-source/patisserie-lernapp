@@ -2,7 +2,7 @@
 titel: Making a simple ganache
 ---
 ## Key point
-Ganache is an emulsion of chocolate and cream. Pour the cream over hot, emulsify from the centre, leave to cool undisturbed.
+Ganache is an emulsion of chocolate and cream. Pour hot cream over the chocolate, emulsify from the centre and leave to cool undisturbed.
 
 ## Explanation
 In its simplest form, **ganache** has two ingredients: couverture and cream. The hot cream melts the couverture. Stirring spreads the fat in fine droplets through the water in the cream. As it cools, the fat sets and makes the mixture firm [Q5a].
@@ -14,7 +14,7 @@ In its simplest form, **ganache** has two ingredients: couverture and cream. The
 4. Start in the centre with small circles and slowly stir outwards. *Why?* A small, stable core forms first. It takes up the rest of the fat bit by bit.
 5. Blend with the stick blender until smooth, without drawing in air. *Why?* Fine droplets do not separate as easily.
 6. If pieces remain, warm the mixture briefly and gently over a bain-marie. No water must get in. Then blend again.
-7. Stir now and then until the ganache is at about 30 °C [Q5a]. Pour into a shallow container, press cling film directly onto the surface and leave to cool undisturbed. *Why?* Many fine fat crystals form this way.
+7. Stir now and then until the ganache is at about 30 °C [Q5a]. Pour into a shallow container, press cling film directly onto the surface and leave to set in the fridge. *Why?* Many fine fat crystals form during stirring and cooling.
 
 ![Bowl from above: a spiral leads slowly outwards from the glossy core in the centre. Below, the ratio of chocolate to cream: dark 2 to 1, milk or white 2.5 to 1 up to 3 to 1.](ganache-emulgieren.svg "Emulsifying from the centre [Q5a]")
 
@@ -37,7 +37,7 @@ Ratio of chocolate to cream according to a review article, which does not distin
 
 Milk and white chocolate give the ganache less firmness, because they contain fewer non-fat cocoa solids or none at all. More of these solids make the ganache firmer [Q5a].
 
-**Grainy ganache:** Cocoa butter can set in different crystal forms. The stable form you want is called **beta V**. If these crystals are missing, the ganache can turn grainy [Q5a]. Cream that is almost boiling also melts the stable crystals in the couverture. So good couverture alone is not enough. Let the mixture come down to about 30 °C, stirring now and then, and then leave it to cool undisturbed. This value comes from an experiment with fruit ganache [Q5a]. In level 3 you will learn a method that keeps the crystals intact.
+**Grainy ganache:** Cocoa butter can set in different crystal forms. The stable form you want is called **beta V**. If these crystals are missing, the ganache can turn grainy [Q5a]. Cream that is almost boiling also melts the stable crystals in the couverture. So good couverture alone is not enough. Let the mixture come down to about 30 °C, stirring now and then, and then leave it to set undisturbed. This value comes from an experiment with fruit ganache [Q5a]. In level 3 you will learn a method that keeps the crystals intact.
 
 **Split ganache:** Bring it to 35 to 40 °C (our own choice) and emulsify it with the stick blender [Q7]. In an experiment with fruit ganache, 3 min of emulsifying with a final temperature of about 30 °C was enough [Q5a].
 

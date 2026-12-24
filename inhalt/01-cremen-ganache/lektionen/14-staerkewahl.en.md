@@ -29,9 +29,9 @@ For our basic recipe, cornflour is the right choice: it is easy to buy and gives
 2. Fill the same quantity of each custard into identical, weighed containers and cover them.
 3. After fixed times, pour off the water that has come out and weigh it.
 4. Divide the weight of this water by the weight of the custard. This gives you the water loss as a percentage.
-5. Note the firmness, gloss and mouthfeel.
+5. Note the firmness and gloss; only note the mouthfeel on the day the custards are made.
 
-> Tip: This test only checks the texture. Do not taste any sample that has been standing longer than your food safety plan allows.
+> Tip: This test only checks the texture. Only taste the custards on the day they are made. Label samples that stand for longer with “Test” and throw them away afterwards.
 
 ## Professional knowledge
 Cornflour continues to thicken as it cools and forms a gel that is firm enough to slice. Waxy maize starch stays clear, does not thicken further when cold and can be frozen [Q1].

@@ -33,7 +33,31 @@ The **Bloom value** measures the strength of the gel [Q5h].
 | 150 to 220 | medium |
 | 220 to 300 | high |
 
-A high value also means that the gel melts and sets at a higher temperature and sets faster [Q5h]. That is why our recipes give the quantity together with the Bloom value or the grade. If your gelatine has a different value, the quantity you need changes. In that case, make a test batch first.
+A high value also means that the gel melts and sets at a higher temperature and sets faster [Q5h]. That is why our recipes give the quantity together with the Bloom value or the grade. If your gelatine has a different value, the quantity you need changes.
+
+### Converting gelatine
+Leaf gelatine often only carries the name of a grade. Typical values [Q15]:
+
+| Grade | Bloom [Q15] |
+|---|---|
+| Titanium | 120 |
+| Bronze | 140 |
+| Silver | 160 |
+| Gold | 200 |
+| Platinum | 250 |
+
+What counts is always the value on the packet. One manufacturer gives this rule of thumb [Q15]:
+
+**New quantity = quantity in the recipe × √(Bloom in the recipe ÷ Bloom of your gelatine)**
+
+Example: a recipe asks for 10 g with 225 Bloom. You have silver grade with 160 Bloom [Q15].
+1. 225 divided by 160 gives 1.406.
+2. The square root of this is 1.186.
+3. 10 g times 1.186 gives 11.86 g, so about 12 g.
+
+*Why the square root?* If you calculate without it, you get about 14 g, and the mixture becomes too firm [Q15].
+
+In the recipes, the app does this calculation for you: under “Your gelatine”, choose your grade or enter the Bloom value. The soaking water is converted as well. The formula is not an official standard, and other suppliers calculate differently. So always make a test batch first.
 
 ### Temperatures
 

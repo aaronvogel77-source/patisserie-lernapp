@@ -1,0 +1,364 @@
+- id: rahmstufen-vergleichen
+  stufe: 1
+  lernziel: rahm-aufschlagen
+  titel: Drei Rahmstufen sehen und fühlen
+  ziel: >-
+    Du schlägst Rahm weich, fest und absichtlich leicht zu lange. Danach erkennst du jede Stufe ohne Hilfe und weisst, wofür sie taugt.
+  mise_en_place:
+    - 640 g Rahm mit 35 % Fett abwägen, in drei Portionen zu 200 g und einen flüssigen Rest von 40 g teilen, alles gut gekühlt
+    - Drei Schüsseln und einen Schwingbesen kalt stellen, trockene Tücher bereitlegen
+    - Drei Etiketten mit «weich», «fest» und «überschlagen» schreiben
+    - Allergen beachten, Rahm enthält Milch
+    - Hände waschen, Arbeitsfläche reinigen
+  zeitplan:
+    - taetigkeit: Bereitstellen und abwägen
+      minuten: 10
+    - taetigkeit: Schüsseln und Schwingbesen kühlen
+      minuten: 15
+    - taetigkeit: Erste Portion weich schlagen und kalt stellen
+      minuten: 5
+    - taetigkeit: Zweite Portion fest schlagen und kalt stellen
+      minuten: 6
+    - taetigkeit: Dritte Portion schlagen, bis sie gerade leicht körnig wird
+      minuten: 7
+    - taetigkeit: Stufen vergleichen und notieren
+      minuten: 10
+    - taetigkeit: Dritte Portion mit flüssigem Rahm zu retten versuchen
+      minuten: 5
+    - taetigkeit: Aufräumen und reinigen
+      minuten: 10
+  checkliste:
+    - Der Rahm bleibt bis zum Schlagen im Kühlschrank.
+    - Ich halte bei jeder Portion mehrmals an und prüfe die Spuren.
+    - Ich ziehe den Schwingbesen heraus und beobachte, wie der Rahm fällt oder steht.
+    - Ich streiche von jeder Stufe eine kleine Menge auf einen Teller und vergleiche Glanz und Körnung.
+    - Ich rühre den flüssigen Rahm in kleinen Mengen von Hand ein, nicht mit der Maschine.
+    - Ich verbrauche den Rahm am selben Tag und entsorge, was 3 Stunden ungekühlt stand [Q10].
+  kriterien:
+    - Der weich geschlagene Rahm zeigt kurz sichtbare Spuren und fällt weich vom Schwingbesen.
+    - Beim fest geschlagenen Rahm steht die Spitze, die Oberfläche ist glatt.
+    - Der überschlagene Rahm ist sichtbar körniger und matter als die beiden anderen.
+    - Ich habe notiert, ob die Rettung gelungen ist und wie viel Gramm Rahm es brauchte.
+    - Ich kann ohne Nachschlagen sagen, welche Stufe in eine Mousse gehört.
+  quellen: [Q10]
+- id: creme-patissiere-ueben
+  stufe: 1
+  lernziel: creme-patissiere-kochen
+  titel: Crème pâtissière kochen und richtig abkühlen
+  ziel: >-
+    Du kochst eine Übungsmenge ohne Klumpen, kühlst sie sicher ab und beobachtest, wie die Stärke in der Hitze und in der Kälte arbeitet.
+  rezept: creme-patissiere
+  mise_en_place:
+    - Alle Zutaten der Übungsmenge nach Rezept in Gramm abwägen
+    - Allergene beachten, die Creme enthält Eier und Milch
+    - Pfanne, langen Schwingbesen, Gummischaber, Sieb, flaches Blech und Folie bereitstellen
+    - Trockene Tücher bereitlegen, Pfannenstiel nach innen drehen
+    - Gereinigtes Einstechthermometer, Uhr und Notizblatt für den Abkühlverlauf bereitlegen
+    - Platz im Kühlschrank oder Schnellkühler freimachen
+  zeitplan:
+    - taetigkeit: Bereitstellen und abwägen
+      minuten: 15
+    - taetigkeit: Milch erhitzen, Eigelbmasse anrühren und angleichen
+      minuten: 10
+    - taetigkeit: Rühren, bis die Creme dick ist und die ersten Blasen aufsteigen
+      minuten: 5
+    - taetigkeit: Unter Rühren weiterkochen
+      minuten: 1
+    - taetigkeit: Passieren, ausbreiten und direkt abdecken
+      minuten: 5
+    - taetigkeit: Abkühlen und Temperatur messen
+      minuten: 120
+    - taetigkeit: Glatt rühren und beurteilen
+      minuten: 10
+    - taetigkeit: Aufräumen und reinigen
+      minuten: 15
+  checkliste:
+    - Ich mische Zucker und Stärke trocken, bevor das Eigelb dazukommt.
+    - Ich gebe das Eigelb erst dazu, wenn die Milch heiss ist.
+    - Ich rühre auch durch die Ecken der Pfanne und halte Abstand, denn die kochende Creme spritzt und klebt auf der Haut.
+    - Ich lege die Folie direkt auf die Oberfläche.
+    - Abkühlverlauf messen und notieren. Ich halte die Uhrzeit bei 50 °C und bei 10 °C fest [Q10].
+    - Ich notiere, wie die Creme heiss fliesst und wie sie kalt steht.
+    - Ich beschrifte die Creme und verbrauche sie am selben Tag [Q10].
+  kriterien:
+    - Im Sieb bleiben keine oder nur einzelne kleine Klumpen zurück.
+    - Am Pfannenboden ist nichts angebrannt.
+    - Die Creme brauchte von 50 bis 10 °C höchstens 2 Stunden. War es länger, habe ich sie entsorgt.
+    - Auf der kalten Creme ist keine Haut.
+    - Kalt ist sie schnittfest, nach dem Rühren glatt und glänzend.
+    - Sie schmeckt nicht nach roher Stärke.
+  quellen: [Q10]
+- id: ganache-beobachten
+  stufe: 1
+  lernziel: ganache-herstellen
+  titel: Eine Emulsion beobachten mit einfacher Ganache
+  ziel: >-
+    Du stellst eine dunkle Ganache her und hältst bei jedem Schritt fest, wie sie aussieht. So lernst du, eine gute von einer getrennten Emulsion zu unterscheiden.
+  rezept: dunkle-ganache
+  mise_en_place:
+    - Couverture und Rahm der Übungsmenge in Gramm abwägen, Couverture fein hacken
+    - Allergene beachten, Rahm enthält Milch, die Couverture kann Soja und Spuren von Hartschalenobst enthalten
+    - Mixbecher, Gummischaber und Stabmixer bereitstellen, alles vollständig trocken
+    - Einstechthermometer, trockene Tücher, flaches Gefäss und Folie bereitlegen
+    - Notizblatt mit den Zeilen «übergossen», «Kern», «gemixt» und «kalt» vorbereiten
+    - Handschuhe und Feinwaage für die Kugeln bereitlegen
+  zeitplan:
+    - taetigkeit: Bereitstellen, hacken und abwägen
+      minuten: 15
+    - taetigkeit: Rahm erhitzen und übergiessen
+      minuten: 5
+    - taetigkeit: Stehen lassen
+      minuten: 1
+    - taetigkeit: Von der Mitte aus rühren, beobachten und mixen
+      minuten: 8
+    - taetigkeit: Ab und zu rühren, bis rund 30 °C erreicht sind
+      minuten: 25
+    - taetigkeit: Abgedeckt im Kühlschrank fest werden lassen
+      minuten: 150
+    - taetigkeit: Portionen abwägen und Kugeln rollen
+      minuten: 30
+    - taetigkeit: Aufräumen und reinigen
+      minuten: 15
+  checkliste:
+    - Kein Wassertropfen kommt in die Couverture.
+    - Ich giesse den heissen Rahm langsam, denn er verbrüht die Haut.
+    - Ich warte, bevor ich rühre, und beginne in der Mitte.
+    - Der Becher ist höchstens zur Hälfte gefüllt. Ich schalte den Mixer erst eingetaucht ein und vor dem Herausziehen aus.
+    - Ich beschreibe auf dem Notizblatt Glanz, Farbe und Rand bei jedem Schritt.
+    - Ich messe die Temperatur, bevor ich die Ganache abfülle.
+    - Ich trage beim Rollen Handschuhe und lagere die Kugeln danach gekühlt und luftdicht. Die Frist legt unser Hygienekonzept fest.
+  kriterien:
+    - Nach dem Mixen glänzt die Ganache und ist glatt.
+    - Am Rand steht kein Fett, und es sind keine Stücke sichtbar.
+    - Kalt ist sie fest, lässt sich sauber abstechen und fühlt sich nicht körnig an.
+    - Zehn gewogene Kugeln weichen höchstens 1 g von 15 g ab.
+    - Mein Notizblatt beschreibt, woran ich den stabilen Kern erkannt habe.
+- id: diplomat-mousseline-vergleichen
+  stufe: 2
+  lernziel: cremen-ableiten
+  titel: Eine Grundcreme, zwei Richtungen
+  ziel: >-
+    Du leitest aus einer Crème pâtissière am selben Tag eine Diplomat und eine Mousseline ab und erklärst den Unterschied in Stand und Mundgefühl.
+  rezept: diplomat
+  mise_en_place:
+    - Eine Übungsmenge Crème pâtissière nach Grundrezept vorbereiten, am Morgen gekocht
+    - Für die Diplomat die Übungsmenge nach Rezept abwägen, sie braucht 250 g Creme
+    - Für die Mousseline das Rezept «Crème mousseline» halbieren, also 250 g Creme und 75 g Butter
+    - Butter rechtzeitig aus dem Kühlschrank nehmen, auf 18 bis 20 °C bringen
+    - Allergene beachten, beide Cremen enthalten Eier und Milch
+    - Herkunft der Gelatine prüfen, ihren Bloom-Wert ablesen und die Menge bei Bedarf umrechnen
+    - Zwei Spritzsäcke mit gleicher Tülle, Bleche, Thermometer und kleinen Rührkessel bereitstellen
+  zeitplan:
+    - taetigkeit: Bereitstellen und abwägen
+      minuten: 20
+    - taetigkeit: Crème pâtissière kochen und ausbreiten
+      minuten: 25
+    - taetigkeit: Creme abkühlen und Temperatur messen
+      minuten: 120
+    - taetigkeit: Gelatine quellen lassen und Rahm weich schlagen
+      minuten: 10
+    - taetigkeit: Diplomat mischen, dressieren und kühl stellen
+      minuten: 20
+    - taetigkeit: Mousseline aufschlagen, dressieren und kühl stellen
+      minuten: 25
+    - taetigkeit: Beide Cremen fest werden lassen
+      minuten: 120
+    - taetigkeit: Vergleichen, kosten und notieren
+      minuten: 15
+    - taetigkeit: Aufräumen und reinigen
+      minuten: 15
+  checkliste:
+    - Abkühlverlauf der Grundcreme messen und notieren. 50 bis 10 °C dauern höchstens 2 Stunden, die Schicht ist höchstens 6 cm hoch [Q10].
+    - Ich lasse den Teil für die Mousseline im Kühlschrank, bis die Butter geschlagen ist.
+    - Ich messe die Creme für die Diplomat vor dem Einrühren der Gelatine, Ziel 26 bis 32 °C [Q7].
+    - Ich hebe den Rahm in zwei Teilen unter.
+    - Ich gebe die Creme in kleinen Portionen zur schaumigen Butter.
+    - Ich spritze von beiden Cremen gleich grosse Rosetten auf je ein Blech.
+    - Ich verbrauche beide Cremen am selben Tag [Q10].
+  kriterien:
+    - Die Diplomat ist luftig und zeigt keine Fäden oder Klümpchen.
+    - Die Mousseline ist hell und glatt, ohne sichtbare Butterkörnchen.
+    - Beide Rosetten halten nach dem Kühlen ihre Kanten.
+    - Ich habe notiert, welche Creme leichter und welche fester im Mund ist.
+    - Ich kann bei beiden Cremen sagen, welche Zutat den Stand gibt.
+  quellen: [Q7, Q10]
+- id: bavaroise-mousse-vergleichen
+  stufe: 2
+  lernziel: bavaroise-mousse-herstellen
+  titel: Bavaroise und Schokoladenmousse im Vergleich
+  ziel: >-
+    Du führst zweimal eine Crème anglaise mit dem Thermometer und triffst zweimal die Mischtemperatur. Danach vergleichst du, wie Gelatine allein und Gelatine mit Kakaobutter den Stand prägen.
+  rezept: bavaroise
+  mise_en_place:
+    - Übungsmengen der Rezepte «Vanillebavaroise» und «Schokoladenmousse auf Crème anglaise» getrennt abwägen und beschriften
+    - Allergene beachten, beide enthalten Eier und Milch, die Couverture kann Soja und Spuren von Hartschalenobst enthalten
+    - Herkunft der Gelatine prüfen und beide Mengen mit dem eigenen Bloom-Wert umrechnen
+    - Eisbad, Sieb, Thermometer, kleine Pfanne, Stabmixer mit hohem Becher und flache Formen bereitstellen
+    - Trockene Tücher und Notizblatt für zwei Abkühlverläufe bereitlegen
+    - Platz im Kühlschrank oder Schnellkühler freimachen
+  zeitplan:
+    - taetigkeit: Bereitstellen, abwägen und Gelatine quellen
+      minuten: 30
+    - taetigkeit: Bavaroise, Rahm weich schlagen und Crème anglaise kochen
+      minuten: 20
+    - taetigkeit: Bavaroise, auf 28 °C abkühlen, Rahm unterheben und füllen
+      minuten: 25
+    - taetigkeit: Mousse, Rahm weich schlagen, Crème anglaise kochen und emulgieren
+      minuten: 25
+    - taetigkeit: Mousse, auf 30 °C abkühlen, Rahm unterheben und füllen
+      minuten: 30
+    - taetigkeit: Gekühlt fest werden lassen
+      minuten: 240
+    - taetigkeit: Stürzen, anschneiden, vergleichen und kosten
+      minuten: 20
+    - taetigkeit: Aufräumen und reinigen
+      minuten: 20
+  checkliste:
+    - Ich giesse heisse Milch und heisse Creme langsam, denn sie verbrühen die Haut.
+    - Ich nehme beide Eiercremen bei 82 °C vom Herd und passiere sofort. 85 °C überschreite ich nie [Q1, Q7].
+    - Der Mixbecher ist höchstens zur Hälfte gefüllt. Ich schalte den Mixer nur eingetaucht ein.
+    - Ich messe die Masse direkt vor dem Unterheben, Ziel 28 °C bei der Bavaroise [Q7] und 30 °C bei der Mousse [Q6].
+    - Abkühlverlauf beider Massen messen und notieren, auch nach dem Einfüllen. 50 bis 10 °C dauern zusammen höchstens 2 Stunden [Q10].
+    - Ich decke die Formen zu und kühle ohne Pause auf höchstens 5 °C [Q10].
+    - Ich beschrifte die Formen und plane den Verbrauch am selben Tag [Q10].
+  kriterien:
+    - Beide Eiercremen sind ohne Flocken durch das Sieb gelaufen.
+    - Die gemessenen Mischtemperaturen liegen höchstens 1 °C neben 28 und 30 °C.
+    - Die Bavaroise lässt sich stürzen und hält ihre Form.
+    - Im Anschnitt beider Produkte sind keine Fäden, Klümpchen oder Schokoladenstückchen.
+    - Ich habe den Unterschied im Schmelz in eigenen Worten notiert.
+  quellen: [Q1, Q6, Q7, Q10]
+- id: ganache-bilanz-rechnen
+  stufe: 3
+  lernziel: ganache-bilanzieren
+  titel: Rahmenganache mit deiner Couverture bilanzieren
+  ziel: >-
+    Du rechnest das Beispiel der Lektion nach und wiederholst die Bilanz mit den Datenblättern eurer Zutaten. Am Schluss weisst du, ob das Rezept für eure Couverture passt.
+  rezept: dunkle-rahmenganache
+  mise_en_place:
+    - Lektion «Ganache bilanzieren» mit der Tabelle des Rechenbeispiels öffnen
+    - Datenblätter für Couverture, Rahm, Glucosesirup, Invertzucker und Dextrose besorgen
+    - Leere Tabelle mit den Spalten Wasser, Zucker, Kakaobutter, Milchfett, Kakao fettfrei und Milch fettfrei vorbereiten
+    - Rechner und Innenmasse des Ganacherahmens bereithalten, falls ihr schon einen habt
+  zeitplan:
+    - taetigkeit: Unterlagen bereitlegen
+      minuten: 10
+    - taetigkeit: Rechenbeispiel der Lektion ohne Blick auf das Ergebnis nachrechnen
+      minuten: 30
+    - taetigkeit: Bilanz mit den eigenen Datenblättern rechnen
+      minuten: 30
+    - taetigkeit: Mit den Zielbereichen vergleichen und eine Zutat ändern
+      minuten: 20
+    - taetigkeit: Menge für den Rahmen umrechnen
+      minuten: 10
+  checkliste:
+    - Ich rechne Milchfett und Kakaobutter in getrennten Spalten.
+    - Ich berechne den Zucker der Couverture als Rest auf 100 %, wenn er auf dem Datenblatt fehlt.
+    - Ich zähle zum Schluss alle Anteile zusammen und suche bei einer Abweichung den Fehler.
+    - Ich markiere jeden Wert, der ausserhalb eines Zielbereichs liegt.
+    - Ich ändere nur eine Zutat auf einmal und rechne danach neu.
+    - Ohne eigenen Rahmen rechne ich mit 30 x 20 x 1 cm.
+  kriterien:
+    - Mein Nachrechnen ergibt dieselben Anteile wie die Lektion, auf 0.1 Prozentpunkte genau.
+    - Die Summe aller Anteile liegt zwischen 99.5 und 100.5 %.
+    - Zu jedem Bestandteil steht, ob er im Zielbereich liegt.
+    - Ich kann begründen, warum ich eine Zutat geändert oder nichts geändert habe.
+    - Auf dem Blatt steht, dass die Bilanz keine Aussage über die Sicherheit macht.
+- id: rahmenganache-probecharge
+  stufe: 3
+  lernziel: haltbarkeit-einschaetzen
+  titel: Probecharge der Rahmenganache herstellen und messen
+  ziel: >-
+    Du stellst die erste Probecharge der Rahmenganache her, misst ihre Wasseraktivität und hältst alles so fest, dass ihr die Rezeptur beurteilen könnt. Die Charge dient nur dem Test und wird nicht abgegeben.
+  rezept: dunkle-rahmenganache
+  mise_en_place:
+    - Bilanz mit den eigenen Datenblättern abschliessen, bevor du beginnst
+    - Klären, wer Couverture temperieren kann. Diese Technik folgt erst im Kapitel Schokolade, eine geübte Person begleitet dich
+    - Mit der verantwortlichen Person klären, ob die lange Ruhezeit in der Selbstkontrolle des Betriebs geregelt ist. Ohne diese Regelung nicht beginnen
+    - Rahmen auf Folie stellen, ohne Rahmen eine flache Form von bekanntem Mass verwenden
+    - Alle Zutaten abwägen, für andere Masse zuerst umrechnen
+    - Allergene beachten, die Ganache enthält Milch, die Couverture kann Soja und Spuren von Hartschalenobst enthalten
+    - Mixbecher mit genügend Reserve, Thermometer, Winkelpalette und Gitarre reinigen und trocknen
+    - Messgerät für Wasseraktivität nach Anleitung vorbereiten
+    - Etikett mit «Probecharge, nicht abgeben», Datum und Chargennummer schreiben
+  zeitplan:
+    - taetigkeit: Bereitstellen, abwägen und Rahmen vorbereiten
+      minuten: 30
+    - taetigkeit: Couverture temperieren
+      minuten: 30
+    - taetigkeit: Rahm mit den Zuckern erhitzen und abkühlen
+      minuten: 20
+    - taetigkeit: Emulgieren und Butter einarbeiten
+      minuten: 10
+    - taetigkeit: Auf Giesstemperatur bringen, giessen und abdecken
+      minuten: 15
+    - taetigkeit: Bis zur ersten Schnittprobe ruhen lassen
+      minuten: 720
+    - taetigkeit: Randstück prüfen, dann schneiden
+      minuten: 30
+    - taetigkeit: Wasseraktivität mehrmals messen
+      minuten: 60
+    - taetigkeit: Auswerten, aufräumen und reinigen
+      minuten: 30
+  checkliste:
+    - Ich halte die temperierte Couverture flüssig, bevor ich den Rahm auf Temperatur bringe.
+    - Ich giesse heissen Rahm langsam, denn er verbrüht die Haut.
+    - Ich messe den Rahm unmittelbar vor dem Mischen, Ziel nach Rezept 32 bis 35 °C.
+    - Ich messe die Masse beim Mixen mehrmals. Sie steigt nicht über 33 °C.
+    - Der Becher ist höchstens zur Hälfte gefüllt. Ich schalte den Mixer nur eingetaucht ein.
+    - Ich decke die Ganache direkt ab und klebe das Etikett auf den Rahmen.
+    - Ist das Randstück noch weich, verlängere ich die Ruhezeit nur im Rahmen der Selbstkontrolle.
+    - Ich entnehme die Probe für die Messung aus der Mitte.
+    - Ich entsorge die Charge nach dem Test, auch die Randstücke.
+  kriterien:
+    - Die Masse glänzt beim Giessen, am Rand steht kein Fett.
+    - Ein Randstück lässt sich mit glatten Kanten schneiden und klebt nicht an der Gitarre.
+    - Der Anschnitt ist fein, ohne sichtbare Körner oder Luftblasen.
+    - Im Protokoll stehen Datum, Charge, Mengen, alle Temperaturen und mindestens drei Messwerte der Wasseraktivität.
+    - Niemand hat aus dem Messwert allein eine Haltbarkeit abgeleitet.
+- id: staerken-vergleichen
+  stufe: 3
+  lernziel: staerke-waehlen
+  titel: Zwei Stärken im Vergleichsversuch
+  ziel: >-
+    Du planst einen fairen Versuch mit Maisstärke und Wachsmaisstärke und misst, wie viel Wasser jede Creme verliert.
+  rezept: creme-patissiere
+  mise_en_place:
+    - Zwei Übungsmengen Crème pâtissière abwägen, eine mit Maisstärke, eine mit gleich viel Wachsmaisstärke
+    - Vor dem Kochen aufschreiben, welches Ergebnis du erwartest
+    - Vier gleiche Gefässe leer wägen, beschriften und mit «Versuch, nicht essen» markieren
+    - Kleine Schälchen für die Kostprobe am selben Tag bereitstellen
+    - Allergene beachten, beide Cremen enthalten Eier und Milch
+    - Feinwaage, Thermometer, trockene Tücher und Protokollblatt bereitlegen
+  zeitplan:
+    - taetigkeit: Bereitstellen, abwägen und Erwartung notieren
+      minuten: 25
+    - taetigkeit: Erste Creme kochen und abfüllen
+      minuten: 20
+    - taetigkeit: Zweite Creme kochen und abfüllen
+      minuten: 20
+    - taetigkeit: Abkühlen und Temperatur messen
+      minuten: 120
+    - taetigkeit: Stand und Glanz vergleichen, frische Proben kosten
+      minuten: 15
+    - taetigkeit: Versuchsproben gekühlt stehen lassen
+      minuten: 1200
+    - taetigkeit: Ausgetretenes Wasser abgiessen, wägen und auswerten
+      minuten: 20
+    - taetigkeit: Proben entsorgen und aufräumen
+      minuten: 15
+  checkliste:
+    - Ich ändere nur die Stärkesorte. Mengen, Kochzeit und Gefässe bleiben gleich.
+    - Ich rühre mit langem Schwingbesen, denn die kochende Creme spritzt und klebt auf der Haut.
+    - Abkühlverlauf beider Cremen messen und notieren. 50 bis 10 °C dauern höchstens 2 Stunden, die Schicht ist höchstens 6 cm hoch [Q10].
+    - Ich fülle in jedes Gefäss gleich viel Creme und decke direkt ab.
+    - Ich koste nur frische Creme am Herstellungstag, nie die Versuchsproben.
+    - Ich teile das ausgetretene Wasser durch die Menge der Creme und notiere das Ergebnis in Prozent.
+    - Ich entsorge alle Versuchsproben nach dem Wägen.
+  kriterien:
+    - Im Protokoll unterscheiden sich die beiden Cremen nur in der Stärkesorte.
+    - Von jeder Stärke sind zwei Proben gewogen und ausgewertet.
+    - Stand und Glanz sind für beide Cremen beschrieben.
+    - Meine Schlussfolgerung nennt eine Stärke für einen klaren Zweck, zum Beispiel für schnittfeste Creme.
+    - Habe ich keinen Wasserverlust gemessen, steht das ehrlich im Protokoll.
+  quellen: [Q10]

@@ -6,6 +6,9 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Deutsch | Englisch (britisch) | Hinweis |
 |---|---|---|
 | Creme | pastry cream, custard oder mixture | nie «cream», das ist Rahm; Bedeutung aus dem Satz ableiten |
+| Cremen (Sammelbegriff) | creams and custards, custards and cream fillings | nur in der Mehrzahl und im Kapiteltitel |
+| Eigelbmasse | egg yolk mixture | |
+| Schnittganache | ganache for cutting | |
 | Rahm (allgemein) | cream | mit Fettgehalt, z. B. «cream with 20% fat» |
 | Rahm mit 35 % Fett (Zutat) | whipping cream, 35% fat | |
 | Schlagrahm, geschlagener Rahm | whipped cream | weich geschlagen: softly whipped |
@@ -59,6 +62,7 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Blattgelatine Silber | leaf gelatine, silver grade | «silver leaf» heisst auch Blattsilber |
 | Gelatinepulver | powdered gelatine | |
 | Gelatinemasse | gelatine mass | gequollene Gelatine mit Wasser |
+| Sorte (Blattgelatine) | grade | Titanium, Bronze, Silver, Gold, Platinum wie in der App |
 | Couverture | couverture | chocolate for professional use |
 | Dunkle, Milch-, weisse Couverture | dark, milk, white couverture | |
 | Kakaobutter | cocoa butter | |
@@ -126,6 +130,7 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Stürzen | turn out | |
 | Probeansatz | test batch | |
 | Probecharge | trial batch | |
+| Teilmenge | part batch | |
 | Mise en place | mise en place | |
 
 ## Eigenschaften und Vorgänge
@@ -160,6 +165,18 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Haltbarkeit | shelf life | |
 | Verbrauchsdatum | use-by date | |
 | Tagesprodukt | same-day product | am Herstellungstag verbrauchen |
+| Leicht verderblich | highly perishable | |
+| Besonders empfindliche Lebensmittel | especially sensitive foods | Einordnung nach Q11, nicht mit «leicht verderblich» mischen |
+| Abgeben (Lebensmittel) | supply | auch unentgeltlich, darum nicht nur «sell» |
+| «müssen» im Merkblatt | must | |
+| Vorschrift | legal requirement | |
+| Empfehlung | recommendation | nie «rule» oder «must» |
+| Massnahme im HACCP-Konzept | measure in the HACCP plan | |
+| Verlauf messen (Abkühlen) | measure how the temperature falls | |
+| Kern, Kerntemperatur | core, core temperature | |
+| Krankheitserreger, Keime | pathogens (germs that cause illness), germs | |
+| BLV | FSVO (BLV in German) | Swiss Federal Food Safety and Veterinary Office |
+| Amt für Lebensmittelsicherheit und Tiergesundheit Graubünden | Office for Food Safety and Animal Health of the Canton of Graubünden | eigene Übersetzung, kein geprüfter amtlicher Name |
 | Selbstkontrolle | self-monitoring (documented food safety checks) | Schweizer Begriff, beim ersten Auftreten erklären |
 | HACCP-Konzept | HACCP plan | |
 | Hygienekonzept | food safety plan | |
@@ -167,7 +184,6 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Einfrierdatum, Auftaudatum | freezing date, thawing date | |
 | Merkblatt (Kanton Aargau) | guidance sheet (Canton of Aargau) | |
 | Mindesthaltbarkeitsdatum | best-before date | |
-| Hygienekonzept | food safety plan | |
 | Rosenprobe | rose test, coating the spatula | im Text beschreiben |
 | Viskosität | viscosity | |
 | Mundgefühl | mouthfeel | |
@@ -181,10 +197,16 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Produktionsmenge | production batch | |
 | Eigene Festlegung | our own choice | nicht belegt |
 | Fachwissen ohne Quelle | trade knowledge, no source | |
-| Erfahrung ohne Quelle | kitchen experience, no source | |
+| Annahme ohne Quelle | assumption without a source | |
+| Nicht belegt | we have no source for this, our sources do not say | |
+| Übersichtsarbeit | review article | |
+| Stufe 1, 2, 3 | level 1, 2, 3 | |
+| Verbrühungsgefahr | risk of scalding | |
+| Erfahrung ohne Quelle | kitchen experience, no source | immer genau so |
 | Entwurf | draft | |
 | Resteverwertung | using leftovers | |
 | Anrichten | plating | |
 | Nocke | quenelle | |
+| Tupfen | piped mound | |
 | Gabelstrich | fork mark | |
 | Grundrezept, Variante, Profirezept | basic recipe, variation, professional recipe | |

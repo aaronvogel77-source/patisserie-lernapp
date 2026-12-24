@@ -1,0 +1,207 @@
+- id: patissiere-klumpen
+  stufe: 1
+  produkt: Crème pâtissière
+  fehlerbild: Die Creme hat weiche oder mehlige Klumpen.
+  ursache: >-
+    Die Stärke kam nicht fein verteilt in die heisse Milch. Aussen verkleisterte sie sofort, innen blieb das Pulver trocken. Oder am Pfannenboden wurde zu wenig gerührt.
+  rettbar: ja
+  rettung: >-
+    Sofort die Pfanne von der Platte ziehen und kräftig rühren. Danach fertig kochen und durch ein feines Sieb streichen. Bleiben sehr viele Klumpen im Sieb, fehlt der Creme Stärke. Dann neu ansetzen.
+  vorbeugung: >-
+    Zucker und Stärke trocken mischen [Q1]. Das Eigelb und einen Teil der kalten Milch einrühren, dann angleichen. Beim Kochen auch durch die Ecken der Pfanne fahren.
+  lektionen: [staerke, creme-patissiere-kochen]
+  quellen: [Q1]
+- id: patissiere-kalt-duenn
+  stufe: 1
+  produkt: Crème pâtissière
+  fehlerbild: Die Creme ist nach dem Kühlen dünn statt schnittfest.
+  ursache: >-
+    Meist wurde sie zu kurz gekocht. Maisstärke bindet erst beim Siedepunkt vollständig [Q2]. Auch zu lange Hitze [Q1] oder viel mehr Zucker als im Rezept [Q2] machen sie dünn.
+  rettbar: nein
+  rettung: >-
+    Neu ansetzen. Eine zuverlässige Rettung ist in unseren Quellen nicht beschrieben. Durch Rühren oder längeres Kühlen wird die Creme nicht fest.
+  vorbeugung: >-
+    Nach den ersten Blasen unter Rühren 1 min weiterkochen, wie im Rezept festgelegt. Danach nicht heiss stehen lassen. Zucker und Stärke genau abwägen.
+  lektionen: [staerke, creme-patissiere-kochen]
+  quellen: [Q1, Q2]
+- id: creme-zu-langsam-gekuehlt
+  stufe: 1
+  produkt: Alle Cremen
+  fehlerbild: Die Creme stand zu lange warm oder ist nach 2 Stunden in der Mitte noch nicht kalt. Sie sieht einwandfrei aus.
+  ursache: >-
+    Die Schicht war zu hoch, das Gefäss zu tief oder die Creme blieb auf dem Tisch stehen. Der Bereich von 50 bis 10 °C dauert dann länger als die erlaubten 2 Stunden [Q10]. In der Wärme vermehren sich Keime rasch.
+  rettbar: nein
+  rettung: >-
+    Entsorgen, auch wenn die Creme gut riecht und schmeckt. Nachträgliches Kühlen oder Aufkochen ist keine Rettung. Dasselbe gilt, wenn eine kalte Creme 3 Stunden ungekühlt stand [Q10].
+  vorbeugung: >-
+    Creme höchstens 6 cm hoch in flache Gefässe geben, zudecken und sofort kühlen. Mit dem Thermometer in der Creme messen und die Zeiten notieren. Danach bei höchstens 5 °C lagern [Q10].
+  lektionen: [creme-patissiere-kochen, wasseraktivitaet-haltbarkeit]
+  quellen: [Q10]
+- id: anglaise-geronnen
+  stufe: 1
+  produkt: Crème anglaise
+  fehlerbild: Die Creme ist griesig, feine Flocken schwimmen darin.
+  ursache: >-
+    Das Eigelb ist geronnen. Die Mischung wurde zu heiss: Bei 88 bis 90 °C beginnt sie zu gerinnen [Q1]. Oft blieb sie nach dem Herd in der heissen Pfanne und garte weiter.
+  rettbar: nein
+  rettung: >-
+    Neu ansetzen. Mixen macht die Creme nur für das Auge glatt, der Geschmack nach gekochtem Ei bleibt [Q7].
+  vorbeugung: >-
+    Mit dem Thermometer arbeiten, auf 82 °C zielen und 85 °C nie überschreiten [Q1, Q7]. Ständig rühren und sofort in ein kühles Gefäss passieren.
+  lektionen: [eigerinnung]
+  quellen: [Q1, Q7]
+- id: rahm-koernig
+  stufe: 1
+  produkt: Schlagrahm
+  fehlerbild: Der Rahm ist körnig, matt und gelblich.
+  ursache: >-
+    Er wurde zu lange geschlagen. Das Fett trennt sich von der Flüssigkeit, und es entsteht Butter [Q2].
+  rettbar: ja
+  rettung: >-
+    Nur wenn er erst leicht körnig ist: flüssigen, kalten Rahm in kleinen Mengen von Hand einrühren, bis er wieder glatt ist (Erfahrung ohne Quelle). Siehst du schon Butter und Flüssigkeit, ist er als Schlagrahm nicht mehr zu retten.
+  vorbeugung: >-
+    Gegen Schluss langsamer schlagen und oft prüfen. Zum Unterheben schon bei weich geschlagenem Rahm anhalten.
+  lektionen: [rahm-aufschlagen]
+  quellen: [Q2]
+- id: ganache-fett-am-rand
+  stufe: 1
+  produkt: Einfache Ganache
+  fehlerbild: Die Ganache glänzt nicht mehr, am Rand steht flüssiges Fett.
+  ursache: >-
+    Die Emulsion hat sich getrennt. Die Masse war zu heiss oder zu kalt, oder das Fett wurde zu wenig fein verteilt [Q7].
+  rettbar: ja
+  rettung: >-
+    Auf 35 bis 40 °C bringen (eigene Festlegung) und mit dem Stabmixer glatt mixen [Q7]. Den Mixer ganz unten halten. Trennt sie sich erneut, die abgewogenen Mengen prüfen: Ein falsches Verhältnis lässt sich nicht wegmixen.
+  vorbeugung: >-
+    Couverture und Rahm genau abwägen. Von der Mitte aus rühren, bis ein glänzender Kern entsteht, danach mixen.
+  lektionen: [emulsion, ganache-einfach]
+  quellen: [Q7]
+- id: ganache-kalt-koernig
+  stufe: 1
+  produkt: Einfache Ganache
+  fehlerbild: Die Ganache war warm glatt. Kalt fühlt sie sich im Mund körnig an.
+  ursache: >-
+    Der Kakaobutter fehlten beim Erstarren stabile Kristalle der Form Beta-V [Q5a]. Fast kochender Rahm schmilzt auch die stabilen Kristalle der Couverture.
+  rettbar: nein
+  rettung: >-
+    Für Kugeln nicht mehr verwenden, eine sichere Rettung ist in unseren Quellen nicht beschrieben. Eine einwandfreie, durchgehend gekühlte Ganache kannst du sanft erwärmen und als dünne Schicht in ein Törtchen giessen.
+  vorbeugung: >-
+    Nach dem Mixen ab und zu umrühren, bis die Ganache rund 30 °C hat [Q5a]. Danach in ein flaches Gefäss giessen und ohne weiteres Rühren kühlen.
+  lektionen: [ganache-einfach]
+  quellen: [Q5a]
+- id: diplomat-flach
+  stufe: 2
+  produkt: Crème diplomat
+  fehlerbild: Die Creme ist nach dem Unterheben fast flüssig und hat kaum Volumen.
+  ursache: >-
+    Die Crème pâtissière war zu warm. Das Fett im Rahm wurde weich, und die Luft entwich. Auch zu langes Unterheben nimmt Luft weg.
+  rettbar: nein
+  rettung: >-
+    Die Luft kommt nicht zurück. Nicht nochmals aufschlagen. War die Creme durchgehend unter Kontrolle, sofort in Gläser füllen, kühlen und am selben Tag mit Früchten servieren.
+  vorbeugung: >-
+    Die Creme direkt vor dem Mischen messen: 26 bis 32 °C [Q7]. Weich geschlagenen, kalten Rahm in zwei Teilen schonend unterheben.
+  lektionen: [abgeleitete-cremen, rahm-aufschlagen]
+  quellen: [Q7]
+- id: mousseline-griesig
+  stufe: 2
+  produkt: Crème mousseline
+  fehlerbild: Die Creme wirkt griesig, kleine Butterkörnchen sind sichtbar.
+  ursache: >-
+    Die Masse ist zu kalt. Meist kam die Crème pâtissière direkt aus dem Kühlschrank, und die Butter erstarrte zu Körnchen.
+  rettbar: ja
+  rettung: >-
+    Den Kessel aussen kurz anwärmen und weiterschlagen, bis die Creme glatt ist. Wird sie dabei weich und flüssig, ist sie zu warm. Dann kurz kühlen und weiterschlagen (Erfahrung ohne Quelle).
+  vorbeugung: >-
+    Butter auf 18 bis 20 °C bringen [Q2, Q7] und die Creme vor dem Mischen auf dieselbe Temperatur (eigene Festlegung). In kleinen Portionen zugeben.
+  lektionen: [abgeleitete-cremen]
+  quellen: [Q2, Q7]
+- id: bavaroise-kluempchen
+  stufe: 2
+  produkt: Bavaroise
+  fehlerbild: In der fertigen Bavaroise sind gummige Fäden oder Klümpchen.
+  ursache: >-
+    Die Gelatine hat schon beim Mischen geliert, weil die Creme zu kalt war. Bei Gelatine von Säugetieren beginnt das bei etwa 20 bis 25 °C [Q5h].
+  rettbar: nein
+  rettung: >-
+    Nach dem Unterheben des Rahms nicht mehr zu retten: Beim Erwärmen ginge die Luft verloren. Siehst du die Fäden noch vor dem Rahm, die Creme unter Rühren sanft erwärmen, bis die Gelatine wieder schmilzt, und neu auf 28 °C abkühlen [Q7].
+  vorbeugung: >-
+    Im Eisbad ständig rühren, damit der Rand nicht vorher geliert. Bei 28 °C sofort den bereitgestellten Rahm unterheben [Q7].
+  lektionen: [gelatine, bavaroise-mousse-cremeux]
+  quellen: [Q5h, Q7]
+- id: mousse-schokoladenstueckchen
+  stufe: 2
+  produkt: Schokoladenmousse
+  fehlerbild: In der Mousse stecken kleine, harte Schokoladenstückchen.
+  ursache: >-
+    Die Schokoladenmasse war beim Unterheben zu kalt. Die Kakaobutter erstarrte am kalten Rahm sofort [Q7].
+  rettbar: nein
+  rettung: >-
+    Die Stückchen lassen sich nicht mehr verteilen, ohne die Luft zu verlieren. Die Mousse ist deshalb nicht verdorben. Durchgehend gekühlt kannst du sie am selben Tag mit Biskuit im Glas schichten.
+  vorbeugung: >-
+    Direkt vor dem Mischen messen, das Rezept arbeitet mit 30 °C [Q6]. Zuerst einen kleinen Teil des Rahms zügig einrühren, dann den Rest unterheben.
+  lektionen: [bavaroise-mousse-cremeux]
+  quellen: [Q6, Q7]
+- id: cremeux-luftblasen
+  stufe: 2
+  produkt: Crémeux
+  fehlerbild: Das Crémeux ist porös, im Anschnitt sind viele Luftblasen.
+  ursache: >-
+    Der Stabmixer war zu nahe an der Oberfläche und zog Luft ein. Oder das kalte Crémeux wurde vor dem Dressieren aufgeschlagen.
+  rettbar: nein
+  rettung: >-
+    Im festen Crémeux bleiben die Blasen. Das ist ein Mangel der Struktur, kein Zeichen von Verderb. Durchgehend gekühlt kannst du es am selben Tag dünn auf Biskuit streichen.
+  vorbeugung: >-
+    Den Mixer ganz unten im hohen Becher halten und kaum bewegen. Das kalte Crémeux nur kurz mit dem Schaber geschmeidig rühren.
+  lektionen: [emulsion, bavaroise-mousse-cremeux]
+- id: aufgeschlagene-ganache-fluessig
+  stufe: 2
+  produkt: Aufgeschlagene Ganache
+  fehlerbild: Der Ansatz bleibt beim Schlagen flüssig und nimmt keine Luft auf.
+  ursache: >-
+    Der Ansatz ist nicht kalt genug oder hat zu kurz geruht. Das Milchfett ist noch weich und stützt die Luftblasen nicht.
+  rettbar: ja
+  rettung: >-
+    Nicht weiterschlagen. Den Ansatz zudecken, weiter kühlen und später zuerst eine kleine Probe schlagen. Er muss am selben Tag verbraucht werden [Q10].
+  vorbeugung: >-
+    Am Morgen ansetzen, flach einfüllen und mindestens 6 Stunden kühlen (eigene Festlegung), bis der Ansatz überall höchstens 5 °C hat.
+  lektionen: [aufgeschlagene-ganache]
+  quellen: [Q10]
+- id: rahmenganache-schmiert
+  stufe: 3
+  produkt: Rahmenganache
+  fehlerbild: Die Ganache schmiert an der Gitarre, die Kanten sind unsauber.
+  ursache: >-
+    Meist wurde sie zu früh geschnitten. Das Fett baut sein Netz nur langsam auf. Bei rund 16 °C dauert das Stunden bis mehrere Tage [Q5a].
+  rettbar: ja
+  rettung: >-
+    Direkt abdecken und bei rund 16 °C weiter ruhen lassen. Danach zuerst ein Randstück schneiden. Diese längere Ruhe braucht eine dokumentierte Selbstkontrolle. Bleibt die Ganache weich, die abgewogenen Mengen und die Bilanz prüfen.
+  vorbeugung: >-
+    Zuerst nach einer Nacht ein Randstück prüfen, nicht gleich den ganzen Rahmen schneiden. Schichthöhe und Temperatur notieren.
+  lektionen: [ganache-bilanzieren, wasseraktivitaet-haltbarkeit]
+  quellen: [Q5a]
+- id: rahmenganache-koernig
+  stufe: 3
+  produkt: Rahmenganache
+  fehlerbild: Die kristallisierte Ganache ist körnig oder sandig statt zart.
+  ursache: >-
+    Körnig: Beim Mischen war die Masse zu warm, und die stabilen Kristalle der temperierten Couverture sind geschmolzen [Q5a]. Sandig: Die Zucker waren im Rahm nicht ganz gelöst.
+  rettbar: nein
+  rettung: >-
+    Als Schnittpraline nicht mehr verwenden. Die Messwerte der Charge vergleichen und neu ansetzen. Eine Probecharge ohne geprüfte Wasseraktivität wird auch als Rest nicht weiterverwendet.
+  vorbeugung: >-
+    Zucker im heissen Rahm vollständig lösen. Danach nach Rezept arbeiten: Rahm auf 32 bis 35 °C abkühlen, die Masse nicht über 33 °C steigen lassen (eigene Festlegungen).
+  lektionen: [ganache-einfach, ganache-bilanzieren]
+  quellen: [Q5a]
+- id: staerkecreme-wasser
+  stufe: 3
+  produkt: Crème pâtissière
+  fehlerbild: Auf der kalten Creme steht Wasser, das Gel ist fest und spröde.
+  ursache: >-
+    Synärese: Bei langer kalter Lagerung ordnen sich die Ketten der Maisstärke neu. Das Gel wird fester und stösst Wasser aus [Q5c].
+  rettbar: nein
+  rettung: >-
+    Entsorgen, wenn die Creme nicht von heute ist oder das Datum fehlt. Abgiessen und Glattrühren stellt das Gel nicht wieder her.
+  vorbeugung: >-
+    Creme am Herstellungstag verbrauchen [Q10]. Für tiefgekühlte Produkte Wachsmaisstärke in einem Vergleichsversuch prüfen [Q1].
+  lektionen: [staerkewahl, staerke]
+  quellen: [Q1, Q5c, Q10]

@@ -13,8 +13,8 @@ Temper the egg yolk, boil while stirring, cover directly. These three steps deci
 3. Keep back a small part of the cold milk. Use it to stir in the egg yolk, but only when the rest of the milk is hot. Without this milk the mixture becomes very stiff. One professional kitchen advises against preparing this mixture in advance [Q7]. *Why?* Sugar draws water out of the egg yolk. If the mixture is left to stand, hard little grains form.
 4. Stir part of the hot milk into the egg yolk mixture, then return everything to the saucepan [Q7]. This is called tempering the egg yolk. *Why?* The egg yolk warms up slowly and does not curdle into threads.
 5. Heat while stirring vigorously until the custard is thick and the first bubbles rise. From then on, boil for another 1 min while stirring (our own choice). *Why?* Cornflour only thickens fully at boiling point [Q2], and the starchy taste disappears [Q1].
-6. Spread the pastry cream in a thin layer on a tray. *Why?* A thin layer cools faster than a full saucepan.
-7. Press cling film directly onto the surface and chill [Q7]. *Why?* Without contact with air nothing dries out, and no skin forms.
+6. Spread the pastry cream in a thin layer on a tray, no more than 6 cm deep [Q10]. *Why?* A thin layer cools faster than a full saucepan.
+7. Press cling film directly onto the surface and chill at once [Q7]. *Why?* Without contact with air nothing dries out, and no skin forms.
 
 > Caution: Boiling custard with starch spits and sticks to the skin. Work with a long whisk, medium heat and dry cloths.
 
@@ -23,7 +23,22 @@ Cold pastry cream is a firm gel. Stir it until it is smooth and glossy. Only the
 
 > Tip: As soon as the custard thickens, pull the saucepan off the heat for a moment and keep stirring vigorously. This way you catch small lumps before they become firm.
 
-> Hygiene: Chill the pastry cream at once and never in deep containers. For creams and custards, a guide commissioned by the Swiss federal government gives storage at 5 °C and a use-by date (law as of 1.7.2020) [Q11]. It does not give a limit in days; this is set by the food safety plan of your business.
+### Hygiene: seven rules for custards and cream fillings
+Custards and cream fillings spoil easily. They contain a lot of water and protein, and germs multiply easily in them. These rules come from guidance sheets that the Canton of Aargau publishes for businesses [Q10]. A **HACCP plan** is the written plan a business uses to monitor its hygiene risks.
+
+| Rule [Q10] | How binding it is in the guidance sheet |
+|---|---|
+| Use on the day it is made (**same-day product**) | recommendation |
+| 5 °C at most in the product, covered | “must” for highly perishable foods, recommendation for pastry products |
+| Packaged egg products at 4 °C at most | legal requirement |
+| At least 70 °C in the core when heating | measure in the HACCP plan |
+| From 50 to 10 °C in 2 hours at most, layer no more than 6 cm deep, measure how the temperature falls | measure in the HACCP plan |
+| Throw away after 3 hours without chilling, including ingredients set out ready for use and leftovers from the buffet | “must” |
+| Label with the production date anything that is not used on the day it is made | “must” |
+
+The guidance sheets do not mention crème pâtissière separately. To be cautious, we count it among the highly perishable desserts. If you want to keep it for longer, your business needs its own **self-monitoring**, documented in writing. This means tested proof that the product stays safe.
+
+> Hygiene: Measure in the product, not only in the fridge [Q10]. Cook the pastry cream in the morning and plan all the products made from it for the same day.
 
 ## Professional knowledge
 Three recipes by professionals, converted to 1,000 g milk [Q6, Q7]:

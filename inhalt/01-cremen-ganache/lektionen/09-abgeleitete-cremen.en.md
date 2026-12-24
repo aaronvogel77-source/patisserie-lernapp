@@ -28,7 +28,7 @@ If the mousseline cream looks grainy, the mixture is usually too cold. Warm the 
 
 > Tip: Stir flavourings such as praline paste into the pastry cream before you add the whipped cream or butter. Then you do not have to work the finished mixture as much.
 
-> Hygiene: Keep the warm phase short. Have everything ready before you warm the pastry cream, and chill it in shallow containers straight afterwards. For creams and custards, a guide commissioned by the Swiss federal government gives storage at 5 °C and a use-by date (law as of 1.7.2020) [Q11]. It does not give a limit in days; this is set by the food safety plan of your business.
+> Hygiene: Keep the warm phase short. Have everything ready before you warm the pastry cream, and chill it in shallow containers straight afterwards. Treat the product as a same-day product: store it covered at 5 °C at most and use it on the day it is made [Q10]. All the rules are in the lesson “Cooking crème pâtissière”. Cook the crème pâtissière for it on the same day too.
 
 ## Professional knowledge
 **Diplomat cream, example by Shimrit Druskin:** equal quantities of crème pâtissière and cream, plus about 1.0% gelatine with 250 Bloom. The cream has 38 to 42% fat, and the pastry cream is at 26 to 32 °C when the whipped cream is folded in [Q7].

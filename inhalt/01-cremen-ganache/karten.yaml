@@ -1,0 +1,347 @@
+- id: rahm-wasser
+  stufe: 1
+  lernziel: zutaten-erklaeren
+  vorderseite: >-
+    Woraus besteht Rahm zum grösseren Teil?
+  rueckseite: >-
+    Aus Wasser [Q7]. Mehr Rahm macht eine Ganache darum weicher und weniger haltbar.
+  quellen: [Q7]
+- id: lecithin
+  stufe: 1
+  lernziel: zutaten-erklaeren
+  vorderseite: >-
+    Warum kann Eigelb Fett und Wasser verbinden?
+  rueckseite: >-
+    Sein Lecithin und seine Eiweissstoffe setzen sich zwischen Fett und Wasser [Q2, Q7]. Solche Stoffe heissen Emulgatoren.
+  quellen: [Q2, Q7]
+- id: verkleisterung
+  stufe: 1
+  lernziel: staerke-verstehen
+  vorderseite: >-
+    Was ist Verkleisterung?
+  rueckseite: >-
+    Stärkekörner nehmen in der Hitze Wasser auf und quellen. Die Creme wird dick.
+- id: gel-kalt
+  stufe: 1
+  lernziel: staerke-verstehen
+  vorderseite: >-
+    Warum wird eine Creme mit Maisstärke erst kalt richtig fest?
+  rueckseite: >-
+    Beim Abkühlen lagern sich die Stärkeketten zu einem Netz zusammen, das Wasser festhält: ein Gel [Q5e].
+  quellen: [Q5e]
+- id: staerke-verteilen
+  stufe: 1
+  lernziel: staerke-verstehen
+  vorderseite: >-
+    Wie verhinderst du Klumpen aus Stärke?
+  rueckseite: >-
+    Die Stärke vor der Hitze verteilen: trocken im Zucker oder in kalter Flüssigkeit [Q1].
+  quellen: [Q1]
+- id: anglaise-ziel
+  stufe: 1
+  lernziel: eigerinnung-steuern
+  vorderseite: >-
+    Auf welche Temperatur führst du eine Crème anglaise, und wo ist Schluss?
+  rueckseite: >-
+    Ziel 82 °C, höchstens 85 °C [Q1, Q7].
+  quellen: [Q1, Q7]
+- id: angleichen
+  stufe: 1
+  lernziel: eigerinnung-steuern
+  vorderseite: >-
+    Was bedeutet Angleichen?
+  rueckseite: >-
+    Einen Teil der heissen Flüssigkeit unter Rühren zum Eigelb geben, damit es sich langsam erwärmt [Q1, Q7].
+  quellen: [Q1, Q7]
+- id: geronnen-mixen
+  stufe: 1
+  lernziel: eigerinnung-steuern
+  vorderseite: >-
+    Warum rettet Mixen eine geronnene Eiercreme nicht?
+  rueckseite: >-
+    Sie sieht nur glatt aus. Der Geschmack nach gekochtem Ei bleibt [Q7].
+  quellen: [Q7]
+- id: kerntemperatur-ei
+  stufe: 1
+  lernziel: eigerinnung-steuern
+  vorderseite: >-
+    Welche Kerntemperatur nennt der Kanton Aargau mindestens für das Erhitzen, besonders bei Eiergerichten?
+  rueckseite: >-
+    70 °C [Q10].
+  quellen: [Q10]
+- id: emulsion-begriff
+  stufe: 1
+  lernziel: emulsion-verstehen
+  vorderseite: >-
+    Was ist eine Emulsion?
+  rueckseite: >-
+    Eine Flüssigkeit schwebt in sehr feinen Tröpfchen in einer anderen und bleibt dort [Q7].
+  quellen: [Q7]
+- id: emulsion-getrennt
+  stufe: 1
+  lernziel: emulsion-verstehen
+  vorderseite: >-
+    Woran erkennst du eine getrennte Emulsion?
+  rueckseite: >-
+    Sie wirkt matt oder griesig, und am Rand steht Fett.
+- id: rahm-fettgehalt
+  stufe: 1
+  lernziel: rahm-aufschlagen
+  vorderseite: >-
+    Wie viel Fett braucht Rahm mindestens, damit er fest wird?
+  rueckseite: >-
+    30 % [Q5f]. Mit Rahm von 35 % bist du auf der sicheren Seite.
+  quellen: [Q5f]
+- id: rahm-kalt
+  stufe: 1
+  lernziel: rahm-aufschlagen
+  vorderseite: >-
+    Warum muss Rahm zum Schlagen kalt sein?
+  rueckseite: >-
+    Nur zum Teil festes Fett stützt die Luftblasen. Weiches Fett lässt den Schaum zusammenfallen [Q7].
+  quellen: [Q7]
+- id: rahm-stufe-unterheben
+  stufe: 1
+  lernziel: rahm-aufschlagen
+  vorderseite: >-
+    Welche Rahmstufe wählst du zum Unterheben?
+  rueckseite: >-
+    Weich geschlagen [Q6, Q7]. Der Rahm wird beim Unterheben weiter bearbeitet.
+  quellen: [Q6, Q7]
+- id: patissiere-kochen
+  stufe: 1
+  lernziel: creme-patissiere-kochen
+  vorderseite: >-
+    Warum kochst du eine Crème pâtissière, eine Crème anglaise aber nicht?
+  rueckseite: >-
+    Maisstärke bindet erst beim Siedepunkt vollständig [Q2]. Die Crème anglaise enthält keine Stärke und würde gerinnen.
+  quellen: [Q2]
+- id: patissiere-abdecken
+  stufe: 1
+  lernziel: creme-patissiere-kochen
+  vorderseite: >-
+    Wohin gehört die Folie bei einer Crème pâtissière?
+  rueckseite: >-
+    Direkt auf die Oberfläche [Q7]. Ohne Luftkontakt gibt es keine Haut.
+  quellen: [Q7]
+- id: creme-abkuehlzeit
+  stufe: 1
+  lernziel: creme-patissiere-kochen
+  vorderseite: >-
+    Wie schnell muss eine gekochte Creme von 50 auf 10 °C abkühlen?
+  rueckseite: >-
+    In höchstens 2 Stunden. Die Schicht ist dabei höchstens 6 cm hoch [Q10].
+  quellen: [Q10]
+- id: creme-lagertemperatur
+  stufe: 1
+  lernziel: creme-patissiere-kochen
+  vorderseite: >-
+    Wie lagerst du eine leicht verderbliche Creme?
+  rueckseite: >-
+    Zugedeckt und bei höchstens 5 °C, gemessen in der Creme [Q10].
+  quellen: [Q10]
+- id: creme-ungekuehlt
+  stufe: 1
+  lernziel: creme-patissiere-kochen
+  vorderseite: >-
+    Was machst du mit einer Creme, die mehr als 3 Stunden ungekühlt stand?
+  rueckseite: >-
+    Entsorgen [Q10].
+  quellen: [Q10]
+- id: ganache-verhaeltnis
+  stufe: 1
+  lernziel: ganache-herstellen
+  vorderseite: >-
+    In welchem Verhältnis stehen dunkle Schokolade und Rahm in der einfachen Ganache?
+  rueckseite: >-
+    2 zu 1, also 2000 g Schokolade auf 1000 g Rahm [Q5a].
+  quellen: [Q5a]
+- id: ganache-mitte
+  stufe: 1
+  lernziel: ganache-herstellen
+  vorderseite: >-
+    Warum rührst du eine Ganache von der Mitte aus?
+  rueckseite: >-
+    Zuerst entsteht ein kleiner, stabiler Kern. Er nimmt das übrige Fett nach und nach auf.
+- id: ganache-auskuehlen
+  stufe: 1
+  lernziel: ganache-herstellen
+  vorderseite: >-
+    Was gibt der Ganache beim Auskühlen Stand?
+  rueckseite: >-
+    Kakaobutter und Milchfett kristallisieren und verbinden die Fetttröpfchen [Q5a].
+  quellen: [Q5a]
+- id: gelatine-reihenfolge
+  stufe: 2
+  lernziel: gelatine-einsetzen
+  vorderseite: >-
+    In welcher Reihenfolge verarbeitest du Gelatine?
+  rueckseite: >-
+    Kalt quellen, sanft schmelzen, warm einrühren.
+- id: gelatine-gelierbereich
+  stufe: 2
+  lernziel: gelatine-einsetzen
+  vorderseite: >-
+    Bei welcher Temperatur geliert Gelatine von Säugetieren?
+  rueckseite: >-
+    Bei etwa 20 bis 25 °C [Q5h]. Die Creme muss beim Einrühren wärmer sein.
+  quellen: [Q5h]
+- id: gelatine-bloom
+  stufe: 2
+  lernziel: gelatine-einsetzen
+  vorderseite: >-
+    Was misst der Bloom-Wert?
+  rueckseite: >-
+    Die Stärke des Gels [Q5h]. Ein hoher Wert bedeutet ein starkes Gel.
+  quellen: [Q5h]
+- id: gelatine-formel
+  stufe: 2
+  lernziel: gelatine-einsetzen
+  vorderseite: >-
+    Wie rechnest du Gelatine auf einen anderen Bloom-Wert um?
+  rueckseite: >-
+    Menge im Rezept mal Wurzel aus (Bloom im Rezept geteilt durch Bloom deiner Gelatine) [Q15]. Danach einen Probeansatz machen.
+  quellen: [Q15]
+- id: gelatine-herkunft
+  stufe: 2
+  lernziel: gelatine-einsetzen
+  vorderseite: >-
+    Warum musst du die Herkunft der Gelatine kennen?
+  rueckseite: >-
+    Sie stammt meist von Schwein, Rind oder Fisch. Das zählt bei Allergien, religiösen Regeln und vegetarischer Ernährung.
+- id: diplomat-formel
+  stufe: 2
+  lernziel: cremen-ableiten
+  vorderseite: >-
+    Was macht aus einer Crème pâtissière eine Diplomat?
+  rueckseite: >-
+    Gelatine und weich geschlagener Rahm.
+- id: mousseline-formel
+  stufe: 2
+  lernziel: cremen-ableiten
+  vorderseite: >-
+    Was macht aus einer Crème pâtissière eine Mousseline?
+  rueckseite: >-
+    Aufgeschlagene Butter.
+- id: mousseline-temperatur
+  stufe: 2
+  lernziel: cremen-ableiten
+  vorderseite: >-
+    Welche Temperatur braucht Butter zum Schaumigschlagen?
+  rueckseite: >-
+    18 bis 20 °C [Q2, Q7]. Härter bleibt sie in Stücken, weicher hält sie keine Luft.
+  quellen: [Q2, Q7]
+- id: bavaroise-mischen
+  stufe: 2
+  lernziel: bavaroise-mousse-herstellen
+  vorderseite: >-
+    Warum hebst du den Rahm in unserem Rezept bei 28 °C unter die Bavaroise?
+  rueckseite: >-
+    Die Gelatine geliert noch nicht, und der Rahm behält seine Luft [Q5h, Q7].
+  quellen: [Q5h, Q7]
+- id: mousse-zu-kalt
+  stufe: 2
+  lernziel: bavaroise-mousse-herstellen
+  vorderseite: >-
+    Was passiert, wenn die Schokoladenmasse beim Unterheben zu kalt ist?
+  rueckseite: >-
+    Die Kakaobutter erstarrt am kalten Rahm zu Stückchen [Q7].
+  quellen: [Q7]
+- id: cremeux-merkmal
+  stufe: 2
+  lernziel: bavaroise-mousse-herstellen
+  vorderseite: >-
+    Was unterscheidet ein Crémeux von einer Mousse?
+  rueckseite: >-
+    Das Crémeux enthält keinen geschlagenen Rahm. Es ist dicht statt luftig.
+- id: aufschlagen-kaelte
+  stufe: 2
+  lernziel: ganache-aufschlagen
+  vorderseite: >-
+    Warum ruht eine Ganache vor dem Aufschlagen viele Stunden in der Kälte?
+  rueckseite: >-
+    Das Milchfett muss wieder fest werden. Erst dann hält es Luft.
+- id: aufschlagen-anhalten
+  stufe: 2
+  lernziel: ganache-aufschlagen
+  vorderseite: >-
+    Wann hältst du beim Aufschlagen der hellen Ganache an?
+  rueckseite: >-
+    Früh, solange sie noch minimal zu weich wirkt. Sie zieht im Spritzsack nach.
+- id: bilanz-begriff
+  stufe: 3
+  lernziel: ganache-bilanzieren
+  vorderseite: >-
+    Was heisst bilanzieren?
+  rueckseite: >-
+    Jede Zutat in Wasser, Zucker, Fette und Trockenmasse zerlegen und die Summen mit Zielbereichen vergleichen.
+- id: bilanz-zucker
+  stufe: 3
+  lernziel: ganache-bilanzieren
+  vorderseite: >-
+    Wie viel Zucker soll eine dunkle Rahmenganache mindestens enthalten?
+  rueckseite: >-
+    30 % der Gesamtmasse [Q7, Q12, Q13].
+  quellen: [Q7, Q12, Q13]
+- id: bilanz-couverture-zucker
+  stufe: 3
+  lernziel: ganache-bilanzieren
+  vorderseite: >-
+    Der Zucker der Couverture fehlt auf dem Datenblatt. Wie findest du ihn?
+  rueckseite: >-
+    Alle anderen Bestandteile von 100 % abziehen. Der Rest ist Zucker [Q9].
+  quellen: [Q9]
+- id: aw-begriff
+  stufe: 3
+  lernziel: haltbarkeit-einschaetzen
+  vorderseite: >-
+    Was beschreibt die Wasseraktivität aw?
+  rueckseite: >-
+    Wie frei das Wasser verfügbar ist. Reines Wasser hat den Wert 1.
+- id: aw-senken
+  stufe: 3
+  lernziel: haltbarkeit-einschaetzen
+  vorderseite: >-
+    Wie senkst du die Wasseraktivität einer Ganache?
+  rueckseite: >-
+    Mehr gelöste Zucker, weniger Wasser [Q5a].
+  quellen: [Q5a]
+- id: aw-kuehlung
+  stufe: 3
+  lernziel: haltbarkeit-einschaetzen
+  vorderseite: >-
+    Was kann Kühlung nicht?
+  rueckseite: >-
+    Keime abtöten. Sie bremst nur das Wachstum [Q5a], und Listerien wachsen auch unter 5 °C [Q11].
+  quellen: [Q5a, Q11]
+- id: creme-frist
+  stufe: 3
+  lernziel: haltbarkeit-einschaetzen
+  vorderseite: >-
+    Welche Frist empfiehlt der Kanton Aargau für leicht verderbliche Süssspeisen?
+  rueckseite: >-
+    Verbrauch am Tag der Herstellung [Q10]. Eine längere Frist braucht eine eigene, dokumentierte Selbstkontrolle.
+  quellen: [Q10]
+- id: creme-datum
+  stufe: 3
+  lernziel: haltbarkeit-einschaetzen
+  vorderseite: >-
+    Eine Creme wird nicht am Herstellungstag verbraucht. Was muss auf dem Gefäss stehen?
+  rueckseite: >-
+    Das Produktionsdatum [Q10].
+  quellen: [Q10]
+- id: amylose
+  stufe: 3
+  lernziel: staerke-waehlen
+  vorderseite: >-
+    Welche Stärkeketten geben ein festes Gel?
+  rueckseite: >-
+    Amylose. Ihre geraden Ketten lagern sich beim Abkühlen eng zusammen.
+- id: synaerese
+  stufe: 3
+  lernziel: staerke-waehlen
+  vorderseite: >-
+    Was ist Synärese?
+  rueckseite: >-
+    Ein Gel stösst Wasser aus, zum Beispiel eine Stärkecreme bei langer kalter Lagerung [Q5c].
+  quellen: [Q5c]

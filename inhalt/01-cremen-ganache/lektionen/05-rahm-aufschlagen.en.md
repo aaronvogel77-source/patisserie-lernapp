@@ -24,7 +24,7 @@ It only works if part of the fat is solid. Soft, warm fat gives no support, and 
 | Whipped to firm peaks | clear marks, the peak stands up | piping, which means pressing it out of a piping bag |
 | Over-whipped | grainy, dull, yellowish | do not fold in; rescue slightly over-whipped cream first |
 
-![Softly whipped cream falls softly and is suitable for folding in. Cream whipped to firm peaks holds its peak and is suitable for piping. Over-whipped cream is grainy and dull. Only cream with at least 30% fat becomes firm.](rahm-stufen.svg "The stages of whipping cream [Q5f, Q6, Q7]")
+![Softly whipped cream falls softly and is suitable for folding in. Cream whipped to firm peaks holds its peak and is suitable for piping. Over-whipped cream is grainy and dull; do not fold it in. Only cream with at least 30% fat becomes firm.](rahm-stufen.svg "The stages of whipping cream [Q5f, Q6, Q7]")
 
 ### Understanding over-whipped cream
 If you whip for too long, the fat separates from the liquid and you get butter [Q2]. If the cream is only slightly grainy, it often helps to stir in small amounts of cold, liquid cream by hand until it is smooth again. This rescue is kitchen experience, no source. Once butter has formed, it no longer works.
@@ -34,7 +34,7 @@ If you whip for too long, the fat separates from the liquid and you get butter [
 
 > Caution: Do not use cream that was frozen in liquid form. The ice damages the coatings of the fat globules. If you heat the cream later, fat separates out [Q7].
 
-> Hygiene: Our sources do not yet cover the chilling temperature and shelf life of whipped cream, so both remain open. Follow the food safety plan of your business.
+> Hygiene: Cream is one of the chilled dairy products: 5 °C at most in the product (recommendation) [Q10]. The guidance sheets do not mention whipped cream separately. To be cautious, we treat it as a same-day product. Only whip as much as you need straight away.
 
 ## Professional knowledge
 - At least 30% fat is needed for a firm foam [Q5f]. Cream with 35 to 40% fat whips quickly and gives good volume. Cream with about 20% fat is not very suitable [Q7]. One textbook sets the limit higher, at 32 to 36% [Q2]. For your work this means: with 35% cream you are on the safe side.
