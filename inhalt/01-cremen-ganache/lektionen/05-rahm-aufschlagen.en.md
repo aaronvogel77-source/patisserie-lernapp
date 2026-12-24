@@ -9,6 +9,8 @@ Whipping puts air bubbles into the cream. Cream contains fat globules with a thi
 
 It only works if part of the fat is solid. Soft, warm fat gives no support, and the foam collapses [Q7].
 
+You will find the quantities in the recipe “Whipped cream” in level 1.
+
 ### Step by step
 1. Chill the cream, mixer bowl and whisk well. *Why?* A warm bowl warms the cream and softens the fat.
 2. Start whipping the cream at medium speed. *Why not at full power?* The bubbles are finer and more even this way.

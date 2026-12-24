@@ -13,7 +13,7 @@ Temper the egg yolk, boil while stirring, cover directly. These three steps deci
 3. Keep back a small part of the cold milk. Use it to stir in the egg yolk, but only when the rest of the milk is hot. Without this milk the mixture becomes very stiff. One professional kitchen advises against preparing this mixture in advance [Q7]. *Why?* Sugar draws water out of the egg yolk. If the mixture is left to stand, hard little grains form.
 4. Stir part of the hot milk into the egg yolk mixture, then return everything to the saucepan [Q7]. This is called tempering the egg yolk. *Why?* The egg yolk warms up slowly and does not curdle into threads.
 5. Heat while stirring vigorously until the custard is thick and the first bubbles rise. From then on, boil for another 1 min while stirring (our own choice). *Why?* Cornflour only thickens fully at boiling point [Q2], and the starchy taste disappears [Q1].
-6. Spread the pastry cream on a tray, no more than 2 cm deep (our own choice). *Why?* A thin layer cools faster than a full saucepan.
+6. Spread the pastry cream in a thin layer on a tray: no more than 2 cm deep in the blast chiller or in a cold room with air circulation, and no more than 1 cm in an ordinary fridge (our own choice). *Why?* A thin layer cools faster than a full saucepan.
 7. Press cling film directly onto the surface and chill at once [Q7]. *Why?* Without contact with air nothing dries out, and no skin forms.
 
 > Caution: Boiling custard with starch spits and sticks to the skin. Work with a long whisk, medium heat and dry cloths.
@@ -38,7 +38,17 @@ Custards and cream fillings spoil easily. They contain a lot of water and protei
 
 The guidance sheets do not mention crème pâtissière separately. To be cautious, we count it among the highly perishable desserts. If you want to keep it for longer, your business needs its own **self-monitoring**, documented in writing. This means tested proof that the product stays safe.
 
-The guidance sheet gives no layer depth for custards and cream fillings. The 6 cm mentioned there apply to foods in pieces [Q10]. We fill custards and cream fillings no more than 2 cm deep (our own choice). Cool deeper layers only in the blast chiller, nowhere else. What counts is always the temperature you measure in the middle.
+The guidance sheet gives no layer depth for custards and cream fillings. The 6 cm mentioned there apply to foods in pieces [Q10]. We have set the limits ourselves (our own choice):
+
+| Where you chill | Deepest layer |
+|---|---|
+| Ordinary fridge | 1 cm |
+| Cold room with air circulation | 2 cm |
+| Blast chiller | 2 cm; deeper layers only here, and only if the measured temperatures are right |
+
+*Why the difference?* Moving air carries heat away faster than still air. What counts is always the temperature you measure in the middle: if your equipment does not manage the 2 hours, fill a thinner layer.
+
+Work out the area in advance. At a depth of 1 cm, 100 g pastry cream needs about 100 square centimetres; at 2 cm it needs half of that (assumption: 1 g per cubic centimetre). So at a depth of 1 cm, the practice batch fits on about 30 x 25 cm.
 
 If cooling from 50 to 10 °C takes longer than 2 hours, we throw the custard or filling away. This is our own cautious conclusion; the guidance sheet [Q10] does not say it in this way.
 

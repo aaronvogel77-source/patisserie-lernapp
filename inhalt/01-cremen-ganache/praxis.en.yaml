@@ -5,7 +5,7 @@
     You whip cream softly, to firm peaks and, on purpose, slightly too long. Afterwards you recognise each stage without help and know what it is good for.
   mise_en_place:
     - >-
-      Weigh out 640 g cream with 35% fat, divide it into three portions of 200 g and a liquid remainder of 40 g, all well chilled
+      Weigh out 640 g cream with 35% fat, divide it into three portions of 200 g and a liquid remainder of 40 g, all well chilled. Leave out the sugar from the recipe “Whipped cream” here
     - >-
       Chill three bowls and a whisk, have dry cloths ready
     - >-
@@ -55,6 +55,69 @@
       I have written down whether the rescue worked and how many grams of cream it needed.
     - >-
       I can say without looking it up which stage belongs in a mousse.
+- id: creme-anglaise-ueben
+  titel: >-
+    Crème anglaise at exactly the right point
+  ziel: >-
+    You bring an egg custard to 82 °C with the thermometer, compare the reading with the rose test and cool the custard quickly in an ice bath.
+  mise_en_place:
+    - >-
+      Weigh out all the ingredients of the practice batch in grams, following the recipe; keep the egg yolk chilled
+    - >-
+      Note the allergens; the custard contains eggs and milk
+    - >-
+      Prepare the ice bath, place a dry bowl inside it and put the sieve on top
+    - >-
+      Have a heavy-based saucepan, whisk, rubber spatula and cling film ready
+    - >-
+      Have dry cloths ready and turn the saucepan handle inwards, because hot milk and hot custard scald the skin
+    - >-
+      Have a clean probe thermometer, a clock and a sheet of paper ready to record temperatures and times
+  zeitplan:
+    - taetigkeit: >-
+        Get ready, weigh out and prepare the ice bath
+    - taetigkeit: >-
+        Heat the milk and cream, mix the egg yolk and sugar
+    - taetigkeit: >-
+        Temper the egg yolk and bring to 82 °C while stirring
+    - taetigkeit: >-
+        Pass through the sieve at once, then do the rose test on the spatula
+    - taetigkeit: >-
+        Stir until cold in the ice bath and measure the temperature
+    - taetigkeit: >-
+        Cover directly and carry on chilling in the fridge
+    - taetigkeit: >-
+        Assess, taste and take notes
+    - taetigkeit: >-
+        Tidy up and clean
+  checkliste:
+    - >-
+      I only mix the egg yolk and sugar when the milk is almost hot.
+    - >-
+      I pour the hot liquid slowly into the egg yolk while stirring, because it scalds the skin.
+    - >-
+      I stir all the time across the whole base of the saucepan and never let the custard boil.
+    - >-
+      I take the saucepan off the hob just before the target. The target is 82 °C, and I never go above 85 °C [Q1, Q7].
+    - >-
+      I pass the custard through the sieve first and only then do the rose test on the spatula. This way the custard does not carry on cooking in the saucepan.
+    - >-
+      When I blow on the spatula, I hold it away from the custard, and afterwards I put it with the washing-up.
+    - >-
+      Measure and record how the temperature falls. I write down the time at 50 °C and at 10 °C [Q10].
+    - >-
+      I cover the custard directly, chill it to 5 °C or below and use it on the same day [Q10].
+  kriterien:
+    - >-
+      The highest temperature I measured is between 80 and 85 °C and is written on my sheet.
+    - >-
+      No grainy flakes stay in the sieve.
+    - >-
+      The custard coats the spatula, and ripples form when I blow on it.
+    - >-
+      The custard took 2 hours at most to go from 50 to 10 °C [Q10]. If it took longer, I threw it away (our own cautious rule).
+    - >-
+      When cold, the custard is liquid, silky and smooth and does not taste of cooked egg.
 - id: creme-patissiere-ueben
   titel: >-
     Cook crème pâtissière and cool it correctly
@@ -66,7 +129,9 @@
     - >-
       Note the allergens; the pastry cream contains eggs and milk
     - >-
-      Have the saucepan, long whisk, rubber spatula, sieve, shallow tray and cling film ready
+      Have the saucepan, long whisk, rubber spatula, sieve and cling film ready
+    - >-
+      Have enough trays with a rim ready. At a depth of 1 cm, the practice batch needs about 30 x 25 cm
     - >-
       Have dry cloths ready, turn the saucepan handle inwards
     - >-
@@ -98,7 +163,9 @@
     - >-
       I also stir through the corners of the saucepan and keep my distance, because the boiling custard spits and sticks to the skin.
     - >-
-      I spread the pastry cream no more than 2 cm deep (our own choice) and press the cling film directly onto the surface.
+      I spread the pastry cream in a thin layer: in an ordinary fridge, no more than 1 cm deep; in a cold room with air circulation or in the blast chiller, no more than 2 cm (our own choice).
+    - >-
+      I press the cling film directly onto the surface.
     - >-
       Measure and record how the temperature falls. I write down the time at 50 °C and at 10 °C [Q10].
     - >-
@@ -198,7 +265,11 @@
     - >-
       Check where the gelatine comes from, read its Bloom value and convert the quantity if necessary
     - >-
-      Have two piping bags with the same nozzle, trays, a thermometer and a small mixer bowl ready
+      Have the saucepan, long whisk and dry cloths ready and turn the saucepan handle inwards, because the boiling custard spits and sticks to the skin
+    - >-
+      Have enough trays with a rim ready for the basic pastry cream, about 30 x 25 cm at a depth of 1 cm, plus two trays for the rosettes
+    - >-
+      Have two piping bags with the same nozzle, a thermometer and a small mixer bowl ready
   zeitplan:
     - taetigkeit: >-
         Get ready and weigh out
@@ -220,7 +291,9 @@
         Tidy up and clean
   checkliste:
     - >-
-      Measure and record how the temperature of the basic pastry cream falls. Going from 50 to 10 °C takes 2 hours at most [Q10], and the layer is no more than 2 cm deep (our own choice).
+      I cook the basic pastry cream with a long whisk and keep my distance. I pour hot milk slowly, because it scalds the skin.
+    - >-
+      Measure and record how the temperature of the basic pastry cream falls. Going from 50 to 10 °C takes 2 hours at most [Q10]. Layer depth: in an ordinary fridge, no more than 1 cm deep; in a cold room with air circulation or in the blast chiller, no more than 2 cm (our own choice).
     - >-
       I leave the part for the mousseline cream in the fridge until the butter has been beaten.
     - >-
@@ -230,7 +303,7 @@
     - >-
       I add the pastry cream to the fluffy butter in small portions.
     - >-
-      I pipe rosettes of the same size from both fillings, each onto its own tray.
+      I pipe rosettes of the same size from both fillings, each onto its own tray. I do not chill rosettes more than 1 cm high in an ordinary fridge, and I chill rosettes more than 2 cm high only in the blast chiller (our own choice).
     - >-
       I use both fillings on the same day [Q10].
   kriterien:
@@ -257,7 +330,9 @@
     - >-
       Check where the gelatine comes from and convert both quantities to your own Bloom value
     - >-
-      Have the ice bath, sieve, thermometer, small saucepan, stick blender with a tall jug and shallow moulds ready. Moulds more than 2 cm deep go into the blast chiller (our own choice)
+      Have the ice bath, sieve, thermometer, small saucepan, and stick blender with a tall jug ready
+    - >-
+      Have enough shallow moulds ready and plan how deep to fill them: in an ordinary fridge, no more than 1 cm deep; in a cold room with air circulation or in the blast chiller, no more than 2 cm (our own choice). Chill deeper moulds only in the blast chiller
     - >-
       Have dry cloths and a sheet for recording two cooling processes ready
     - >-
@@ -290,6 +365,8 @@
       I measure the mixture just before folding in, target 28 °C for the bavarois [Q7] and 30 °C for the mousse [Q6].
     - >-
       Measure and record how the temperature of both mixtures falls, also after filling. Going from 50 to 10 °C takes 2 hours at most in total [Q10].
+    - >-
+      I only fill as deep as my chilling equipment allows.
     - >-
       I cover the moulds and chill to 5 °C or below without a break [Q10].
     - >-
@@ -373,6 +450,8 @@
     - >-
       Note the allergens; the ganache contains milk, the couverture may contain soya and traces of tree nuts
     - >-
+      Have dry cloths ready for the hot saucepan, because hot cream scalds the skin
+    - >-
       Clean and dry a mixing jug with enough spare room, the thermometer, the offset palette knife and the guitar cutter
     - >-
       Prepare the water activity meter according to its instructions
@@ -440,6 +519,8 @@
     - >-
       Weigh four identical containers empty, label them and mark them “Test, do not eat”
     - >-
+      Have enough trays with a rim ready for the rest of the custard, about 30 x 25 cm per practice batch at a depth of 1 cm
+    - >-
       Have small dishes ready for tasting on the same day
     - >-
       Note the allergens; both custards contain eggs and milk
@@ -464,11 +545,11 @@
         Throw away the samples and tidy up
   checkliste:
     - >-
-      I only change the type of starch. Quantities, cooking time and containers stay the same.
+      I only change the type of starch. Quantities, cooking time, containers, layer depth and chilling place stay the same.
     - >-
       I stir with a long whisk, because the boiling custard spits and sticks to the skin.
     - >-
-      Measure and record how the temperature of both custards falls. Going from 50 to 10 °C takes 2 hours at most [Q10], and the layer is no more than 2 cm deep (our own choice).
+      Measure and record how the temperature of both custards falls. Going from 50 to 10 °C takes 2 hours at most [Q10]. Layer depth: in an ordinary fridge, no more than 1 cm deep; in a cold room with air circulation or in the blast chiller, no more than 2 cm (our own choice).
     - >-
       I fill the same quantity of custard into each container and cover it directly.
     - >-

@@ -189,7 +189,7 @@
   titel: Eine Grundcreme, zwei Richtungen
   ziel: >-
     Du leitest aus einer Crème pâtissière am selben Tag eine Diplomat und eine Mousseline ab und erklärst den Unterschied in Stand und Mundgefühl.
-  rezept: diplomat
+  rezepte: [creme-patissiere, diplomat, mousseline]
   mise_en_place:
     - Eine Übungsmenge Crème pâtissière nach Grundrezept vorbereiten, am Morgen gekocht
     - Für die Diplomat die Übungsmenge nach Rezept abwägen, sie braucht 250 g Creme
@@ -241,7 +241,7 @@
   titel: Bavaroise und Schokoladenmousse im Vergleich
   ziel: >-
     Du führst zweimal eine Crème anglaise mit dem Thermometer und triffst zweimal die Mischtemperatur. Danach vergleichst du, wie Gelatine allein und Gelatine mit Kakaobutter den Stand prägen.
-  rezept: bavaroise
+  rezepte: [bavaroise, schokoladenmousse]
   mise_en_place:
     - Übungsmengen der Rezepte «Vanillebavaroise» und «Schokoladenmousse auf Crème anglaise» getrennt abwägen und beschriften
     - Allergene beachten, beide enthalten Eier und Milch, die Couverture kann Soja und Spuren von Hartschalenobst enthalten

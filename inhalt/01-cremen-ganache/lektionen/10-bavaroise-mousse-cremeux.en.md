@@ -33,7 +33,7 @@ A **crémeux** is dense and silky. A **mousse** is airy. Bavarois feels soft in 
 
 > Caution: Hot mixture can splash out while you blend. Fill the jug no more than half full. Switch the stick blender on only once it is immersed, and switch it off before you lift it out.
 
-> Hygiene: Keep the warm phase short and do not chill in deep containers. When you mix, the mixture is still at about 30 °C on purpose. Work quickly and then carry on cooling at once: from 50 to 10 °C in 2 hours at most [Q10]. Layers and moulds more than 2 cm deep go into the blast chiller (our own choice). Treat the product as a same-day product: store it covered at 5 °C at most and use it on the day it is made [Q10]. All the rules are in the lesson “Cooking crème pâtissière”.
+> Hygiene: Keep the warm phase short and do not chill in deep containers. When you mix, the mixture is still at about 30 °C on purpose. Work quickly and then carry on cooling at once: from 50 to 10 °C in 2 hours at most [Q10]. In an ordinary fridge, fill no more than 1 cm deep; in a cold room with air circulation, no more than 2 cm. Anything deeper goes into the blast chiller (our own choice). Treat the product as a same-day product: store it covered at 5 °C at most and use it on the day it is made [Q10]. All the rules are in the lesson “Cooking crème pâtissière”.
 
 ## Professional knowledge
 Mixing temperatures from single professional recipes:

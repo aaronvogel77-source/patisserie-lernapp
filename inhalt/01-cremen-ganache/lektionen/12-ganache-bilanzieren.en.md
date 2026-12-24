@@ -88,6 +88,8 @@ Callebaut shows how, using a framed ganache with too much water and too little s
 
 What helped: less cream, clarified butter instead of fresh butter, more glucose syrup, plus invert sugar and extra cocoa butter [Q12]. The improved sugar value is still just below the target.
 
+**About the video:** According to its title, it shows a ganache made with the cold-cold method, by the manufacturer Carma. It is an extra and not a set of instructions for our framed ganache. Do not transfer any temperatures from it to our recipe.
+
 ### The quantity for your frame
 One practice batch fills a frame of about 29 x 29 cm inside and 10 mm high. If yours is different, calculate in three steps. We assume a density of 1.2 g per cubic centimetre; we have no source for this.
 

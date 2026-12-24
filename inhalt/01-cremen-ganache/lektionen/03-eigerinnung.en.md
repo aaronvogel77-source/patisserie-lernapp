@@ -10,7 +10,7 @@ Egg yolk contains proteins. Imagine them as small tangled balls. Heat unfolds th
 If it gets too hot, the network tightens. Firm flakes form. The egg yolk has **curdled**, and the custard feels grainy.
 
 ### The base: crème anglaise
-**Crème anglaise** is an egg custard made of milk, cream, egg yolk and sugar, without starch. In this chapter it is the base for bavarois, chocolate mousse and crémeux.
+**Crème anglaise** is an egg custard made of milk, cream, egg yolk and sugar, without starch. Practise it first with the recipe “Crème anglaise” in level 1. In level 2 it is the base for bavarois, chocolate mousse and crémeux.
 
 1. Heat the milk and cream.
 2. Mix the egg yolk and sugar, but only when the milk is almost hot. *Why so late?* Sugar draws water out of the egg yolk, and hard little grains form.
@@ -44,7 +44,7 @@ So only a few degrees lie between success and scrambled egg. The professional re
 |---|---|
 | 80 °C | Yann Duytsche [Q6] |
 | 82 °C | Sanjana Patel [Q7] |
-| 82 °C, but also 185 in Fahrenheit, which equals 85 °C | Antonio Bachour [Q6] |
+| 82 °C, with a second value beside it that equals 85 °C | Antonio Bachour [Q6] |
 | 85 °C | Aurélien Decaix [Q7] |
 
 For your work this means: all these values lie in the range where the mixture thickens [Q1, Q6, Q7]. In our recipes we aim for 82 °C and never go above 85 °C. This gives you a safety margin while you are learning.

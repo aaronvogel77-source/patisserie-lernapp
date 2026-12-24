@@ -1,0 +1,83 @@
+titel: Whipped cream
+beschreibung: >-
+  Cold cream, lightly sweetened and whipped until airy. You learn to stop early enough: softly whipped for folding in, firm peaks for piping.
+
+  Our own choice: 50 g sugar for 1,000 g cream. Our sources do not give a quantity of sugar for whipped cream. Leave the sugar out in the practical task “See and feel three stages of whipped cream” and when you fold the cream into other mixtures, unless the recipe asks for it.
+ergibt:
+  uebung: >-
+    210 g, enough for about 10 portions of 20 g.
+  produktion: >-
+    2,100 g, enough for about 100 portions of 20 g.
+zutaten:
+  - name: Whipping cream, 35% fat
+    hinweis: >-
+      straight from the fridge, 5 °C at most [Q10]
+  - name: Sugar
+    hinweis: >-
+      fine, leave out for folding into other mixtures
+geraete:
+  - Digital scale
+  - Stand mixer with whisk attachment, or a bowl and whisk for small quantities
+  - Rubber spatula
+  - Piping bag with nozzle
+schritte:
+  - titel: Chill everything
+    text: >-
+      Chill the mixer bowl and whisk. Leave the cream in the fridge until you whip it.
+    warum: >-
+      Only cold, partly solid fat supports the air bubbles. In a warm bowl it softens, and the foam collapses [Q7].
+  - titel: Start whipping
+    text: >-
+      Whip the cream at medium speed until it thickens slightly.
+    warum: >-
+      This gives finer, more even bubbles than full power.
+  - titel: Add the sugar
+    text: >-
+      Sprinkle in the sugar while you carry on whipping [Q2].
+    warum: >-
+      Sprinkled into the moving cream, it spreads evenly and dissolves.
+  - titel: Reach the right stage
+    text: >-
+      Whip more slowly and stop often. When the cream is softly whipped, the marks stay visible for a moment and the cream falls softly from the whisk. When it is whipped to firm peaks, the peak stands up and the surface is still smooth.
+    warum: >-
+      Firm peaks and over-whipped cream are only seconds apart. If you whip for too long, the fat separates and butter forms [Q2].
+  - titel: Use at once
+    text: >-
+      Pipe or fold in straight away. Cover anything that has to wait and chill it at 5 °C at most [Q10].
+    warum: >-
+      Whipped cream that has become warm collapses [Q7] and spoils easily.
+unterschiede_produktion:
+  - >-
+    Do not fill the bowl to the brim, because cream gains a lot of volume when whipped [Q5g]. It is better to whip in several portions.
+  - >-
+    Stop the machine earlier and whip the last few turns by hand. In a large bowl, the edge is often already firm while the middle is still soft.
+  - >-
+    Only whip as much as you need straight away. Leave the rest liquid in the fridge.
+profitipp: >-
+  With vanilla and sugar, whipped cream is called Chantilly cream [Q1]. Add the vanilla together with the sugar.
+haltbarkeit:
+  dauer: >-
+    Same-day product: use on the day it is made (recommendation for highly perishable desserts) [Q10]. The guidance sheet does not mention whipped cream separately; placing it in this group is our own cautious interpretation. Longer periods require the business to have its own documented self-monitoring.
+  kuehlung: >-
+    5 °C at most in the product, covered [Q10]. If it has stood unchilled for 3 hours, throw it away [Q10].
+resteverwertung: >-
+  On the same day, stir leftovers that have been kept chilled throughout into a chocolate sauce or add them to hot chocolate. If the cream is slightly grainy, stir in a little cold, liquid cream by hand (kitchen experience, no source).
+anrichten: >-
+  Pipe a rosette with a star nozzle beside a piece of chocolate cake, or shape a quenelle. The pale cream stands out well against dark desserts. Cake adds further allergens, usually gluten and eggs.
+geschmack:
+  saeure: >-
+    None.
+  suesse: >-
+    Very mild. It makes sweet desserts feel less heavy.
+  salz: >-
+    Barely noticeable.
+  bitterkeit: >-
+    None.
+  umami: >-
+    Hardly any.
+  schaerfe: >-
+    None.
+  textur: >-
+    Airy and smooth, softly flowing or with clear firm peaks.
+allergene:
+  - Milk

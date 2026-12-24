@@ -98,6 +98,8 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Eisbad | ice bath | |
 | Schnellkühler | blast chiller | |
 | Schockkühler | blast chiller | gleiches Gerät wie Schnellkühler |
+| Kühlraum mit Umluft | cold room with air circulation | |
+| Gewöhnlicher Kühlschrank | ordinary fridge | |
 | Blech | tray | |
 | Klarsichtfolie | cling film | |
 | Folie direkt auflegen | press cling film directly onto the surface | |
@@ -203,6 +205,7 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Eigene Festlegung | our own choice | nicht belegt |
 | Unsere vorsichtige Ableitung | our own cautious conclusion | nicht aus der Quelle |
 | Unsere vorsichtige Regel | our own cautious rule | |
+| Unsere vorsichtige Auslegung | our own cautious interpretation | |
 | Fachwissen ohne Quelle | trade knowledge, no source | |
 | Annahme ohne Quelle | assumption without a source | |
 | Nicht belegt | we have no source for this, our sources do not say | |
