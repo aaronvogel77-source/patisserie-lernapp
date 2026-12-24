@@ -16,10 +16,10 @@
   produkt: Crème pâtissière
   fehlerbild: Die Creme ist nach dem Kühlen dünn statt schnittfest.
   ursache: >-
-    Meist wurde sie zu kurz gekocht. Maisstärke bindet erst beim Siedepunkt vollständig [Q2]. Auch zu lange Hitze [Q1] oder viel mehr Zucker als im Rezept [Q2] machen sie dünn.
+    Oft wurde sie zu kurz gekocht (Erfahrung ohne Quelle). Maisstärke bindet erst beim Siedepunkt vollständig [Q2]. Auch zu lange Hitze [Q1] oder viel mehr Zucker als im Rezept [Q2] machen sie dünn.
   rettbar: nein
   rettung: >-
-    Neu ansetzen. Eine zuverlässige Rettung ist in unseren Quellen nicht beschrieben. Durch Rühren oder längeres Kühlen wird die Creme nicht fest.
+    Kalt: neu ansetzen. Eine zuverlässige Rettung ist in unseren Quellen nicht beschrieben, und längeres Kühlen macht sie nicht fest. Noch heiss in der Pfanne: Hat sie noch nicht 1 min gekocht, unter Rühren fertig kochen.
   vorbeugung: >-
     Nach den ersten Blasen unter Rühren 1 min weiterkochen, wie im Rezept festgelegt. Danach nicht heiss stehen lassen. Zucker und Stärke genau abwägen.
   lektionen: [staerke, creme-patissiere-kochen]
@@ -27,14 +27,14 @@
 - id: creme-zu-langsam-gekuehlt
   stufe: 1
   produkt: Alle Cremen
-  fehlerbild: Die Creme stand zu lange warm oder ist nach 2 Stunden in der Mitte noch nicht kalt. Sie sieht einwandfrei aus.
+  fehlerbild: Die Creme stand zu lange warm oder brauchte von 50 bis 10 °C mehr als 2 Stunden. Sie sieht einwandfrei aus.
   ursache: >-
-    Die Schicht war zu hoch, das Gefäss zu tief oder die Creme blieb auf dem Tisch stehen. Der Bereich von 50 bis 10 °C dauert dann länger als die erlaubten 2 Stunden [Q10]. In der Wärme vermehren sich Keime rasch.
+    Die Schicht war zu hoch, das Gefäss zu tief oder die Creme blieb auf dem Tisch stehen. Der Bereich von 50 bis 10 °C dauert dann länger als die 2 Stunden aus dem Merkblatt [Q10]. In der Wärme vermehren sich Keime rasch.
   rettbar: nein
   rettung: >-
-    Entsorgen, auch wenn die Creme gut riecht und schmeckt. Nachträgliches Kühlen oder Aufkochen ist keine Rettung. Dasselbe gilt, wenn eine kalte Creme 3 Stunden ungekühlt stand [Q10].
+    Entsorgen, auch wenn die Creme gut riecht und schmeckt. Das Merkblatt nennt nur die Grenze von 2 Stunden [Q10]. Das Entsorgen ist unsere vorsichtige Ableitung daraus. Nachträgliches Kühlen oder Aufkochen ist keine Rettung, denn manche Keime bilden Giftstoffe, die Hitze überstehen (Fachwissen ohne Quelle). Stand eine leicht verderbliche Creme 3 Stunden ungekühlt, verlangt das Merkblatt selbst das Entsorgen [Q10].
   vorbeugung: >-
-    Creme höchstens 6 cm hoch in flache Gefässe geben, zudecken und sofort kühlen. Mit dem Thermometer in der Creme messen und die Zeiten notieren. Danach bei höchstens 5 °C lagern [Q10].
+    Creme höchstens 2 cm hoch in flache Gefässe geben (eigene Festlegung), zudecken und sofort kühlen. Mit dem Thermometer in der Creme messen und die Zeiten notieren. Danach bei höchstens 5 °C lagern [Q10].
   lektionen: [creme-patissiere-kochen, wasseraktivitaet-haltbarkeit]
   quellen: [Q10]
 - id: anglaise-geronnen
@@ -84,7 +84,7 @@
     Der Kakaobutter fehlten beim Erstarren stabile Kristalle der Form Beta-V [Q5a]. Fast kochender Rahm schmilzt auch die stabilen Kristalle der Couverture.
   rettbar: nein
   rettung: >-
-    Für Kugeln nicht mehr verwenden, eine sichere Rettung ist in unseren Quellen nicht beschrieben. Eine einwandfreie, durchgehend gekühlte Ganache kannst du sanft erwärmen und als dünne Schicht in ein Törtchen giessen.
+    Für Kugeln nicht mehr verwenden, eine sichere Rettung ist in unseren Quellen nicht beschrieben. Eine einwandfreie, durchgehend gekühlte Ganache kannst du sanft auf 35 bis 40 °C erwärmen (eigene Festlegung) und als dünne Schicht in ein Törtchen giessen.
   vorbeugung: >-
     Nach dem Mixen ab und zu umrühren, bis die Ganache rund 30 °C hat [Q5a]. Danach in ein flaches Gefäss giessen und ohne weiteres Rühren kühlen.
   lektionen: [ganache-einfach]
@@ -123,7 +123,7 @@
     Die Gelatine hat schon beim Mischen geliert, weil die Creme zu kalt war. Bei Gelatine von Säugetieren beginnt das bei etwa 20 bis 25 °C [Q5h].
   rettbar: nein
   rettung: >-
-    Nach dem Unterheben des Rahms nicht mehr zu retten: Beim Erwärmen ginge die Luft verloren. Siehst du die Fäden noch vor dem Rahm, die Creme unter Rühren sanft erwärmen, bis die Gelatine wieder schmilzt, und neu auf 28 °C abkühlen [Q7].
+    Nach dem Unterheben des Rahms nicht mehr zu retten: Beim Erwärmen ginge die Luft verloren. Siehst du die Fäden noch vor dem Rahm, die Creme im Wasserbad unter Rühren auf 35 bis 40 °C erwärmen (eigene Festlegung). Das Gel schmilzt bei etwa 28 bis 31 °C [Q5h]. Danach passieren und im Eisbad neu auf 28 °C abkühlen [Q7]. Die 2 Stunden für das Abkühlen laufen dabei weiter und beginnen nicht neu.
   vorbeugung: >-
     Im Eisbad ständig rühren, damit der Rand nicht vorher geliert. Bei 28 °C sofort den bereitgestellten Rahm unterheben [Q7].
   lektionen: [gelatine, bavaroise-mousse-cremeux]
@@ -163,7 +163,7 @@
   rettung: >-
     Nicht weiterschlagen. Den Ansatz zudecken, weiter kühlen und später zuerst eine kleine Probe schlagen. Er muss am selben Tag verbraucht werden [Q10].
   vorbeugung: >-
-    Am Morgen ansetzen, flach einfüllen und mindestens 6 Stunden kühlen (eigene Festlegung), bis der Ansatz überall höchstens 5 °C hat.
+    Am Morgen ansetzen, höchstens 2 cm hoch einfüllen (eigene Festlegung) und sofort kühlen. Insgesamt mindestens 6 Stunden, davon mindestens 4 Stunden mit höchstens 5 °C im Ansatz (eigene Festlegung, noch nicht erprobt).
   lektionen: [aufgeschlagene-ganache]
   quellen: [Q10]
 - id: rahmenganache-schmiert

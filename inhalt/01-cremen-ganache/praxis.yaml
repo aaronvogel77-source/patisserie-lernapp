@@ -66,8 +66,8 @@
       minuten: 1
     - taetigkeit: Passieren, ausbreiten und direkt abdecken
       minuten: 5
-    - taetigkeit: Abkühlen und Temperatur messen
-      minuten: 120
+    - taetigkeit: Abkühlen und Temperatur messen, im Schnellkühler kürzer
+      minuten: 150
     - taetigkeit: Glatt rühren und beurteilen
       minuten: 10
     - taetigkeit: Aufräumen und reinigen
@@ -76,14 +76,14 @@
     - Ich mische Zucker und Stärke trocken, bevor das Eigelb dazukommt.
     - Ich gebe das Eigelb erst dazu, wenn die Milch heiss ist.
     - Ich rühre auch durch die Ecken der Pfanne und halte Abstand, denn die kochende Creme spritzt und klebt auf der Haut.
-    - Ich lege die Folie direkt auf die Oberfläche.
+    - Ich streiche die Creme höchstens 2 cm hoch aus (eigene Festlegung) und lege die Folie direkt auf die Oberfläche.
     - Abkühlverlauf messen und notieren. Ich halte die Uhrzeit bei 50 °C und bei 10 °C fest [Q10].
     - Ich notiere, wie die Creme heiss fliesst und wie sie kalt steht.
     - Ich beschrifte die Creme und verbrauche sie am selben Tag [Q10].
   kriterien:
     - Im Sieb bleiben keine oder nur einzelne kleine Klumpen zurück.
     - Am Pfannenboden ist nichts angebrannt.
-    - Die Creme brauchte von 50 bis 10 °C höchstens 2 Stunden. War es länger, habe ich sie entsorgt.
+    - Die Creme brauchte von 50 bis 10 °C höchstens 2 Stunden [Q10]. War es länger, habe ich sie entsorgt (unsere vorsichtige Regel).
     - Auf der kalten Creme ist keine Haut.
     - Kalt ist sie schnittfest, nach dem Rühren glatt und glänzend.
     - Sie schmeckt nicht nach roher Stärke.
@@ -153,8 +153,8 @@
       minuten: 20
     - taetigkeit: Crème pâtissière kochen und ausbreiten
       minuten: 25
-    - taetigkeit: Creme abkühlen und Temperatur messen
-      minuten: 120
+    - taetigkeit: Creme abkühlen und Temperatur messen, im Schnellkühler kürzer
+      minuten: 150
     - taetigkeit: Gelatine quellen lassen und Rahm weich schlagen
       minuten: 10
     - taetigkeit: Diplomat mischen, dressieren und kühl stellen
@@ -168,7 +168,7 @@
     - taetigkeit: Aufräumen und reinigen
       minuten: 15
   checkliste:
-    - Abkühlverlauf der Grundcreme messen und notieren. 50 bis 10 °C dauern höchstens 2 Stunden, die Schicht ist höchstens 6 cm hoch [Q10].
+    - Abkühlverlauf der Grundcreme messen und notieren. 50 bis 10 °C dauern höchstens 2 Stunden [Q10], die Schicht ist höchstens 2 cm hoch (eigene Festlegung).
     - Ich lasse den Teil für die Mousseline im Kühlschrank, bis die Butter geschlagen ist.
     - Ich messe die Creme für die Diplomat vor dem Einrühren der Gelatine, Ziel 26 bis 32 °C [Q7].
     - Ich hebe den Rahm in zwei Teilen unter.
@@ -193,7 +193,7 @@
     - Übungsmengen der Rezepte «Vanillebavaroise» und «Schokoladenmousse auf Crème anglaise» getrennt abwägen und beschriften
     - Allergene beachten, beide enthalten Eier und Milch, die Couverture kann Soja und Spuren von Hartschalenobst enthalten
     - Herkunft der Gelatine prüfen und beide Mengen mit dem eigenen Bloom-Wert umrechnen
-    - Eisbad, Sieb, Thermometer, kleine Pfanne, Stabmixer mit hohem Becher und flache Formen bereitstellen
+    - Eisbad, Sieb, Thermometer, kleine Pfanne, Stabmixer mit hohem Becher und flache Formen bereitstellen. Formen über 2 cm Höhe gehören in den Schnellkühler (eigene Festlegung)
     - Trockene Tücher und Notizblatt für zwei Abkühlverläufe bereitlegen
     - Platz im Kühlschrank oder Schnellkühler freimachen
   zeitplan:
@@ -337,8 +337,8 @@
       minuten: 20
     - taetigkeit: Zweite Creme kochen und abfüllen
       minuten: 20
-    - taetigkeit: Abkühlen und Temperatur messen
-      minuten: 120
+    - taetigkeit: Abkühlen und Temperatur messen, im Schnellkühler kürzer
+      minuten: 150
     - taetigkeit: Stand und Glanz vergleichen, frische Proben kosten
       minuten: 15
     - taetigkeit: Versuchsproben gekühlt stehen lassen
@@ -350,7 +350,7 @@
   checkliste:
     - Ich ändere nur die Stärkesorte. Mengen, Kochzeit und Gefässe bleiben gleich.
     - Ich rühre mit langem Schwingbesen, denn die kochende Creme spritzt und klebt auf der Haut.
-    - Abkühlverlauf beider Cremen messen und notieren. 50 bis 10 °C dauern höchstens 2 Stunden, die Schicht ist höchstens 6 cm hoch [Q10].
+    - Abkühlverlauf beider Cremen messen und notieren. 50 bis 10 °C dauern höchstens 2 Stunden [Q10], die Schicht ist höchstens 2 cm hoch (eigene Festlegung).
     - Ich fülle in jedes Gefäss gleich viel Creme und decke direkt ab.
     - Ich koste nur frische Creme am Herstellungstag, nie die Versuchsproben.
     - Ich teile das ausgetretene Wasser durch die Menge der Creme und notiere das Ergebnis in Prozent.

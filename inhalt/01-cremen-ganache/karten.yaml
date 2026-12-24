@@ -98,7 +98,7 @@
   vorderseite: >-
     Warum muss Rahm zum Schlagen kalt sein?
   rueckseite: >-
-    Nur zum Teil festes Fett stützt die Luftblasen. Weiches Fett lässt den Schaum zusammenfallen [Q7].
+    Das Fett muss zum Teil fest sein, damit es die Luftblasen stützt. Ist es warm und weich, fällt der Schaum zusammen [Q7].
   quellen: [Q7]
 - id: rahm-stufe-unterheben
   stufe: 1
@@ -130,7 +130,7 @@
   vorderseite: >-
     Wie schnell muss eine gekochte Creme von 50 auf 10 °C abkühlen?
   rueckseite: >-
-    In höchstens 2 Stunden. Die Schicht ist dabei höchstens 6 cm hoch [Q10].
+    In höchstens 2 Stunden [Q10]. Darum füllst du sie höchstens 2 cm hoch ein (eigene Festlegung) und misst die Temperatur.
   quellen: [Q10]
 - id: creme-lagertemperatur
   stufe: 1

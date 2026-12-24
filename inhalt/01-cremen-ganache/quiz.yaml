@@ -400,17 +400,17 @@
     Du hast eine grosse Menge Creme gekocht und keinen Schockkühler. Wie kühlst du sie?
   antworten:
     - text: >-
-        Flach auf mehrere Bleche verteilen, abdecken und die Temperatur messen
+        Flach auf mehrere Bleche verteilen, direkt abdecken, sofort kühl stellen und die Temperatur messen
       richtig: ja
       begruendung: >-
-        Die Schicht soll höchstens 6 cm hoch sein. Den Bereich von 50 bis 10 °C muss die Creme in höchstens 2 Stunden durchlaufen [Q10].
+        Eine dünne Schicht kühlt rasch, wir nehmen höchstens 2 cm (eigene Festlegung). Den Bereich von 50 bis 10 °C muss die Creme in höchstens 2 Stunden durchlaufen [Q10].
     - text: >-
-        Im tiefen Kessel zugedeckt in den Kühlraum stellen und am Abend prüfen
+        Im tiefen Kessel lassen, direkt abdecken, sofort in den Kühlraum stellen und am Abend prüfen
       richtig: nein
       begruendung: >-
         In einem tiefen Kessel kühlt die Mitte zu langsam. Die Grenze von 2 Stunden ist so kaum einzuhalten [Q10].
     - text: >-
-        Zuerst in der Küche auf Raumtemperatur auskühlen lassen, dann kühl stellen
+        Flach auf Bleche verteilen, in der Küche auf Raumtemperatur auskühlen lassen und erst dann kühl stellen
       richtig: nein
       begruendung: >-
         So bleibt die Creme lange im heiklen Bereich zwischen 50 und 10 °C [Q10].
