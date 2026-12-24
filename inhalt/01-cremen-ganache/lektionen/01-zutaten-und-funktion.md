@@ -46,7 +46,7 @@ Mit diesen Werten rechnen die Quellen. Sie helfen dir in Stufe 3 beim Bilanziere
 | Eigelb | 31.6 % | 49 % | 16.7 % Protein | [Q2] |
 | Milchcouverture mit 40 % Kakao, Beispiel | 32.9 % Kakaobutter und 5.7 % Milchfett | 0 % | 39.7 % Zucker, 7 % fettfreie Kakao- und 14.7 % fettfreie Milchtrockenmasse | [Q9] |
 
-Für Rahm mit 40 % Fett nennt dieselbe Zeitschrift an anderer Stelle fast 60 % Wasser [Q7]. Das passt nicht genau zur Tabelle. Für die Arbeit heisst das: Rechne mit dem Datenblatt deines Rahms.
+Für Rahm mit 40 % Fett nennt die Zeitschrift Pastry Arts fast 60 % Wasser [Q7]. Das passt nicht genau zur Tabelle. Für die Arbeit heisst das: Rechne mit dem Datenblatt deines Rahms.
 
 - Zum Schlagen braucht Rahm mindestens 30 % Fett [Q5f].
 - Zucker bindet Wasser. Deshalb verkleistert Stärke in einer süssen Creme erst bei höherer Temperatur [Q5c].

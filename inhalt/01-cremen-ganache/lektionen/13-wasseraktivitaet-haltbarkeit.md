@@ -3,7 +3,7 @@ titel: Wasseraktivität und Haltbarkeit
 stufe: 3
 art: grundlagen
 lernziele: [haltbarkeit-einschaetzen]
-quellen: [Q5a, Q7, Q10, Q11, Q13]
+quellen: [Q5a, Q7, Q10, Q16, Q11, Q13]
 ---
 ## Merksatz
 Nicht die Menge des Wassers entscheidet über die Haltbarkeit, sondern wie viel davon frei verfügbar ist. Diesen Wert musst du messen.
@@ -39,7 +39,7 @@ Merkblätter des Kantons Aargau werden für Betriebe konkreter [Q10]:
 
 Pralinen und Schnittganache nennen die Merkblätter nicht. Ihre Haltbarkeit bleibt offen. Ruhezeiten über Nacht oder länger, wie bei der Rahmenganache, brauchen eine eigene, schriftlich dokumentierte Selbstkontrolle.
 
-Die Merkblätter stammen vom Kanton Aargau [Q10]. Für euren Betrieb ist das Amt für Lebensmittelsicherheit und Tiergesundheit Graubünden zuständig. Fragt im Zweifel dort nach.
+Die Merkblätter stammen vom Kanton Aargau [Q10]. Für deinen Betrieb ist das Veterinär- und Lebensmittelamt Graubünden zuständig. Dessen Merkblatt für Anlässe und Märkte verlangt bei Desserts ebenfalls eine lückenlose Kühlkette, und zwar unter 5 °C [Q16]. Frage im Zweifel dort nach.
 
 ### Wenn Feuchtigkeit wandert
 Wasser bewegt sich von der feuchten Füllung in die trockene Hülle einer Praline. Die Hülle kann dann reissen. Eine tiefere Wasseraktivität in der Füllung beugt vor [Q5a]. Auch Öl wandert: Es löst Fett aus der Hülle und führt zu grauem **Fettreif** [Q5a].

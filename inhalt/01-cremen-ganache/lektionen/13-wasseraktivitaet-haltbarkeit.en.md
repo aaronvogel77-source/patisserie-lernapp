@@ -35,7 +35,7 @@ For businesses, guidance sheets from the Canton of Aargau are more specific [Q10
 
 The guidance sheets do not mention filled chocolates or ganache for cutting. Their shelf life remains open. Resting times of a night or longer, as with framed ganache, require your own self-monitoring, documented in writing.
 
-The guidance sheets come from the Canton of Aargau [Q10]. The authority responsible for your business is the Office for Food Safety and Animal Health of the Canton of Graubünden. If in doubt, ask there.
+The guidance sheets come from the Canton of Aargau [Q10]. The authority responsible for your business is the Veterinary and Food Office of the Canton of Graubünden (Veterinär- und Lebensmittelamt). Its guidance sheet for events and markets also requires an unbroken cold chain for desserts, kept below 5 °C [Q16]. If in doubt, ask there.
 
 ### When moisture moves
 Water moves from the moist filling into the dry shell of a filled chocolate. The shell can then crack. A lower water activity in the filling helps to prevent this [Q5a]. Oil moves too: it dissolves fat out of the shell and leads to grey **fat bloom** [Q5a].

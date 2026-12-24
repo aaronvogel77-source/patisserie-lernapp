@@ -432,3 +432,14 @@ Einordnung:
 - Pralinen und Schnittganache nennen sie nicht. Deren Haltbarkeit bleibt offen.
 - Längere Fristen nur mit eigener, schriftlich dokumentierter Selbstkontrolle. In anderen Kantonen gibt die dortige Lebensmittelkontrolle Auskunft.
 - Folge für Rezepte mit Ruhezeit über Nacht: Das Produkt ist am Folgetag kein Tagesprodukt im Sinn der Empfehlung.
+
+## 25. Hygiene: Merkblätter Kanton Graubünden (Q16, Q17)
+Von der Leitung am 24.12.2026 auf www.gr.ch gelesen. Geschrieben für Anlässe, Märkte und Direktverkauf, nicht für die Betriebsküche. Q10 bleibt darum die Hauptquelle.
+
+| Aussage | Fundstelle |
+|---|---|
+| Für leicht verderbliche Lebensmittel wie Milchprodukte und Dessertprodukte lückenlose Kühlkette unter 5 °C. [Q16] | Seite 2, Stand 04.06.2026 |
+| Patisserie und Torten mit Creme- oder Rahmfüllung: Qualität und Hygiene durch Kühllagerung oder zeitlich beschränkte Abgabe sicherstellen. Keine Frist in Stunden oder Tagen genannt. [Q17] | Abschnitt Backwaren, Stand 15.06.2026 |
+| Leicht verderbliche verpackte Produkte tragen «zu verbrauchen bis: Tag/Monat». [Q17] | Abschnitt Datierung |
+
+Zuständige Stelle laut Briefkopf 2026: Veterinär- und Lebensmittelamt Graubünden, Chur. Der frühere Name «Amt für Lebensmittelsicherheit und Tiergesundheit» kommt in einzelnen Texten noch vor.

@@ -2,7 +2,7 @@
 titel: Making a simple ganache
 ---
 ## Key point
-Ganache is an emulsion of chocolate and cream. Pour hot cream over the chocolate, emulsify from the centre and leave to cool undisturbed.
+Ganache is an emulsion of chocolate and cream. Pour hot cream over the chocolate, emulsify from the centre, stir only now and then, then chill.
 
 ## Explanation
 In its simplest form, **ganache** has two ingredients: couverture and cream. The hot cream melts the couverture. Stirring spreads the fat in fine droplets through the water in the cream. As it cools, the fat sets and makes the mixture firm [Q5a].

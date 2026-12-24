@@ -6,7 +6,7 @@ lernziele: [ganache-herstellen, emulsion-verstehen]
 quellen: [Q2, Q5a, Q7]
 ---
 ## Merksatz
-Ganache ist eine Emulsion aus Schokolade und Rahm. Heiss übergiessen, von der Mitte aus emulgieren, ruhig auskühlen lassen.
+Ganache ist eine Emulsion aus Schokolade und Rahm. Heiss übergiessen, von der Mitte aus emulgieren, nur ab und zu rühren und dann kühlen.
 
 ## Erklärung
 **Ganache** besteht im einfachsten Fall aus zwei Zutaten: Couverture und Rahm. Der heisse Rahm schmilzt die Couverture. Durch Rühren verteilt sich das Fett in feinen Tröpfchen im Wasser des Rahms. Beim Auskühlen wird das Fett fest und gibt der Masse Stand [Q5a].

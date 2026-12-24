@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 364" width="400" height="364" lang="en" role="img" aria-labelledby="t d">
-<title id="t">Temperatures of pure egg yolk and custard mix</title>
-<desc id="d">Temperature axis from 50 to 90 °C. Pure egg yolk denatures above 60 °C and turns grainy from 75 °C. Shown separately: a custard mix of egg, milk and sugar thickens at 80 to 85 °C and curdles from 88 °C. The values for pure yolk do not apply to the custard mix.</desc>
+<title id="t">Temperatures of pure egg yolk and custard mixture</title>
+<desc id="d">Temperature axis from 50 to 90 °C. Pure egg yolk denatures above 60 °C and turns grainy from 75 °C. Shown separately: a custard mixture of egg, milk and sugar thickens at 80 to 85 °C and curdles from 88 °C. The values for pure yolk do not apply to the custard mixture.</desc>
 <style>
 .s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
@@ -50,7 +50,7 @@
 <text class="s-text" x="115" y="124" text-anchor="middle">above 60 °C</text>
 <text class="s-text" x="242.5" y="124" text-anchor="middle">from 75 °C</text>
 <path class="s-kontur" style="stroke-width:1.5" stroke-dasharray="3 6" d="M16 146H384"/>
-<text class="s-text-stark" x="16" y="174">Custard mix: egg, milk and sugar</text>
+<text class="s-text-stark" x="16" y="174">Custard mixture: egg, milk and sugar</text>
 <rect class="s-fett" x="285" y="192" width="42.5" height="42" stroke="#20262b" stroke-width="2"/>
 <rect x="353" y="192" width="17.0" height="42" fill="#fff" stroke="#20262b" stroke-width="2"/>
 <circle cx="358.0" cy="199" r="2.7" fill="#7b1e4b"/>
@@ -78,5 +78,5 @@
 <path class="s-achse" d="M370 276v6"/>
 <text class="s-text" x="370" y="299" text-anchor="middle">90 °C</text>
 <text class="s-text" x="16" y="332">Two different mixtures: the values</text>
-<text class="s-text" x="16" y="351">above do not apply to the custard mix.</text>
+<text class="s-text" x="16" y="351">above do not apply to the custard mixture.</text>
 </svg>

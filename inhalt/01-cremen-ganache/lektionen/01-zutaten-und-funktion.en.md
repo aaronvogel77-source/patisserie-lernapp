@@ -42,7 +42,7 @@ Our sources calculate with these values. They will help you with balancing in le
 | Egg yolk | 31.6% | 49% | 16.7% protein | [Q2] |
 | Milk couverture with 40% cocoa, example | 32.9% cocoa butter and 5.7% milk fat | 0% | 39.7% sugar, 7% non-fat cocoa solids and 14.7% non-fat milk solids | [Q9] |
 
-For cream with 40% fat, the same magazine gives almost 60% water in another place [Q7]. That does not quite match the table. For your work this means: calculate with the data sheet of your own cream.
+For cream with 40% fat, the magazine Pastry Arts gives almost 60% water [Q7]. That does not quite match the table. For your work this means: calculate with the data sheet of your own cream.
 
 - Cream needs at least 30% fat for whipping [Q5f].
 - Sugar binds water. That is why starch in a sweet custard only gelatinises, meaning swells and thickens, at a higher temperature [Q5c].

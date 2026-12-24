@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 254" width="400" height="254" lang="en" role="img" aria-labelledby="t d">
-<title id="t">Two types of emulsion and a separated mixture</title>
-<desc id="d">On the left, fat droplets float in water, as in cream and hot ganache. In the middle, water droplets sit in fat, as in butter. On the right, the fat lies separated on top of the water.</desc>
+<title id="t">Two types of emulsion and a split mixture</title>
+<desc id="d">On the left, fat droplets float in water, as in cream and hot ganache. In the middle, water droplets sit in fat, as in butter. On the right, the mixture has split and the fat lies on top of the water.</desc>
 <style>
 .s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
@@ -42,7 +42,7 @@
 <text class="s-text" x="74" y="241" text-anchor="middle">ganache</text>
 <text class="s-text-stark" x="200" y="200" text-anchor="middle">Water in fat</text>
 <text class="s-text" x="200" y="222" text-anchor="middle">Butter</text>
-<text class="s-text-stark" x="326" y="200" text-anchor="middle">Separated</text>
+<text class="s-text-stark" x="326" y="200" text-anchor="middle">Split</text>
 <text class="s-text" x="326" y="222" text-anchor="middle">no longer</text>
 <text class="s-text" x="326" y="241" text-anchor="middle">an emulsion</text>
 </svg>

@@ -28,7 +28,7 @@ With small quantities, the temperature rises very fast at the end. Take the sauc
 
 > Caution: Blending makes a curdled custard look smooth again. The taste of cooked egg remains [Q7]. Start again with a new custard.
 
-> Hygiene: The temperatures in this lesson describe thickening, not safety. For safety, a guidance sheet from the Canton of Aargau gives at least 70 °C in the core when heating, especially for egg dishes. It does not give a holding time. At 82 °C you are above this. Store packaged pasteurised egg yolk at 4 °C at most [Q10]. Treat the product as a same-day product: store it covered at 5 °C at most and use it on the day it is made [Q10]. All the rules are in the lesson “Cooking crème pâtissière”.
+> Hygiene: The temperatures in this lesson describe thickening, not safety. For safety, a guidance sheet from the Canton of Aargau gives at least 70 °C in the core when heating, especially for egg dishes. It does not give a holding time. At 82 °C you are above this. Store packaged pasteurised egg yolk at 4 °C at most [Q10]. Treat every cream made with egg yolk as a same-day product: store it covered at 5 °C at most and use it on the day it is made [Q10]. All the rules are in the lesson “Cooking crème pâtissière”.
 
 ## Professional knowledge
 What happens to a mixture of egg, milk and sugar [Q1]:

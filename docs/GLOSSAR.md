@@ -176,7 +176,7 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Kern, Kerntemperatur | core, core temperature | |
 | Krankheitserreger, Keime | pathogens (germs that cause illness), germs | |
 | BLV | FSVO (BLV in German) | Swiss Federal Food Safety and Veterinary Office |
-| Amt für Lebensmittelsicherheit und Tiergesundheit Graubünden | Office for Food Safety and Animal Health of the Canton of Graubünden | eigene Übersetzung, kein geprüfter amtlicher Name |
+| Veterinär- und Lebensmittelamt Graubünden | Veterinary and Food Office of the Canton of Graubünden | eigene Übersetzung, kein geprüfter amtlicher Name |
 | Selbstkontrolle | self-monitoring (documented food safety checks) | Schweizer Begriff, beim ersten Auftreten erklären |
 | HACCP-Konzept | HACCP plan | |
 | Hygienekonzept | food safety plan | |
