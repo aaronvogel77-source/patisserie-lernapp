@@ -85,6 +85,101 @@ Q10 und Q11 schliessen die Lücke Hygiene und Haltbarkeit in der Schweiz, Q12 un
 | Q16 | Kanton Graubünden, Veterinär- und Lebensmittelamt, Festwirtschaften, Märkte und Verkauf im Freien, 04.06.2026: https://www.gr.ch/DE/institutionen/verwaltung/dvs/alt/lebensmittel/Documents/Festwirtschaften%20Maerkte%20und%20Verkauf%20im%20Freien%20de.pdf | Behörde, Kanton des Betriebs | Kühlkette bei Desserts und Milchprodukten | vollständig gelesen am 24.12.2026; nur Fakten und Link | freigegeben |
 | Q17 | Kanton Graubünden, Veterinär- und Lebensmittelamt, Verkauf von Lebensmitteln auf dem Bauernhof, dem Markt und im Internet, 15.06.2026: https://www.gr.ch/DE/institutionen/verwaltung/dvs/alt/lebensmittel/Documents/Verkauf%20von%20Lebensmitteln%20auf%20dem%20Bauernhof%2c%20dem%20Markt%20und%20im%20Internet%20de.pdf | Behörde, Kanton des Betriebs | Patisserie mit Creme- oder Rahmfüllung | Stellen zu Patisserie, Temperatur und Datierung gelesen am 24.12.2026; nur Fakten und Link | freigegeben |
 | Q18 | Kanton Graubünden, Veterinär- und Lebensmittelamt, Handhabung von Rahm, Rahmbläsern und Rahmautomaten, 11.06.2026: https://www.gr.ch/DE/institutionen/verwaltung/dvs/alt/lebensmittel/Documents/Rahm%2c%20Rahmbl%c3%a4ser%20und%20Rahmautomaten%20de.pdf | Behörde, Kanton des Betriebs | Hygiene bei Rahm und Schlagrahm | vollständig gelesen am 24.12.2026; nur Fakten und Link | freigegeben |
+| Q19 | Swissmilk, Rezepte und Tipps zu Teigen: https://www.swissmilk.ch/de/rezepte-kochideen/ | Verband der Schweizer Milchproduzenten | Kuchenteig, Mürbeteig, Blätterteig, Strudel, Hefeteig, Gipfeli | Pauschalfreigabe 24.12.2026; gelesen am 24.12.2026; nur Fakten und Link | freigegeben |
+| Q20 | BAKERpedia, Fachlexikon zu Teigen, Hefe, Vorteigen und Bäckerprozenten: https://bakerpedia.com/processes/ | Fachlexikon für Bäcker | Temperaturen, Bäckerprozente, Vorteige, Kneten; einzelne Zahlen fehlerhaft, siehe fakten.md | Pauschalfreigabe 24.12.2026; gelesen am 24.12.2026; nur Fakten und Link | freigegeben |
+| Q21 | CIA Foodies, How to Prepare Laminated Doughs: https://www.ciafoodies.com/how-to-prepare-laminated-doughs/ | Fachschule, The Culinary Institute of America | Tourieren, Schichten, Dampf | Pauschalfreigabe 24.12.2026; gelesen am 24.12.2026; nur Fakten und Link | freigegeben |
+| Q22 | America’s Test Kitchen, 4 Tips for Blind Baking Pie Crust und Precise Water Temperature for the Perfect Loaf: https://www.americastestkitchen.com/articles/1915-4-tips-for-blind-baking-a-pie-shell | Testküche und Kochschule | Blind backen, Wassertemperatur berechnen | Pauschalfreigabe 24.12.2026; gelesen am 24.12.2026; nur Fakten und Link | freigegeben |
+| Q23 | École Valrhona, Französischer Blätterteig und Tellerdesserts: https://dam.valrhona.com/m/13f043c0b3e963c | Hersteller und Fachschule | Blätterteig mit Butter aussen, Mürbeteige | Pauschalfreigabe 24.12.2026; gelesen am 24.12.2026; nur Fakten und Link | freigegeben |
+| Q24 | EDI, Verordnung über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz (VLpH), SR 817.022.17, Stand 01.01.2026: https://www.fedlex.admin.ch/eli/cc/2017/181/de | Behörde; PDF gelesen: https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20260101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-181-20260101-de-pdf-a.pdf | Mehlsorten Art. 63 bis 67, Bezeichnungen Art. 75 und 78 | Pauschalfreigabe 24.12.2026; genannte Artikel gelesen am 24.12.2026; nur Fakten und Link | freigegeben |
+| Q25 | EDI, Verordnung betreffend die Information über Lebensmittel (LIV), SR 817.022.16, Stand 01.02.2024: https://www.fedlex.admin.ch/eli/cc/2017/158/de | Behörde; PDF gelesen: https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20240201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-158-20240201-de-pdf-a.pdf; ob eine neuere Fassung gilt, ist nicht geprüft | Allergene, Anhang 6 | Pauschalfreigabe 24.12.2026; Anhang 6 gelesen am 24.12.2026; nur Fakten und Link | freigegeben |
+| Q26 | BLV, Mikrobiologische Risikoevaluation, Shigatoxin produzierender E. coli (STEC) in Lebensmitteln, Version 6.2, 18.06.2020: https://www.blv.admin.ch/dam/de/sd-web/36xIOWQjjEe3/risikoevaluation-e.coli-de.pdf | Behörde | Rohes Mehl, Abschnitt 2.2.4.2 | Pauschalfreigabe 24.12.2026; Abschnitt zu Mehl gelesen am 24.12.2026; nur Fakten und Link | freigegeben |
+| Q27 | Verein Schweizer Brot, Mehlsorten und Fachberichte zu Nährwerten und Gluten: https://schweizerbrot.ch/blog/was-ist-halb-am-halbweissmehl/ | Branchenverband | Mehltypen, Kleber, Temperaturverlauf beim Backen | Pauschalfreigabe 24.12.2026; benutzte Abschnitte gelesen am 24.12.2026; nur Fakten und Link | freigegeben |
+| Q28 | Lesaffre, What are the different forms of yeast: https://www.lesaffre.com/trends-mag/what-are-the-different-forms-of-yeast/ | Hersteller | Hefeformen, Lagerung, Anrühren | Pauschalfreigabe 24.12.2026; gelesen am 24.12.2026; nur Fakten und Link | freigegeben |
+| Q29 | Bigels containing different wax-based oleogels as laminating fat replacers in croissants, Current Research in Food Science 2025, 10, 101042: https://pmc.ncbi.nlm.nih.gov/articles/PMC11995129/ | Fachartikel, offen; Pauschalfreigabe 24.12.2026, gelesen am 24.12.2026. Nennung: «Christine Steinkellner, Lina Kroll, Knut Franke, Bigels containing different wax-based oleogels as laminating fat replacers in croissants, Current Research in Food Science, 2025, 10, 101042, DOI 10.1016/j.crfs.2025.101042, CC BY 4.0» | Butter beim Tourieren, Croissants | CC BY 4.0 | freigegeben |
+| Q30 | Optimization of Fat-Reduced Puff Pastry Using Response Surface Methodology, Foods 2017, 6(2), 15: https://pmc.ncbi.nlm.nih.gov/articles/PMC5332908/ | Fachartikel, offen; Pauschalfreigabe 24.12.2026, gelesen am 24.12.2026. Nennung: «Christoph Silow, Emanuele Zannini, Claudia Axel, Markus C E Belz, Elke K Arendt, Optimization of Fat-Reduced Puff Pastry Using Response Surface Methodology, Foods, 2017, 6(2), 15, DOI 10.3390/foods6020015, CC BY 4.0» | Blätterteig: Schichten, Dicke, Backzeit | CC BY 4.0 | freigegeben |
+| Q31 | The Creaming of Short Doughs and Its Impact on the Quality Attributes of Rotary-Molded Biscuits, Foods 2021, 10(3), 621: https://pmc.ncbi.nlm.nih.gov/articles/PMC7999813/ | Fachartikel, offen; Pauschalfreigabe 24.12.2026, gelesen am 24.12.2026. Nennung: «M Teresa Molina, Sandra M Vaz, Pedro Bouchon, The Creaming of Short Doughs and Its Impact on the Quality Attributes of Rotary-Molded Biscuits, Foods, 2021, 10(3), 621, DOI 10.3390/foods10030621, CC BY 4.0» | Mürbe Teige, Reihenfolge beim Mischen | CC BY 4.0 | freigegeben |
+| Q32 | Study of the Fermentation Characteristics of Non-Conventional Yeast Strains in Sweet Dough, Foods 2023, 12(4), 830: https://pmc.ncbi.nlm.nih.gov/articles/PMC9956332/ | Fachartikel, offen; Pauschalfreigabe 24.12.2026, gelesen am 24.12.2026. Nennung: «Evelyne Timmermans, Ine Langie, An Bautil, Kristof Brijs, Carolien Buvé, Ann Van Loey, Ilse Scheirlinck, Roel Van der Meulen, Christophe M Courtin, Study of the Fermentation Characteristics of Non-Conventional Yeast Strains in Sweet Dough, Foods, 2023, 12(4), 830, DOI 10.3390/foods12040830, CC BY 4.0» | Hefe in süssem Teig | CC BY 4.0 | freigegeben |
+
+### Benutzte Seiten für Kapitel 2 (Q7, Q19, Q20, Q22, Q23, Q27)
+Alle Seiten sind am 24.12.2026 geöffnet und gelesen worden. Die Kürzel stehen auch in `inhalt/02-teige/fakten.md`. Im Text gilt die ID ohne Kürzel, zum Beispiel `[Q19]`.
+
+| Kürzel | Titel und Autor | Direktlink |
+|---|---|---|
+| Q7-Griffin | Core Temperature Control in Fermented Laminated Pastry, Jimmy Griffin | https://pastryartsmag.com/general/core-temperature-control-in-fermented-laminated-pasty-by-jimmy-griffin/ |
+| Q7-Plastizität | Plasticity and Melting Points in Butter (gesponserter Beitrag) | https://pastryartsmag.com/sponsored/plasticity-and-melting-points-in-butter/ |
+| Q7-Wood | Precision in Practice, Wood | https://pastryartsmag.com/techniques/precision-in-practice/ |
+| Q7-Dufour | Romain Dufour: Bread, Viennoiserie and the Art of Baking | https://pastryartsmag.com/featured/romain-dufour-bread-viennoiserie-and-the-art-of-baking/ |
+| Q7-Nun | The Baker’s Canadian Nun, Romain Dufour | https://pastryartsmag.com/recipes/the-bakers-canadian-nun-by-romain-dufour/ |
+| Q7-Mindel | Brioche with Passion Fruit Inspiration Cheesecake, Greg Mindel | https://pastryartsmag.com/recipes/brioche-with-passion-fruit-inspiration-cheesecake-by-greg-mindel/ |
+| Q7-Bertoia | Raspberry Chocolate Crowns, Eric Bertoïa | https://pastryartsmag.com/recipes/raspberry-chocolate-crowns-by-eric-bertoia/ |
+| Q7-Blaineau | Raspberry & Tagetes, Rémi Blaineau | https://pastryartsmag.com/recipes/raspberry-tagetes-by-remi-blaineau/ |
+| Q7-Babka | Caramel Babka, Vinesh Johny und Andrés Lara | https://pastryartsmag.com/recipes/caramel-babka-by-vinesh-johny-and-andres-lara/ |
+| Q7-DiCarlo | The Art of Making Panettone, Leonardo Di Carlo | https://pastryartsmag.com/general/the-art-of-making-panettone-with-leonardo-di-carlo/ |
+| Q7-Lignac | La Tarte aux Framboises, Cyril Lignac | https://pastryartsmag.com/recipes/la-tarte-aux-framboises-by-cyril-lignac/ |
+| Q7-Rodrigues | Noor, Dean Rodrigues | https://pastryartsmag.com/general/noor-by-dean-rodrigues/ |
+| Q7-Toury | Mont Blanc Tarte, Christophe Toury | https://pastryartsmag.com/recipes/mont-blanc-tarte-by-christophe-toury/ |
+| Q7-Barbaret | Chocolate Tart Mi-Amère, Cedric Barbaret | https://pastryartsmag.com/recipes/chocolate-tart-mi-amere-58-caramel-puﬀ-milk-chocolate-lactee-caramel-by-cedric-barbaret/ |
+| Q7-Goyffon-Tarte | Fruit Tart, Clement Goyffon | https://pastryartsmag.com/recipes/fruit-tart-by-clement-goyffon/ |
+| Q7-Goyffon-Feuille | Chocolate Caramel Mille Feuille, Clement Goyffon | https://pastryartsmag.com/recipes/chocolate-caramel-mille-feuille-by-clement-goyffon/ |
+| Q7-Zacchi | Brazilian Vanilla, Caramel, and Jabuticaba Mille-Feuille, Renan Zacchi | https://pastryartsmag.com/recipes/brazilian-vanilla-caramel-and-jabuticaba-mille-feuille-by-renan-zacchi/ |
+| Q7-Sun | Vanilla Truffle Mille-Feuille, Marisa Sun und Federico Fernandez | https://pastryartsmag.com/recipes/vanilla-truffle-mille-feuille-with-honeycomb-gelato-by-marisa-sun-and-federico-fernandez/ |
+| Q7-Ghuliani | Chocolate Millefeuille: The Modern Way, Abhimanyu Ghuliani | https://pastryartsmag.com/recipes/chocolate-millefeuille-the-modern-way-by-abhimanyu-ghuliani/ |
+| Q7-Attali | Matcha. Chocolate. Mochi. Croissant., Vincent Attali | https://pastryartsmag.com/recipes/matcha-chocolate-mochi-croissant-by-vincent-attali/ |
+| Q7-Leshnick | Q&A with Edan Leshnick (gesponserter Beitrag) | https://pastryartsmag.com/sponsored/qa-with-edan-leshnick/ |
+| Q7-Daubinet | François Daubinet: On Butter (gesponserter Beitrag) | https://pastryartsmag.com/sponsored/francois-daubinet-on-butter-craftsmanship-the-poetry-of-pastry/ |
+| Q7-FBA | Flour, Butter, and Ambition (gesponserter Beitrag) | https://pastryartsmag.com/sponsored/flour-butter-and-ambition-inside-the-world-of-desserts/ |
+| Q7-Armar | Nasir Armar: Leap of Faith | https://pastryartsmag.com/people/nasir-armar-leap-of-faith/ |
+| Q7-Yuen | Peter Yuen, Interview | https://pastryartsmag.com/people/peter-yuen-interview/ |
+| Q19-Kuchenteig | Kuchenteig (geriebener Teig) | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/LM_div_0812_06/kuchenteig-geriebener-teig/ |
+| Q19-Apfelwähe | Apfelwähe | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/KB_BZ2000_041/apfelwaehe/ |
+| Q19-Mürbeteig | Mürbeteig | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/TEIG_2013_08/muerbeteig/ |
+| Q19-Citron | Tarte au citron meringuée | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/LM20140708_65/tarte-au-citron-meringuee/ |
+| Q19-Zwetschgen | Meringuierte Zwetschgen-Tartelettes | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/LM201510_59/meringuierte-zwetschgen-tartelettes/ |
+| Q19-Orangen | Orangen-Tarte | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/LM201112_53/orangen-tarte/ |
+| Q19-Erdbeer | Erdbeerkuchen | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/SM2017_DIVE_07/erdbeerkuchen/ |
+| Q19-Mailänderli | Mailänderli | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/LM199906_47_MEN906B046C/mailaenderli/ |
+| Q19-Blindbacken | Was bedeutet «Blindbacken»? | https://www.swissmilk.ch/de/rezepte-kochideen/tipps-tricks/was-bedeutet-blindbacken/ |
+| Q19-Einfrieren | Kuchenteig einfrieren? | https://www.swissmilk.ch/de/rezepte-kochideen/tipps-tricks/kuchenteig-einfrieren/ |
+| Q19-Guetzliteig | Guetzliteig vorbereiten? | https://www.swissmilk.ch/de/rezepte-kochideen/tipps-tricks/guetzliteig-vorbereiten/ |
+| Q19-Zopfmehl | Unterschied Zopfmehl und Weissmehl? | https://www.swissmilk.ch/de/rezepte-kochideen/tipps-tricks/unterschied-zopfmehl-und-weissmehl/ |
+| Q19-Blätterteig | Butterblätterteig | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/TEIG_2013_09/butterblaetterteig/ |
+| Q19-Strudelteig | Strudelteig | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/TEIG_2013_04/strudelteig/ |
+| Q19-Apfelstrudel | Apfelstrudel | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/LM201310_77/apfelstrudel/ |
+| Q19-SüsserHefeteig | Süsser Hefeteig | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/TEIG_2013_06/suesser-hefeteig/ |
+| Q19-Hefeteig | Hefeteig | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/TEIG_2013_05/hefeteig/ |
+| Q19-Butterzopf | Butterzopf | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/KB_BZ2000_176/butterzopf/ |
+| Q19-Vorteig | Butterzopf mit Vorteig und Hefewasser | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/SM2020_DIVE_34/butterzopf-mit-vorteig-und-hefewasser/ |
+| Q19-Gehtnicht | Der Hefeteig geht nicht auf? | https://www.swissmilk.ch/de/rezepte-kochideen/tipps-tricks/der-hefeteig-geht-nicht-auf/ |
+| Q19-ÜberNacht | Hefeteig vorbereiten und über Nacht aufbewahren? | https://www.swissmilk.ch/de/rezepte-kochideen/tipps-tricks/hefeteig-vorbereiten-und-ueber-nacht-aufbewahren/ |
+| Q19-Croissants | Croissants (Gipfeli) | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/SM2023_W-CH_02/croissants/ |
+| Q20-Puff | Puff Pastry | https://bakerpedia.com/processes/puff-pastry/ |
+| Q20-Croissant | Croissant | https://bakerpedia.com/processes/croissant/ |
+| Q20-Rough | Rough Puff Pastry | https://bakerpedia.com/processes/rough-puff-pastry/ |
+| Q20-Pastry | Pastry | https://bakerpedia.com/processes/pastry/ |
+| Q20-Shortbread | Shortbread | https://bakerpedia.com/processes/shortbread/ |
+| Q20-Percent | Baker’s Percent | https://bakerpedia.com/processes/bakers-percent/ |
+| Q20-Brioche | Brioche | https://bakerpedia.com/processes/brioche/ |
+| Q20-Poolish | Poolish | https://bakerpedia.com/processes/poolish/ |
+| Q20-Biga | Biga | https://bakerpedia.com/processes/biga/ |
+| Q20-Osmo | Osmotolerant Yeast | https://bakerpedia.com/ingredients/osmotolerant-yeast/ |
+| Q20-Mixing | Mixing | https://bakerpedia.com/processes/mixing/ |
+| Q20-DoughMixing | Dough Mixing | https://bakerpedia.com/processes/dough-mixing/ |
+| Q20-Fermentation | Fermentation | https://bakerpedia.com/processes/fermentation/ |
+| Q20-Yeast | Yeast | https://bakerpedia.com/ingredients/yeast/ |
+| Q20-Butter | Butter | https://bakerpedia.com/ingredients/butter/ |
+| Q22-Blind | 4 Tips for Blind Baking Pie Crust, Sarah Wilson | https://www.americastestkitchen.com/articles/1915-4-tips-for-blind-baking-a-pie-shell |
+| Q22-Wasser | Precise Water Temperature for the Perfect Loaf | https://www.americastestkitchen.com/how-tos/5818-precise-water-temperature-for-the-perfect-loaf |
+| Q23-Blätterteig | Französischer Blätterteig (PDF, 2 Seiten) | https://dam.valrhona.com/m/13f043c0b3e963c |
+| Q23-Dessert | Tellerdesserts (PDF) | https://dam.valrhona.com/m/6c5f85c540b04975/original/TELLERDESSERTS.pdf |
+| Q27-Typen | Was ist «halb» am Halbweissmehl?, Marlies Keck, 12.08.2022 | https://schweizerbrot.ch/blog/was-ist-halb-am-halbweissmehl/ |
+| Q27-Tipps | Mehl-Tipps, 12.08.2018 | https://schweizerbrot.ch/blog/mehl-tipps/ |
+| Q27-Nährwerte | Fachbericht Nährwerte (PDF) | https://schweizerbrot.ch/app/uploads/2016/06/fakten_fachbericht_naehrwerte_de.pdf |
+| Q27-Gluten | Fachbericht Gluten (PDF) | https://schweizerbrot.ch/app/uploads/2016/06/fakten_fachbericht_gluten_de.pdf |
+
+Für Kapitel 2 geprüft und nicht benutzt:
+- **Lehnen automatische Abrufe ab, nicht umgangen:** www.kingarthurbaking.com (406), www.ice.edu (403, Bot-Prüfung), link.springer.com (503), einzelne PMC-Artikel mit Captcha.
+- **Keine offene Lizenz und kein Mehrwert:** PMC4926922 und PMC5583091 (Rechte bei der Association of Food Scientists & Technologists, India).
+- **Ohne Fachinhalt:** Startseite richemont.swiss. Die Rezeptdatenbank der Fachschule liegt auf rezepte.richemont-fachschule.ch und wurde nicht abgerufen.
 
 ## Lücken
 - Frei zugängliche Rezepte von Richemont oder vom Schweizerischen Bäcker-Confiseurmeister-Verband wurden nicht gefunden.

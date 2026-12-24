@@ -18,6 +18,12 @@ bereits_englisch:
   - "Callebaut, Ideal Formulation and Balancing Example"
   - "Callebaut, Extending Shelf Life, Controlling Moisture"
   - "Eking Gelatin, Conversion Between Gelatine Sheets and Gelatin Powder"
+  - "CIA Foodies, How to Prepare Laminated Doughs"
+  - "Lesaffre, What are the different forms of yeast"
+  - "Bigels containing different wax-based oleogels as laminating fat replacers in croissants, Current Research in Food Science 2025, 10, 101042"
+  - "Optimization of Fat-Reduced Puff Pastry Using Response Surface Methodology, Foods 2017, 6(2), 15"
+  - "The Creaming of Short Doughs and Its Impact on the Quality Attributes of Rotary-Molded Biscuits, Foods 2021, 10(3), 621"
+  - "Study of the Fermentation Characteristics of Non-Conventional Yeast Strains in Sweet Dough, Foods 2023, 12(4), 830"
 texte:
   # Beschreibungen
   - de: So Good Magazine, Rezepte von Antonio Bachour (Black Forest), Yann Duytsche (Suau), Nicolas Rouzaud (Hazelnut Paris Brest) und Sylvain Constans (Carré Chanel)
@@ -38,6 +44,22 @@ texte:
     en: Canton of Graubünden, Veterinary and Food Safety Office, leaflet on selling food on the farm, at the market and online (in German), 15 June 2026
   - de: Kanton Graubünden, Veterinär- und Lebensmittelamt, Handhabung von Rahm, Rahmbläsern und Rahmautomaten, 11.06.2026
     en: Canton of Graubünden, Veterinary and Food Safety Office, leaflet on handling cream, cream whippers and cream dispensers (in German), 11 June 2026
+  - de: "Swissmilk, Rezepte und Tipps zu Teigen"
+    en: "Swissmilk, recipes and tips on doughs (in German)"
+  - de: "BAKERpedia, Fachlexikon zu Teigen, Hefe, Vorteigen und Bäckerprozenten"
+    en: "BAKERpedia, reference articles on doughs, yeast, preferments and baker’s percentages"
+  - de: "America’s Test Kitchen, 4 Tips for Blind Baking Pie Crust und Precise Water Temperature for the Perfect Loaf"
+    en: "America’s Test Kitchen, 4 Tips for Blind Baking Pie Crust and Precise Water Temperature for the Perfect Loaf"
+  - de: "École Valrhona, Französischer Blätterteig und Tellerdesserts"
+    en: "École Valrhona, French puff pastry and plated desserts (in German)"
+  - de: "EDI, Verordnung über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz (VLpH), SR 817.022.17, Stand 01.01.2026"
+    en: "Swiss Federal Department of Home Affairs, Ordinance on foods of plant origin, mushrooms and edible salt (VLpH, in German), SR 817.022.17, as of 1 January 2026"
+  - de: "EDI, Verordnung betreffend die Information über Lebensmittel (LIV), SR 817.022.16, Stand 01.02.2024"
+    en: "Swiss Federal Department of Home Affairs, Ordinance on food information (LIV, in German), SR 817.022.16, as of 1 February 2024"
+  - de: "BLV, Mikrobiologische Risikoevaluation, Shigatoxin produzierender E. coli (STEC) in Lebensmitteln, Version 6.2, 18.06.2020"
+    en: "Swiss Federal Food Safety and Veterinary Office, microbiological risk evaluation of Shiga toxin-producing E. coli (STEC) in food (in German), version 6.2, 18 June 2020"
+  - de: "Verein Schweizer Brot, Mehlsorten und Fachberichte zu Nährwerten und Gluten"
+    en: "Schweizer Brot association, flour types and technical reports on nutritional values and gluten (in German)"
 
   # Rechte
   - de: "© 2015 go2HR, CC BY 4.0, sofern nicht anders vermerkt. «Modern Pastry and Plated Dessert Techniques by The BC Cook Articulation Committee is used under a CC BY 4.0 International Licence.» Inhalte übersetzt und bearbeitet"
@@ -70,6 +92,16 @@ texte:
     en: read in full on 24 December 2026; facts and link only
   - de: Stellen zu Patisserie, Temperatur und Datierung gelesen am 24.12.2026; nur Fakten und Link
     en: passages on pastry, temperature and date marking read on 24 December 2026; facts and link only
+  - de: "Pauschalfreigabe 24.12.2026; gelesen am 24.12.2026; nur Fakten und Link"
+    en: "Blanket approval of 24 December 2026; read on 24 December 2026; facts and link only"
+  - de: "Pauschalfreigabe 24.12.2026; genannte Artikel gelesen am 24.12.2026; nur Fakten und Link"
+    en: "Blanket approval of 24 December 2026; cited articles read on 24 December 2026; facts and link only"
+  - de: "Pauschalfreigabe 24.12.2026; Anhang 6 gelesen am 24.12.2026; nur Fakten und Link"
+    en: "Blanket approval of 24 December 2026; Annex 6 read on 24 December 2026; facts and link only"
+  - de: "Pauschalfreigabe 24.12.2026; Abschnitt zu Mehl gelesen am 24.12.2026; nur Fakten und Link"
+    en: "Blanket approval of 24 December 2026; section on flour read on 24 December 2026; facts and link only"
+  - de: "Pauschalfreigabe 24.12.2026; benutzte Abschnitte gelesen am 24.12.2026; nur Fakten und Link"
+    en: "Blanket approval of 24 December 2026; sections used read on 24 December 2026; facts and link only"
 
   # Sprachangabe der Videos
   - de: Englisch

@@ -17,6 +17,18 @@ Entscheid vom 21.12.2026: Alle englischsprachigen Videos der Liste sind freigege
 | V8 | How to make crème anglaise | Leiths Education | https://www.youtube.com/watch?v=9zKWNFkrnK8 | Englisch (vermutet) | offen | Crème anglaise | Code geliefert | Fachschule | freigegeben |
 | V9 | Vanilla Bavarian Cream - Bavarois à la vanille | Le Cordon Bleu Paris | https://www.youtube.com/watch?v=3nPrDiRB8WI | Englisch oder Französisch, prüfen | offen | Bavaroise | Code geliefert | Fachschule; bei französischem Ton nicht zulässig | vorgeschlagen |
 | V10 | DIPLOMAT CREAM - Italian recipe by Iginio Massari | Giallozafferano Italian Recipes | https://www.youtube.com/watch?v=_cVojV_DqxY | Englisch oder Italienisch, prüfen | offen | Diplomat | Code geliefert | Profi-Patissier; bei italienischem Ton nicht zulässig | vorgeschlagen |
+| V11 | Lining a tart pan and blind baking - Le Cordon Bleu | Le Cordon Bleu Paris | https://www.youtube.com/watch?v=6mDqq70i4EI | Englisch oder Französisch, prüfen | offen | Form auslegen, blind backen (Stufe 1) | Code geliefert | Fachschule; bei französischem Ton nicht zulässig | vorgeschlagen |
+| V12 | How to prepare a sweet pastry tart case | Great British Chefs | https://www.youtube.com/watch?v=tLL432vk9MQ | Englisch (vermutet) | offen | Süssen Mürbeteig auslegen (Stufe 1) | Code geliefert | Plattform von Profiköchen | vorgeschlagen |
+| V13 | Lock In Technique With Laminated Dough (Part 1 of 4) | Keiser University | https://www.youtube.com/watch?v=wKiZiuSeQjg | Englisch (vermutet) | offen | Butter einschlagen (Stufe 2) | Code geliefert | Hochschule; Teil 1 von 4 | vorgeschlagen |
+| V14 | Inverted Puff Pastry Recipe (Flaky & Buttery Perfection!) | Kirsten Tibballs | https://www.youtube.com/watch?v=TBFnTW6s3bg | Englisch (vermutet) | offen | Inverser Blätterteig (Stufe 2) | Code geliefert | Profi-Patissière | vorgeschlagen |
+| V15 | How to Make Apple Strudel like a Professional Pastry Chef | America's Test Kitchen | https://www.youtube.com/watch?v=7NzS2rnJBX4 | Englisch (vermutet) | offen | Strudelteig ausziehen (Stufe 2) | Code geliefert | Testküche, Quelle Q22 | vorgeschlagen |
+| V16 | Pulling a Window Pane: Baking Tip from King Arthur Flour | How2Heroes | https://www.youtube.com/watch?v=q6aZNO4rQWE | Englisch (vermutet) | offen | Fenstertest (Stufe 2) | Code geliefert | Laut Suche mit Susan Reid von King Arthur; Kanal ist nicht der Hersteller | vorgeschlagen |
+| V17 | Cutting & Shaping Classic Croissants | Artisan Baking Center | https://www.youtube.com/watch?v=gNTBqjOTPmw | Englisch (vermutet) | offen | Croissants schneiden und formen (Stufe 3) | Code geliefert | Fachschule für Bäcker | vorgeschlagen |
+| V18 | What is Baker's Percentage? - Bread School | King Arthur Baking Company | https://www.youtube.com/watch?v=fohAKf3gdSg | Englisch (vermutet) | offen | Bäckerprozente (Stufe 3) | Code geliefert | **Hersteller**; laut Suche mit Martin Philip | vorgeschlagen |
+
+### Kapitel 2 «Teige»: Prüfung von V11 bis V18 am 24.12.2026
+Titel, Kanal und Einbettungscode kommen aus der oembed-Schnittstelle von YouTube. Inhalt, Dauer und Tonsprache sind **nicht geprüft**: YouTube verlangte beim einmaligen Aufruf jeder Seite eine Bestätigung («not a bot»), das wurde nicht umgangen. Angaben zur Technik folgen dem Titel. Vor der Freigabe öffnet jemand jedes Video kurz und notiert Ton und Dauer.
+Kein passendes Video von Fachschule oder Profi gefunden: geriebener Teig, Teigtemperatur berechnen.
 
 ### Tonsprache: Prüfung am 24.12.2026
 Jede Videoseite einmal ohne Anmeldung aufgerufen. Bei V1 und V4 kam die Seite mit Beschreibung und Seitendaten, der Player selbst verlangte eine Bestätigung («not a bot»). Bei den übrigen leitete YouTube auf eine Bot-Prüfung um. Beides wurde nicht umgangen.
