@@ -12,9 +12,9 @@ Interaktives Fachbuch für Patisserie, Konfiserie und Glace. Es führt komplette
 | Umfang | Alle vier Bereiche: Teige/Massen/Cremen, Schokolade/Konfiserie, Glace/Sorbet, Dessertteller/Torten |
 | Version 1 | Ein komplettes Kapitel «Cremen und Ganache», Anfänger bis Profi |
 | Fachtiefe | In Stufen: Merksatz, dann aufklappbar Erklärung, dann Profiwissen mit Zahlen |
-| Interaktiv | Quiz, Karteikarten, Fehlerdiagnose, Praxisaufgaben. Dazu nur ein Rechner: Gelatinemenge nach Bloom umrechnen |
+| Interaktiv | Quiz, Karteikarten, Fehlerdiagnose, Praxisaufgaben. Seit 24.12.2026 in **jedem** Kapitel zusätzlich: Temperatur-Regler, Schritte ordnen, Küchenfälle, Stufenprüfung mit Abzeichen (`docs/INTERAKTIV.md`). Dazu nur ein Rechner: Gelatinemenge nach Bloom umrechnen |
 | Lernweg | Empfohlene Reihenfolge, aber alles offen zugänglich |
-| Quellen | Nur einzeln freigegebene Quellen aus `docs/QUELLEN.md`; Fachschulen/Verbände, Profi-Patissiers, Lebensmittelwissenschaft |
+| Quellen | Seit 24.12.2026 alle Fachseiten ohne Einzelfreigabe erlaubt. Bevorzugt: Fachschulen/Verbände, Behörden, Lebensmittelwissenschaft, Profi-Patissiers; Hersteller nur für Werte ihrer Produkte. Jede Quelle steht mit Rechten in `docs/QUELLEN.md` |
 | Sprachen | App vollständig auf Deutsch (Schweizer Fachbegriffe, ss statt ß) und Englisch, umschaltbar; Quellen Deutsch oder Englisch |
 | Videos | Eingebettete YouTube-Videos mit englischem Ton oder englischen Untertiteln |
 | Bilder | Schemazeichnungen und freie Bilddatenbanken mit Lizenznachweis, keine KI-Bilder |
@@ -26,7 +26,7 @@ Interaktives Fachbuch für Patisserie, Konfiserie und Glace. Es führt komplette
 ## Feste Regeln
 1. Alle Zutatenmengen in Gramm, auch Flüssigkeiten, Eier, Gelatine, Salz und Gewürze. Keine TL, EL, Prisen, Stück oder «etwas». Temperaturen in °C, Zeiten in min.
 2. Jedes Rezept enthält das Warum pro Schlüsselschritt, einen Tipp aus der Profiküche, Haltbarkeit und Kühlung, Resteverwertung, Anrichten und eine Geschmacksanalyse (Säure, Süsse, Salz, Bitterkeit, Umami, Schärfe, Textur).
-3. Keine Quelle ohne Freigabe. Jede Fachaussage mit Zahl verweist auf eine Quellen-ID.
+3. Jede Fachaussage mit Zahl verweist auf eine Quellen-ID. Neue Quellen trägt quellen-scout mit Status «freigegeben» und Vermerk «Pauschalfreigabe 24.12.2026» ein, nachdem er die Seite wirklich gelesen hat. Keine anonymen Rezeptportale, Foren oder KI-Texte. Sperren von Websites nicht umgehen. Videos legt die Leitung weiterhin einzeln vor.
 4. Fakten in eigenen Worten formulieren. Texte, Rezeptbeschreibungen und Bilder nur übernehmen, wenn die Lizenz es erlaubt.
 5. Ein Rezept gilt als «Entwurf», bis der Auftraggeber es nachgekocht und freigegeben hat. Die App zeigt diesen Status.
 6. Allergene angeben. Angaben zu Hygiene und Haltbarkeit müssen belegt sein, sonst bleiben sie als offen markiert.
@@ -80,4 +80,4 @@ Kapitel 1 deckt ab: 1) Crème pâtissière, Crème anglaise, Schlagrahm, einfach
 | `src/styles/`, `public/schemas/`, `docs/GESTALTUNG.md` | gestalter |
 | `docs/pruefung/` | Leitung, aus Berichten von fachpruefer und tester |
 
-Kapitel 1 liegt in `inhalt/01-cremen-ganache/`. Commits macht nur die Leitung.
+Kapitel 1 liegt in `inhalt/01-cremen-ganache/`, Kapitel 2 «Teige» in `inhalt/02-teige/`. Commits macht nur die Leitung.
