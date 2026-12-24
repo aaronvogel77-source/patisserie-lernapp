@@ -50,6 +50,7 @@
    Abstand am Ziel statt scroll-padding am html: sonst springt die Lesestelle beim Sprachwechsel */
 :root { --ziel-abstand: 5.5rem; }
 :root:has(.timer-leiste:not([hidden])) { --ziel-abstand: 11.5rem; }
+:root:has(.timer-leiste .timer + .timer) { --ziel-abstand: calc(33vh + 5.5rem); }
 main, main :is([id], [tabindex], a, button, input, select, summary, h1, h2, h3) { scroll-margin: var(--ziel-abstand) 0 2rem; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body {
