@@ -11,7 +11,7 @@ A simple ganache contains more couverture than cream and becomes firm. **Whipped
 1. Bring the cream to the boil with the glucose syrup and sugar [Q7]. **Glucose syrup** is a thick sugar syrup made from starch. *Why?* The sugar dissolves, and the heat melts the gelatine and couverture.
 2. Stir in the soaked gelatine, then pour over the couverture and wait 1 min.
 3. Emulsify with the stick blender, then blend in the mascarpone. *Why?* Only a fine emulsion can be whipped smooth later.
-4. Press cling film directly onto the surface, chill at once and leave to rest for at least 6 hours at 5 °C or below (our own choice, not tested yet). *Why so long?* The milk fat has to become solid again, otherwise the mixture holds no air.
+4. Fill it no more than 2 cm deep (our own choice). Press cling film directly onto the surface and chill at once, for at least 6 hours in total. For at least 4 of these hours, the ganache base itself is at 5 °C or below (our own choice, not tested yet). *Why so long?* The milk fat has to become solid again, otherwise the mixture holds no air.
 5. Whip cold until the whisk leaves marks that stay [Q7]. *Why cold?* Soft fat does not support the air bubbles.
 
 ### Finding the right moment

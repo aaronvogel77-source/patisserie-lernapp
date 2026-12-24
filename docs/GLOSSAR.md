@@ -97,6 +97,7 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Wasserbad | bain-marie | |
 | Eisbad | ice bath | |
 | Schnellkühler | blast chiller | |
+| Schockkühler | blast chiller | gleiches Gerät wie Schnellkühler |
 | Blech | tray | |
 | Klarsichtfolie | cling film | |
 | Folie direkt auflegen | press cling film directly onto the surface | |
@@ -172,6 +173,10 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Vorschrift | legal requirement | |
 | Empfehlung | recommendation | nie «rule» oder «must» |
 | Massnahme im HACCP-Konzept | measure in the HACCP plan | |
+| Massnahme oder Tipp im HACCP-Konzept | measure or tip in the HACCP plan | |
+| Entsorgen | throw away | nie abschwächen |
+| Stückige Produkte | foods in pieces | |
+| Schicht höchstens 2 cm hoch | no more than 2 cm deep | «deep» für Schichten und Formen |
 | Verlauf messen (Abkühlen) | measure how the temperature falls | |
 | Kern, Kerntemperatur | core, core temperature | |
 | Krankheitserreger, Keime | pathogens (germs that cause illness), germs | |
@@ -196,6 +201,8 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Übungsmenge | practice batch | |
 | Produktionsmenge | production batch | |
 | Eigene Festlegung | our own choice | nicht belegt |
+| Unsere vorsichtige Ableitung | our own cautious conclusion | nicht aus der Quelle |
+| Unsere vorsichtige Regel | our own cautious rule | |
 | Fachwissen ohne Quelle | trade knowledge, no source | |
 | Annahme ohne Quelle | assumption without a source | |
 | Nicht belegt | we have no source for this, our sources do not say | |

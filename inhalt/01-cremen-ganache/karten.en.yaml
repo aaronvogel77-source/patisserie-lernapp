@@ -1,0 +1,225 @@
+- id: rahm-wasser
+  vorderseite: >-
+    What does more than half of cream consist of?
+  rueckseite: >-
+    Water [Q7]. So more cream makes a ganache softer and gives it a shorter shelf life.
+- id: lecithin
+  vorderseite: >-
+    Why can egg yolk combine fat and water?
+  rueckseite: >-
+    Its lecithin and proteins sit between the fat and the water [Q2, Q7]. Substances like these are called emulsifiers.
+- id: verkleisterung
+  vorderseite: >-
+    What is gelatinisation?
+  rueckseite: >-
+    Starch granules take up water in the heat and swell. The custard thickens.
+- id: gel-kalt
+  vorderseite: >-
+    Why does a custard with cornflour only become properly firm when cold?
+  rueckseite: >-
+    As it cools, the starch chains come together to form a network that holds water: a gel [Q5e].
+- id: staerke-verteilen
+  vorderseite: >-
+    How do you prevent starch lumps?
+  rueckseite: >-
+    Spread the starch before it meets the heat: dry in the sugar or in cold liquid [Q1].
+- id: anglaise-ziel
+  vorderseite: >-
+    To what temperature do you take a crème anglaise, and where is the limit?
+  rueckseite: >-
+    Target 82 °C, 85 °C at most [Q1, Q7].
+- id: angleichen
+  vorderseite: >-
+    What does tempering the egg yolk mean?
+  rueckseite: >-
+    Stirring part of the hot liquid into the egg yolk so that it warms up slowly [Q1, Q7].
+- id: geronnen-mixen
+  vorderseite: >-
+    Why does blending not rescue a curdled egg custard?
+  rueckseite: >-
+    It only looks smooth. The taste of cooked egg remains [Q7].
+- id: kerntemperatur-ei
+  vorderseite: >-
+    What minimum core temperature does the Canton of Aargau give for heating, especially for egg dishes?
+  rueckseite: >-
+    70 °C [Q10].
+- id: emulsion-begriff
+  vorderseite: >-
+    What is an emulsion?
+  rueckseite: >-
+    One liquid is spread through another in very fine droplets and stays there [Q7].
+- id: emulsion-getrennt
+  vorderseite: >-
+    How do you recognise a split emulsion?
+  rueckseite: >-
+    It looks dull or grainy, and fat collects at the edge.
+- id: rahm-fettgehalt
+  vorderseite: >-
+    What is the minimum fat content cream needs to become firm?
+  rueckseite: >-
+    30% [Q5f]. With 35% cream you are on the safe side.
+- id: rahm-kalt
+  vorderseite: >-
+    Why does cream have to be cold for whipping?
+  rueckseite: >-
+    Part of the fat has to be solid to support the air bubbles. If it is warm and soft, the foam collapses [Q7].
+- id: rahm-stufe-unterheben
+  vorderseite: >-
+    Which stage of whipped cream do you choose for folding in?
+  rueckseite: >-
+    Softly whipped [Q6, Q7]. Folding in works the cream further.
+- id: patissiere-kochen
+  vorderseite: >-
+    Why do you boil a crème pâtissière but not a crème anglaise?
+  rueckseite: >-
+    Cornflour only thickens fully at boiling point [Q2]. Crème anglaise contains no starch and would curdle.
+- id: patissiere-abdecken
+  vorderseite: >-
+    Where does the cling film go on a crème pâtissière?
+  rueckseite: >-
+    Directly on the surface [Q7]. Without contact with air, no skin forms.
+- id: creme-abkuehlzeit
+  vorderseite: >-
+    How fast must a cooked custard cool from 50 to 10 °C?
+  rueckseite: >-
+    In 2 hours at most [Q10]. That is why you fill it no more than 2 cm deep (our own choice) and measure the temperature.
+- id: creme-lagertemperatur
+  vorderseite: >-
+    How do you store a highly perishable custard or cream filling?
+  rueckseite: >-
+    Covered and at 5 °C at most, measured in the product [Q10].
+- id: creme-ungekuehlt
+  vorderseite: >-
+    What do you do with a custard or cream filling that has stood unchilled for more than 3 hours?
+  rueckseite: >-
+    Throw it away [Q10].
+- id: ganache-verhaeltnis
+  vorderseite: >-
+    What is the ratio of dark chocolate to cream in the simple ganache?
+  rueckseite: >-
+    2 to 1, so 2,000 g chocolate for 1,000 g cream [Q5a].
+- id: ganache-mitte
+  vorderseite: >-
+    Why do you stir a ganache from the centre?
+  rueckseite: >-
+    A small, stable core forms first. It takes up the rest of the fat bit by bit.
+- id: ganache-auskuehlen
+  vorderseite: >-
+    What makes the ganache firm as it cools?
+  rueckseite: >-
+    Cocoa butter and milk fat crystallise and connect the fat droplets [Q5a].
+- id: gelatine-reihenfolge
+  vorderseite: >-
+    In what order do you work with gelatine?
+  rueckseite: >-
+    Soak it cold, melt it gently, stir it in warm.
+- id: gelatine-gelierbereich
+  vorderseite: >-
+    At what temperature does gelatine from mammals set?
+  rueckseite: >-
+    At about 20 to 25 °C [Q5h]. The mixture must be warmer than this when you stir it in.
+- id: gelatine-bloom
+  vorderseite: >-
+    What does the Bloom value measure?
+  rueckseite: >-
+    The strength of the gel [Q5h]. A high value means a strong gel.
+- id: gelatine-formel
+  vorderseite: >-
+    How do you convert gelatine to a different Bloom value?
+  rueckseite: >-
+    Quantity in the recipe times the square root of (Bloom in the recipe divided by Bloom of your gelatine) [Q15]. Then make a test batch.
+- id: gelatine-herkunft
+  vorderseite: >-
+    Why do you have to know where the gelatine comes from?
+  rueckseite: >-
+    It usually comes from pigs, cattle or fish. This matters for allergies, religious rules and vegetarian diets.
+- id: diplomat-formel
+  vorderseite: >-
+    What turns a crème pâtissière into a diplomat cream?
+  rueckseite: >-
+    Gelatine and softly whipped cream.
+- id: mousseline-formel
+  vorderseite: >-
+    What turns a crème pâtissière into a mousseline cream?
+  rueckseite: >-
+    Butter beaten until light.
+- id: mousseline-temperatur
+  vorderseite: >-
+    What temperature does butter need so that you can beat it until fluffy?
+  rueckseite: >-
+    18 to 20 °C [Q2, Q7]. If it is harder, it stays in pieces; if it is softer, it holds no air.
+- id: bavaroise-mischen
+  vorderseite: >-
+    Why do you fold the whipped cream into the bavarois at 28 °C in our recipe?
+  rueckseite: >-
+    The gelatine does not set yet, and the whipped cream keeps its air [Q5h, Q7].
+- id: mousse-zu-kalt
+  vorderseite: >-
+    What happens if the chocolate mixture is too cold when you fold in the cream?
+  rueckseite: >-
+    The cocoa butter sets into small bits when it meets the cold cream [Q7].
+- id: cremeux-merkmal
+  vorderseite: >-
+    What is the difference between a crémeux and a mousse?
+  rueckseite: >-
+    A crémeux contains no whipped cream. It is dense, not airy.
+- id: aufschlagen-kaelte
+  vorderseite: >-
+    Why does a ganache rest in the cold for many hours before it is whipped?
+  rueckseite: >-
+    The milk fat has to become solid again. Only then does it hold air.
+- id: aufschlagen-anhalten
+  vorderseite: >-
+    When do you stop whipping the white ganache?
+  rueckseite: >-
+    Early, while it still looks very slightly too soft. It continues to firm up in the piping bag.
+- id: bilanz-begriff
+  vorderseite: >-
+    What does balancing mean?
+  rueckseite: >-
+    Breaking every ingredient down into water, sugar, fats and solids and comparing the totals with target ranges.
+- id: bilanz-zucker
+  vorderseite: >-
+    What is the minimum share of sugar in a dark framed ganache?
+  rueckseite: >-
+    30% of the total mass [Q7, Q12, Q13].
+- id: bilanz-couverture-zucker
+  vorderseite: >-
+    The data sheet does not show the sugar in the couverture. How do you find it?
+  rueckseite: >-
+    Subtract all the other components from 100%. What is left is sugar [Q9].
+- id: aw-begriff
+  vorderseite: >-
+    What does water activity (aw) describe?
+  rueckseite: >-
+    How freely available the water is. Pure water has the value 1.
+- id: aw-senken
+  vorderseite: >-
+    How do you lower the water activity of a ganache?
+  rueckseite: >-
+    More dissolved sugars, less water [Q5a].
+- id: aw-kuehlung
+  vorderseite: >-
+    What can chilling not do?
+  rueckseite: >-
+    Kill germs. It only slows their growth [Q5a], and listeria also grow below 5 °C [Q11].
+- id: creme-frist
+  vorderseite: >-
+    What time limit does the Canton of Aargau recommend for highly perishable desserts?
+  rueckseite: >-
+    Use on the day they are made [Q10]. A longer time limit requires your own documented self-monitoring.
+- id: creme-datum
+  vorderseite: >-
+    A custard or cream filling is not used on the day it is made. What must be written on the container?
+  rueckseite: >-
+    The production date [Q10].
+- id: amylose
+  vorderseite: >-
+    Which starch chains give a firm gel?
+  rueckseite: >-
+    Amylose. Its straight chains pack closely together on cooling.
+- id: synaerese
+  vorderseite: >-
+    What is syneresis?
+  rueckseite: >-
+    A gel pushes out water, for example a custard with starch during long cold storage [Q5c].

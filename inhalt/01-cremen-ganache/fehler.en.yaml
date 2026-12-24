@@ -1,0 +1,176 @@
+- id: patissiere-klumpen
+  produkt: >-
+    Crème pâtissière
+  fehlerbild: >-
+    The pastry cream has soft or floury lumps.
+  ursache: >-
+    The starch was not finely spread when it met the hot milk. On the outside it gelatinised at once, inside the powder stayed dry. Or there was not enough stirring on the base of the saucepan.
+  rettung: >-
+    Pull the saucepan off the heat at once and stir vigorously. Then finish cooking and pass through a fine sieve. If a lot of lumps stay in the sieve, the pastry cream is short of starch. In that case, start again.
+  vorbeugung: >-
+    Mix the sugar and starch dry [Q1]. Stir in the egg yolk and part of the cold milk, then temper with the hot milk. While cooking, move the whisk through the corners of the saucepan too.
+- id: patissiere-kalt-duenn
+  produkt: >-
+    Crème pâtissière
+  fehlerbild: >-
+    After chilling, the pastry cream is thin instead of firm enough to slice.
+  ursache: >-
+    Often it was not boiled for long enough (kitchen experience, no source). Cornflour only thickens fully at boiling point [Q2]. Heating for too long [Q1] or much more sugar than in the recipe [Q2] also makes it thin.
+  rettung: >-
+    When cold: start again. Our sources do not describe a reliable rescue, and longer chilling does not make it firm. Still hot in the saucepan: if it has not yet boiled for 1 min, finish cooking it while stirring.
+  vorbeugung: >-
+    After the first bubbles, boil for another 1 min while stirring, as set in the recipe. Do not leave it standing hot afterwards. Weigh the sugar and starch exactly.
+- id: creme-zu-langsam-gekuehlt
+  produkt: >-
+    All custards and cream fillings
+  fehlerbild: >-
+    The custard or filling stood warm for too long or took more than 2 hours to go from 50 to 10 °C. It looks perfect.
+  ursache: >-
+    The layer was too deep, the container was too tall, or it was left standing on the table. The range from 50 to 10 °C then takes longer than the 2 hours in the guidance sheet [Q10]. Germs multiply quickly in the warmth.
+  rettung: >-
+    Throw it away, even if it smells and tastes good. The guidance sheet only gives the limit of 2 hours [Q10]. Throwing it away is our own cautious conclusion from this. Chilling it later or boiling it again is not a rescue, because some germs form toxins that survive heat (trade knowledge, no source). If a highly perishable custard or filling has stood unchilled for 3 hours, the guidance sheet itself requires you to throw it away [Q10].
+  vorbeugung: >-
+    Fill into shallow containers no more than 2 cm deep (our own choice), cover and chill at once. Measure with the thermometer in the product and write down the times. Then store at 5 °C at most [Q10].
+- id: anglaise-geronnen
+  produkt: >-
+    Crème anglaise
+  fehlerbild: >-
+    The custard is grainy, with fine flakes floating in it.
+  ursache: >-
+    The egg yolk has curdled. The mixture got too hot: at 88 to 90 °C it starts to curdle [Q1]. Often it stayed in the hot saucepan after leaving the hob and carried on cooking.
+  rettung: >-
+    Start again. Blending only makes the custard look smooth; the taste of cooked egg remains [Q7].
+  vorbeugung: >-
+    Work with the thermometer, aim for 82 °C and never go above 85 °C [Q1, Q7]. Stir all the time and pass through a sieve into a cool container at once.
+- id: rahm-koernig
+  produkt: >-
+    Whipped cream
+  fehlerbild: >-
+    The cream is grainy, dull and yellowish.
+  ursache: >-
+    It was whipped for too long. The fat separates from the liquid and butter forms [Q2].
+  rettung: >-
+    Only if it is just slightly grainy: stir in cold, liquid cream in small amounts by hand until it is smooth again (kitchen experience, no source). If you can already see butter and liquid, it can no longer be saved as whipped cream.
+  vorbeugung: >-
+    Towards the end, whip more slowly and check often. For folding in, stop as soon as the cream is softly whipped.
+- id: ganache-fett-am-rand
+  produkt: >-
+    Simple ganache
+  fehlerbild: >-
+    The ganache is no longer glossy, and liquid fat collects at the edge.
+  ursache: >-
+    The emulsion has split. The mixture was too hot or too cold, or the fat was not spread finely enough [Q7].
+  rettung: >-
+    Bring it to 35 to 40 °C (our own choice) and blend with the stick blender until smooth [Q7]. Keep the blender right at the bottom. If it splits again, check the weighed quantities: blending cannot correct a wrong ratio.
+  vorbeugung: >-
+    Weigh the couverture and cream exactly. Stir from the centre until a glossy core forms, then blend.
+- id: ganache-kalt-koernig
+  produkt: >-
+    Simple ganache
+  fehlerbild: >-
+    The ganache was smooth when warm. When cold, it feels grainy in the mouth.
+  ursache: >-
+    When the cocoa butter set, it lacked stable crystals of the beta V form [Q5a]. Cream that is almost boiling also melts the stable crystals in the couverture.
+  rettung: >-
+    Do not use it for balls any more; our sources do not describe a reliable rescue. If the ganache is in perfect condition and has been kept chilled throughout, you can warm it gently to 35 to 40 °C (our own choice) and pour it into a tartlet as a thin layer.
+  vorbeugung: >-
+    After blending, stir now and then until the ganache is at about 30 °C [Q5a]. Then pour into a shallow container and chill without any more stirring.
+- id: diplomat-flach
+  produkt: >-
+    Diplomat cream
+  fehlerbild: >-
+    After folding in, the diplomat cream is almost liquid and has hardly any volume.
+  ursache: >-
+    The crème pâtissière was too warm. The fat in the whipped cream softened and the air escaped. Folding in for too long also takes air away.
+  rettung: >-
+    The air does not come back. Do not whip it again. If time and temperature were under control throughout, fill it into glasses at once, chill it and serve it with fruit on the same day.
+  vorbeugung: >-
+    Measure the pastry cream just before mixing: 26 to 32 °C [Q7]. Gently fold in cold, softly whipped cream in two parts.
+- id: mousseline-griesig
+  produkt: >-
+    Mousseline cream
+  fehlerbild: >-
+    The mousseline cream looks grainy, and small grains of butter are visible.
+  ursache: >-
+    The mixture is too cold. Usually the crème pâtissière came straight from the fridge and the butter set into little grains.
+  rettung: >-
+    Warm the outside of the mixer bowl briefly and carry on whipping until the mousseline cream is smooth. If it turns soft and runny, it is too warm. Then cool it briefly and carry on whipping (kitchen experience, no source).
+  vorbeugung: >-
+    Bring the butter to 18 to 20 °C [Q2, Q7] and the pastry cream to the same temperature before mixing (our own choice). Add it in small portions.
+- id: bavaroise-kluempchen
+  produkt: >-
+    Bavarois
+  fehlerbild: >-
+    The finished bavarois contains rubbery threads or lumps.
+  ursache: >-
+    The gelatine set while you were still mixing, because the custard was too cold. With gelatine from mammals this starts at about 20 to 25 °C [Q5h].
+  rettung: >-
+    Once the whipped cream has been folded in, it can no longer be saved: warming it would lose the air. If you see the threads before adding the whipped cream, warm the custard to 35 to 40 °C over a bain-marie while stirring (our own choice). The gel melts at about 28 to 31 °C [Q5h]. Then pass it through a sieve and cool it again to 28 °C in an ice bath [Q7]. The 2 hours allowed for cooling keep running during this time and do not start again.
+  vorbeugung: >-
+    Stir all the time in the ice bath so that the edge does not set first. At 28 °C, fold in the whipped cream you have ready at once [Q7].
+- id: mousse-schokoladenstueckchen
+  produkt: >-
+    Chocolate mousse
+  fehlerbild: >-
+    There are small, hard bits of chocolate in the mousse.
+  ursache: >-
+    The chocolate mixture was too cold when the cream was folded in. The cocoa butter set at once when it met the cold cream [Q7].
+  rettung: >-
+    The bits can no longer be spread out without losing the air. This does not mean that the mousse has gone off. If it has been kept chilled throughout, you can layer it in a glass with sponge on the same day.
+  vorbeugung: >-
+    Measure just before mixing; the recipe works with 30 °C [Q6]. First stir in a small part of the whipped cream quickly, then fold in the rest.
+- id: cremeux-luftblasen
+  produkt: >-
+    Crémeux
+  fehlerbild: >-
+    The crémeux is full of holes, with many air bubbles visible when you cut it.
+  ursache: >-
+    The stick blender was too close to the surface and drew in air. Or the cold crémeux was whipped before piping.
+  rettung: >-
+    The bubbles stay in a set crémeux. This is a fault in the texture, not a sign that it has gone off. If it has been kept chilled throughout, you can spread it thinly on sponge on the same day.
+  vorbeugung: >-
+    Hold the blender right at the bottom of the tall jug and hardly move it. Stir the cold crémeux with the spatula only briefly, until supple.
+- id: aufgeschlagene-ganache-fluessig
+  produkt: >-
+    Whipped ganache
+  fehlerbild: >-
+    The ganache base stays liquid when whipped and takes in no air.
+  ursache: >-
+    The ganache base is not cold enough or has not rested for long enough. The milk fat is still soft and does not support the air bubbles.
+  rettung: >-
+    Do not carry on whipping. Cover the ganache base, chill it for longer and later whip a small sample first. It must be used on the same day [Q10].
+  vorbeugung: >-
+    Prepare it in the morning, fill it no more than 2 cm deep (our own choice) and chill at once. Chill for at least 6 hours in total, with the ganache base itself at 5 °C or below for at least 4 hours of this (our own choice, not tested yet).
+- id: rahmenganache-schmiert
+  produkt: >-
+    Framed ganache
+  fehlerbild: >-
+    The ganache smears on the guitar cutter, and the edges are not clean.
+  ursache: >-
+    Usually it was cut too early. The fat only builds its network slowly. At about 16 °C this takes hours to several days [Q5a].
+  rettung: >-
+    Cover the surface directly and leave it to rest longer at about 16 °C. Then cut a piece from the edge first. This longer rest requires documented self-monitoring. If the ganache stays soft, check the weighed quantities and the balance.
+  vorbeugung: >-
+    After one night, first check a piece from the edge instead of cutting the whole frame straight away. Write down the layer height and temperature.
+- id: rahmenganache-koernig
+  produkt: >-
+    Framed ganache
+  fehlerbild: >-
+    The crystallised ganache is grainy or gritty instead of tender.
+  ursache: >-
+    Grainy: the mixture was too warm during mixing, and the stable crystals of the tempered couverture melted [Q5a]. Gritty: the sugars had not dissolved completely in the cream.
+  rettung: >-
+    Do not use it for cut filled chocolates any more. Compare the measurements of the batch and start again. Do not use a trial batch whose water activity has not been tested for anything else, not even as leftovers.
+  vorbeugung: >-
+    Dissolve the sugars completely in the hot cream. Then follow the recipe: cool the cream to 32 to 35 °C and do not let the mixture rise above 33 °C (our own choices).
+- id: staerkecreme-wasser
+  produkt: >-
+    Crème pâtissière
+  fehlerbild: >-
+    Water lies on top of the cold pastry cream, and the gel is firm and brittle.
+  ursache: >-
+    Syneresis: during long cold storage the chains of the cornflour rearrange. The gel gets firmer and pushes water out [Q5c].
+  rettung: >-
+    Throw it away if the pastry cream was not made today or the date is missing. Pouring off the water and stirring until smooth does not restore the gel.
+  vorbeugung: >-
+    Use the pastry cream on the day it is made [Q10]. For frozen products, try waxy maize starch in a comparison test [Q1].

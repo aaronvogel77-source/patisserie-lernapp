@@ -52,7 +52,7 @@ geraete:
   - name: Shallow trays and cling film
     wozu: to cool custards quickly and cover them directly
   - name: Blast chiller
-    wozu: to chill larger quantities quickly
+    wozu: to chill larger quantities, and layers and moulds more than 2 cm deep, quickly
   - name: Cooking kettle with stirrer
     wozu: to cook production batches without them catching on the base
   - name: Tempering machine or bain-marie

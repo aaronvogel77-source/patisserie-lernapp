@@ -1,0 +1,490 @@
+- id: rahmstufen-vergleichen
+  titel: >-
+    See and feel three stages of whipped cream
+  ziel: >-
+    You whip cream softly, to firm peaks and, on purpose, slightly too long. Afterwards you recognise each stage without help and know what it is good for.
+  mise_en_place:
+    - >-
+      Weigh out 640 g cream with 35% fat, divide it into three portions of 200 g and a liquid remainder of 40 g, all well chilled
+    - >-
+      Chill three bowls and a whisk, have dry cloths ready
+    - >-
+      Write three labels, “soft”, “firm” and “over-whipped”
+    - >-
+      Note the allergens; cream contains milk
+    - >-
+      Wash your hands, clean the work surface
+  zeitplan:
+    - taetigkeit: >-
+        Get ready and weigh out
+    - taetigkeit: >-
+        Chill the bowls and whisk
+    - taetigkeit: >-
+        Whip the first portion softly and chill it
+    - taetigkeit: >-
+        Whip the second portion to firm peaks and chill it
+    - taetigkeit: >-
+        Whip the third portion until it just turns slightly grainy
+    - taetigkeit: >-
+        Compare the stages and take notes
+    - taetigkeit: >-
+        Try to rescue the third portion with liquid cream
+    - taetigkeit: >-
+        Tidy up and clean
+  checkliste:
+    - >-
+      The cream stays in the fridge until it is whipped.
+    - >-
+      I stop several times with each portion and check the marks.
+    - >-
+      I lift out the whisk and watch how the cream falls or stands.
+    - >-
+      I spread a small amount of each stage on a plate and compare gloss and graininess.
+    - >-
+      I stir in the liquid cream in small amounts by hand, not with the machine.
+    - >-
+      I use the cream on the same day and throw away anything that has stood unchilled for 3 hours [Q10].
+  kriterien:
+    - >-
+      The softly whipped cream shows marks for a moment and falls softly from the whisk.
+    - >-
+      With the firmly whipped cream, the peak stands up and the surface is smooth.
+    - >-
+      The over-whipped cream is visibly grainier and duller than the other two.
+    - >-
+      I have written down whether the rescue worked and how many grams of cream it needed.
+    - >-
+      I can say without looking it up which stage belongs in a mousse.
+- id: creme-patissiere-ueben
+  titel: >-
+    Cook crème pâtissière and cool it correctly
+  ziel: >-
+    You cook a practice batch without lumps, cool it safely and observe how the starch works in the heat and in the cold.
+  mise_en_place:
+    - >-
+      Weigh out all the ingredients of the practice batch in grams, following the recipe
+    - >-
+      Note the allergens; the pastry cream contains eggs and milk
+    - >-
+      Have the saucepan, long whisk, rubber spatula, sieve, shallow tray and cling film ready
+    - >-
+      Have dry cloths ready, turn the saucepan handle inwards
+    - >-
+      Have a clean probe thermometer, a clock and a sheet of paper ready to record the cooling
+    - >-
+      Make space in the fridge or blast chiller
+  zeitplan:
+    - taetigkeit: >-
+        Get ready and weigh out
+    - taetigkeit: >-
+        Heat the milk, mix the egg yolk mixture and temper it
+    - taetigkeit: >-
+        Stir until the custard is thick and the first bubbles rise
+    - taetigkeit: >-
+        Carry on boiling while stirring
+    - taetigkeit: >-
+        Pass through the sieve, spread out and cover directly
+    - taetigkeit: >-
+        Cool and measure the temperature, shorter in the blast chiller
+    - taetigkeit: >-
+        Stir until smooth and assess
+    - taetigkeit: >-
+        Tidy up and clean
+  checkliste:
+    - >-
+      I mix the sugar and starch dry before the egg yolk goes in.
+    - >-
+      I only add the egg yolk when the milk is hot.
+    - >-
+      I also stir through the corners of the saucepan and keep my distance, because the boiling custard spits and sticks to the skin.
+    - >-
+      I spread the pastry cream no more than 2 cm deep (our own choice) and press the cling film directly onto the surface.
+    - >-
+      Measure and record how the temperature falls. I write down the time at 50 °C and at 10 °C [Q10].
+    - >-
+      I write down how the custard flows when hot and how firm it is when cold.
+    - >-
+      I label the pastry cream and use it on the same day [Q10].
+  kriterien:
+    - >-
+      No lumps, or only a few small ones, stay in the sieve.
+    - >-
+      Nothing has burnt on the base of the saucepan.
+    - >-
+      The pastry cream took 2 hours at most to go from 50 to 10 °C [Q10]. If it took longer, I threw it away (our own cautious rule).
+    - >-
+      There is no skin on the cold pastry cream.
+    - >-
+      When cold, it is firm enough to slice; after stirring, it is smooth and glossy.
+    - >-
+      It does not taste of raw starch.
+- id: ganache-beobachten
+  titel: >-
+    Observe an emulsion with a simple ganache
+  ziel: >-
+    You make a dark ganache and record what it looks like at every step. This teaches you to tell a good emulsion from a split one.
+  mise_en_place:
+    - >-
+      Weigh out the couverture and cream of the practice batch in grams, chop the couverture finely
+    - >-
+      Note the allergens; cream contains milk, the couverture may contain soya and traces of tree nuts
+    - >-
+      Have the mixing jug, rubber spatula and stick blender ready, all completely dry
+    - >-
+      Have the probe thermometer, dry cloths, a shallow container and cling film ready
+    - >-
+      Prepare a sheet for notes with the lines “cream added”, “core”, “blended” and “cold”
+    - >-
+      Have gloves and the precision scale ready for the balls
+  zeitplan:
+    - taetigkeit: >-
+        Get ready, chop and weigh out
+    - taetigkeit: >-
+        Heat the cream and pour it over
+    - taetigkeit: >-
+        Leave to stand
+    - taetigkeit: >-
+        Stir from the centre, observe and blend
+    - taetigkeit: >-
+        Stir now and then until about 30 °C is reached
+    - taetigkeit: >-
+        Leave to set in the fridge, covered
+    - taetigkeit: >-
+        Weigh out portions and roll balls
+    - taetigkeit: >-
+        Tidy up and clean
+  checkliste:
+    - >-
+      Not a drop of water gets into the couverture.
+    - >-
+      I pour the hot cream slowly, because it scalds the skin.
+    - >-
+      I wait before I stir, and I start in the centre.
+    - >-
+      The jug is no more than half full. I switch the blender on only once it is immersed, and off before I lift it out.
+    - >-
+      On my sheet I describe the gloss, colour and edge at every step.
+    - >-
+      I measure the temperature before I fill the ganache into the container.
+    - >-
+      I wear gloves for rolling and then store the balls chilled and airtight. Our food safety plan sets the time limit.
+  kriterien:
+    - >-
+      After blending, the ganache is glossy and smooth.
+    - >-
+      No fat collects at the edge and no pieces are visible.
+    - >-
+      When cold, it is firm, can be portioned cleanly and does not feel grainy.
+    - >-
+      Ten weighed balls differ from 15 g by no more than 1 g.
+    - >-
+      My notes describe how I recognised the stable core.
+- id: diplomat-mousseline-vergleichen
+  titel: >-
+    One basic custard, two directions
+  ziel: >-
+    On the same day, you turn one crème pâtissière into a diplomat cream and a mousseline cream and explain how they differ in firmness and mouthfeel.
+  mise_en_place:
+    - >-
+      Prepare one practice batch of crème pâtissière from the basic recipe, cooked in the morning
+    - >-
+      For the diplomat cream, weigh out the practice batch from the recipe; it needs 250 g pastry cream
+    - >-
+      For the mousseline cream, halve the recipe “Mousseline cream”, so 250 g pastry cream and 75 g butter
+    - >-
+      Take the butter out of the fridge in good time and bring it to 18 to 20 °C
+    - >-
+      Note the allergens; both fillings contain eggs and milk
+    - >-
+      Check where the gelatine comes from, read its Bloom value and convert the quantity if necessary
+    - >-
+      Have two piping bags with the same nozzle, trays, a thermometer and a small mixer bowl ready
+  zeitplan:
+    - taetigkeit: >-
+        Get ready and weigh out
+    - taetigkeit: >-
+        Cook the crème pâtissière and spread it out
+    - taetigkeit: >-
+        Cool the pastry cream and measure the temperature, shorter in the blast chiller
+    - taetigkeit: >-
+        Soak the gelatine and whip the cream softly
+    - taetigkeit: >-
+        Mix, pipe and chill the diplomat cream
+    - taetigkeit: >-
+        Whip, pipe and chill the mousseline cream
+    - taetigkeit: >-
+        Leave both fillings to become firm
+    - taetigkeit: >-
+        Compare, taste and take notes
+    - taetigkeit: >-
+        Tidy up and clean
+  checkliste:
+    - >-
+      Measure and record how the temperature of the basic pastry cream falls. Going from 50 to 10 °C takes 2 hours at most [Q10], and the layer is no more than 2 cm deep (our own choice).
+    - >-
+      I leave the part for the mousseline cream in the fridge until the butter has been beaten.
+    - >-
+      I measure the pastry cream for the diplomat cream before stirring in the gelatine, target 26 to 32 °C [Q7].
+    - >-
+      I fold in the whipped cream in two parts.
+    - >-
+      I add the pastry cream to the fluffy butter in small portions.
+    - >-
+      I pipe rosettes of the same size from both fillings, each onto its own tray.
+    - >-
+      I use both fillings on the same day [Q10].
+  kriterien:
+    - >-
+      The diplomat cream is airy and shows no threads or lumps.
+    - >-
+      The mousseline cream is pale and smooth, with no visible grains of butter.
+    - >-
+      Both rosettes keep their edges after chilling.
+    - >-
+      I have written down which filling feels lighter and which feels firmer in the mouth.
+    - >-
+      For both fillings, I can say which ingredient gives the firmness.
+- id: bavaroise-mousse-vergleichen
+  titel: >-
+    Bavarois and chocolate mousse compared
+  ziel: >-
+    You control a crème anglaise with the thermometer twice and hit the mixing temperature twice. Then you compare how the firmness differs between gelatine alone and gelatine with cocoa butter.
+  mise_en_place:
+    - >-
+      Weigh out and label the practice batches of the recipes “Vanilla bavarois” and “Chocolate mousse on crème anglaise” separately
+    - >-
+      Note the allergens; both contain eggs and milk, the couverture may contain soya and traces of tree nuts
+    - >-
+      Check where the gelatine comes from and convert both quantities to your own Bloom value
+    - >-
+      Have the ice bath, sieve, thermometer, small saucepan, stick blender with a tall jug and shallow moulds ready. Moulds more than 2 cm deep go into the blast chiller (our own choice)
+    - >-
+      Have dry cloths and a sheet for recording two cooling processes ready
+    - >-
+      Make space in the fridge or blast chiller
+  zeitplan:
+    - taetigkeit: >-
+        Get ready, weigh out and soak the gelatine
+    - taetigkeit: >-
+        Bavarois, whip the cream softly and cook the crème anglaise
+    - taetigkeit: >-
+        Bavarois, cool to 28 °C, fold in the whipped cream and fill
+    - taetigkeit: >-
+        Mousse, whip the cream softly, cook the crème anglaise and emulsify
+    - taetigkeit: >-
+        Mousse, cool to 30 °C, fold in the whipped cream and fill
+    - taetigkeit: >-
+        Leave to set, chilled
+    - taetigkeit: >-
+        Turn out, cut, compare and taste
+    - taetigkeit: >-
+        Tidy up and clean
+  checkliste:
+    - >-
+      I pour hot milk and hot custard slowly, because they scald the skin.
+    - >-
+      I take both custards off the hob at 82 °C and pass them through the sieve at once. I never go above 85 °C [Q1, Q7].
+    - >-
+      The mixing jug is no more than half full. I only switch the blender on when it is immersed.
+    - >-
+      I measure the mixture just before folding in, target 28 °C for the bavarois [Q7] and 30 °C for the mousse [Q6].
+    - >-
+      Measure and record how the temperature of both mixtures falls, also after filling. Going from 50 to 10 °C takes 2 hours at most in total [Q10].
+    - >-
+      I cover the moulds and chill to 5 °C or below without a break [Q10].
+    - >-
+      I label the moulds and plan to use everything on the same day [Q10].
+  kriterien:
+    - >-
+      Both custards passed through the sieve without flakes.
+    - >-
+      The mixing temperatures I measured are no more than 1 °C away from 28 and 30 °C.
+    - >-
+      The bavarois can be turned out and holds its shape.
+    - >-
+      When cut, neither product shows threads, lumps or bits of chocolate.
+    - >-
+      I have described in my own words how differently they melt in the mouth.
+- id: ganache-bilanz-rechnen
+  titel: >-
+    Balance the framed ganache with your own couverture
+  ziel: >-
+    You recalculate the example from the lesson and repeat the balance with the data sheets of your own ingredients. At the end you know whether the recipe suits your couverture.
+  mise_en_place:
+    - >-
+      Open the lesson “Balancing a ganache” at the table of the worked example
+    - >-
+      Get the data sheets for couverture, cream, glucose syrup, invert sugar and dextrose
+    - >-
+      Prepare an empty table with the columns water, sugar, cocoa butter, milk fat, non-fat cocoa and non-fat milk
+    - >-
+      Have a calculator ready, and the inside measurements of the ganache frame if you already have one
+  zeitplan:
+    - taetigkeit: >-
+        Get the documents ready
+    - taetigkeit: >-
+        Recalculate the worked example from the lesson without looking at the result
+    - taetigkeit: >-
+        Calculate the balance with your own data sheets
+    - taetigkeit: >-
+        Compare with the target ranges and change one ingredient
+    - taetigkeit: >-
+        Convert the quantity for the frame
+  checkliste:
+    - >-
+      I calculate milk fat and cocoa butter in separate columns.
+    - >-
+      If the sugar of the couverture is missing from the data sheet, I calculate it as what is left to make 100%.
+    - >-
+      At the end I add up all the shares and look for the mistake if the total is off.
+    - >-
+      I mark every value that lies outside a target range.
+    - >-
+      I only change one ingredient at a time and then calculate again.
+    - >-
+      Without a frame of my own, I calculate with 30 x 20 x 1 cm.
+  kriterien:
+    - >-
+      My calculation gives the same shares as the lesson, to within 0.1 percentage points.
+    - >-
+      The total of all shares lies between 99.5 and 100.5%.
+    - >-
+      For every component, I have noted whether it lies within the target range.
+    - >-
+      I can explain why I changed an ingredient or why I changed nothing.
+    - >-
+      My sheet states that the balance says nothing about safety.
+- id: rahmenganache-probecharge
+  titel: >-
+    Make and measure a trial batch of the framed ganache
+  ziel: >-
+    You make the first trial batch of the framed ganache, measure its water activity and record everything so that your team can assess the recipe. The batch is for testing only and is not supplied to anyone.
+  mise_en_place:
+    - >-
+      Finish the balance with your own data sheets before you start
+    - >-
+      Find out who can temper couverture. This technique only follows in the chapter on chocolate, so an experienced person works with you
+    - >-
+      Ask the person responsible whether the long resting time is covered by the self-monitoring of the business. Do not start unless it is
+    - >-
+      Place the frame on a plastic sheet; without a frame, use a shallow mould of known size
+    - >-
+      Weigh out all the ingredients; for other sizes, convert the quantities first
+    - >-
+      Note the allergens; the ganache contains milk, the couverture may contain soya and traces of tree nuts
+    - >-
+      Clean and dry a mixing jug with enough spare room, the thermometer, the offset palette knife and the guitar cutter
+    - >-
+      Prepare the water activity meter according to its instructions
+    - >-
+      Write a label with “Trial batch, do not supply”, the date and the batch number
+  zeitplan:
+    - taetigkeit: >-
+        Get ready, weigh out and prepare the frame
+    - taetigkeit: >-
+        Temper the couverture
+    - taetigkeit: >-
+        Heat the cream with the sugars and cool it
+    - taetigkeit: >-
+        Emulsify and work in the butterfat
+    - taetigkeit: >-
+        Bring to pouring temperature, pour and cover
+    - taetigkeit: >-
+        Leave to rest until the first cutting test
+    - taetigkeit: >-
+        Check a piece from the edge, then cut
+    - taetigkeit: >-
+        Measure the water activity several times
+    - taetigkeit: >-
+        Evaluate, tidy up and clean
+  checkliste:
+    - >-
+      I have the tempered couverture liquid and ready before I bring the cream to temperature.
+    - >-
+      I pour hot cream slowly, because it scalds the skin.
+    - >-
+      I measure the cream immediately before mixing, target 32 to 35 °C according to the recipe.
+    - >-
+      I measure the mixture several times while blending. It does not rise above 33 °C.
+    - >-
+      The jug is no more than half full. I only switch the blender on when it is immersed.
+    - >-
+      I cover the ganache directly and stick the label on the frame.
+    - >-
+      If the piece from the edge is still soft, I only extend the resting time within the limits of the self-monitoring.
+    - >-
+      I take the sample for measuring from the middle.
+    - >-
+      I throw the batch away after the test, including the edge pieces.
+  kriterien:
+    - >-
+      The mixture is glossy when poured, and no fat collects at the edge.
+    - >-
+      A piece from the edge can be cut with smooth edges and does not stick to the guitar cutter.
+    - >-
+      The cut surface is fine, with no visible grains or air bubbles.
+    - >-
+      The record shows the date, batch, quantities, all temperatures and at least three water activity readings.
+    - >-
+      Nobody has worked out a shelf life from the reading alone.
+- id: staerken-vergleichen
+  titel: >-
+    Two starches in a comparison test
+  ziel: >-
+    You plan a fair test with cornflour and waxy maize starch and measure how much water each custard loses.
+  mise_en_place:
+    - >-
+      Weigh out two practice batches of crème pâtissière, one with cornflour, one with the same quantity of waxy maize starch
+    - >-
+      Before cooking, write down the result you expect
+    - >-
+      Weigh four identical containers empty, label them and mark them “Test, do not eat”
+    - >-
+      Have small dishes ready for tasting on the same day
+    - >-
+      Note the allergens; both custards contain eggs and milk
+    - >-
+      Have the precision scale, thermometer, dry cloths and record sheet ready
+  zeitplan:
+    - taetigkeit: >-
+        Get ready, weigh out and write down what you expect
+    - taetigkeit: >-
+        Cook the first custard and fill it into the containers
+    - taetigkeit: >-
+        Cook the second custard and fill it into the containers
+    - taetigkeit: >-
+        Cool and measure the temperature, shorter in the blast chiller
+    - taetigkeit: >-
+        Compare firmness and gloss, taste fresh samples
+    - taetigkeit: >-
+        Leave the test samples to stand, chilled
+    - taetigkeit: >-
+        Pour off the water that has come out, weigh it and evaluate
+    - taetigkeit: >-
+        Throw away the samples and tidy up
+  checkliste:
+    - >-
+      I only change the type of starch. Quantities, cooking time and containers stay the same.
+    - >-
+      I stir with a long whisk, because the boiling custard spits and sticks to the skin.
+    - >-
+      Measure and record how the temperature of both custards falls. Going from 50 to 10 °C takes 2 hours at most [Q10], and the layer is no more than 2 cm deep (our own choice).
+    - >-
+      I fill the same quantity of custard into each container and cover it directly.
+    - >-
+      I only taste fresh custard on the day it is made, never the test samples.
+    - >-
+      I divide the weight of the water that has come out by the weight of the custard and write down the result as a percentage.
+    - >-
+      I throw away all the test samples after weighing.
+  kriterien:
+    - >-
+      In my record, the two custards differ only in the type of starch.
+    - >-
+      Two samples of each starch have been weighed and evaluated.
+    - >-
+      Firmness and gloss are described for both custards.
+    - >-
+      My conclusion names one starch for a clear purpose, for example for custard that is firm enough to slice.
+    - >-
+      If I measured no water loss, my record says so honestly.

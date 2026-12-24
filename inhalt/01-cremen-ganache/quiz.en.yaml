@@ -1,0 +1,736 @@
+- id: zutat-rahm-wasser
+  frage: >-
+    A member of your team adds more cream to a ganache and only expects it to become creamier. What else happens?
+  antworten:
+    - text: >-
+        The cream brings more water into the mixture; it becomes softer and keeps for less time.
+      begruendung: >-
+        More than half of cream is water [Q7]. So more cream changes the firmness and the shelf life.
+    - text: >-
+        The cream mainly brings fat into the mixture; it becomes firmer when cold and keeps for longer.
+      begruendung: >-
+        Cream feels rich, but it contains more water than fat [Q7].
+    - text: >-
+        The cream only changes the flavour; the firmness and shelf life of the mixture stay the same.
+      begruendung: >-
+        Cream brings water and milk fat. Both change the texture.
+- id: zutat-eigelb-aufgabe
+  frage: >-
+    You leave out the egg yolk in a custard made of milk, cream, egg yolk and sugar. Which two jobs are no longer done?
+  antworten:
+    - text: >-
+        It no longer thickens the custard on heating, and it no longer helps to combine fat and water.
+      begruendung: >-
+        Proteins thicken in the heat. Lecithin and proteins hold fat and water together [Q2, Q7].
+    - text: >-
+        It no longer forms a network in the cold, and it no longer traps any air during whipping.
+      begruendung: >-
+        It is gelatine that forms the network in the cold. In our fillings, the whipped cream holds the air.
+    - text: >-
+        It no longer supplies non-fat cocoa solids, and it no longer lowers the sugar content.
+      begruendung: >-
+        Non-fat cocoa solids come from the couverture, not from the egg yolk.
+- id: zutat-couverture-tausch
+  frage: >-
+    Your couverture is sold out. Another one shows the same percentage. What do you do before you switch?
+  antworten:
+    - text: >-
+        I compare the share of cocoa butter on the data sheets of both couvertures.
+      begruendung: >-
+        Two couvertures with the same percentage can contain different amounts of cocoa butter [Q2]. This changes the firmness.
+    - text: >-
+        Nothing, because the same percentage means the same composition.
+      begruendung: >-
+        The percentage combines cocoa butter and non-fat cocoa solids. The split between them can differ.
+    - text: >-
+        I plan to use more cream, because every new couverture is harder.
+      begruendung: >-
+        Without the data sheet you do not know whether it will be harder. More cream makes any ganache softer.
+- id: staerke-heisse-milch
+  frage: >-
+    You sprinkle cornflour straight into hot milk. What happens?
+  antworten:
+    - text: >-
+        Lumps form: the starch gelatinises on the outside, and the powder inside stays dry.
+      begruendung: >-
+        The outer layer thickens at once and encloses the dry powder. That is why you first spread the starch in sugar or cold liquid [Q1].
+    - text: >-
+        The starch spreads especially finely, because the milk is already hot enough to thicken.
+      begruendung: >-
+        It is because the milk is hot that the outer layer thickens too early.
+    - text: >-
+        The starch sinks and stays unchanged until the milk has cooled down again.
+      begruendung: >-
+        Sinking applies to cold milk. In hot milk the granules swell at once.
+- id: staerke-heiss-weich
+  frage: >-
+    The crème pâtissière is fully cooked but still flows. A learner wants to add more starch. What do you say?
+  antworten:
+    - text: >-
+        Wait. As it cools, the starch forms a network that makes it firm.
+      begruendung: >-
+        On cooling, the chains of the starch come together to form a network. This is how the gel forms [Q5e].
+    - text: >-
+        Add more starch. What flows when hot stays liquid when cold.
+      begruendung: >-
+        The custard still flows when hot and is firm enough to slice when cold. Dry starch would also form lumps.
+    - text: >-
+        Boil it for much longer. Only then will it become firm later.
+      begruendung: >-
+        The firmness comes from the starch network. Heating for too long makes the custard thin again [Q1].
+- id: staerke-mehr-zucker
+  frage: >-
+    Someone doubles the sugar in the crème pâtissière and changes nothing else. What should you expect?
+  antworten:
+    - text: >-
+        It needs more heat to thicken and may stay thin and dull.
+      begruendung: >-
+        Sugar raises the temperature at which starch thickens [Q5c]. Too much sugar stops the granules from swelling [Q2].
+    - text: >-
+        It thickens at a lower temperature and becomes much firmer.
+      begruendung: >-
+        Sugar moves gelatinisation to a higher temperature, not a lower one [Q5c].
+    - text: >-
+        It gets sweeter, but thickening and consistency stay the same.
+      begruendung: >-
+        Sugar binds water and so affects how the starch thickens.
+- id: ei-zu-heiss
+  frage: >-
+    Your crème anglaise shows 90 °C and feels grainy. What do you do?
+  antworten:
+    - text: >-
+        I make a new one. Curdled egg yolk cannot be brought back.
+      begruendung: >-
+        At 88 to 90 °C the mixture starts to curdle [Q1]. This cannot be undone.
+    - text: >-
+        I blend it smooth. After that, its look and taste are perfect again.
+      begruendung: >-
+        Blending only makes it look smooth. The taste of cooked egg remains [Q7].
+    - text: >-
+        I cool it in an ice bath. This makes the firm flakes dissolve again.
+      begruendung: >-
+        Cold stops the cooking but does not make curdled protein liquid again.
+- id: ei-sofort-passieren
+  frage: >-
+    The crème anglaise has reached 82 °C. You put the saucepan next to the hob and answer a question first. What is the risk?
+  antworten:
+    - text: >-
+        The custard carries on cooking, because the saucepan holds heat, and may curdle.
+      begruendung: >-
+        Only a few degrees lie between a thick custard and curdling [Q1]. That is why you pass it into a cool container at once.
+    - text: >-
+        The custard does not finish thickening and stays thin even after it is chilled.
+      begruendung: >-
+        At 82 °C the mixture has already thickened [Q1]. The problem is the heat of the saucepan.
+    - text: >-
+        There is none, because next to the hob the temperature can no longer rise.
+      begruendung: >-
+        The hot base keeps giving off heat, even away from the hob.
+- id: ei-angleichen
+  frage: >-
+    Why do you first pour only part of the hot milk into the egg yolk while stirring?
+  antworten:
+    - text: >-
+        So that the egg yolk warms up slowly and does not curdle
+      begruendung: >-
+        This step is called tempering the egg yolk [Q1, Q7]. Then the mixture goes back into the saucepan.
+    - text: >-
+        So that the egg yolk curdles at once and thickens the custard
+      begruendung: >-
+        Curdled egg yolk forms flakes. It should thicken while finely spread and in gentle heat.
+    - text: >-
+        So that the milk does not have to go back on the hob
+      begruendung: >-
+        The custard goes back into the saucepan afterwards and is heated further.
+- id: emulsion-fett-am-rand
+  frage: >-
+    A ganache from a proven recipe is no longer glossy, and fat collects at the edge. What helps first?
+  antworten:
+    - text: >-
+        Bringing it to the middle temperature range and blending it again
+      begruendung: >-
+        The emulsion has split. At the right temperature the stick blender breaks the fat up into fine droplets again [Q7].
+    - text: >-
+        Covering and chilling it, because fat at the edge is part of a good ganache
+      begruendung: >-
+        A good emulsion is glossy and smooth. Fat at the edge shows that it has split.
+    - text: >-
+        Boiling it hard until the fat disappears into the water again
+      begruendung: >-
+        In strong heat the droplets meet more often and run together [Q7]. This makes the splitting worse.
+- id: emulsion-mixen-hilft-nicht
+  frage: >-
+    You have blended a split mixture for a long time at the right temperature. It keeps splitting. What do you check next?
+  antworten:
+    - text: >-
+        The ratio of fat to water, because the two have to match
+      begruendung: >-
+        If the ratio is wrong, even long blending will not help [Q7]. Then the recipe has to be changed.
+    - text: >-
+        The speed of the stick blender, because more power solves this
+      begruendung: >-
+        Vigorous blending is only one of several conditions. It does not make up for an unbalanced recipe.
+    - text: >-
+        The blending time, because every mixture combines eventually
+      begruendung: >-
+        More time does not change how much fat and water the mixture contains [Q7].
+- id: emulsion-mixer-luft
+  frage: >-
+    You move the running stick blender up and down until it comes above the surface of the hot ganache. What is the result?
+  antworten:
+    - text: >-
+        It draws in air, and hot mixture can splash out of the jug.
+      begruendung: >-
+        Hold it right at the bottom and hardly move it. Immerse it first, then switch it on, and switch it off before you lift it out.
+    - text: >-
+        It cools the mixture, and the fat forms a firm network while still in the jug.
+      begruendung: >-
+        The stick blender tends to warm the mixture. The crystals form as it cools undisturbed.
+    - text: >-
+        It spreads the fat more finely than at the bottom, and the ganache is glossier.
+      begruendung: >-
+        It breaks up the fat finely when it is completely immersed. Air bubbles spoil the texture.
+- id: rahm-zum-unterheben
+  frage: >-
+    You have whipped the cream for a mousse to firm peaks. What will probably happen when you fold it in?
+  antworten:
+    - text: >-
+        It turns grainy, and the mousse loses volume.
+      begruendung: >-
+        Folding in works the cream further. That is why the professional recipes ask for softly whipped cream [Q6, Q7].
+    - text: >-
+        It stays stable, and the mousse gains more volume.
+      begruendung: >-
+        Firm cream has hardly any reserve left. More movement can over-whip it.
+    - text: >-
+        It turns liquid, and the mousse becomes thin.
+      begruendung: >-
+        Too much working makes cream grainy and in the end separates out the fat.
+- id: rahm-warme-kueche
+  frage: >-
+    Cream with 35% fat has become warm in the hot kitchen. It does not become firm when whipped. Why?
+  antworten:
+    - text: >-
+        In the warmth the fat has become too soft and does not support the air bubbles.
+      begruendung: >-
+        At least 40% of the fat should be solid [Q5f]. Soft fat makes the foam collapse [Q7].
+    - text: >-
+        The fat content is too low and would have to be higher to make a foam.
+      begruendung: >-
+        At least 30% fat is needed [Q5f]. With 35% there is enough.
+    - text: >-
+        The proteins have curdled and can no longer take in any air.
+      begruendung: >-
+        What matters here is the fat: part of it has to be solid [Q7].
+- id: rahm-koernig-retten
+  frage: >-
+    The whipped cream has just turned slightly grainy. You cannot see any butter yet. What do you try?
+  antworten:
+    - text: >-
+        Stirring in cold, liquid cream in small amounts by hand
+      begruendung: >-
+        This often helps as long as no butter has formed. This rescue is kitchen experience, no source.
+    - text: >-
+        Whipping on at the highest speed until the grains disappear
+      begruendung: >-
+        More whipping separates the fat completely, and butter forms [Q2].
+    - text: >-
+        Warming the cream briefly and whipping it again at once
+      begruendung: >-
+        Warm fat is soft and does not support air bubbles.
+- id: patissiere-erste-blase
+  frage: >-
+    The crème pâtissière thickens and the first bubble rises. Someone takes it off the hob at once. What is missing?
+  antworten:
+    - text: >-
+        A short time of further boiling while stirring, so that the starch finishes thickening
+      begruendung: >-
+        Cornflour only thickens fully at boiling point [Q2]. Simmering also removes its starchy taste [Q1].
+    - text: >-
+        Nothing, because any more heat makes the egg yolk curdle, as in a crème anglaise
+      begruendung: >-
+        The limit for crème anglaise applies to custards without starch. This custard is boiled.
+    - text: >-
+        The longest possible boiling time, because cornflour gets firmer with every minute
+      begruendung: >-
+        Heating for too long makes a custard with cornflour thin again [Q1].
+- id: patissiere-folie
+  frage: >-
+    You stretch the cling film over the rim of the tray instead of pressing it directly onto the pastry cream. What do you find later?
+  antworten:
+    - text: >-
+        A dried skin, because air reached the surface
+      begruendung: >-
+        There was air between the film and the pastry cream. Film directly on the surface prevents a skin [Q7].
+    - text: >-
+        A liquid custard, because the starch did not thicken
+      begruendung: >-
+        The starch already thickened during boiling. The film only protects the surface.
+    - text: >-
+        A smoother custard, because air keeps the surface supple
+      begruendung: >-
+        Air dries the surface out.
+- id: patissiere-eigelb-voraus
+  frage: >-
+    To save time, you mix the egg yolk and sugar long in advance. What do you risk?
+  antworten:
+    - text: >-
+        Hard little grains, because the sugar draws water out of the egg yolk
+      begruendung: >-
+        That is why the egg yolk only goes in when the milk is hot. One professional kitchen also advises against preparing it in advance [Q7].
+    - text: >-
+        A custard that is too thin, because the sugar disappears while it waits
+      begruendung: >-
+        The sugar stays in the mixture. But it draws water out of the egg yolk.
+    - text: >-
+        Nothing, as long as the egg yolk and sugar are in the right ratio
+      begruendung: >-
+        The ratio gives no protection. What matters is how long the mixture stands.
+- id: patissiere-abkuehlen
+  frage: >-
+    You have cooked a large quantity of pastry cream and have no blast chiller. How do you cool it?
+  antworten:
+    - text: >-
+        Spread it thinly over several trays, cover it directly, chill it at once and measure the temperature
+      begruendung: >-
+        A thin layer cools quickly; we use 2 cm at most (our own choice). The pastry cream must pass through the range from 50 to 10 °C in 2 hours at most [Q10].
+    - text: >-
+        Leave it in the deep kettle, cover it directly, put it in the cold room at once and check it in the evening
+      begruendung: >-
+        In a deep kettle the middle cools too slowly. The limit of 2 hours can hardly be kept this way [Q10].
+    - text: >-
+        Spread it thinly over trays, let it cool to room temperature in the kitchen and only then chill it
+      begruendung: >-
+        This way the pastry cream stays in the critical range between 50 and 10 °C for a long time [Q10].
+- id: patissiere-stehen-gelassen
+  frage: >-
+    A bowl of crème pâtissière has been standing unchilled on the table for more than 3 hours. It looks good. What do you do?
+  antworten:
+    - text: >-
+        Throw it away, because it was unchilled for too long
+      begruendung: >-
+        Highly perishable products are thrown away after 3 hours without chilling. This also applies to mise en place [Q10].
+    - text: >-
+        Chill it at once and use it on the same day
+      begruendung: >-
+        Chilling it later does not undo the long time in the warmth. The pastry cream has to be thrown away [Q10].
+    - text: >-
+        Taste it and only throw it away if it tastes strange
+      begruendung: >-
+        You cannot taste pathogens. What matters is time and temperature [Q10].
+- id: ganache-ungeschmolzene-stuecke
+  frage: >-
+    After stirring, there are still pieces of couverture in the ganache. What do you do?
+  antworten:
+    - text: >-
+        Warm briefly and gently over a bain-marie, keep dry and blend again
+      begruendung: >-
+        This melts the remaining pieces without overheating the mixture. Make sure that no water gets in.
+    - text: >-
+        Pour in some hot water and stir everything until smooth
+      begruendung: >-
+        Extra water changes the recipe. It can make melting couverture go lumpy.
+    - text: >-
+        Leave the ganache to stand until the pieces melt by themselves
+      begruendung: >-
+        As it cools, there is not enough heat. The pieces stay in the ganache.
+- id: ganache-mitte-fleckig
+  frage: >-
+    You start to stir a fresh ganache from the centre. It turns patchy and stiff. What do you do?
+  antworten:
+    - text: >-
+        Keep stirring calmly in the centre until a glossy core forms
+      begruendung: >-
+        This state is normal at the start. The core takes up the rest of the fat bit by bit.
+    - text: >-
+        Throw it away and start again, because this ganache is lost for good
+      begruendung: >-
+        Patchy and stiff is only a passing stage at the start.
+    - text: >-
+        Put it in the fridge so that the patches become firm
+      begruendung: >-
+        In the cold, the fat sets before it is finely spread.
+- id: ganache-koernig-ursache
+  frage: >-
+    The simple ganache was smooth and glossy when hot. When cold it is grainy, with no fat at the edge. Which cause fits?
+  antworten:
+    - text: >-
+        As it cooled, the cocoa butter lacked stable crystals.
+      begruendung: >-
+        Cocoa butter can set in different forms. If the beta V form is missing, the ganache can turn grainy [Q5a].
+    - text: >-
+        The couverture had been chopped too finely beforehand.
+      begruendung: >-
+        Chopping finely is correct. The aim is for it to melt completely.
+    - text: >-
+        The egg yolk curdled in the hot cream.
+      begruendung: >-
+        Simple ganache contains no egg yolk, only couverture and cream.
+- id: gelatine-kalte-creme
+  frage: >-
+    You pour liquid gelatine straight into pastry cream from the fridge. What do you see?
+  antworten:
+    - text: >-
+        Threads and lumps, because the gelatine sets at once
+      begruendung: >-
+        Gelatine from mammals sets at about 20 to 25 °C [Q5h]. First warm a small part of the pastry cream with the gelatine [Q7].
+    - text: >-
+        A smooth mixture, because gelatine spreads well in the cold
+      begruendung: >-
+        In the cold, gelatine forms its network at once. It can only be spread while it is liquid.
+    - text: >-
+        A thin mixture, because cold destroys the setting power of gelatine
+      begruendung: >-
+        Cold makes the network form. It is strong heat that harms the setting power.
+- id: gelatine-anderer-bloom
+  frage: >-
+    The recipe asks for gelatine with 200 Bloom. In the store there is only one with 250 Bloom. What applies?
+  antworten:
+    - text: >-
+        I convert the quantity and make a test batch first.
+      begruendung: >-
+        The Bloom value measures the strength of the gel [Q5h]. Here, the same quantity would give a firmer gel.
+    - text: >-
+        The quantity stays the same. Bloom only describes the form, so leaf or powder.
+      begruendung: >-
+        Bloom describes the gel strength, not the form [Q5h].
+    - text: >-
+        I use more of it. A higher value means a weaker gel.
+      begruendung: >-
+        It is the other way round: a higher Bloom value means a stronger gel [Q5h].
+- id: gelatine-umrechnen
+  frage: >-
+    A recipe asks for 10 g gelatine with 160 Bloom. You have one with 250 Bloom. What quantity does the rule of thumb with the square root give?
+  antworten:
+    - text: >-
+        8 g
+      begruendung: >-
+        160 divided by 250 gives 0.64. The square root of this is 0.8, and times 10 g this gives 8 g [Q15]. Then make a test batch.
+    - text: >-
+        6.4 g
+      begruendung: >-
+        The square root is missing here. With stronger gelatine, this gives too little.
+    - text: >-
+        12.5 g
+      begruendung: >-
+        Here the Bloom values have been swapped. You need less of a stronger gelatine, not more.
+- id: gelatine-ananas
+  frage: >-
+    A bavarois with cubes of raw pineapple does not set, although the quantity of gelatine is right. Why?
+  antworten:
+    - text: >-
+        An enzyme in the raw pineapple cuts the gelatine apart.
+      begruendung: >-
+        The enzyme is called bromelain [Q5i]. So do not mix raw pineapple into a gelatine dessert.
+    - text: >-
+        The pineapple brings too much fat into the mixture.
+      begruendung: >-
+        The problem is not fat but an enzyme.
+    - text: >-
+        The cold pineapple prevents the gelatine from setting.
+      begruendung: >-
+        Cold makes gelatine set.
+- id: ableiten-welche-creme
+  frage: >-
+    For a Paris-Brest you need tall rosettes that hold their shape well. Which filling do you choose?
+  antworten:
+    - text: >-
+        Mousseline cream, because butter becomes firm in the cold and gives structure
+      begruendung: >-
+        Mousseline cream is rich and holds its shape. Both professional recipes in the chapter use beaten butter [Q6, Q7].
+    - text: >-
+        Diplomat cream, because whipped cream gives more structure than firm butter
+      begruendung: >-
+        Whipped cream makes diplomat cream light and airy. Butter makes a filling firmer.
+    - text: >-
+        Warm crème pâtissière, because the starch network is firmest when it is hot
+      begruendung: >-
+        When hot, the pastry cream still flows. The network forms as it cools.
+- id: ableiten-kalte-creme-butter
+  frage: >-
+    You add crème pâtissière straight from the fridge to the fluffy butter. What happens?
+  antworten:
+    - text: >-
+        The butter sets into little grains, and the mixture turns grainy.
+      begruendung: >-
+        The butter needs 18 to 20 °C [Q2, Q7]. Bring the pastry cream to the same temperature first.
+    - text: >-
+        The butter melts, and the mixture turns liquid and loses air.
+      begruendung: >-
+        This can happen if the pastry cream is too warm. Cold makes butter set.
+    - text: >-
+        The butter stays soft, and the mixture even takes in more air.
+      begruendung: >-
+        Cold butter becomes hard. Hard butter hardly takes in any air.
+- id: ableiten-rahm-in-teilen
+  frage: >-
+    Why do you fold the whipped cream into the diplomat cream in two parts and not all at once?
+  antworten:
+    - text: >-
+        The first part loosens the pastry cream, so the second part keeps its air.
+      begruendung: >-
+        The example recipe works with two parts [Q7]. The second part can be mixed gently into the loosened pastry cream.
+    - text: >-
+        The first part makes the gelatine set, and the second goes onto the firm network.
+      begruendung: >-
+        The gelatine must not set yet during mixing. After that, stirring destroys its network.
+    - text: >-
+        The first part turns into butter, and the second then supplies the air.
+      begruendung: >-
+        Butter in the whipped cream would be a fault. The cream should stay softly whipped.
+- id: mousse-schokostueckchen
+  frage: >-
+    In the finished chocolate mousse you feel small bits of chocolate. Before the whipped cream went in, the mixture was blended smooth. What was the reason?
+  antworten:
+    - text: >-
+        The chocolate mixture was too cold when the cream was folded in.
+      begruendung: >-
+        The cocoa butter set at once when it met the cold cream [Q7]. Measure the temperature just before mixing.
+    - text: >-
+        The chocolate mixture was too warm when the cream was folded in.
+      begruendung: >-
+        A mixture that is too warm makes the whipped cream lose air. It does not create bits.
+    - text: >-
+        The mousse was left in the cold for too long after filling.
+      begruendung: >-
+        During chilling the mixture sets evenly. The bits already formed during mixing.
+- id: bavaroise-zu-warm
+  frage: >-
+    You are short of time and fold the whipped cream into the bavarois custard while it is still much warmer than 28 °C. What happens?
+  antworten:
+    - text: >-
+        The fat in the whipped cream softens, and the air trapped in it escapes.
+      begruendung: >-
+        The example recipe mixes at 28 °C [Q7]. When it is much warmer, the fat no longer holds the bubbles and the mixture turns liquid.
+    - text: >-
+        The gelatine sets at once, and threads remain in the mixture.
+      begruendung: >-
+        This happens when the custard is too cold. In warm custard the gelatine stays liquid.
+    - text: >-
+        The whipped cream becomes firmer, and the bavarois gains volume.
+      begruendung: >-
+        Warmth softens the fat in the whipped cream. Volume is lost.
+- id: cremeux-aufschlagen
+  frage: >-
+    A colleague wants to whip the cold crémeux until airy before piping. What do you say?
+  antworten:
+    - text: >-
+        Only stir it briefly until supple, or it loses its dense, melting texture.
+      begruendung: >-
+        A crémeux is dense and contains no whipped cream. The spatula is enough.
+    - text: >-
+        Whip it well, because a crémeux only gets its firmness from the air in it.
+      begruendung: >-
+        The firmness comes from cocoa butter and gelatine.
+    - text: >-
+        Warm it up first, because only a liquid mixture can be piped.
+      begruendung: >-
+        Warmth melts the gelatine network and takes away the firmness of the crémeux.
+- id: aufgeschlagen-zu-frueh
+  frage: >-
+    After a short time in the fridge, the base for the white ganache is still lukewarm. You whip it anyway. What do you expect?
+  antworten:
+    - text: >-
+        It holds hardly any air, because the soft milk fat does not support the bubbles.
+      begruendung: >-
+        The fat has to become solid again. That is why the ganache base rests in the cold for many hours.
+    - text: >-
+        It becomes especially airy, because soft fat surrounds the bubbles better.
+      begruendung: >-
+        Soft fat does not support air bubbles.
+    - text: >-
+        It becomes just as firm, because the gelatine alone carries the foam.
+      begruendung: >-
+        Gelatine gives extra firmness. It is mainly solid fat that supports the air bubbles.
+- id: aufgeschlagen-stopp
+  frage: >-
+    The white ganache shows clear marks but still looks very slightly too soft. You want to pipe it. What do you do?
+  antworten:
+    - text: >-
+        Stop and fill it at once; it gets firmer in the piping bag
+      begruendung: >-
+        The ganache continues to firm up. If you stop early, it stays smooth.
+    - text: >-
+        Carry on whipping until it is dull and completely stiff
+      begruendung: >-
+        Dull and grainy means over-whipped. The ganache continues to firm up in the piping bag anyway.
+    - text: >-
+        Warm it briefly and carry on whipping so that the fat holds more air
+      begruendung: >-
+        Warm fat is soft and does not support the air bubbles.
+- id: aufgeschlagen-dunkel-tauschen
+  frage: >-
+    In the white whipped ganache, you replace the white couverture with the same quantity of dark couverture. What is the problem?
+  antworten:
+    - text: >-
+        The ganache becomes firmer and can quickly turn grainy when whipped.
+      begruendung: >-
+        Dark couverture brings non-fat cocoa solids, and these make the ganache firmer [Q5a]. We do not have a sourced recipe for this.
+    - text: >-
+        The ganache then contains no more fat and can no longer be whipped.
+      begruendung: >-
+        Dark couverture contains cocoa butter. Milk fat comes from the cream and mascarpone anyway.
+    - text: >-
+        There is no problem, because only the colour and flavour of the ganache change.
+      begruendung: >-
+        The texture changes too, because the composition is different.
+- id: bilanz-wasser-hoch
+  frage: >-
+    Your balance of a dark framed ganache shows 24% water and 20% sugar. In which direction do you change the recipe?
+  antworten:
+    - text: >-
+        Less cream, and more glucose syrup and invert sugar instead
+      begruendung: >-
+        The targets are at most about 20% water and at least 30% sugar [Q7, Q12]. Less cream lowers the water, and the two sugars raise the sugar value.
+    - text: >-
+        More cream, and less couverture and glucose syrup instead
+      begruendung: >-
+        More cream brings even more water. The sugar goes down as well.
+    - text: >-
+        The same quantities, but a longer time to crystallise
+      begruendung: >-
+        Crystallising changes the texture, not the composition.
+- id: bilanz-rechnen
+  frage: >-
+    A ganache weighs 1,000 g and contains 300 g cream with 57.7% water. No other ingredient brings water. What is the share of water?
+  antworten:
+    - text: >-
+        About 17.3%
+      begruendung: >-
+        300 g times 0.577 gives 173.1 g water. Divided by 1,000 g, this is about 17.3%. The value for the cream comes from [Q9].
+    - text: >-
+        About 30.0%
+      begruendung: >-
+        This is the share of the cream. But cream does not consist only of water [Q9].
+    - text: >-
+        About 57.7%
+      begruendung: >-
+        This is the share of water in the cream, not in the whole ganache [Q9].
+- id: bilanz-fette-trennen
+  frage: >-
+    Two ganaches have the same total fat and are otherwise identical. One contains more cocoa butter, the other more milk fat. What do you expect at room temperature?
+  antworten:
+    - text: >-
+        The one with more cocoa butter is firmer.
+      begruendung: >-
+        Cocoa butter becomes hard at room temperature, milk fat stays softer. That is why you calculate the two separately [Q9].
+    - text: >-
+        The one with more milk fat is firmer.
+      begruendung: >-
+        Milk fat stays softer than cocoa butter. Too much of it makes the ganache soft.
+    - text: >-
+        Both are exactly as firm as each other.
+      begruendung: >-
+        The same quantity of fat does not mean the same firmness. The type of fat matters.
+- id: aw-gleiches-wasser
+  frage: >-
+    Two ganaches each contain 20% water. One has an aw of 0.75, the other 0.90. What does this mean?
+  antworten:
+    - text: >-
+        In the first, less water is freely available to germs.
+      begruendung: >-
+        Dissolved substances such as sugar hold on to water. So the aw can differ with the same amount of water [Q13].
+    - text: >-
+        In the first, there is less water in total.
+      begruendung: >-
+        Both contain 20% water. The amount of water and water activity are two different things [Q13].
+    - text: >-
+        In the second, conditions are harder for microorganisms.
+      begruendung: >-
+        It is the other way round: the higher the aw, the more free water is available to them.
+- id: aw-gutes-aussehen
+  frage: >-
+    A ganache smells good and looks perfect. Its shelf life has never been tested. May you therefore classify it as safe?
+  antworten:
+    - text: >-
+        No, even a ganache like this can contain pathogens.
+      begruendung: >-
+        Good looks and a good smell do not rule out salmonella and listeria [Q5a]. The recipe has to be tested.
+    - text: >-
+        Yes, because pathogens always show themselves by smell or mould.
+      begruendung: >-
+        Such signs show that a product has gone off. If they are missing, this is no proof of safety [Q5a].
+    - text: >-
+        Yes, if it was always chilled, because chilling kills all germs.
+      begruendung: >-
+        Chilling only slows growth. Listeria also grow below 5 °C [Q11].
+- id: aw-fremde-zahl
+  frage: >-
+    The internet gives a shelf life for a similar framed ganache. Someone wants to put this figure on your label. What do you answer?
+  antworten:
+    - text: >-
+        No. It applies to someone else's recipe; we have to test our own.
+      begruendung: >-
+        Even with a similar aw, the sources contradict each other [Q5a, Q7]. According to the guide, the manufacturer proves the shelf life with its own study [Q11].
+    - text: >-
+        Yes. The same name means the same composition and the same shelf life.
+      begruendung: >-
+        The name tells you nothing about sugar, water and water activity.
+    - text: >-
+        Yes, as soon as our balance lies within all the target ranges.
+      begruendung: >-
+        The balance describes the composition. It says nothing about safety.
+- id: creme-tagesprodukt
+  frage: >-
+    In the evening some diplomat cream is left over. It has been stored covered at 5 °C throughout. Your business has no tested time limit of its own. What applies according to the guidance sheet from the Canton of Aargau?
+  antworten:
+    - text: >-
+        It is a same-day product and is no longer sold on the next day.
+      begruendung: >-
+        For highly perishable desserts, the guidance sheet recommends use on the same day [Q10]. A longer time limit requires your own documented self-monitoring.
+    - text: >-
+        It may be sold for as long as it smells and tastes good.
+      begruendung: >-
+        Smell and taste do not reveal pathogens. The guidance sheet recommends a time limit [Q10].
+    - text: >-
+        It is whipped again and then counts as fresh once more.
+      begruendung: >-
+        Whipping again does not make anything fresh. It only destroys the gelatine network.
+- id: wahl-tiefkuehlen
+  frage: >-
+    A custard is to be frozen and should then lose as little water as possible. Which starch do you test first?
+  antworten:
+    - text: >-
+        Waxy maize starch, because it copes well with freezing
+      begruendung: >-
+        Waxy maize starch can be frozen [Q1]. It consists almost entirely of amylopectin [Q5b] and holds water better.
+    - text: >-
+        Cornflour, because its firm gel holds water best of all
+      begruendung: >-
+        The firm gel rearranges in the cold and pushes water out [Q5c].
+    - text: >-
+        Wheat starch, because it contains the most amylose
+      begruendung: >-
+        It does have the high share [Q5b]. But it is amylose that forms firm gels, and starches like this risk losing water.
+- id: wahl-schnittfest
+  frage: >-
+    You replace all the cornflour with waxy maize starch. The custard should be firm enough to slice when cold. What is the likely result?
+  antworten:
+    - text: >-
+        It stays soft, because waxy maize starch does not form a firm gel when cold.
+      begruendung: >-
+        Waxy maize starch stays clear and does not thicken further when cold [Q1]. For a custard you can slice, cornflour is the right choice.
+    - text: >-
+        It becomes firmer, because branched chains pack together more closely.
+      begruendung: >-
+        It is the straight chains of amylose that pack closely together, not the branched ones.
+    - text: >-
+        It stays liquid, because waxy maize starch does not thicken at all when boiled.
+      begruendung: >-
+        Both starches start to gelatinise at a similar temperature [Q5b]. The difference shows in the cold.
+- id: wahl-versuch-planen
+  frage: >-
+    You compare two starches. In the second custard you also use less sugar. What is wrong with your test?
+  antworten:
+    - text: >-
+        A difference can come from the starch or from the sugar; I cannot tell which.
+      begruendung: >-
+        Only ever change one ingredient. Otherwise you do not know the cause.
+    - text: >-
+        For a clear result, I would have to change even more ingredients at once.
+      begruendung: >-
+        The more you change at the same time, the less the result tells you.
+    - text: >-
+        Nothing is wrong, because sugar does not affect how the starch thickens.
+      begruendung: >-
+        Sugar shifts the temperature at which starch thickens [Q5c]. So it has to stay the same.
