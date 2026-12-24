@@ -420,9 +420,9 @@ Vom Auftraggeber am 21.12.2026 als PDF geliefert, von der Leitung vollständig g
 | Zu kühlende Eiprodukte, zum Beispiel pasteurisiertes Eigelb: höchstens 4 °C. [Q10] | Vorschrift | Merkblatt 10 |
 | Kühltemperaturen gelten im Produkt, nicht nur im Gerät. [Q10] | im Merkblatt als Regel | Merkblatt 10 |
 | Leicht verderbliche Ware, die bis 3 Stunden ungekühlt stand, danach entsorgen, auch Mise en place und Reste vom Buffet. [Q10] | im Merkblatt als «müssen» | Merkblätter 10 und 12 |
-| Den Bereich von 50 bis 10 °C in höchstens 2 Stunden durchlaufen. Flache Schicht, höchstens 6 cm; grössere Betriebe mit Schockkühler. Verlauf messen und in die Rezeptur aufnehmen. [Q10] | Massnahme im HACCP-Konzept | Merkblatt 15, Stand 26.03.2026 |
-| Kerntemperatur beim Erhitzen mindestens 70 °C, besonders bei Eiergerichten. [Q10] | Massnahme im HACCP-Konzept | Merkblatt 15 |
-| Warmhalten bei mindestens 65 °C. [Q10] | Massnahme im HACCP-Konzept | Merkblatt 15 |
+| Den Bereich von 50 bis 10 °C in höchstens 2 Stunden durchlaufen. Beispiele im Merkblatt: Kühlschlange, in fliessendem kaltem Wasser ständig rühren, stückige Produkte höchstens 6 cm hoch auslegen; grössere Betriebe mit Schockkühler. Für Cremen nennt es keine Schichthöhe. Verlauf messen und in die Rezeptur aufnehmen. [Q10] | Massnahme oder Tipp im HACCP-Konzept | Merkblatt 15, Stand 26.03.2026 |
+| Kerntemperatur beim Erhitzen mindestens 70 °C, besonders bei Eiergerichten. [Q10] | Massnahme oder Tipp im HACCP-Konzept | Merkblatt 15 |
+| Warmhalten bei mindestens 65 °C. [Q10] | Massnahme oder Tipp im HACCP-Konzept | Merkblatt 15 |
 | Was nicht am Herstellungstag verbraucht wird, mit dem Produktionsdatum kennzeichnen. [Q10] | im Merkblatt als «müssen» | Merkblatt 12 |
 | Nur frisch tiefkühlen, mit Einfrierdatum. Nach dem Auftauen mit dem Auftaudatum beschriften und nach denselben Fristen verbrauchen. [Q10] | im Merkblatt als Regel | Merkblatt 12 |
 | Gebäck wie Berliner oder Plunder mit Creme muss nicht gekühlt werden, ist aber Tagesprodukt. [Q10] | Regel mit Ausnahme durch Selbstkontrolle | Merkblätter 10 und 12 |
@@ -430,6 +430,7 @@ Vom Auftraggeber am 21.12.2026 als PDF geliefert, von der Leitung vollständig g
 Einordnung:
 - Die Merkblätter nennen Crème pâtissière, Mousse oder Bavaroise nicht einzeln. Die Zuordnung zu «Dessert / Süssspeisen (leicht verderblich)» ist unsere vorsichtige Auslegung.
 - Pralinen und Schnittganache nennen sie nicht. Deren Haltbarkeit bleibt offen.
+- Berichtigt am 24.12.2026: Die 6 cm gelten nur für stückige Produkte. Für Cremen legen wir höchstens 2 cm fest (eigene Festlegung), höhere Schichten und Formen nur mit Schnellkühler. Massgebend ist die Messung in der Mitte.
 - Längere Fristen nur mit eigener, schriftlich dokumentierter Selbstkontrolle. In anderen Kantonen gibt die dortige Lebensmittelkontrolle Auskunft.
 - Folge für Rezepte mit Ruhezeit über Nacht: Das Produkt ist am Folgetag kein Tagesprodukt im Sinn der Empfehlung.
 
