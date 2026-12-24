@@ -3,7 +3,7 @@ import { bewerteKarte, istFaellig } from '../../fortschritt/wiederholung.ts';
 import type { Kapitel, Karte, Praxisaufgabe, Rezept, Stufe } from '../../inhalt/typen.ts';
 import { nichtGenannt } from '../../inhalt/text.ts';
 import { formatDatum, formatZahl, t } from '../../sprache/index.ts';
-import { belege, blaettern, brotkrumen, erledigtKnopf, haupt, hinweis, inhalt, knopf, merke, mische, speicher, stufe, unuebersetzt, type Ansicht } from '../bausteine.ts';
+import { belege, blaettern, brotkrumen, erledigtKnopf, haupt, hinweis, inhalt, knopf, merke, mische, speicher, stufe, unuebersetzt, vergibAbzeichen, type Ansicht } from '../bausteine.ts';
 import { absaetze, h, ohneFormat, quellenVerweis, zeile, type Kind } from '../dom.ts';
 import { starteTimer } from '../timer.ts';
 
@@ -60,6 +60,7 @@ export function praxisAnsicht(k: Kapitel, p: Praxisaufgabe): Ansicht {
   }));
   const rezepte = [...new Set([p.rezept, ...p.rezepte])].map((id) => k.rezepte.find((r) => r.id === id)).filter((r) => r !== undefined);
   const rezeptLink = (r: Rezept) => h('a', { href: `#/kapitel/${k.id}/rezept/${r.id}` }, r.titel);
+  const abzeichenMeldung = h('p', { role: 'status' });
   const total = p.zeitplan.reduce((n, z) => n + (z.minuten ?? 0), 0);
   return {
     titel: p.titel,
@@ -85,8 +86,12 @@ export function praxisAnsicht(k: Kapitel, p: Praxisaufgabe): Ansicht {
           ([0, 1, 2] as const).map((wert) => h('label', {},
             h('input', {
               type: 'radio', name: `kriterium-${i}`, value: wert, checked: stand().bewertung[de.kriterien[i]!] === wert,
-              onchange: () => sichere({ bewertung: { ...stand().bewertung, [de.kriterien[i]!]: wert } }),
+              onchange: () => {
+                sichere({ bewertung: { ...stand().bewertung, [de.kriterien[i]!]: wert } });
+                if (vergibAbzeichen(k).length) abzeichenMeldung.textContent = t.pruefung.neuesAbzeichen;
+              },
             }), ` ${t.bewertungen[wert]} `)))),
+        abzeichenMeldung,
         belege(p.quellen, k.id, p.ziel, ...p.mise_en_place, ...p.zeitplan.map((z) => z.taetigkeit), ...p.checkliste, ...p.kriterien),
         blaettern(k, pfad)),
     ],
@@ -101,7 +106,7 @@ interface QuizLauf {
 }
 
 export function quizAnsicht(k: Kapitel, s: Stufe): Ansicht {
-  const alle = k.quiz.filter((q) => q.stufe === s);
+  const alle = k.quiz.filter((q) => q.stufe === s && !q.nur_pruefung);
   const neu = (fragen: typeof alle): QuizLauf => ({
     fragen: fragen.map((q) => q.id), gewaehlt: {}, folge: Object.fromEntries(fragen.map((q) => [q.id, mische(q.antworten.map((_, i) => i))])),
   });

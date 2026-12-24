@@ -19,6 +19,7 @@ export interface Lektion extends Uebersetzbar {
   art: 'grundlagen' | 'technik';
   lernziele: string[];
   videos: string[];
+  regler: string[];
   quellen: string[];
   /** Beim Bauen aus Markdown erzeugtes HTML */
   merksatz: string;
@@ -75,13 +76,32 @@ export interface Praxisaufgabe extends Uebersetzbar {
 export interface Quizfrage extends Uebersetzbar {
   id: string; stufe: Stufe; lernziel: string; frage: string;
   antworten: { text: string; richtig: boolean; begruendung: string }[]; quellen: string[];
+  /** Erscheint nur in der Stufenprüfung */
+  nur_pruefung: boolean;
 }
 export interface Karte extends Uebersetzbar { id: string; stufe: Stufe; lernziel: string; vorderseite: string; rueckseite: string; quellen: string[] }
+
+export type Zustand = 'neutral' | 'gut' | 'achtung' | 'fehler';
+export interface ReglerBereich { bis: number | null; zustand: Zustand; titel: string; text: string }
+export interface Regler extends Uebersetzbar {
+  id: string; stufe: Stufe; lernziel: string; titel: string; einleitung: string; einheit: '°C' | '%' | 'min';
+  von: number | null; bis: number | null; start: number | null; bereiche: ReglerBereich[]; quellen: string[];
+}
+/** schritte stehen in der richtigen Reihenfolge */
+export interface OrdnenAufgabe extends Uebersetzbar {
+  id: string; stufe: Stufe; lernziel: string; titel: string; einleitung: string; schritte: { text: string; warum: string }[]; quellen: string[];
+}
+export type Ende = 'gut' | 'teilweise' | 'schlecht';
+export interface Szene { id: string; text: string; wahl: { text: string; weiter: string }[]; ende: Ende | null; lehre: string }
+/** Die erste Szene ist der Anfang */
+export interface Kuechenfall extends Uebersetzbar { id: string; stufe: Stufe; lernziel: string; titel: string; szenen: Szene[]; quellen: string[] }
+export interface Stufenpruefung { id: string; stufe: Stufe; fragen: number | null; bestehen: number | null; ordnen: string; praxis: string }
 
 export interface Kapitel extends Uebersetzbar {
   id: string; titel: string; beschreibung: string;
   lernziele: Lernziel[]; geraete: Geraet[]; bilder: Bild[];
   lektionen: Lektion[]; rezepte: Rezept[]; fehler: Fehlerbild[]; praxis: Praxisaufgabe[]; quiz: Quizfrage[]; karten: Karte[];
+  regler: Regler[]; ordnen: OrdnenAufgabe[]; faelle: Kuechenfall[]; pruefung: Stufenpruefung[];
 }
 
 export interface Quelle {

@@ -7,7 +7,7 @@ import type { Bestand, Dokument, KapitelDateien } from './lesen.ts';
 import type { Sprache } from '../sprache/index.ts';
 import { bildPfad, englischerName, HINWEIS_ARTEN, QUELLEN_VERWEIS, TEILE, teileLektion } from './markdown.ts';
 import { GELATINE_QUELLE } from './gelatine.ts';
-import { ALLERGENE, ALLERGENE_EN, pruefe, uebertrage, type Pfad } from './schema.ts';
+import { ALLERGENE, ALLERGENE_EN, pruefe, uebersetzungsSchema, uebertrage, type Pfad } from './schema.ts';
 
 export interface Befund { art: 'fehler' | 'warnung' | 'info'; datei: string; zeile?: number; stelle?: string; text: string }
 
@@ -51,7 +51,7 @@ const REGELN_ZUTAT_EN: Regel[] = [
 ];
 const UNGENAU = new RegExp(`${VOR}etwas\\s+(?:mehr\\s+|weniger\\s+)?(?:Butter|Zucker|Salz|Milch|Rahm|Wasser|Mehl|Stärke|Gelatine|Schokolade|Kuvertüre|Eigelb|Eiweiss|Vanille)`, 'gu');
 const MESSWERT = /\d\s*(?:°C|%|g|min|Min\.|Minuten|Stunden?|h|Tagen?|Tage|Wochen?|Monaten?|aw)(?![\p{L}])/u;
-const OHNE_TEXTREGELN = new Set(['id', 'link', 'datei', 'ordner', 'lernziel', 'lernziele', 'quellen', 'videos', 'bilder', 'lektionen', 'rezept', 'rezepte', 'urheber', 'lizenz']);
+const OHNE_TEXTREGELN = new Set(['id', 'link', 'datei', 'ordner', 'lernziel', 'lernziele', 'quellen', 'videos', 'bilder', 'lektionen', 'rezept', 'rezepte', 'regler', 'ordnen', 'praxis', 'weiter', 'urheber', 'lizenz']);
 
 /** Sammelt verbotene Angaben in einem Text. */
 export function verboteneAngaben(text: string, zutat = false, sprache: Sprache = 'de'): { index: number; text: string }[] {
@@ -101,6 +101,10 @@ export function unterschiede(de: string, en: string): string[] {
 /** Sätze, die Gelatine zusammen mit einer Grammzahl nennen */
 const gelatineMengen = (text: string) =>
   text.split(/(?<=[.!?;:])\s+/).filter((satz) => /gelatine?/i.test(satz) && /\d\s*(?:g|Gramm|grams?)(?![\p{L}])/u.test(satz));
+
+/** Wörter, die beim Ordnen die Stelle verraten */
+const VERRAET = new RegExp(`${VOR}(?:zuerst|zunächst|als Erstes|danach|dann|anschliessend|zuletzt|zum Schluss|am Schluss|abschliessend|schliesslich)${NACH}`, 'iu');
+const VERRAET_EN = new RegExp(`${VOR}(?:first|firstly|then|next|afterwards|finally|lastly|last of all|at the end)${NACH}`, 'iu');
 
 const stelleVon = (pfad: Pfad) => pfad.map((p) => (typeof p === 'number' ? `Eintrag ${p + 1}` : p)).join(' › ');
 const obj = (w: unknown) => (typeof w === 'object' && w !== null && !Array.isArray(w) ? (w as Record<string, unknown>) : {});
@@ -208,6 +212,7 @@ export function pruefeBestand(bestand: Bestand, { vollstaendig = false } = {}): 
 
   /** Vergleicht die englische Datei mit der deutschen. */
   function pruefeUebersetzung(dok: Dokument) {
+    if (!uebersetzungsSchema(dok.feld)) return;
     const { en } = dok;
     if (!en) {
       befunde.push({ art: fehltArt, datei: dok.datei, text: `Übersetzung fehlt: ${dok.datei.replace(/(\.[a-z]+)$/, '.en$1')} gibt es noch nicht.` });
@@ -272,10 +277,10 @@ export function pruefeBestand(bestand: Bestand, { vollstaendig = false } = {}): 
     for (const de of [...englisch.texte.keys(), ...englisch.bereitsEnglisch]) if (!gebraucht.has(de)) befunde.push({ art: 'warnung', datei, text: `«${de}» kommt nicht mehr vor. Der deutsche Text wurde wohl geändert: Übersetzung anpassen oder entfernen.` });
   }
 
-  /** Schemas mit Beschriftung brauchen eine englische Fassung name.en.svg. */
+  /** Schemas mit Beschriftung brauchen eine englische Fassung name.en.svg. Die Abzeichen sind Schmuck ohne Schrift. */
   function pruefeSchemas() {
     const ordner = join(bestand.wurzel, 'public/schemas');
-    const dateien = existsSync(ordner) ? readdirSync(ordner).filter((d) => d.endsWith('.svg')) : [];
+    const dateien = existsSync(ordner) ? readdirSync(ordner).filter((d) => d.endsWith('.svg') && !/^abzeichen-[123](-offen)?\.svg$/.test(d)) : [];
     const beschriftung = (datei: string) => [...readFileSync(join(ordner, datei), 'utf8').matchAll(/<(text|title|desc)\b[^>]*>([\s\S]*?)<\/\1>/g)]
       .map((t) => t[2]!.replace(/<[^>]+>/g, ' ')).join('\n');
     for (const datei of dateien) {
@@ -295,11 +300,11 @@ export function pruefeBestand(bestand: Bestand, { vollstaendig = false } = {}): 
     if (!/^\d{2}-[a-z0-9]+(-[a-z0-9]+)*$/.test(kap.id)) befunde.push({ art: 'fehler', datei: basis, text: 'Ordnername: zwei Ziffern, danach Kleinbuchstaben ohne Umlaute, Ziffern und Bindestriche, zum Beispiel 01-cremen-ganache.' });
     for (const datei of kap.verwaist) befunde.push({ art: 'fehler', datei, text: 'Zu dieser Übersetzung gibt es keine deutsche Datei gleichen Namens.' });
     for (const datei of kap.unbekannt) befunde.push({ art: 'warnung', datei, text: 'Diese Datei wird nicht gelesen. Name, Ordner und Endung mit docs/INHALTSFORMAT.md vergleichen.' });
-    const fehlend = (['kapitel', 'fehler', 'praxis', 'quiz', 'karten'] as const).filter((n) => !kap[n]).map((n) => `${n}.yaml`);
+    const fehlend = (['kapitel', 'fehler', 'praxis', 'quiz', 'karten', 'regler', 'ordnen', 'faelle', 'pruefung'] as const).filter((n) => !kap[n]).map((n) => `${n}.yaml`);
     if (!kap.lektionen.length) fehlend.push('lektionen/*.md');
     if (!kap.rezepte.length) fehlend.push('rezepte/*.yaml');
     if (fehlend.length) {
-      const inhalte = kap.lektionen.length + kap.rezepte.length + [kap.fehler, kap.praxis, kap.quiz, kap.karten].filter(Boolean).length;
+      const inhalte = kap.lektionen.length + kap.rezepte.length + [kap.fehler, kap.praxis, kap.quiz, kap.karten, kap.regler, kap.ordnen, kap.faelle, kap.pruefung].filter(Boolean).length;
       const blockiert = !kap.kapitel && inhalte > 0;
       befunde.push({ art: blockiert ? 'fehler' : 'info', datei: basis, text: `Noch nicht vorhanden: ${fehlend.join(', ')}.${kap.kapitel ? '' : ' Ohne kapitel.yaml zeigt die App das Kapitel als «folgt».'}` });
     }
@@ -348,7 +353,15 @@ export function pruefeBestand(bestand: Bestand, { vollstaendig = false } = {}): 
 
     const lektionen = new Set(kap.lektionen.map((d) => d.id));
     const rezepte = new Set(kap.rezepte.map((d) => d.id));
-    for (const name of ['fehler', 'praxis', 'quiz', 'karten'] as const) {
+    const reglerIds = kennungen(kap.regler);
+    const eingebunden = new Set(kap.lektionen.flatMap((d) => arr(obj(d.daten).regler)));
+    for (const dok of kap.lektionen) {
+      arr(obj(dok.daten).regler).forEach((id, i) => {
+        if (typeof id === 'string' && !reglerIds.has(id)) fehler(dok, ['regler', i], `Regler «${id}» gibt es in regler.yaml nicht.`);
+      });
+    }
+
+    for (const name of ['fehler', 'praxis', 'quiz', 'karten', 'regler', 'ordnen', 'faelle', 'pruefung'] as const) {
       const dok = kap[name];
       if (!dok || !pruefeAllgemein(dok)) continue;
       pruefeUebersetzung(dok);
@@ -356,7 +369,7 @@ export function pruefeBestand(bestand: Bestand, { vollstaendig = false } = {}): 
       pruefeKennungen(dok, eintraege);
       eintraege.forEach((e, i) => {
         const daten = obj(e);
-        if (name !== 'fehler') pruefeZiel(dok, [i, 'lernziel'], daten.lernziel);
+        if (name !== 'fehler' && name !== 'pruefung') pruefeZiel(dok, [i, 'lernziel'], daten.lernziel);
         arr(daten.lektionen).forEach((id, j) => {
           if (typeof id === 'string' && !lektionen.has(id)) fehler(dok, [i, 'lektionen', j], `Lektion «${id}» gibt es nicht (Dateiname ohne Ziffern und Endung).`);
         });
@@ -368,12 +381,139 @@ export function pruefeBestand(bestand: Bestand, { vollstaendig = false } = {}): 
           const richtige = daten.antworten.filter((a) => [true, 'ja'].includes(obj(a).richtig as string)).length;
           if (richtige !== 1) fehler(dok, [i, 'antworten'], `Genau eine Antwort muss «richtig: ja» haben, gefunden: ${richtige}.`);
         }
+        if (name === 'regler') {
+          pruefeRegler(dok, i, daten);
+          if (str(daten.id) && !eingebunden.has(daten.id)) melde('warnung', dok, [i, 'id'], `Regler «${str(daten.id)}» ist in keiner Lektion eingebunden und bleibt unsichtbar. Im Kopf der Lektion «regler: [${str(daten.id)}]» schreiben.`);
+        }
+        if (name === 'ordnen') pruefeOrdnen(dok, i, daten);
+        if (name === 'faelle') pruefeFall(dok, i, daten);
         const texte = JSON.stringify(daten);
-        if (name !== 'praxis' && MESSWERT.test(texte) && !arr(daten.quellen).length && !QUELLEN_VERWEIS.test(texte)) {
+        if (name !== 'praxis' && name !== 'regler' && MESSWERT.test(texte) && !arr(daten.quellen).length && !QUELLEN_VERWEIS.test(texte)) {
           melde('warnung', dok, [i], 'Enthält einen Messwert, aber keine Quellen-ID.');
         }
       });
     }
+    pruefeStufenpruefungen(kap);
+  }
+
+  function kennungen(dok: Dokument | undefined) {
+    return new Set(arr(dok?.daten).map((e) => str(obj(e).id)).filter(Boolean));
+  }
+
+  function pruefeRegler(dok: Dokument, i: number, daten: Record<string, unknown>) {
+    const { von, bis, start } = daten;
+    if (typeof von !== 'number' || typeof bis !== 'number') return;
+    if (von >= bis) return fehler(dok, [i, 'bis'], `«bis» (${bis}) muss grösser sein als «von» (${von}).`);
+    if (typeof start === 'number' && (start < von || start > bis)) fehler(dok, [i, 'start'], `«start» (${start}) liegt nicht zwischen ${von} und ${bis}.`);
+    const bereiche = arr(daten.bereiche).map(obj);
+    let vorher = von - 1;
+    bereiche.forEach((b, j) => {
+      if (typeof b.bis !== 'number') return;
+      const pfad = [i, 'bereiche', j, 'bis'];
+      if (j > 0 && b.bis <= vorher) fehler(dok, pfad, `Bereiche müssen aufsteigen: ${b.bis} folgt auf ${vorher}.`);
+      // Der Regler springt um 1; ein Bereich ohne ganze Zahl wäre nie zu sehen.
+      else if (Math.floor(b.bis) <= Math.floor(vorher)) fehler(dok, pfad, j === 0 ? `Der erste Bereich endet bei ${b.bis}, der Regler beginnt erst bei ${von}.` : `Der Bereich zwischen ${vorher} und ${b.bis} enthält keine ganze Zahl und ist mit dem Regler nicht erreichbar.`);
+      vorher = b.bis;
+    });
+    const letzter = bereiche.at(-1)?.bis;
+    if (typeof letzter === 'number' && letzter !== bis) {
+      fehler(dok, [i, 'bereiche', bereiche.length - 1, 'bis'], letzter < bis ? `Lücke: Der letzte Bereich endet bei ${letzter}, der Regler geht bis ${bis}.` : `Der letzte Bereich endet bei ${letzter}, der Regler schon bei ${bis}.`);
+    }
+  }
+
+  function pruefeOrdnen(dok: Dokument, i: number, daten: Record<string, unknown>) {
+    const schritte = arr(daten.schritte).map((s) => str(obj(s).text).trim());
+    if (schritte.length > 7) fehler(dok, [i, 'schritte'], `Höchstens 7 Schritte, vorhanden: ${schritte.length}.`);
+    schritte.forEach((s, j) => {
+      if (s && schritte.indexOf(s) < j) fehler(dok, [i, 'schritte', j, 'text'], 'Dieser Schritt steht doppelt. Die Reihenfolge wäre nicht eindeutig.');
+    });
+    const en = arr(obj(arr(dok.en?.daten).find((e) => obj(e).id === daten.id)).schritte).map((s) => str(obj(s).text).trim());
+    for (const [quelle, texte, verrat] of [[dok, schritte, VERRAET], [dok.en, en, VERRAET_EN]] as const) {
+      texte.forEach((s, j) => {
+        const pfad = quelle === dok ? [i, 'schritte', j, 'text'] : [];
+        if (s.length > 80) fehler(quelle!, pfad, `«${str(daten.id)}», Schritt ${j + 1}: höchstens 80 Zeichen, vorhanden: ${s.length}.`);
+        const wort = s.match(verrat)?.[0];
+        if (wort) melde('warnung', quelle!, pfad, `«${str(daten.id)}», Schritt ${j + 1}: «${wort}» verrät die Stelle in der Reihenfolge.`);
+      });
+    }
+  }
+
+  function pruefeFall(dok: Dokument, i: number, daten: Record<string, unknown>) {
+    const szenen = arr(daten.szenen).map(obj);
+    pruefeKennungen(dok, szenen, [i, 'szenen']);
+    const nummer = new Map(szenen.map((s, j) => [str(s.id), j]));
+    const ziele = szenen.map((s) => arr(s.wahl).map((w) => str(obj(w).weiter)));
+    let vollstaendigVerknuepft = true;
+    szenen.forEach((s, j) => {
+      const pfad = [i, 'szenen', j];
+      const wahl = arr(s.wahl);
+      if (wahl.length && s.ende) fehler(dok, pfad, 'Eine Szene hat entweder «wahl» oder «ende», nicht beides.');
+      if (!wahl.length && !s.ende) fehler(dok, pfad, 'Sackgasse: Die Szene braucht «wahl» oder «ende».');
+      if (wahl.length && (wahl.length < 2 || wahl.length > 3)) fehler(dok, [...pfad, 'wahl'], `2 bis 3 Möglichkeiten nötig, vorhanden: ${wahl.length}.`);
+      if (s.ende && !str(s.lehre).trim()) fehler(dok, [...pfad, 'lehre'], 'Zu jedem Ende gehört eine «lehre».');
+      if (!s.ende && str(s.lehre).trim()) fehler(dok, [...pfad, 'lehre'], '«lehre» gehört nur zu einer Szene mit «ende».');
+      ziele[j]!.forEach((z, n) => {
+        if (z && !nummer.has(z)) { vollstaendigVerknuepft = false; fehler(dok, [...pfad, 'wahl', n, 'weiter'], `Szene «${z}» gibt es in diesem Fall nicht.`); }
+      });
+    });
+    if (!szenen.length) return;
+
+    /** Kürzester und längster Weg ab einer Szene; null in einer Schleife */
+    const laengen = new Map<number, [number, number]>();
+    const unterwegs = new Set<number>();
+    let schleife = false;
+    const gehe = (j: number): [number, number] => {
+      if (unterwegs.has(j)) {
+        if (!schleife) fehler(dok, [i, 'szenen', j], `Schleife: Von «${str(szenen[j]!.id)}» führt ein Weg wieder zu dieser Szene zurück.`);
+        schleife = true;
+        return [0, 0];
+      }
+      const bekannt = laengen.get(j);
+      if (bekannt) return bekannt;
+      unterwegs.add(j);
+      const folgen = ziele[j]!.flatMap((z) => { const n = nummer.get(z); return n === undefined ? [] : [gehe(n)]; });
+      unterwegs.delete(j);
+      const laenge: [number, number] = folgen.length ? [1 + Math.min(...folgen.map((f) => f[0])), 1 + Math.max(...folgen.map((f) => f[1]))] : [0, 0];
+      laengen.set(j, laenge);
+      return laenge;
+    };
+    const [kurz, lang] = gehe(0);
+    szenen.forEach((s, j) => {
+      if (!laengen.has(j)) fehler(dok, [i, 'szenen', j], `Szene «${str(s.id)}» ist nicht erreichbar. Kein Weg vom Anfang führt dorthin.`);
+    });
+    for (const [ende, name] of [['gut', 'gutes'], ['schlecht', 'schlechtes']] as const) {
+      if (!szenen.some((s, j) => s.ende === ende && laengen.has(j))) fehler(dok, [i, 'szenen'], `Kein erreichbares ${name} Ende. Mindestens eines mit «ende: ${ende}» ist nötig.`);
+    }
+    if (!schleife && vollstaendigVerknuepft && (kurz < 2 || lang > 3)) {
+      melde('warnung', dok, [i, 'szenen'], `Vorgesehen sind 2 bis 3 Entscheide bis zum Ende, dieser Fall hat ${kurz === lang ? kurz : `${kurz} bis ${lang}`}.`);
+    }
+  }
+
+  function pruefeStufenpruefungen(kap: KapitelDateien) {
+    const dok = kap.pruefung;
+    const quiz = arr(kap.quiz?.daten).map(obj);
+    const jeStufe = new Set<unknown>();
+    arr(dok?.daten).map(obj).forEach((p, i) => {
+      const { stufe } = p;
+      if (jeStufe.has(stufe)) fehler(dok!, [i, 'stufe'], `Für Stufe ${String(stufe)} gibt es schon eine Prüfung. Höchstens eine je Stufe.`);
+      jeStufe.add(stufe);
+      const fragen = quiz.filter((q) => q.stufe === stufe);
+      if (typeof p.fragen === 'number' && fragen.length < p.fragen) fehler(dok!, [i, 'fragen'], `Zu wenige Quizfragen: Stufe ${String(stufe)} hat ${fragen.length}, die Prüfung zieht ${p.fragen}.`);
+      const ziele = arr(obj(kap.kapitel?.daten).lernziele).map(obj).filter((z) => z.stufe === stufe).map((z) => str(z.id));
+      const ohne = ziele.filter((z) => !fragen.some((q) => q.lernziel === z));
+      if (ohne.length) melde('warnung', dok!, [i], `Die Prüfung deckt nicht alle Lernziele ab. Ohne Quizfrage in Stufe ${String(stufe)}: ${ohne.join(', ')}.`);
+      if (typeof p.fragen === 'number' && p.fragen < ziele.length - ohne.length) melde('warnung', dok!, [i, 'fragen'], `${p.fragen} Fragen reichen nicht für alle ${ziele.length - ohne.length} Lernziele dieser Stufe.`);
+      for (const [feld, name, datei] of [['ordnen', 'Ordnen-Aufgabe', kap.ordnen], ['praxis', 'Praxisaufgabe', kap.praxis]] as const) {
+        const id = str(p[feld]);
+        if (!id) continue;
+        const ziel = arr(datei?.daten).map(obj).find((e) => e.id === id);
+        if (!ziel) fehler(dok!, [i, feld], `${name} «${id}» gibt es in ${feld}.yaml nicht.`);
+        else if (ziel.stufe !== stufe) melde('warnung', dok!, [i, feld], `${name} «${id}» gehört zu Stufe ${String(ziel.stufe)}, die Prüfung zu Stufe ${String(stufe)}.`);
+      }
+    });
+    quiz.forEach((q, i) => {
+      if ([true, 'ja'].includes(q.nur_pruefung as string) && !jeStufe.has(q.stufe)) melde('warnung', kap.quiz!, [i, 'nur_pruefung'], `Für Stufe ${String(q.stufe)} gibt es keine Prüfung. Diese Frage erscheint nirgends.`);
+    });
   }
 
   function pruefeLektionstext(dok: Dokument, bilder: Set<string>, sprache: Sprache = 'de') {

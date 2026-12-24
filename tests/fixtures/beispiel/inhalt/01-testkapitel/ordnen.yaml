@@ -1,0 +1,16 @@
+- id: testablauf
+  stufe: 1
+  lernziel: ziel-eins
+  titel: Testablauf
+  einleitung: >-
+    Testdaten: Bringe die Testschritte in die richtige Reihenfolge.
+  schritte:
+    - text: Testschritt Anton
+      warum: Testgrund Anton.
+    - text: Testschritt Berta
+      warum: Testgrund Berta.
+    - text: Testschritt Cäsar
+      warum: Testgrund Cäsar.
+    - text: Testschritt Dora
+      warum: Testgrund Dora.
+  quellen: [Q1]

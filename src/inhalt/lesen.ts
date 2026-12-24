@@ -28,6 +28,7 @@ export interface Dokument {
 export interface KapitelDateien {
   id: string;
   kapitel?: Dokument; fehler?: Dokument; praxis?: Dokument; quiz?: Dokument; karten?: Dokument;
+  regler?: Dokument; ordnen?: Dokument; faelle?: Dokument; pruefung?: Dokument;
   lektionen: Dokument[]; rezepte: Dokument[];
   unbekannt: string[];
   /** Englische Dateien ohne deutsche Datei */
@@ -49,7 +50,8 @@ const englisch = (datei: string) => datei.replace(/(\.[a-z]+)$/, '.en$1');
 function leseMitUebersetzung(wurzel: string, datei: string, feld: Feld): Dokument {
   const dok = leseDokument(wurzel, datei, feld);
   const en = englisch(datei);
-  if (existsSync(join(wurzel, en))) dok.en = leseDokument(wurzel, en, schema.uebersetzungsSchema(feld)!);
+  const feldEn = schema.uebersetzungsSchema(feld);
+  if (feldEn && existsSync(join(wurzel, en))) dok.en = leseDokument(wurzel, en, feldEn);
   return dok;
 }
 
@@ -104,6 +106,7 @@ const ordnerInhalt = (pfad: string) =>
 
 const EINZELDATEIEN = {
   kapitel: schema.KAPITEL, fehler: schema.FEHLER, praxis: schema.PRAXIS, quiz: schema.QUIZ, karten: schema.KARTEN,
+  regler: schema.REGLER, ordnen: schema.ORDNEN, faelle: schema.FAELLE, pruefung: schema.PRUEFUNG,
 } as const;
 
 export function leseBestand(wurzel: string): Bestand {
@@ -128,7 +131,8 @@ export function leseBestand(wurzel: string): Bestand {
     // Englische Dateien gehören zur deutschen Datei gleichen Namens und werden mit ihr gelesen.
     const istUebersetzung = (datei: string) => {
       if (!/\.en\.(yaml|md)$/.test(datei)) return false;
-      if (!existsSync(join(wurzel, datei.replace(/\.en(\.[a-z]+)$/, '$1')))) kap.verwaist.push(datei);
+      if (datei.endsWith('/pruefung.en.yaml')) kap.unbekannt.push(datei);
+      else if (!existsSync(join(wurzel, datei.replace(/\.en(\.[a-z]+)$/, '$1')))) kap.verwaist.push(datei);
       return true;
     };
     for (const e of ordnerInhalt(join(wurzel, basis))) {
@@ -210,6 +214,10 @@ export function bereiteAuf(bestand: Bestand, sprache: Sprache = 'de'): Inhalt {
       praxis: liste<Kapitel['praxis'][number]>(k.praxis),
       quiz: liste<Kapitel['quiz'][number]>(k.quiz),
       karten: liste<Kapitel['karten'][number]>(k.karten),
+      regler: liste<Kapitel['regler'][number]>(k.regler),
+      ordnen: liste<Kapitel['ordnen'][number]>(k.ordnen),
+      faelle: liste<Kapitel['faelle'][number]>(k.faelle),
+      pruefung: liste<Kapitel['pruefung'][number]>(k.pruefung),
     };
   });
 

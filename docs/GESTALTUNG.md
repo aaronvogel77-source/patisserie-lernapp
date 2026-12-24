@@ -17,7 +17,7 @@ Modernes Fachbuch: weisses Papier, eine Akzentfarbe, Linien statt Kästen. Farbi
 Farben, Grössen und Abstände stehen als Variablen in `grundlage.css`. Keine Farbwerte in Bausteinen neu erfinden.
 
 ## Dateien
-`grundlage.css` Variablen, Schrift, Tabelle, Knopf, Stufe · `rahmen.css` Kopf, Navigation, Übersicht · `lehrtext.css` Kapiteltext · `rezept.css` · `uebungen.css` · `schema.css` · `druck.css`
+`grundlage.css` Variablen, Schrift, Tabelle, Knopf, Stufe · `rahmen.css` Kopf, Navigation, Übersicht · `lehrtext.css` Kapiteltext · `rezept.css` · `uebungen.css` · `interaktiv.css` Regler, Ordnen, Fälle, Prüfung, Abzeichen · `schema.css` · `druck.css`
 
 ## Bausteine
 | Klasse | Verwendung |
@@ -47,6 +47,20 @@ Farben, Grössen und Abstände stehen als Variablen in `grundlage.css`. Keine Fa
 | `bewertung`, `begruendung`, `brotkrumen`, `blaettern`, `timer-leiste`, `erledigt`, `folgt`, `quellen-verweis`, `tabelle-rahmen`, `sprunglink` | Aufbau siehe `docs/INHALTSFORMAT.md` unter «Klassen». |
 
 Auf dem Handy bleibt nur die Zeile mit Titel und Sprachschalter stehen (53 px), die Navigation rollt weg. Ab 768 px bleibt der ganze Kopf stehen (65 px). Laufende Timer stehen direkt darunter. `app-kopf`, `timer-leiste`, Meldungen und `main` müssen darum direkte Kinder von `body` bleiben.
+
+## Interaktive Elemente
+Bedienung und Klassen: `docs/INTERAKTIV.md`. Aussehen in `interaktiv.css`.
+
+| Thema | Entscheid |
+|---|---|
+| Zustand | `zustand-neutral` grau mit Strich, `zustand-gut` grün mit Haken, `zustand-achtung` orange mit Ausrufezeichen und Schraffur, `zustand-fehler` rot mit Kreuz und Gitter. Die Klasse setzt `--ton`, `--ton-hell`, `--zeichen` und `--muster`. Das Wort steht als `zustand-wort` im Markup. |
+| Regler | Das Eingabefeld liegt genau über dem Glas, der Griff misst 48 px. `--anteil` (0 bis 1) an `regler-anzeige` steuert die Säule, `--breite` an `regler-bereich` dessen Länge in Einheiten. `data-einheit="°C"` zeichnet die Thermometerkugel, `%` und `min` ein gerades Rohr. |
+| Schmale Bereiche | Unter 22 px Breite entfällt das Zeichen auf der Skala, das Muster bleibt. |
+| Ordnen | Nur der Griff nimmt das Ziehen an (`touch-action: none`), der Rest der Karte rollt die Seite. Nummern und Pfeile kommen aus dem CSS. |
+| Küchenfall | Bisherige Entscheide als Weg mit Punkten, die Lage auf hellem Cassis. Enden unterscheiden sich in Rand, Zeichen und Wort. |
+| Abzeichen | `public/schemas/abzeichen-1.svg` bis `-3.svg`: Kreis mit Cremetupfen, Sechseck mit Törtchen, Stern mit Torte. Offen: `-offen.svg`, nur gestrichelte Kontur. Ohne Schrift, darum keine englische Datei. |
+| Bewegung | Höchstens 0.5 s, bei `prefers-reduced-motion` keine. |
+| Druck | Regler als Tabelle, Ordnen ohne Knöpfe, Fall ohne Wahl. |
 
 ## Zwei Sprachen
 Kein Baustein hat eine feste Textbreite; Knöpfe, Navigation und Tabellenköpfe wachsen mit und brechen um. Bedeutungswörter («Tipp», «Richtig») stehen im Markup, nie im CSS, damit sie übersetzbar sind. Beim Umschalten muss `lang` am `<html>` wechseln, sonst trennt der Browser Wörter falsch.

@@ -1,0 +1,190 @@
+/* Regler, Schritte ordnen, Küchenfälle, Stufenprüfung, Abzeichen. Aufbau: docs/INTERAKTIV.md */
+
+/* Zustand: Farbe, Zeichen und Muster gehören zusammen; das Wort steht im Markup */
+.zustand-neutral {
+  --ton: var(--bleistift); --ton-hell: var(--bleistift-hell); --muster: linear-gradient(var(--ton) 0 0) 0 50% / 100% 4px no-repeat;
+  --zeichen: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M5 12h14'/%3E%3C/svg%3E");
+}
+.zustand-gut {
+  --ton: var(--pistache); --ton-hell: var(--pistache-hell); --muster: linear-gradient(var(--ton) 0 0);
+  --zeichen: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 12.5 5.500 5.500L20 6.500'/%3E%3C/svg%3E");
+}
+.zustand-achtung {
+  --ton: var(--karamell); --ton-hell: var(--karamell-hell); --muster: repeating-linear-gradient(135deg, var(--ton) 0 4px, transparent 4px 9px);
+  --zeichen: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round'%3E%3Cpath d='M12 4v10M12 19.500v.01'/%3E%3C/svg%3E");
+}
+.zustand-fehler {
+  --ton: var(--himbeer); --ton-hell: var(--himbeer-hell);
+  --muster: repeating-linear-gradient(45deg, var(--ton) 0 2px, transparent 2px 6px), repeating-linear-gradient(135deg, var(--ton) 0 2px, transparent 2px 6px);
+  --zeichen: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round'%3E%3Cpath d='m5.500 5.500 13 13M18.500 5.500l-13 13'/%3E%3C/svg%3E");
+}
+.zustand-wort { display: inline-flex; align-items: center; gap: var(--a2); color: var(--ton); font: 700 var(--gr-bedienen)/1.3 var(--schrift-bedienen); }
+.zustand-wort::before {
+  content: ""; flex: none; width: 28px; height: 28px; border-radius: 50%;
+  /* Kreis mit ausgestanztem Zeichen */
+  background: var(--ton);
+  -webkit-mask: var(--zeichen) center / 16px no-repeat, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: var(--zeichen) center / 16px no-repeat, linear-gradient(#000 0 0); mask-composite: exclude;
+}
+
+/* Nur für Vorleseprogramme */
+.nur-vorlesen { position: absolute; width: 1px; height: 1px; margin: 0 !important; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* Am Ende der Skala oder Liste: Taste bleibt fokussierbar, sieht aber gesperrt aus */
+.knopf[aria-disabled="true"], .knopf[aria-disabled="true"]:hover { border: 1.5px dashed var(--linie-stark); background: var(--flaeche); color: var(--tinte-leise); cursor: default; }
+
+/* 1. Regler: das Eingabefeld liegt genau über dem Rohr des Thermometers */
+.regler, .fall, .pruefung, .ordnen-liste { max-width: var(--breite-inhalt); font: 400 var(--gr-bedienen)/1.5 var(--schrift-bedienen); }
+.regler { --griff: 48px; --kugel: 0px; padding: var(--a5) 0; border-block: 2px solid var(--tinte); }
+.regler + .regler { margin-top: 0; border-top: 0; }
+/* Temperatur: Thermometer mit Kugel; Prozent und Minuten: gerades Rohr */
+.regler[data-einheit="°C"] { --kugel: 48px; }
+.regler > * + * { margin-top: var(--a4); }
+.regler > p { max-width: var(--breite-text); }
+.regler-anzeige { padding: var(--a4); border-radius: 12px; background: var(--ton-hell); transition: background-color .25s; }
+.regler-kopf { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: var(--a2); }
+.regler-kopf .knopf { min-width: 56px; padding-inline: var(--a2); font-size: 1.125rem; font-variant-numeric: tabular-nums; }
+.regler-wert { color: var(--ton); font: 700 clamp(2.25rem, 1.5rem + 4vw, 3.5rem)/1 var(--schrift-bedienen); letter-spacing: -.02em; text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; transition: color .25s; }
+
+.regler-rohr { position: relative; margin-top: var(--a4); height: 88px; }
+/* Glas mit Kugel links; die Säule endet unter der Mitte des Griffs */
+.regler-rohr::before, .regler-rohr::after { content: ""; position: absolute; top: 24px; margin-top: -12px; height: 24px; border-radius: 12px; }
+.regler-rohr::before { left: 0; right: 0; border: 2px solid var(--tinte); background: var(--papier); }
+.regler[data-einheit="°C"] .regler-rohr::before { left: 20px; }
+/* Kugel über dem Glas; die Säule liegt zuoberst und verbindet beide */
+.regler[data-einheit="°C"] .regler-bereiche::before {
+  content: ""; position: absolute; left: calc(-1 * (var(--kugel) + var(--griff) / 2)); top: -53px; width: 42px; height: 42px;
+  border: 2px solid var(--tinte); border-radius: 50%; background: var(--ton-kugel); box-shadow: inset 0 0 0 3px #fff;
+}
+.regler-anzeige { --ton-kugel: var(--ton); }
+.regler-rohr::after {
+  left: 5px; top: 29px; height: 14px; width: calc(var(--kugel) + var(--griff) / 2 - 5px + var(--anteil, 0) * (100% - var(--griff) - var(--kugel)));
+  border-radius: 7px 0 0 7px; background: var(--ton); transition: background-color .25s;
+}
+.regler-bereiche { position: absolute; left: calc(var(--kugel) + var(--griff) / 2); right: calc(var(--griff) / 2); bottom: 0; height: 32px; display: flex; }
+.regler-bereich { position: relative; flex: var(--breite, 1) 1 0; min-width: 0; container-type: inline-size; }
+/* Trennstrich als Hintergrund: Ein Rahmen würde die Längen verfälschen */
+.regler-bereich + .regler-bereich { background: linear-gradient(var(--tinte) 0 0) left / 2px 100% no-repeat; }
+.regler-bereich::before { content: ""; position: absolute; inset: 0 0 auto; height: 11px; background: var(--muster); }
+.regler-bereich + .regler-bereich::before { left: 2px; }
+.regler-bereich::after {
+  content: ""; position: absolute; left: 50%; bottom: 0; width: 16px; height: 16px; margin-left: -8px; background: var(--ton);
+  -webkit-mask: var(--zeichen) center / contain no-repeat; mask: var(--zeichen) center / contain no-repeat;
+}
+@container (max-width: 21px) { .regler-bereich::after { display: none; } }
+
+.regler input[type="range"] { -webkit-appearance: none; appearance: none; position: absolute; z-index: 1; top: 0; left: var(--kugel); width: calc(100% - var(--kugel)); height: var(--griff); margin: 0; background: none; cursor: grab; touch-action: pan-y; }
+.regler input[type="range"]:active { cursor: grabbing; }
+.regler input[type="range"]:focus-visible { outline-offset: 2px; border-radius: 24px; }
+.regler input[type="range"]::-webkit-slider-runnable-track { height: var(--griff); background: none; }
+.regler input[type="range"]::-moz-range-track { height: var(--griff); background: none; }
+.regler input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; width: var(--griff); height: var(--griff); border: 3px solid #fff; border-radius: 50%;
+  background: linear-gradient(90deg, #fff 0 3px, transparent 3px 6px, #fff 6px 9px, transparent 9px 12px, #fff 12px) center / 15px 16px no-repeat, var(--ton); box-shadow: 0 0 0 2px var(--tinte);
+}
+.regler input[type="range"]::-moz-range-thumb {
+  box-sizing: border-box; width: var(--griff); height: var(--griff); border: 3px solid #fff; border-radius: 50%;
+  background: linear-gradient(90deg, #fff 0 3px, transparent 3px 6px, #fff 6px 9px, transparent 9px 12px, #fff 12px) center / 15px 16px no-repeat, var(--ton); box-shadow: 0 0 0 2px var(--tinte);
+}
+.regler-skala { display: flex; justify-content: space-between; gap: var(--a3); margin-top: var(--a1); padding: 0 calc(var(--griff) / 2) 0 calc(var(--kugel) + var(--griff) / 2); font-size: var(--gr-klein); font-weight: 600; font-variant-numeric: tabular-nums; }
+.regler-text { min-height: 11rem; padding: 0 0 0 var(--a4); border-left: 4px solid var(--ton); transition: border-color .25s; }
+@media (min-width: 48rem) { .regler-text { min-height: 9rem; } }
+.regler-text > * + * { margin-top: var(--a2); }
+.regler-text p { max-width: var(--breite-text); }
+.regler-tabelle { display: none; }
+
+/* 2. Schritte ordnen */
+.ordnen-liste { padding: 0; list-style: none; counter-reset: ordnen; }
+.ordnen-schritt {
+  counter-increment: ordnen; position: relative; display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; align-items: center; gap: 0 var(--a2);
+  margin: 0; padding: var(--a2); border: 1.5px solid var(--linie-stark); border-radius: 10px; background: var(--papier);
+}
+.ordnen-schritt + .ordnen-schritt { margin-top: var(--a2); }
+.ordnen-griff { display: grid; place-items: center; align-self: stretch; min-height: 96px; border-radius: 6px; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
+.ordnen-griff:hover { background: var(--flaeche); }
+.ordnen-griff::before { content: counter(ordnen); align-self: end; color: var(--cassis); font: 700 1.5rem/1.2 var(--schrift-bedienen); font-variant-numeric: tabular-nums; }
+.ordnen-griff::after { content: ""; align-self: start; width: 20px; height: 14px; background: linear-gradient(var(--linie-stark) 0 2px, transparent 2px 6px, var(--linie-stark) 6px 8px, transparent 8px 12px, var(--linie-stark) 12px); }
+.ordnen-text { min-width: 0; padding: var(--a2) 0; font-weight: 500; line-height: 1.4; }
+.ordnen-knoepfe { display: grid; gap: var(--a1); }
+.ordnen-knoepfe .knopf { width: 48px; min-height: 44px; padding: 0; }
+.ordnen-knoepfe .knopf::before {
+  content: ""; width: 22px; height: 22px; background: currentColor;
+  --zeichen: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20V5M5.500 11 12 4.500l6.500 6.500'/%3E%3C/svg%3E");
+  -webkit-mask: var(--zeichen) center / contain no-repeat; mask: var(--zeichen) center / contain no-repeat;
+}
+.ordnen-knoepfe [data-richtung="ab"]::before { transform: rotate(180deg); }
+.ordnen-schritt.wird-gezogen { z-index: 2; border-color: var(--cassis); background: var(--cassis-hell); box-shadow: 0 6px 18px rgb(32 38 43 / .22); }
+.ordnen-schritt.wird-gezogen .ordnen-griff { cursor: grabbing; }
+/* Nach dem Prüfen übernimmt das Zeichen die Stelle des Griffs */
+.ordnen-schritt:is(.richtig, .falsch) { grid-template-columns: 44px minmax(0, 1fr); align-items: start; border-width: 2px; }
+.ordnen-schritt:is(.richtig, .falsch)::before { content: counter(ordnen); padding-top: var(--a2); color: var(--ton); font: 700 1.5rem/1.05 var(--schrift-bedienen); text-align: center; }
+.ordnen-schritt.richtig { --ton: var(--pistache); border-color: var(--ton); background: var(--pistache-hell); --zeichen: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 12.5 5.500 5.500L20 6.500'/%3E%3C/svg%3E"); }
+.ordnen-schritt.falsch { --ton: var(--himbeer); border: 2px dashed var(--ton); background: var(--himbeer-hell); --zeichen: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round'%3E%3Cpath d='m5.500 5.500 13 13M18.500 5.500l-13 13'/%3E%3C/svg%3E"); }
+.ordnen-text > * { margin-top: var(--a2); }
+.ordnen-ergebnis { display: flex; align-items: center; gap: var(--a2); color: var(--ton); font-weight: 700; }
+.ordnen-ergebnis::before { content: ""; flex: none; width: 20px; height: 20px; background: var(--ton); -webkit-mask: var(--zeichen) center / contain no-repeat; mask: var(--zeichen) center / contain no-repeat; }
+.ordnen-text .warum { font-size: var(--gr-bedienen); }
+
+/* 3. Küchenfall: bisherige Entscheide als Weg, die Lage gross, darunter die Wahl */
+.fall > * + * { margin-top: var(--a5); }
+.fall-verlauf { padding: 0; list-style: none; color: var(--tinte-leise); }
+.fall-verlauf:empty { display: none; }
+.fall-verlauf > li { position: relative; margin: 0; padding: 0 0 var(--a3) 1.75rem; }
+.fall-verlauf > li::before { content: ""; position: absolute; z-index: 1; left: 3px; top: .4em; width: 12px; height: 12px; border: 2px solid var(--cassis); border-radius: 50%; background: var(--papier); }
+.fall-verlauf > li::after { content: ""; position: absolute; left: 8px; top: .8em; bottom: -.4em; width: 2px; background: var(--cassis); }
+.fall-verlauf > li:last-child { padding-bottom: 0; }
+.fall-verlauf > li:last-child::after { bottom: calc(-1 * var(--a5)); }
+.fall-szene { position: relative; padding: var(--a5) var(--a4); border-top: 4px solid var(--cassis); border-radius: 0 0 10px 10px; background: var(--cassis-hell); color: var(--tinte); font: 400 var(--gr-lesen)/1.55 var(--schrift-lesen); }
+.fall-szene > * { max-width: var(--breite-text); }
+.fall-szene > * + *, .fall-ende > * + *, .pruefung-ergebnis > * + * { margin-top: var(--a3); }
+.fall-wahl { display: grid; gap: var(--a3); }
+.fall-wahl > button {
+  position: relative; min-height: 60px; padding: var(--a3) 3rem var(--a3) var(--a4); border: 1.5px solid var(--linie-stark); border-radius: 10px;
+  background: var(--papier); color: var(--tinte); font: 600 var(--gr-bedienen)/1.4 var(--schrift-bedienen); text-align: left; cursor: pointer; transition: border-color .15s, background-color .15s;
+}
+.fall-wahl > button:hover { border-color: var(--cassis); background: var(--cassis-hell); }
+.fall-wahl > button::after { content: ""; position: absolute; right: 1.25rem; top: 50%; width: 10px; height: 10px; margin-top: -5px; border: solid var(--cassis); border-width: 2.5px 2.5px 0 0; transform: rotate(45deg); transition: right .15s; }
+.fall-wahl > button:hover::after { right: 1rem; }
+@media (min-width: 48rem) { .fall-szene { padding: var(--a5); } }
+.fall-ende, .pruefung-ergebnis { padding: var(--a4); border: 2px solid var(--ton); border-radius: 10px; background: var(--ton-hell); }
+.fall-ende.zustand-achtung, .pruefung-ergebnis.zustand-achtung { border-style: dashed; }
+.fall-ende.zustand-fehler { border-style: double; border-width: 5px; }
+:is(.fall-ende, .pruefung-ergebnis) > * { max-width: var(--breite-text); }
+.fall-lehre { padding-top: var(--a3); border-top: 1px solid var(--ton); }
+
+/* 4. Stufenprüfung */
+.pruefung { margin-inline: auto; }
+.pruefung > * + * { margin-top: var(--a4); }
+.pruefung-stand { font-weight: 650; font-variant-numeric: tabular-nums; }
+.pruefung > progress { display: block; width: 100%; height: 10px; margin-top: var(--a2); }
+.pruefung-zahl { color: var(--ton); font: 700 2rem/1.1 var(--schrift-bedienen); font-variant-numeric: tabular-nums; }
+.pruefung-teile { padding: 0; list-style: none; border-top: 1px solid var(--linie); }
+.pruefung-teile > li { position: relative; margin: 0; padding: var(--a3) 0 var(--a3) 2.5rem; border-bottom: 1px solid var(--linie); }
+/* Tippfläche 44 px, ohne die Zeile höher zu machen */
+.pruefung-teile a { display: inline-block; margin: -11px 0; padding: 11px 0; }
+.pruefung-teile > li::before { content: ""; position: absolute; left: 0; top: .75rem; width: 24px; height: 24px; border: 2px dashed var(--linie-stark); border-radius: 50%; }
+.pruefung-teile > .erfuellt::before {
+  border: 0; background: var(--pistache); --zeichen: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 12.5 5.500 5.500L20 6.500'/%3E%3C/svg%3E");
+  -webkit-mask: var(--zeichen) center / 14px no-repeat, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: var(--zeichen) center / 14px no-repeat, linear-gradient(#000 0 0); mask-composite: exclude;
+}
+
+/* 5. Abzeichen: je Stufe eine eigene Form, Zeichnungen in public/schemas/abzeichen-*.svg */
+.abzeichen-reihe { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: var(--a4); max-width: var(--breite-inhalt); }
+.abzeichen { display: flex; align-items: center; gap: var(--a4); min-width: 0; font: 400 var(--gr-bedienen)/1.4 var(--schrift-bedienen); }
+.abzeichen > img { flex: none; width: 96px; height: 96px; }
+.abzeichen-text { min-width: 0; }
+.abzeichen-text > * { display: block; }
+.abzeichen-text strong { font-size: 1.125rem; font-weight: 700; }
+.abzeichen.offen .abzeichen-text { color: var(--tinte-leise); }
+.pruefung-ergebnis + .abzeichen.erreicht > img { width: 128px; height: 128px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .regler-text > *, .fall-szene > *, .fall-ende > * { animation: erscheinen .25s ease-out; }
+  .pruefung-ergebnis + .abzeichen.erreicht > img { animation: verleihen .5s cubic-bezier(.2, .9, .3, 1.2); }
+}
+@keyframes erscheinen { from { opacity: .3; transform: translateY(4px); } }
+@keyframes verleihen { from { opacity: 0; transform: scale(.7) rotate(-8deg); } }
+@media (prefers-reduced-motion: reduce) { :is(.regler, .fall) *, :is(.regler, .fall) *::before, :is(.regler, .fall) *::after { transition: none !important; } }
+
+/* Abstand zu Balken und Knöpfen davor */
+* + .abzeichen-reihe { margin-top: var(--a5); }
+.pruefung > .knopf-reihe + h2 { margin-top: var(--a6); }

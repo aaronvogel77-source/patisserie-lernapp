@@ -1,0 +1,28 @@
+- id: testfall
+  titel: The test case
+  szenen:
+    - id: start
+      text: >-
+        Test situation at the start. What do you do?
+      wahl:
+        - text: Test path left
+        - text: Test path right
+    - id: links
+      text: Test outcome left.
+      wahl:
+        - text: Test path calm
+        - text: Test path hasty
+    - id: rechts
+      text: Test outcome right.
+      wahl:
+        - text: Test path halfway
+        - text: Test path hurried
+    - id: ruhig
+      text: Calm test ending.
+      lehre: Calm test lesson [Q1].
+    - id: halb
+      text: Halfway test ending.
+      lehre: Halfway test lesson.
+    - id: hastig
+      text: Hasty test ending.
+      lehre: Hasty test lesson.

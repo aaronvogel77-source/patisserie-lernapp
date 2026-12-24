@@ -18,6 +18,10 @@ inhalt/
     praxis.yaml                Praxisaufgaben
     quiz.yaml                  Quizfragen
     karten.yaml                Karteikarten
+    regler.yaml                Regler: Wert verschieben, Folge sehen
+    ordnen.yaml                Schritte in die richtige Reihenfolge bringen
+    faelle.yaml                Küchenfälle mit Entscheiden
+    pruefung.yaml              Stufenprüfungen
     fakten.md                  Faktensammlung, erscheint nicht in der App
 ```
 - Dateinamen: zwei Ziffern für die Reihenfolge, danach Kleinbuchstaben ohne Umlaute. Der Teil nach den Ziffern ist die Kennung: `03-starke-kochen.md` ist die Lektion `starke-kochen`.
@@ -59,6 +63,7 @@ stufe: 1                 # 1 Einsteiger, 2 Fortgeschritten, 3 Profi
 art: grundlagen          # grundlagen oder technik
 lernziele: [ziel-eins]
 videos: [V1]             # freiwillig, nur freigegebene aus docs/VIDEOS.md
+regler: [name-eins]      # freiwillig, Kennungen aus regler.yaml
 quellen: [Q1]
 ---
 ## Merksatz
@@ -127,15 +132,27 @@ Jede Datei ist eine Liste. Jeder Eintrag hat eine einmalige `id` und eine `stufe
 |---|---|
 | `fehler.yaml` | `produkt` (für die Auswahl), `fehlerbild`, `ursache`, `rettbar: ja/nein`, `rettung`, `vorbeugung`; freiwillig `lektionen`, `quellen` |
 | `praxis.yaml` | `lernziel`, `titel`, `ziel`, `mise_en_place`, `zeitplan` (Liste mit `taetigkeit` und `minuten`, jeder Punkt erhält einen Timer), `checkliste`, `kriterien` (beobachtbar, für die Selbstbewertung); freiwillig `quellen` und die Verweise auf Rezepte: `rezept: name` für eines oder `rezepte: [name-eins, name-zwei]` für mehrere |
-| `quiz.yaml` | `lernziel`, `frage`, `antworten` (mindestens 2 mit `text`, `richtig: ja/nein`, `begruendung`; genau eine richtig); freiwillig `quellen`. Die App mischt die Reihenfolge, darum keine Antworten wie «alle oben genannten» |
+| `quiz.yaml` | `lernziel`, `frage`, `antworten` (mindestens 2 mit `text`, `richtig: ja/nein`, `begruendung`; genau eine richtig); freiwillig `quellen` und `nur_pruefung: ja` (Frage erscheint nur in der Stufenprüfung). Die App mischt die Reihenfolge, darum keine Antworten wie «alle oben genannten» |
 | `karten.yaml` | `lernziel`, `vorderseite`, `rueckseite`; freiwillig `quellen` |
+
+## regler.yaml, ordnen.yaml, faelle.yaml, pruefung.yaml
+Vorlagen, Regeln und Bedienung: `docs/INTERAKTIV.md`. Das Prüfskript verlangt zusätzlich:
+
+| Datei | Regeln |
+|---|---|
+| `regler.yaml` | `von`, `bis`, `start` sind ganze Zahlen, auch negativ. `bis` eines Bereichs darf Dezimalstellen haben. Bereiche steigen auf, enthalten je mindestens eine ganze Zahl, der letzte endet genau bei `bis`. `quellen` ist Pflicht. Ein Regler ohne Lektion, die ihn einbindet, ergibt eine Warnung |
+| `ordnen.yaml` | 4 bis 7 verschiedene Schritte, `text` höchstens 80 Zeichen, auch englisch. Wörter wie «zuletzt» oder «then» ergeben eine Warnung |
+| `faelle.yaml` | Jede Szene hat entweder 2 bis 3 `wahl` oder `ende` mit `lehre`. Fehler sind tote Verweise, unerreichbare Szenen, Schleifen und ein fehlendes gutes oder schlechtes Ende. Andere Längen als 2 bis 3 Entscheide ergeben eine Warnung |
+| `pruefung.yaml` | Höchstens eine je `stufe`, `fragen` höchstens so viele wie Quizfragen dieser Stufe (mit `nur_pruefung`), `bestehen` von 1 bis 100. `ordnen` und `praxis` müssen existieren. Lernziele ohne Quizfrage ergeben eine Warnung |
+
+Englisch: `regler.en.yaml`, `ordnen.en.yaml` und `faelle.en.yaml` enthalten nur Texte. Einträge und Szenen werden über `id` zugeordnet, `bereiche`, `schritte` und `wahl` über die Reihenfolge. `pruefung.yaml` hat keine Texte und keine englische Datei.
 
 `quellen` am Ende eines Eintrags zeigt die App nur, soweit die ID nicht schon in seinem Text steht.
 
 `lektionen`, `rezept` und `rezepte` verweisen auf Kennungen, also Dateinamen ohne Ziffern und Endung.
 
 ## Englische Übersetzung
-Zu jeder deutschen Datei gehört eine mit `.en` vor der Endung im selben Ordner: `buch.en.yaml`, `kapitel.en.yaml`, `lektionen/01-name.en.md`, `rezepte/01-name.en.yaml`, `fehler.en.yaml`, `praxis.en.yaml`, `quiz.en.yaml`, `karten.en.yaml`. Vorlagen: `tests/fixtures/beispiel/inhalt/`.
+Zu jeder deutschen Datei gehört eine mit `.en` vor der Endung im selben Ordner: `buch.en.yaml`, `kapitel.en.yaml`, `lektionen/01-name.en.md`, `rezepte/01-name.en.yaml`, `fehler.en.yaml`, `praxis.en.yaml`, `quiz.en.yaml`, `karten.en.yaml`, `regler.en.yaml`, `ordnen.en.yaml`, `faelle.en.yaml`. Vorlagen: `tests/fixtures/beispiel/inhalt/`.
 
 **Nur Texte übersetzen.** Die Feldnamen bleiben deutsch. Alles andere kommt aus der deutschen Datei und steht nicht in der englischen: Mengen, Summen, Minuten, `stufe`, `art`, `status`, `quellen`, `videos`, `bilder` im Rezept, `lernziel`, `lektionen`, `rezept`, `rezepte`, `ordner`, `richtig`, `rettbar`.
 
@@ -187,10 +204,12 @@ titel: Lesson title
 **Nach einer Änderung am deutschen Text** die englische Datei mitprüfen. Das Prüfskript erkennt geänderte Zahlen und Quellen, aber keine geänderten Aussagen.
 
 ## Empfohlener Weg
-Die App bildet ihn selbst, je Stufe: Lektionen, Rezepte, Fehlerdiagnose, Praxis, Quiz, Karteikarten. Nichts ist gesperrt.
+Die App bildet ihn selbst, je Stufe: Lektionen, Rezepte, Schritte ordnen, Fehlerdiagnose, Küchenfälle, Praxis, Quiz, Karteikarten, Stufenprüfung. Nichts ist gesperrt.
 
 ## Klassen
 Vereinbart mit der Gestaltung (`docs/GESTALTUNG.md`): `app-kopf`, `app-nav`, `inhaltsverzeichnis`, `bereich`, `kapitel-karte`, `kapitel`, `lektion`, `stufe`, `merksatz`, `tiefe`, `rezept`, `zutaten-tabelle`, `rezept-schritt`, `warum`, `hinweis`, `geschmack`, `schema-bild`, `video-rahmen`, `quiz-frage`, `antwort`, `karteikarte`, `fehler-karte`, `praxis`, `checkliste`, `timer`, `suche`, `fortschritt`, `knopf`, `knopf-reihe`, `quellen-liste`, `sprach-wahl`.
+
+Regler, Ordnen, Fälle, Prüfung und Abzeichen: `docs/INTERAKTIV.md`.
 
 Zusätzlich verwendet:
 

@@ -200,7 +200,7 @@ test('Übersetzung: fehlendes Feld, fehlender Eintrag, fehlender Abschnitt', () 
   erwarte(mitAenderung(LEKTION_EN, /## Professional knowledge[\s\S]*/, '', 'warnung'), /Übersetzung fehlt: Abschnitt «## Professional knowledge»/);
 });
 test('Übersetzung: verwaiste Dateien, Einträge und ungleiche Listen', () => {
-  erwarte(mitAenderung(`${K}/quiz.en.yaml`, 'testfrage-zwei', 'testfrage-drei'), /«testfrage-drei» gibt es in der deutschen Datei nicht/);
+  erwarte(mitAenderung(`${K}/quiz.en.yaml`, 'testfrage-zwei', 'testfrage-fremd'), /«testfrage-fremd» gibt es in der deutschen Datei nicht/);
   erwarte(mitAenderung(REZEPT_EN, '  - name: Test ingredient A\n', ''), /Liste hat 2 Einträge, die deutsche hat 3/);
   erwarte(mitAenderung(`${K}/fehler.en.yaml`, /$/, '- id: neu\n  ursache: Text\n'), /«neu» gibt es in der deutschen Datei nicht/);
   const wurzel = mkdtempSync(join(tmpdir(), 'lernapp-'));
@@ -282,4 +282,58 @@ test('Zahl und Einheit bleiben zusammen, auch im Lehrtext', () => {
 test('Quellenangabe am Ende nur für IDs, die noch nicht im Text stehen', () => {
   assert.deepEqual(nichtGenannt(['Q1', 'Q5a', 'Q10'], 'Text [Q10]', 'mehr [Q5, Q5a]'), ['Q1']);
   assert.deepEqual(nichtGenannt(['Q1'], ''), ['Q1']);
+});
+
+const befundeZu = (name: string, alt: string | RegExp, neu: string, art = 'fehler') => mitAenderung(`${K}/${name}.yaml`, alt, neu, art);
+test('Regler: Bereiche aufsteigend, lückenlos und erreichbar', () => {
+  erwarte(befundeZu('regler', '- bis: 40', '- bis: 38'), /Lücke: Der letzte Bereich endet bei 38, der Regler geht bis 40/);
+  erwarte(befundeZu('regler', '- bis: 40', '- bis: 45'), /endet bei 45, der Regler schon bei 40/);
+  erwarte(befundeZu('regler', '- bis: 30', '- bis: 22'), /aufsteigen: 22 folgt auf 25/);
+  erwarte(befundeZu('regler', '- bis: 30', '- bis: 25.5'), /keine ganze Zahl/);
+  erwarte(befundeZu('regler', '- bis: 25', '- bis: 10'), /erste Bereich endet bei 10/);
+  erwarte(befundeZu('regler', 'start: 20', 'start: 50'), /«start» \(50\)/);
+  erwarte(befundeZu('regler', 'start: 20', 'start: 20.5'), /ganze Zahl/);
+  erwarte(befundeZu('regler', 'zustand: gut', 'zustand: super'), /Möglich: neutral, gut, achtung, fehler/);
+  erwarte(mitAenderung(LEKTION, 'regler: [testregler]', 'regler: [fehlt]'), /Regler «fehlt» gibt es/);
+  erwarte(mitAenderung(LEKTION, 'regler: [testregler]\n', '', 'warnung'), /in keiner Lektion eingebunden/);
+  assert.deepEqual(befundeZu('regler', /von: 20[\s\S]*start: 20/, 'von: -20\n  bis: 40\n  start: -18'), [], 'negative Werte sind erlaubt');
+});
+test('Ordnen: Anzahl, Länge, Doppelte, verräterische Wörter', () => {
+  erwarte(befundeZu('ordnen', /    - text: Testschritt Dora\n.*\n/, ''), /Mindestens 4/);
+  erwarte(befundeZu('ordnen', '  quellen: [Q1]', ['E', 'F', 'G', 'H'].map((x) => `    - text: Test ${x}\n      warum: Test.\n`).join('') + '  quellen: [Q1]'), /Höchstens 7 Schritte, vorhanden: 8/);
+  erwarte(befundeZu('ordnen', 'Testschritt Berta', 'x'.repeat(81)), /höchstens 80 Zeichen, vorhanden: 81/);
+  erwarte(befundeZu('ordnen.en', 'Test step Bravo', 'x'.repeat(81)), /höchstens 80 Zeichen/, `${K}/ordnen.en.yaml`);
+  erwarte(befundeZu('ordnen', 'Testschritt Berta', 'Testschritt Anton'), /steht doppelt/);
+  erwarte(befundeZu('ordnen', 'Testschritt Dora', 'Zuletzt testen', 'warnung'), /«Zuletzt» verrät/);
+});
+test('Küchenfall: tote Verweise, unerreichbar, Schleife, fehlende Enden', () => {
+  erwarte(befundeZu('faelle', 'weiter: ruhig', 'weiter: weg'), /Szene «weg» gibt es/);
+  erwarte(befundeZu('faelle', 'weiter: halb', 'weiter: ruhig'), /«halb» ist nicht erreichbar/);
+  assert.equal(befundeZu('faelle', 'weiter: halb', 'weiter: start').filter((b) => /Schleife/.test(b.text)).length, 1);
+  erwarte(befundeZu('faelle', 'ende: gut', 'ende: teilweise'), /Kein erreichbares gutes Ende/);
+  erwarte(befundeZu('faelle', 'ende: schlecht', 'ende: teilweise'), /Kein erreichbares schlechtes Ende/);
+  erwarte(befundeZu('faelle', /      ende: gut\n.*\n/, ''), /Sackgasse/);
+  erwarte(befundeZu('faelle', /      lehre: Testlehre halb\.\n/, ''), /gehört eine «lehre»/);
+  erwarte(befundeZu('faelle', /(Testfolge rechts\.\n)/, '$1      ende: gut\n      lehre: Test.\n'), /nicht beides/);
+  erwarte(befundeZu('faelle', 'weiter: links', 'weiter: ruhig', 'warnung'), /dieser Fall hat 1 bis 2/);
+});
+test('Stufenprüfung: eine je Stufe, genug Fragen, vorhandene Aufgaben', () => {
+  erwarte(befundeZu('pruefung', /$/, '- id: zweite\n  stufe: 1\n  fragen: 1\n  bestehen: 50\n  praxis: testpraxis\n'), /schon eine Prüfung/);
+  erwarte(befundeZu('pruefung', 'fragen: 3', 'fragen: 4'), /Stufe 1 hat 3, die Prüfung zieht 4/);
+  erwarte(befundeZu('pruefung', 'bestehen: 75', 'bestehen: 101'), /von 1 bis 100/);
+  erwarte(befundeZu('pruefung', 'ordnen: testablauf', 'ordnen: fehlt'), /Ordnen-Aufgabe «fehlt»/);
+  erwarte(befundeZu('pruefung', 'praxis: testpraxis', 'praxis: fehlt'), /Praxisaufgabe «fehlt»/);
+  erwarte(befundeZu('quiz', /(testfrage-drei\n  stufe: )1/, '$12', 'warnung'), /Diese Frage erscheint nirgends/);
+});
+test('Neue Elemente auf Englisch: Texte übersetzt, Kennungen und Werte aus dem Deutschen', () => {
+  const { de, en } = bereiteAlleAuf(leseBestand(BEISPIEL));
+  const [d, e] = [de.kapitel[0]!, en.kapitel[0]!];
+  assert.equal(e.regler[0]!.bereiche[1]!.titel, 'Good test range');
+  assert.deepEqual(e.regler[0]!.bereiche.map((b) => [b.bis, b.zustand]), d.regler[0]!.bereiche.map((b) => [b.bis, b.zustand]));
+  assert.equal(e.ordnen[0]!.schritte[2]!.text, 'Test step Charlie');
+  assert.deepEqual(e.faelle[0]!.szenen.map((s) => [s.id, s.ende, s.wahl.map((w) => w.weiter)]), d.faelle[0]!.szenen.map((s) => [s.id, s.ende, s.wahl.map((w) => w.weiter)]));
+  assert.equal(d.faelle[0]!.szenen[0]!.ende, null);
+  assert.deepEqual(e.pruefung, d.pruefung);
+  assert.equal(JSON.stringify([e.regler, e.ordnen, e.faelle, e.pruefung]).includes('unuebersetzt'), false);
+  erwarte(befundeZu('regler.en', /    - titel: Wrong[\s\S]*/, ''), /Liste hat 3 Einträge, die deutsche hat 4/);
 });

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+<title>Abzeichen 3</title>
+<path d="M60.0 4.0L72.4 13.6L88.0 11.5L93.9 26.1L108.5 32.0L106.4 47.6L116.0 60.0L106.4 72.4L108.5 88.0L93.9 93.9L88.0 108.5L72.4 106.4L60.0 116.0L47.6 106.4L32.0 108.5L26.1 93.9L11.5 88.0L13.6 72.4L4.0 60.0L13.6 47.6L11.5 32.0L26.1 26.1L32.0 11.5L47.6 13.6Z" fill="#7b1e4b" stroke="#7b1e4b" stroke-width="2" stroke-linejoin="round"/><circle cx="60" cy="60" r="41" fill="#f8eef3" stroke="#fff" stroke-width="2"/>
+<g stroke="#20262b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M34 68H86V84H34Z" fill="#f5dc9a"/><path d="M42 50H78V68H42Z" fill="#fff"/><path d="M42 50C42 60 51 60 51 52C51 62 60 62 60 52C60 62 69 62 69 52C69 60 78 60 78 50Z" fill="#7b1e4b"/><path d="M34 76H86" fill="none"/><path d="M52 50V42M60 50V40M68 50V42" fill="none"/><path d="M52 40.500v-3M60 38.500v-3M68 40.500v-3" stroke="#7b1e4b" stroke-width="4"/></g>
+</svg>

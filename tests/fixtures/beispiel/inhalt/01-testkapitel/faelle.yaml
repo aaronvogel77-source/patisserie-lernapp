@@ -1,0 +1,40 @@
+- id: testfall
+  stufe: 1
+  lernziel: ziel-eins
+  titel: Der Testfall
+  szenen:
+    - id: start
+      text: >-
+        Testlage am Anfang. Was tust du?
+      wahl:
+        - text: Testweg links
+          weiter: links
+        - text: Testweg rechts
+          weiter: rechts
+    - id: links
+      text: Testfolge links.
+      wahl:
+        - text: Testweg ruhig
+          weiter: ruhig
+        - text: Testweg hastig
+          weiter: hastig
+    - id: rechts
+      text: Testfolge rechts.
+      wahl:
+        - text: Testweg halb
+          weiter: halb
+        - text: Testweg eilig
+          weiter: hastig
+    - id: ruhig
+      text: Testausgang ruhig.
+      ende: gut
+      lehre: Testlehre ruhig [Q1].
+    - id: halb
+      text: Testausgang halb.
+      ende: teilweise
+      lehre: Testlehre halb.
+    - id: hastig
+      text: Testausgang hastig.
+      ende: schlecht
+      lehre: Testlehre hastig.
+  quellen: [Q1]

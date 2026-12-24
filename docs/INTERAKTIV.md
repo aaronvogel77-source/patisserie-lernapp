@@ -100,3 +100,20 @@ Lektionen, Rezepte, Schritte ordnen, Fehlerdiagnose, Küchenfälle, Praxis, Quiz
 | `fall`, `fall-szene`, `fall-wahl`, `fall-verlauf`, `fall-ende` | Küchenfall, bisherige Entscheide als `fall-verlauf` |
 | `pruefung`, `pruefung-stand`, `pruefung-ergebnis` | Prüfung, «Frage 3 von 11», Auswertung |
 | `abzeichen`, `offen`/`erreicht` | Abzeichen je Stufe im Fortschritt und auf der Kapitelseite |
+| `regler-kopf`, `regler-wert`, `regler-rohr`, `regler-bereiche`, `regler-skala` | Teile von `regler-anzeige`; Aufbau und Variablen in `docs/GESTALTUNG.md` |
+| `regler-tabelle` | Tabelle der Bereiche, nur im Ausdruck |
+| `zustand-wort` | Wort zum Zustand, etwa «Achtung» |
+| `ordnen-ergebnis` | «Richtig» oder «Falsch, gehört an Stelle 3» |
+| `fall-lehre` | Lehre am Ende eines Falls |
+| `pruefung-teile` mit `erfuellt`/`offen`, `pruefung-zahl` | Stand von Theorie und Praxis, Ergebnis «9 von 11» |
+| `abzeichen-reihe`, `abzeichen-text` | Reihe im Fortschritt, Text neben dem Bild |
+| `nur-vorlesen` | Meldung nur für Vorleseprogramme |
+
+## Präzisierungen aus der Umsetzung
+- Regler rasten auf ganzen Zahlen ein: `von`, `bis`, `start` ganzzahlig, Bereichsenden dürfen Dezimalstellen haben.
+- Die Wahlmöglichkeiten eines Falls und die Schritte beim Ordnen erscheinen gemischt. Texte dürfen sich darum nicht auf «die erste Möglichkeit» beziehen.
+- Eine Prüfung mischt normale Quizfragen und Fragen mit `nur_pruefung`. Prüfungsantworten zählen nicht zum Quizstand. Die Ordnen-Aufgabe kommt am Schluss.
+- Ein angefangener Durchgang übersteht das Neuladen, nicht aber das Schliessen des Fensters.
+- Einmal bestandene Theorie bleibt gültig, auch wenn die Praxis erst später bewertet wird.
+- Die Suche findet Fälle nur über Titel und Anfang, sie verrät keine Ausgänge.
+- Exportdateien haben neu Version 2. Version 1 wird weiterhin eingelesen.

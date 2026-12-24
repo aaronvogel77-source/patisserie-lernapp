@@ -30,4 +30,18 @@
   .tiefe::details-content { content-visibility: visible; block-size: auto; }
   a { color: inherit; text-decoration: none; }
   .quellen-liste a[href^="http"]::after { content: ": " attr(href); overflow-wrap: anywhere; }
+  /* Regler als Tabelle der Bereiche; Zeichen und Muster mitdrucken */
+  .regler-anzeige, .regler-text, .ordnen-knoepfe, .fall-wahl, .pruefung > progress { display: none !important; }
+  .regler-tabelle { display: table; }
+  .regler { padding: 3mm 0; border-block-width: 1pt; }
+  .regler, .ordnen-schritt, .fall-ende, .abzeichen { break-inside: avoid; }
+  .regler-tabelle td:first-child { white-space: nowrap; }
+  .zustand-wort::before, .ordnen-ergebnis::before { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .zustand-wort::before, .pruefung-teile > .erfuellt::before { -webkit-mask: var(--zeichen) center / 18px no-repeat; mask: var(--zeichen) center / 18px no-repeat; }
+  .pruefung-teile > .erfuellt::before { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  /* Der Rückblick der Prüfung wird gedruckt, das Quiz selbst nicht */
+  .pruefung .quiz-frage { display: block !important; break-inside: avoid; }
+  .ordnen-griff { min-height: 0; }
+  .ordnen-griff::after { display: none; }
+  .fall-szene { padding: 3mm 0; border-top-width: 1pt; background: none; }
 }

@@ -10,6 +10,8 @@ export type Feld = (
   | { art: 'kennung' }
   | { art: 'gramm' }
   | { art: 'minuten' }
+  /** ganze Zahl, auch negativ */
+  | { art: 'zahl'; ganz?: boolean; min?: number; max?: number }
   | { art: 'bloom' }
   | { art: 'wahl'; werte: readonly (string | number)[] }
   | { art: 'jaNein' }
@@ -63,6 +65,7 @@ export const LEKTION = objekt({
   art: { art: 'wahl', werte: ['grundlagen', 'technik'] },
   lernziele: liste(kennung),
   videos: listeOptional(kennung),
+  regler: listeOptional(kennung),
   quellen: liste(kennung),
 });
 
@@ -119,11 +122,47 @@ export const PRAXIS = liste(objekt({
 export const QUIZ = liste(objekt({
   id: kennung, stufe, lernziel: kennung, frage: text,
   antworten: liste(objekt({ text, richtig: { art: 'jaNein' }, begruendung: text }), 2),
+  nur_pruefung: { art: 'jaNein', optional: true },
   quellen: listeOptional(kennung),
 }));
 
 export const KARTEN = liste(objekt({
   id: kennung, stufe, lernziel: kennung, vorderseite: text, rueckseite: text, quellen: listeOptional(kennung),
+}));
+
+const ganzeZahl: Feld = { art: 'zahl', ganz: true };
+export const REGLER = liste(objekt({
+  id: kennung, stufe, lernziel: kennung, titel: text, einleitung: text,
+  einheit: { art: 'wahl', werte: ['°C', '%', 'min'] },
+  von: ganzeZahl, bis: ganzeZahl, start: ganzeZahl,
+  bereiche: liste(objekt({ bis: { art: 'zahl' }, zustand: { art: 'wahl', werte: ['neutral', 'gut', 'achtung', 'fehler'] }, titel: text, text }), 2),
+  quellen: liste(kennung),
+}));
+
+export const ORDNEN = liste(objekt({
+  id: kennung, stufe, lernziel: kennung, titel: text, einleitung: text,
+  schritte: liste(objekt({ text, warum: text }), 4),
+  quellen: listeOptional(kennung),
+}));
+
+export const FAELLE = liste(objekt({
+  id: kennung, stufe, lernziel: kennung, titel: text,
+  szenen: liste(objekt({
+    id: kennung, text,
+    wahl: listeOptional(objekt({ text, weiter: kennung })),
+    ende: { art: 'wahl', werte: ['gut', 'teilweise', 'schlecht'], optional: true },
+    lehre: textOptional,
+  }), 3),
+  quellen: listeOptional(kennung),
+}));
+
+/** Ohne Texte, darum ohne englische Datei */
+export const PRUEFUNG = liste(objekt({
+  id: kennung, stufe,
+  fragen: { art: 'zahl', ganz: true, min: 1 },
+  bestehen: { art: 'zahl', ganz: true, min: 1, max: 100 },
+  ordnen: { art: 'kennung', optional: true },
+  praxis: kennung,
 }));
 
 const JA = [true, 'ja'];
@@ -138,8 +177,9 @@ export function ergaenze(feld: Feld, wert: unknown): unknown {
     case 'kennung': return typeof wert === 'string' ? wert : '';
     case 'gramm':
     case 'minuten': return typeof wert === 'number' && Number.isFinite(wert) && wert >= 0 ? wert : null;
+    case 'zahl': return typeof wert === 'number' && Number.isFinite(wert) ? wert : null;
     case 'bloom': return typeof wert === 'number' && wert >= BLOOM_GRENZEN.min && wert <= BLOOM_GRENZEN.max ? wert : null;
-    case 'wahl': return feld.werte.includes(wert as string | number) ? wert : feld.werte[0];
+    case 'wahl': return feld.werte.includes(wert as string | number) ? wert : feld.optional ? null : feld.werte[0];
     case 'jaNein': return JA.includes(wert as string);
     case 'liste': return Array.isArray(wert) ? wert.filter((w) => !istLeer(w)).map((w) => ergaenze(feld.von, w)) : [];
     case 'objekt': {
@@ -182,6 +222,14 @@ export function pruefe(feld: Feld, wert: unknown, melde: Melder, pfad: Pfad = []
         melde(pfad, `«${String(wert)}»: hier steht nur eine Zahl grösser als 0 (Minuten).`);
       }
       return;
+    case 'zahl': {
+      const { ganz, min = -Infinity, max = Infinity } = feld;
+      if (typeof wert !== 'number' || !Number.isFinite(wert) || (ganz && !Number.isInteger(wert)) || wert < min || wert > max) {
+        const grenzen = Number.isFinite(max) ? ` von ${min} bis ${max}` : Number.isFinite(min) ? ` ab ${min}` : '';
+        melde(pfad, `«${String(wert)}»: hier steht nur eine ${ganz ? 'ganze ' : ''}Zahl${grenzen}, ohne Einheit.`);
+      }
+      return;
+    }
     case 'bloom':
       if (typeof wert !== 'number' || !(wert >= BLOOM_GRENZEN.min && wert <= BLOOM_GRENZEN.max)) {
         melde(pfad, `«${String(wert)}»: hier steht nur der Bloom-Wert als Zahl von ${BLOOM_GRENZEN.min} bis ${BLOOM_GRENZEN.max}.`);

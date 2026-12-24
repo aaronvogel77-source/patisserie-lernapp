@@ -1,0 +1,6 @@
+- id: testpruefung
+  stufe: 1
+  fragen: 3
+  bestehen: 75
+  ordnen: testablauf
+  praxis: testpraxis

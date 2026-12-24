@@ -1,0 +1,13 @@
+- id: testablauf
+  titel: Test sequence
+  einleitung: >-
+    Test data: put the test steps in the right order.
+  schritte:
+    - text: Test step Alfa
+      warum: Test reason Alfa.
+    - text: Test step Bravo
+      warum: Test reason Bravo.
+    - text: Test step Charlie
+      warum: Test reason Charlie.
+    - text: Test step Delta
+      warum: Test reason Delta.

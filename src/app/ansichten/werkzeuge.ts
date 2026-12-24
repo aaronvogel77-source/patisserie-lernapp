@@ -1,6 +1,6 @@
 import { exportiere, leseExport } from '../../fortschritt/modell.ts';
 import { sprache, t, type Sprache } from '../../sprache/index.ts';
-import { allergen, fortschritt, inhalt, knopf, merke, speicher, wegVon, type Ansicht } from '../bausteine.ts';
+import { abzeichen, allergen, fortschritt, inhalt, knopf, merke, speicher, vergibAbzeichen, wegVon, type Ansicht } from '../bausteine.ts';
 import { ausHtml, h, ohneFormat, type Kind } from '../dom.ts';
 import { suche, suchmuster, suchwoerter, vereinfache, type SuchEintrag } from '../suche.ts';
 import { sichereUeberPlattform, TESTSEITE } from '../../testseite.ts';
@@ -15,7 +15,8 @@ function suchIndex(): SuchEintrag[] {
     const basis = `#/kapitel/${k.id}`;
     return [
       { titel: k.titel, ort: t.kapitel, pfad: basis, text: ausText(k.beschreibung, ...k.lernziele.map((z) => z.text), ...k.geraete.map((g) => `${g.name} ${g.wozu}`)) },
-      ...k.lektionen.map((l) => ({ titel: l.titel, ort: `${t.arten.lektion}, ${t.stufen[l.stufe]}`, pfad: `${basis}/lektion/${l.id}`, text: ausText(...[l.merksatz, l.erklaerung, l.profiwissen].map(ausLektion)) })),
+      ...k.lektionen.map((l) => ({ titel: l.titel, ort: `${t.arten.lektion}, ${t.stufen[l.stufe]}`, pfad: `${basis}/lektion/${l.id}`, text: ausText(...[l.merksatz, l.erklaerung, l.profiwissen].map(ausLektion),
+        ...k.regler.filter((r) => l.regler.includes(r.id)).flatMap((r) => [r.titel, r.einleitung, ...r.bereiche.flatMap((b) => [b.titel, b.text])])) })),
       ...k.rezepte.map((r) => ({
         titel: r.titel, ort: `${t.arten.rezept}, ${t.stufen[r.stufe]}`, pfad: `${basis}/rezept/${r.id}`,
         text: ausText(r.beschreibung, ...r.zutaten.map((z) => z.name), ...r.schritte.flatMap((s) => [s.titel, s.text, s.warum]), ...r.unterschiede_produktion,
@@ -23,6 +24,9 @@ function suchIndex(): SuchEintrag[] {
       })),
       ...k.fehler.map((f) => ({ titel: ohneFormat(f.fehlerbild), ort: `${t.fehlerdiagnose}, ${f.produkt}`, pfad: `${basis}/fehler/${f.stufe}`, text: ausText(f.ursache, f.rettung, f.vorbeugung) })),
       ...k.praxis.map((p) => ({ titel: p.titel, ort: `${t.arten.praxis}, ${t.stufen[p.stufe]}`, pfad: `${basis}/praxis/${p.id}`, text: ausText(p.ziel, ...p.checkliste, ...p.kriterien) })),
+      ...k.ordnen.map((a) => ({ titel: a.titel, ort: `${t.arten.ordnen}, ${t.stufen[a.stufe]}`, pfad: `${basis}/ordnen/${a.id}`, text: ausText(a.einleitung) })),
+      // Nur der Anfang: Lösungen und Ausgänge verrät die Suche nicht.
+      ...k.faelle.map((f) => ({ titel: f.titel, ort: `${t.arten.fall}, ${t.stufen[f.stufe]}`, pfad: `${basis}/fall/${f.id}`, text: ausText(f.szenen[0]?.text ?? '') })),
     ];
   });
   verzeichnisse.set(sprache, index);
@@ -70,9 +74,11 @@ export function fortschrittAnsicht(): Ansicht {
   const uebersicht = h('div', {});
   const zeichne = () => uebersicht.replaceChildren(...inhalt.kapitel.map((k) => {
     const weg = wegVon(k);
-    return h('section', {}, h('h2', {}, h('a', { href: `#/kapitel/${k.id}` }, k.titel)), fortschritt(weg.filter((s) => s.fertig).length, weg.length));
+    return h('section', {}, h('h2', {}, h('a', { href: `#/kapitel/${k.id}` }, k.titel)), fortschritt(weg.filter((s) => s.fertig).length, weg.length),
+      k.pruefung.length > 0 && h('div', { class: 'abzeichen-reihe' }, k.pruefung.map((p) => abzeichen(k, p))));
   }));
   zeichne();
+  const mitPruefung = inhalt.kapitel.some((k) => k.pruefung.length);
   const datei = h('input', {
     type: 'file', accept: '.json,application/json', hidden: true, id: 'import-datei',
     onchange: async () => {
@@ -81,6 +87,8 @@ export function fortschrittAnsicht(): Ansicht {
       if (!gewaehlt) return;
       try {
         const neu = await speicher.uebernehme(leseExport(await gewaehlt.text()));
+        // Theorie und Praxis können von zwei Geräten stammen.
+        inhalt.kapitel.forEach(vergibAbzeichen);
         melde(() => (neu ? t.eingelesen(neu) : t.schonVorhanden));
         zeichne();
       } catch (e) {
@@ -93,6 +101,7 @@ export function fortschrittAnsicht(): Ansicht {
     elemente: [h('article', { class: 'kapitel' },
       h('h1', {}, t.fortschritt),
       uebersicht,
+      mitPruefung && h('p', {}, h('small', {}, t.pruefung.selbstkontrolle)),
       h('h2', {}, t.sichernTitel),
       h('p', {}, t.sichernText),
       h('p', { class: 'knopf-reihe' },

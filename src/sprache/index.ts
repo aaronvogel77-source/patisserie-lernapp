@@ -21,4 +21,4 @@ export const ersteSprache = (gespeichert: string | null, browser: string | undef
   gespeichert === 'de' || gespeichert === 'en' ? gespeichert : /^de\b/i.test(browser ?? '') ? 'de' : 'en';
 
 export const formatZahl = (n: number) => new Intl.NumberFormat(SPRACHEN[sprache].zahlen, { maximumFractionDigits: 2 }).format(n);
-export const formatDatum = (d: Date) => new Intl.DateTimeFormat(SPRACHEN[sprache].zahlen, { day: 'numeric', month: 'long' }).format(d);
+export const formatDatum = (d: Date, mitJahr = false) => new Intl.DateTimeFormat(SPRACHEN[sprache].zahlen, { day: 'numeric', month: 'long', ...(mitJahr && { year: 'numeric' }) }).format(d);

@@ -4,6 +4,7 @@ stufe: 1
 art: grundlagen
 lernziele: [ziel-eins]
 videos: [V1]
+regler: [testregler]
 quellen: [Q1, Q5a]
 ---
 ## Merksatz

@@ -1,0 +1,13 @@
+- id: testregler
+  titel: Set the test value
+  einleitung: >-
+    Test data: move the test value.
+  bereiche:
+    - titel: Neutral test range
+      text: Neutral test text.
+    - titel: Good test range
+      text: Good test text [Q1].
+    - titel: Cautious test range
+      text: Cautious test text.
+    - titel: Wrong test range
+      text: Wrong test text.

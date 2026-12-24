@@ -2,10 +2,11 @@ import type { Kapitel, Lektion, Mengen, Rezept } from '../../inhalt/typen.ts';
 import { BLOOM_GRENZEN, BLOOM_SORTEN, GELATINE_QUELLE, leseBloom, rechneUm } from '../../inhalt/gelatine.ts';
 import { formatZahl, sprache, t } from '../../sprache/index.ts';
 import {
-  abschnitt, allergen, belege, blaettern, brotkrumen, erledigtKnopf, fortschritt, hinweis, inhalt, knopf, merke, quellenListe, quellenVon, stufe,
+  abschnitt, abzeichen, allergen, belege, blaettern, brotkrumen, erledigtKnopf, fortschritt, hinweis, inhalt, knopf, merke, quellenListe, quellenVon, stufe,
   textSprache, unuebersetzt, video, wegVon,
   type Ansicht,
 } from '../bausteine.ts';
+import { reglerTeil } from './interaktiv.ts';
 import { absaetze, ausHtml, h, haenge, quellenVerweis, zeile } from '../dom.ts';
 import { TESTSEITE } from '../../testseite.ts';
 
@@ -60,6 +61,7 @@ export function kapitelAnsicht(k: Kapitel): Ansicht {
               h('ol', {}, schritte.map((x) => h('li', {}, h('a', { href: x.pfad },
                 h('span', {}, `${t.arten[x.art]}: ${x.titel}`),
                 x.unuebersetzt && h('span', { class: 'uebersetzung-fehlt' }, t.nichtUebersetzt), x.fertig && h('span', { class: 'erledigt' }, t.erledigt)))))),
+            k.pruefung.filter((p) => p.stufe === s).slice(0, 1).map((p) => abzeichen(k, p)),
           ];
         }),
         quellenVon(k).length > 0 && [h('h2', {}, t.quellen), h('p', {}, h('a', { href: `#/kapitel/${k.id}/quellen` }, t.quellenDesKapitels))]),
@@ -70,6 +72,8 @@ export function kapitelAnsicht(k: Kapitel): Ansicht {
 export function lektionAnsicht(k: Kapitel, l: Lektion): Ansicht {
   const pfad = `#/kapitel/${k.id}/lektion/${l.id}`;
   const ziele = k.lernziele.filter((z) => l.lernziele.includes(z.id));
+  const regler = l.regler.map((id) => k.regler.find((r) => r.id === id)).filter((r) => r !== undefined);
+  const quellen = [...new Set([...l.quellen, ...regler.flatMap((r) => r.quellen)])];
   const offen = merke('offen', () => new Set<string>());
   const tiefe = (teil: 'erklaerung' | 'profiwissen') => l[teil] && h('details', {
     class: 'tiefe', lang: textSprache(l), open: offen.has(teil),
@@ -85,9 +89,10 @@ export function lektionAnsicht(k: Kapitel, l: Lektion): Ansicht {
         ziele.length > 0 && [h('h2', {}, t.lernziele), h('ul', {}, ziele.map((z) => h('li', {}, zeile(z.text, k.id))))],
         l.merksatz && h('div', { class: 'merksatz', lang: textSprache(l) }, ausHtml(l.merksatz)),
         tiefe('erklaerung'),
+        regler.map((r) => reglerTeil(k, r)),
         tiefe('profiwissen'),
         l.videos.map(video),
-        l.quellen.length > 0 && [h('h2', {}, t.quellen), quellenListe(l.quellen)],
+        quellen.length > 0 && [h('h2', {}, t.quellen), quellenListe(quellen)],
         h('p', {}, erledigtKnopf(k, `lektion/${l.id}`)),
         blaettern(k, pfad)),
     ],

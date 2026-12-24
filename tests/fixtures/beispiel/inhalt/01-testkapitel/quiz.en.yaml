@@ -14,3 +14,10 @@
       begruendung: Test reason.
     - text: Second wrong test answer
       begruendung: Test reason.
+- id: testfrage-drei
+  frage: Which test answer appears only in the assessment?
+  antworten:
+    - text: Third correct test answer
+      begruendung: Test reason for the assessment.
+    - text: Third wrong test answer
+      begruendung: Test reason.

@@ -23,3 +23,15 @@
     - text: Zweite falsche Testantwort
       richtig: nein
       begruendung: Testbegründung.
+- id: testfrage-drei
+  stufe: 1
+  lernziel: ziel-eins
+  nur_pruefung: ja
+  frage: Welche Testantwort steht nur in der Prüfung?
+  antworten:
+    - text: Dritte richtige Testantwort
+      richtig: ja
+      begruendung: Testbegründung zur Prüfung.
+    - text: Dritte falsche Testantwort
+      richtig: nein
+      begruendung: Testbegründung.

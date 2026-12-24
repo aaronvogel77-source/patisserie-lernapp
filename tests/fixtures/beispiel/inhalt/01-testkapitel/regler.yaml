@@ -1,0 +1,28 @@
+- id: testregler
+  stufe: 1
+  lernziel: ziel-eins
+  titel: Testwert einstellen
+  einleitung: >-
+    Testdaten: Verschiebe den Testwert.
+  einheit: °C
+  von: 20
+  bis: 40
+  start: 20
+  bereiche:
+    - bis: 25
+      zustand: neutral
+      titel: Testbereich neutral
+      text: Testtext neutral.
+    - bis: 30
+      zustand: gut
+      titel: Testbereich gut
+      text: Testtext gut [Q1].
+    - bis: 35.5
+      zustand: achtung
+      titel: Testbereich Vorsicht
+      text: Testtext Vorsicht.
+    - bis: 40
+      zustand: fehler
+      titel: Testbereich falsch
+      text: Testtext falsch.
+  quellen: [Q1, Q15]

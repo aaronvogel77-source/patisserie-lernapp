@@ -1,12 +1,13 @@
 import inhalte from 'virtual:inhalt';
 import { lies } from '../fortschritt/modell.ts';
+import { neueAbzeichen } from '../fortschritt/pruefung.ts';
 import { Speicher } from '../fortschritt/speicher.ts';
 import { lernweg } from '../fortschritt/weg.ts';
 import { GELATINE_QUELLE } from '../inhalt/gelatine.ts';
 import { ALLERGENE, ALLERGENE_EN } from '../inhalt/schema.ts';
 import { nichtGenannt } from '../inhalt/text.ts';
-import type { Kapitel, Quelle, Stufe, Uebersetzbar } from '../inhalt/typen.ts';
-import { setzeSprache, sprache, t, type Sprache } from '../sprache/index.ts';
+import type { Kapitel, Quelle, Stufe, Stufenpruefung, Uebersetzbar } from '../inhalt/typen.ts';
+import { formatDatum, setzeSprache, sprache, t, type Sprache } from '../sprache/index.ts';
 import { absaetze, h, quellenVerweis, type Kind } from './dom.ts';
 import { TESTSEITE } from '../testseite.ts';
 
@@ -65,6 +66,21 @@ export function blaettern(k: Kapitel, pfad: string): Kind {
     naechster
       ? h('a', { class: 'knopf', 'data-variante': 'primaer', href: naechster.pfad }, t.weiter(naechster.titel))
       : h('a', { class: 'knopf', 'data-variante': 'primaer', href: `#/kapitel/${k.id}` }, t.zurUebersicht));
+}
+
+/** Vergibt fällige Abzeichen und liefert die Kennungen ihrer Prüfungen. */
+export function vergibAbzeichen(k: Kapitel): string[] {
+  const neu = neueAbzeichen(haupt(k), speicher.eintraege).map((p) => p.id);
+  for (const id of neu) void speicher.setze('abzeichen', k.id, id, { am: new Date().toISOString() });
+  return neu;
+}
+
+export function abzeichen(k: Kapitel, p: Stufenpruefung): HTMLElement {
+  const stand = lies(speicher.eintraege, 'abzeichen', k.id, p.id);
+  return h('div', { class: `abzeichen ${stand ? 'erreicht' : 'offen'}`, 'data-stufe': p.stufe },
+    h('img', { src: `schemas/abzeichen-${p.stufe}${stand ? '' : '-offen'}.svg`, alt: '', width: 96, height: 96 }),
+    h('div', { class: 'abzeichen-text' }, h('strong', {}, t.pruefung.abzeichen(t.stufen[p.stufe])),
+      h('span', {}, stand ? t.pruefung.erreichtAm(formatDatum(new Date(stand.am), true)) : t.pruefung.nochOffen)));
 }
 
 export function erledigtKnopf(k: Kapitel, id: string): HTMLElement {

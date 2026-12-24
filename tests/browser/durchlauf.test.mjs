@@ -318,10 +318,223 @@ test('Suche je Sprache', async () => {
   await seite.getByText('1 Treffer').waitFor();
 });
 
+
+test('Regler: Tastatur, Tasten, Zustand mit Wort, Sprachwechsel, Tabelle im Ausdruck', async () => {
+  await gehe(`${KAP}/lektion/erste-lektion`);
+  const regler = seite.locator('.regler');
+  const schieber = seite.getByRole('slider', { name: 'Testwert einstellen' });
+  const wert = async () => (await regler.locator('.regler-wert').innerText()).replace(/\s/, ' ');
+  assert.equal(await wert(), '20 °C');
+  assert.match(await regler.locator('.regler-text').innerText(), /Neutral\s+Testbereich neutral\s+Testtext neutral/);
+  await regler.getByRole('button', { name: '1 °C weniger' }).click({ force: true });
+  assert.equal(await wert(), '20 °C', 'am Ende bleibt der Wert stehen');
+  await schieber.focus();
+  for (let i = 0; i < 6; i++) await seite.keyboard.press('ArrowRight');
+  assert.equal(await wert(), '26 °C');
+  assert.match(await schieber.getAttribute('aria-valuetext'), /^26\s°C, Gut: Testbereich gut$/);
+  assert.match(await regler.locator('.regler-text').innerText(), /^Gut\s/);
+  assert.equal(await regler.locator('.regler-bereich.aktiv').getAttribute('class'), 'regler-bereich zustand-gut aktiv');
+  await seite.keyboard.press('End');
+  await regler.getByText('Testtext falsch.').first().waitFor();
+  for (let i = 0; i < 5; i++) await regler.getByRole('button', { name: '1 °C weniger' }).click();
+  assert.match(await regler.locator('.regler-text').innerText(), /^Achtung\s/);
+  await bild('regler');
+  await schalte('EN');
+  assert.equal(await wert(), '35 °C');
+  await regler.locator('.regler-text', { hasText: 'Cautious test text.' }).waitFor();
+  await schalte('DE');
+  assert.equal(await regler.locator('table').isVisible(), false);
+  await seite.emulateMedia({ media: 'print' });
+  assert.equal(await regler.locator('table').isVisible(), true);
+  assert.equal((await regler.locator('tbody tr').nth(2).innerText()).replace(/\s+/g, ' ').startsWith('über 30 bis 35.5 °C'), true);
+  await bild('regler-druck');
+  await seite.emulateMedia({ media: 'screen' });
+});
+
+const ordnung = () => seite.locator('.ordnen-schritt .ordnen-text').evaluateAll((a) => a.map((x) => x.firstChild.textContent.replace(/\s/g, ' ')));
+/** Sortiert nur mit Tab-Zielen und Eingabetaste. */
+const sortiereMitTastatur = async (richtig, nachOben) => {
+  for (let ziel = 0; ziel < richtig.length; ziel++) {
+    const taste = seite.getByRole('button', { name: `${nachOben}: ${richtig[ziel]}` });
+    await taste.focus();
+    for (let n = (await ordnung()).indexOf(richtig[ziel]); n > ziel; n--) {
+      await seite.keyboard.press('Enter');
+      assert.equal(await taste.evaluate((x) => x === document.activeElement), true, 'die Taste behält den Fokus');
+    }
+  }
+  assert.deepEqual(await ordnung(), richtig);
+};
+const SCHRITTE = ['Anton', 'Berta', 'Cäsar', 'Dora'].map((x) => `Testschritt ${x}`);
+
+test('Schritte ordnen: Tastatur, Prüfen, Ziehen mit der Maus, Sprachwechsel', async () => {
+  await gehe(`${KAP}/ordnen/testablauf`);
+  await h1('Testablauf');
+  assert.notDeepEqual(await ordnung(), SCHRITTE, 'der Anfang ist nie schon richtig');
+  for (const k of await seite.locator('.ordnen-knoepfe button').all()) {
+    const kasten = await k.boundingBox();
+    assert.ok(kasten.width >= 44 && kasten.height >= 44);
+  }
+  await bild('ordnen');
+  await seite.getByRole('button', { name: 'Prüfen' }).click();
+  assert.ok(await seite.locator('.ordnen-schritt.falsch').count() >= 2);
+  await seite.getByText(/^Falsch, gehört an Stelle/).first().waitFor();
+  assert.equal(await seite.locator('.ordnen-knoepfe:visible').count(), 0);
+  await bild('ordnen-geprueft');
+  await seite.getByRole('button', { name: 'Weiter ordnen' }).click();
+  await sortiereMitTastatur(SCHRITTE, 'Nach oben');
+
+  // Den ersten Schritt mit der Maus ans Ende ziehen und wieder zurück
+  const ziehe = async (von, nach) => {
+    const griffe = seite.locator('.ordnen-griff');
+    await seite.locator('.ordnen-liste').evaluate((x) => x.scrollIntoView({ block: 'center' }));
+    const a = await griffe.nth(von).boundingBox();
+    const b = await griffe.nth(nach).boundingBox();
+    await seite.mouse.move(a.x + a.width / 2, a.y + a.height / 2);
+    await seite.mouse.down();
+    await seite.mouse.move(b.x + b.width / 2, b.y + b.height / 2 + (nach > von ? 12 : -12), { steps: 12 });
+    assert.equal(await seite.locator('.wird-gezogen').count(), 1);
+    await seite.mouse.up();
+    assert.equal(await seite.locator('.wird-gezogen').count(), 0);
+  };
+  await ziehe(0, 3);
+  assert.deepEqual(await ordnung(), [...SCHRITTE.slice(1), SCHRITTE[0]]);
+  await schalte('EN');
+  assert.deepEqual(await ordnung(), ['Bravo', 'Charlie', 'Delta', 'Alfa'].map((x) => `Test step ${x}`));
+  await schalte('DE');
+  await ziehe(3, 0);
+  assert.deepEqual(await ordnung(), SCHRITTE);
+  await seite.getByRole('button', { name: 'Prüfen' }).click();
+  await seite.getByText('Alles an der richtigen Stelle.').waitFor();
+  assert.equal(await seite.locator('.ordnen-schritt.richtig').count(), 4);
+  await seite.getByText('Testgrund Dora.').waitFor();
+});
+
+test('Schritte ordnen auf dem Touchscreen: Griff zieht, der Rest der Karte rollt', async () => {
+  const eigenes = await browser.newContext({ viewport: { width: 390, height: 600 }, hasTouch: true, isMobile: true, locale: 'de-CH' });
+  const s = await eigenes.newPage();
+  s.setDefaultTimeout(5000);
+  beobachte(s);
+  await s.goto(adresse(`${KAP}/ordnen/testablauf`));
+  const cdp = await eigenes.newCDPSession(s);
+  const texte = () => s.locator('.ordnen-text').allInnerTexts();
+  const streiche = async (x, von, nach) => {
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x, y: von }] });
+    for (let i = 1; i <= 10; i++) await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x, y: von + ((nach - von) * i) / 10 }] });
+    await s.waitForTimeout(80);
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+    await s.waitForTimeout(80);
+  };
+  await s.locator('.ordnen-liste').waitFor();
+  await s.evaluate(() => document.querySelector('.ordnen-liste').scrollIntoView({ block: 'start' }));
+  await s.evaluate(() => window.scrollBy(0, -150));
+  const vorher = await texte();
+  const karte = await s.locator('.ordnen-text').nth(1).boundingBox();
+  const hoehe = await s.evaluate(() => window.scrollY);
+  await streiche(karte.x + 40, karte.y + 20, karte.y - 80);
+  assert.ok(await s.evaluate(() => window.scrollY) > hoehe + 20, 'auf dem Text rollt die Seite');
+  assert.deepEqual(await texte(), vorher);
+  const [a, b] = [await s.locator('.ordnen-griff').nth(0).boundingBox(), await s.locator('.ordnen-griff').nth(1).boundingBox()];
+  await streiche(a.x + 20, a.y + a.height / 2, b.y + b.height / 2 + 12);
+  assert.deepEqual(await texte(), [vorher[1], vorher[0], ...vorher.slice(2)]);
+  await eigenes.close();
+});
+
+test('Küchenfall: Weg zum guten und schlechten Ende, ändern, Sprachwechsel', async () => {
+  await gehe(`${KAP}/fall/testfall`);
+  await h1('Der Testfall');
+  await seite.getByRole('button', { name: 'Testweg links' }).focus();
+  await seite.keyboard.press('Enter');
+  await seite.locator('.fall-szene', { hasText: 'Testfolge links.' }).waitFor();
+  assert.equal(await seite.locator('.fall-szene').evaluate((x) => x === document.activeElement), true);
+  await bild('fall');
+  await schalte('EN');
+  await seite.locator('.fall-verlauf', { hasText: 'Test path left' }).waitFor();
+  await seite.getByRole('button', { name: 'Test path hasty' }).click();
+  await seite.locator('.fall-ende.zustand-fehler', { hasText: /Not solved.*Lesson learned: Hasty test lesson/s }).waitFor();
+  await schalte('DE');
+  await seite.locator('.fall-ende', { hasText: 'Testlehre hastig.' }).waitFor();
+  await seite.getByRole('button', { name: 'Letzten Entscheid ändern' }).click();
+  await seite.getByRole('button', { name: 'Testweg ruhig' }).click();
+  await seite.locator('.fall-ende.zustand-gut', { hasText: 'Gut gelöst' }).waitFor();
+  assert.equal(await seite.locator('.fall-verlauf li').count(), 2);
+  await bild('fall-ende');
+  await seite.getByRole('button', { name: 'Nochmals von vorn' }).click();
+  assert.equal(await seite.locator('.fall-verlauf').count(), 0);
+});
+
+test('Quiz zeigt Fragen «nur Prüfung» nicht', async () => {
+  await gehe(`${KAP}/quiz/1`);
+  assert.equal(await seite.locator('.quiz-frage').count(), 2);
+});
+
+/** Beantwortet die offene Frage und geht weiter. */
+const beantworte = async (richtig) => {
+  const text = await seite.locator('.quiz-frage').innerText();
+  assert.doesNotMatch(text, /Testbegründung|Test reason/, 'keine Auflösung während der Prüfung');
+  await seite.locator('.antwort', { hasText: richtig ? /richtige Testantwort|correct test answer/i : /^(?!.*(richtige|correct))/i }).first().click();
+};
+test('Stufenprüfung: Sprachwechsel und Neuladen mittendrin, Auswertung, Abzeichen bleibt', async () => {
+  await gehe(`${KAP}/pruefung/1`);
+  await h1('Stufenprüfung Einsteiger');
+  await seite.getByText(/Selbstkontrolle und sind kein amtlicher Abschluss/).waitFor();
+  assert.equal(await seite.locator('.pruefung-teile .erfuellt').count(), 1, 'Praxis ist schon bewertet');
+  await bild('pruefung-anfang');
+  await seite.getByRole('button', { name: 'Prüfung beginnen' }).click();
+  await seite.getByText('Frage 1 von 4').waitFor();
+  await seite.getByRole('button', { name: 'Nächste Frage' }).click();
+  await seite.getByText('Wähle zuerst eine Antwort.').waitFor();
+  await beantworte(true);
+  await bild('pruefung-frage');
+  const gewaehlt = () => seite.locator('.antwort').evaluateAll((a) => a.map((x) => x.getAttribute('aria-pressed')));
+  const vorher = await gewaehlt();
+  await schalte('EN');
+  await seite.getByText('Question 1 of 4').waitFor();
+  assert.deepEqual(await gewaehlt(), vorher);
+  await seite.getByRole('button', { name: 'Next question' }).click();
+  await beantworte(true);
+  await seite.reload();
+  await seite.getByText('Question 2 of 4').waitFor();
+  assert.equal((await gewaehlt()).filter((x) => x === 'true').length, 1, 'die Antwort übersteht das Neuladen');
+  await schalte('DE');
+  await seite.getByRole('button', { name: 'Nächste Frage' }).click();
+  await beantworte(true);
+  await seite.getByRole('button', { name: 'Nächste Frage' }).click();
+  await seite.getByText('Frage 4 von 4').waitFor();
+  await sortiereMitTastatur(SCHRITTE, 'Nach oben');
+  await seite.getByRole('button', { name: 'Prüfung auswerten' }).click();
+  await seite.locator('.pruefung-ergebnis.zustand-gut', { hasText: /Theorie bestanden\s*4 von 4/ }).waitFor();
+  await seite.locator('.pruefung-ergebnis + .abzeichen.erreicht', { hasText: /Erreicht am \d+\. \S+ \d{4}/ }).waitFor();
+  assert.ok(await seite.locator('.abzeichen img').evaluate((x) => x.decode().then(() => x.naturalWidth > 0)));
+  assert.equal(await seite.locator('.quiz-frage').count(), 3);
+  await seite.getByText('Testbegründung zur Prüfung.').waitFor();
+  await bild('pruefung-ende');
+
+  await seite.getByRole('button', { name: 'Prüfung wiederholen' }).click();
+  for (let i = 0; i < 3; i++) { await beantworte(false); await seite.getByRole('button', { name: 'Nächste Frage' }).click(); }
+  await seite.getByRole('button', { name: 'Prüfung auswerten' }).click();
+  await seite.locator('.pruefung-ergebnis.zustand-achtung', { hasText: /0 von 4/ }).waitFor();
+  assert.equal(await seite.locator('.abzeichen.erreicht').count(), 1);
+  await schalte('EN');
+  await seite.getByText('You keep your badge.').waitFor();
+  await schalte('DE');
+  await gehe('#/fortschritt');
+  assert.equal(await seite.locator('.abzeichen.erreicht').count(), 1);
+  await bild('abzeichen');
+});
+
+test('Suche findet Ordnen-Aufgabe, Fall und Regler, ohne Ausgänge zu verraten', async () => {
+  await gehe('#/suche');
+  for (const [wort, treffer] of [['testablauf', '1 Treffer'], ['testlage', '1 Treffer'], ['testbereich', '1 Treffer'], ['testausgang', 'Keine Treffer']]) {
+    await seite.getByLabel('Suche im Buch').fill(wort);
+    await seite.locator('.suche [role="status"]', { hasText: treffer }).waitFor();
+  }
+});
+
 const pruefeStand = async () => {
   await gehe(KAP);
   await h1('Testkapitel');
-  assert.match(await seite.locator('.fortschritt').first().innerText(), /4 von 8/);
+  assert.match(await seite.locator('.fortschritt').first().innerText(), /7 von 11/);
+  assert.equal(await seite.locator('.abzeichen.erreicht').count(), 1);
   await gehe(`${KAP}/praxis/testpraxis`);
   assert.equal(await seite.getByLabel('Erster Testpunkt').isChecked(), true);
   assert.equal(await seite.getByRole('group', { name: /Erstes Testkriterium/ }).getByLabel('Sicher').isChecked(), true);
@@ -428,6 +641,12 @@ test('Export, Import auf leerem Gerät, Ablehnung falscher Dateien', async () =>
   await seite.getByText('Noch nicht begonnen').waitFor();
   await seite.locator('#import-datei').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{}') });
   await seite.getByText('Import nicht möglich.').waitFor();
+  // Eine Datei der ersten Fassung ohne die neuen Einträge
+  const am = '2026-01-02T00:00:00.000Z';
+  const alt = { art: 'patisserie-lernapp-fortschritt', version: 1, exportiert_am: am, eintraege: { 'erledigt:01-testkapitel/lektion/erste-lektion': { am, ja: true } } };
+  await seite.locator('#import-datei').setInputFiles({ name: 'alt.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(alt)) });
+  await seite.getByText('1 von 11').waitFor();
+  assert.equal(await seite.locator('.abzeichen.offen').count(), 1);
   await seite.locator('#import-datei').setInputFiles(datei);
   await seite.getByText(/Import fertig: \d+ Einträge übernommen/).waitFor();
   await seite.reload();
@@ -437,11 +656,11 @@ test('Export, Import auf leerem Gerät, Ablehnung falscher Dateien', async () =>
   await bild('kapitel-breit');
 });
 
-test('Kein waagrechtes Scrollen bei 390, 820 und 1440 px', async () => {
-  for (const [width, sprache] of [[390, 'DE'], [390, 'EN'], [820, 'DE'], [820, 'EN'], [1440, 'DE'], [1440, 'EN']]) {
+test('Kein waagrechtes Scrollen bei 320, 390, 820 und 1440 px', async () => {
+  for (const [width, sprache] of [[320, 'DE'], [320, 'EN'], [390, 'DE'], [390, 'EN'], [820, 'DE'], [820, 'EN'], [1440, 'DE'], [1440, 'EN']]) {
     await seite.setViewportSize({ width, height: 900 });
     await schalte(sprache);
-    for (const hash of ['#/', KAP, `${KAP}/lektion/erste-lektion`, `${KAP}/rezept/testrezept`, `${KAP}/rezept/testgelatine`, `${KAP}/praxis/testpraxis`, `${KAP}/quiz/1`, '#/suche', '#/fortschritt', '#/karten', '#/lizenzen']) {
+    for (const hash of ['#/', KAP, `${KAP}/lektion/erste-lektion`, `${KAP}/rezept/testrezept`, `${KAP}/rezept/testgelatine`, `${KAP}/praxis/testpraxis`, `${KAP}/quiz/1`, `${KAP}/ordnen/testablauf`, `${KAP}/fall/testfall`, `${KAP}/pruefung/1`, '#/suche', '#/fortschritt', '#/karten', '#/lizenzen']) {
       await gehe(hash);
       const breite = await seite.evaluate(() => document.documentElement.scrollWidth);
       assert.ok(breite <= width, `${hash} ist bei ${width} px (${sprache}) ${breite} px breit`);
@@ -456,7 +675,7 @@ test('Erster Start mit fremdsprachigem Browser zeigt Englisch', async () => {
   await s.goto(adresse());
   await s.getByRole('heading', { level: 1, name: 'Table of contents' }).waitFor();
   // Kein deutscher Oberflächentext darf stehen bleiben.
-  for (const hash of ['#/', KAP, `${KAP}/lektion/erste-lektion`, `${KAP}/rezept/testrezept`, `${KAP}/rezept/testgelatine`, `${KAP}/fehler/1`, `${KAP}/praxis/testpraxis`, `${KAP}/quiz/1`, `${KAP}/karten/1`, `${KAP}/quellen`, '#/lizenzen', '#/suche', '#/fortschritt', '#/karten', '#/weg']) {
+  for (const hash of ['#/', KAP, `${KAP}/lektion/erste-lektion`, `${KAP}/rezept/testrezept`, `${KAP}/rezept/testgelatine`, `${KAP}/fehler/1`, `${KAP}/praxis/testpraxis`, `${KAP}/quiz/1`, `${KAP}/karten/1`, `${KAP}/ordnen/testablauf`, `${KAP}/fall/testfall`, `${KAP}/pruefung/1`, `${KAP}/quellen`, '#/lizenzen', '#/suche', '#/fortschritt', '#/karten', '#/weg']) {
     await s.evaluate((x) => { location.hash = x; }, hash);
     await s.waitForTimeout(50);
     const text = await s.evaluate(() => {

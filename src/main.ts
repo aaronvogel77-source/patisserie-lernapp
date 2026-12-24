@@ -1,6 +1,7 @@
 import type { Stufe } from './inhalt/typen.ts';
 import { kapitelAnsicht, lektionAnsicht, lizenzAnsicht, quellenAnsicht, rezeptAnsicht, verzeichnis } from './app/ansichten/buch.ts';
 import { fehlerAnsicht, kartenAnsicht, praxisAnsicht, quizAnsicht, wiederholenAnsicht } from './app/ansichten/ueben.ts';
+import { fallAnsicht, ordnenAnsicht, pruefungAnsicht } from './app/ansichten/interaktiv.ts';
 import { fortschrittAnsicht, suchAnsicht } from './app/ansichten/werkzeuge.ts';
 import { hinweis, inhalt, knopf, neueSeite, speicher, wechsleSprache, type Ansicht } from './app/bausteine.ts';
 import { h, haenge, type Kind } from './app/dom.ts';
@@ -41,6 +42,9 @@ function waehle(adresse: string): Ansicht {
   if (art === 'lektion') return mitId(k.lektionen, (x) => lektionAnsicht(k, x));
   if (art === 'rezept') return mitId(k.rezepte, (x) => rezeptAnsicht(k, x));
   if (art === 'praxis') return mitId(k.praxis, (x) => praxisAnsicht(k, x));
+  if (art === 'ordnen') return mitId(k.ordnen, (x) => ordnenAnsicht(k, x));
+  if (art === 'fall') return mitId(k.faelle, (x) => fallAnsicht(k, x));
+  if (art === 'pruefung') return pruefungAnsicht(k, Number(teil) as Stufe) ?? nichtGefunden();
   const nachStufe = { fehler: fehlerAnsicht, quiz: quizAnsicht, karten: kartenAnsicht }[art];
   return nachStufe && /^[123]$/.test(teil ?? '') ? nachStufe(k, Number(teil) as Stufe) : nichtGefunden();
 }
