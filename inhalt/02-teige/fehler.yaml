@@ -38,7 +38,7 @@
     Unter dem Teig sammelt sich Dampf. Der Boden war nicht eingestochen oder hatte kein Gewicht [Q19, Q22].
   rettbar: ja
   rettung: >-
-    Solange der Teig noch weich ist: Form mit trockenen Handschuhen herausnehmen, Blasen mit der Gabel einstechen und vorsichtig flach drücken. Papier und Gewicht einlegen und weiterbacken (Erfahrung ohne Quelle). Achtung: Aus der Blase tritt heisser Dampf. Ist der Boden schon hart, bricht er.
+    Solange der Teig noch weich ist: Form mit trockenen Handschuhen herausnehmen, Blasen mit der Gabel einstechen, den Dampf entweichen lassen und mit dem Löffelrücken vorsichtig flach drücken, nicht mit den Fingern. Papier und Gewicht einlegen und weiterbacken (Erfahrung ohne Quelle). Achtung: Aus der Blase tritt heisser Dampf. Ist der Boden schon hart, bricht er.
   vorbeugung: >-
     Boden dicht einstechen, Backpapier darauflegen und Gewicht bis an den Rand einfüllen.
   lektionen: [blind-backen]
@@ -186,9 +186,9 @@
     Der Teig ist warm, klebt stark und zerfliesst.
   ursache: >-
     Er wurde zu lange geknetet oder zu warm [Q20].
-  rettbar: nein
+  rettbar: ja
   rettung: >-
-    Sofort stoppen, flach drücken und kühlen. Ist er nur zu warm, wird er in der Kälte wieder griffig. Ist der Kleber abgebaut, lässt er sich nicht retten [Q20].
+    Nur wenn er bloss zu warm ist: Sofort stoppen, flach drücken und kühlen, bis er wieder griffig ist. Ist der Kleber abgebaut, lässt er sich nicht retten [Q20].
   vorbeugung: >-
     Milch, Ei und Butter kalt verwenden, den Teig beim Kneten messen und mit dem Fenstertest prüfen.
   lektionen: [hefe-suesser-hefeteig]
@@ -233,7 +233,7 @@
     Meist war die Gare zu kurz [Q7]. Auch eine zu kurze Backzeit ist möglich.
   rettbar: nein
   rettung: >-
-    Gebackene Stücke werden nicht mehr locker. Sind geformte Stücke noch roh, bei 26 bis 27 °C weitergaren, bis sie wackeln [Q7].
+    Gebackene Stücke werden nicht mehr locker. Sind geformte Stücke noch roh, bei 26 bis 27 °C weitergaren, bis sie wackeln [Q7]. War nur die Backzeit zu kurz, die Stücke sofort weiterbacken und dunkle mit Folie abdecken (Erfahrung ohne Quelle).
   vorbeugung: >-
     Nach dem Bild entscheiden, nicht nur nach der Uhr. Ein Stück zur Probe backen und durchschneiden.
   lektionen: [croissant-plunder]
@@ -248,7 +248,7 @@
     Raum, Mehl, Wasser und Knetwärme haben zusammen zu viel Wärme gebracht [Q22].
   rettbar: ja
   rettung: >-
-    Teig flach drücken und sofort zugedeckt kühlen. Temperatur messen und früher weiterarbeiten. Croissantteig erst tourieren, wenn er kalt ist.
+    Teig flach drücken und sofort zugedeckt kühlen. Temperatur messen und früher weiterarbeiten. Croissantteig erst tourieren, wenn er kalt ist. Bei Teig mit Ei zählt die Zeit ab dem Mischen: alle warmen Phasen zusammen unter 3 Stunden (eigene Festlegung).
   vorbeugung: >-
     Knetwärme der eigenen Maschine messen und die Wassertemperatur vorher berechnen [Q22].
   lektionen: [teigtemperatur-baeckerprozente]

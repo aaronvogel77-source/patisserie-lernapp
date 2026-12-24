@@ -268,7 +268,7 @@
   szenen:
     - id: start
       text: >-
-        Sonntag, Berghotel in Pontresina. Um 10 Uhr beginnt der Brunch. Du hast um 6 Uhr süssen Hefeteig mit Ei gemischt. Um 7.20 Uhr ist er doppelt so gross. Der Ofen ist bis 8.45 Uhr mit Brot besetzt. Was machst du?
+        Sonntag, Berghotel in Pontresina. Um 10 Uhr beginnt der Brunch. Du hast um 6.20 Uhr süssen Hefeteig mit Ei gemischt. Um 7.30 Uhr ist er doppelt so gross. Der Ofen ist bis 8.45 Uhr mit Brot besetzt. Was machst du?
       wahl:
         - text: >-
             Teig flach drücken und zugedeckt in den Kühlschrank stellen
@@ -291,7 +291,7 @@
           weiter: uebergart
     - id: stehen
       text: >-
-        Um 8.45 Uhr ist der Teig eingefallen und klebrig. Seit dem Mischen war er zwei Stunden und 45 min warm. Was machst du?
+        Um 8.45 Uhr ist der Teig eingefallen und klebrig. Seit dem Mischen war er 2 Stunden und 25 min warm. Was machst du?
       wahl:
         - text: >-
             Entsorgen und zum Brunch das frische Brot servieren
@@ -314,10 +314,10 @@
         Um 9.30 Uhr sind die Brötchen goldbraun und haben 92 °C im Kern. Sie kühlen auf dem Gitter und kommen pünktlich zum Brunch.
       ende: gut
       lehre: >-
-        Die warmen Phasen dauerten zusammen zweieinhalb Stunden. Das liegt unter unserer vorsichtigen Grenze von 3 Stunden, angelehnt an [Q10]. Kälte verschafft dir Zeit. 92 °C sind eine eigene Festlegung.
+        Vom Mischen bis zum Ofen vergingen 2 Stunden und 50 min, die Zeit im Kühlschrank mitgezählt. Das liegt unter unserer vorsichtigen Grenze von 3 Stunden, angelehnt an [Q10]. Im Kühlschrank wird Teig nur langsam kalt, darum zählen wir sie mit. Kälte bremst aber die Hefe und verschafft dir Spielraum. 92 °C sind eine eigene Festlegung.
     - id: uebergart
       text: >-
-        Die Stücke sind überreif und fallen beim Bestreichen zusammen. Die Brötchen sind flach und grob. Zudem war der Teig insgesamt 3 Stunden warm.
+        Die Stücke sind überreif und fallen beim Bestreichen zusammen. Die Brötchen sind flach und grob. Zudem sind seit dem Mischen 3 Stunden und 20 min vergangen.
       ende: schlecht
       lehre: >-
         Reife Stücke können nicht warten. Die Fingerprobe sagt dir, wann sie in den Ofen gehören [Q27].
@@ -326,10 +326,10 @@
         Der Brunch beginnt mit frischem Brot, Butter und Konfitüre. Die süssen Brötchen fehlen.
       ende: teilweise
       lehre: >-
-        Der Entscheid war richtig. Bis zum Backen wäre der Teig mit Ei weit über 3 Stunden warm gewesen. Um 7.20 Uhr hätte der Kühlschrank ihn gerettet.
+        Der Entscheid war richtig. Bis zum Backen wäre der Teig mit Ei über 3 Stunden warm gewesen. Um 7.30 Uhr hätte der Kühlschrank ihn gerettet.
     - id: zu-lange
       text: >-
-        Erst um 10.15 Uhr kommen dichte, säuerliche Brötchen aus dem Ofen. Der Teig mit rohem Ei war rund vier Stunden warm.
+        Erst um 10.15 Uhr kommen dichte, säuerliche Brötchen aus dem Ofen. Der Teig mit rohem Ei war mehr als dreieinhalb Stunden warm.
       ende: schlecht
       lehre: >-
         Wie lange Teig mit Ei warm gehen darf, belegt keine unserer Quellen. Darum bleiben wir unter 3 Stunden, angelehnt an [Q10]. Neues Kneten setzt die Zeit nicht zurück.
@@ -440,7 +440,7 @@
   szenen:
     - id: start
       text: >-
-        Samstag, 8.30 Uhr, Bäckerei in Chur. 48 Plunder mit Crème pâtissière sind gebacken, der Teig unter der Creme ist gar, die Creme erreichte über 70 °C im Kern. Sie sind ausgekühlt. Dein Marktstand hat von 9 bis 12.30 Uhr offen und keine Kühlung. Euer Hygienekonzept erlaubt höchstens 3 Stunden ohne Kühlung (angenommenes Beispiel). Wie planst du?
+        Samstag, 8.30 Uhr, Bäckerei in Chur. 48 Plunder mit Crème pâtissière sind gebacken, der Teig unter der Creme ist gar, die Creme erreichte über 70 °C im Kern. Sie sind rasch ausgekühlt und stehen jetzt im Kühlschrank. Dein Marktstand hat von 9 bis 12.30 Uhr offen und keine Kühlung. Euer Hygienekonzept erlaubt höchstens 3 Stunden ohne Kühlung (angenommenes Beispiel). Wie planst du?
       wahl:
         - text: >-
             In kleinen Mengen liefern, der Rest bleibt im Betrieb gekühlt
@@ -453,7 +453,7 @@
         Um 12.30 Uhr sind im Betrieb noch 10 Plunder übrig. Sie waren durchgehend gekühlt. Was machst du damit?
       wahl:
         - text: >-
-            Heute im Laden verkaufen und den Rest am Abend entsorgen
+            Heute im Laden gekühlt verkaufen und den Rest am Abend entsorgen
           weiter: gut
         - text: >-
             Kühl lagern und morgen kurz aufbacken

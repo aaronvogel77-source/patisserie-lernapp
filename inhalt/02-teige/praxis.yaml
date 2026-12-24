@@ -14,7 +14,7 @@
     - >-
       Zwei Bleche von 24 cm Ø und Backpapier bereitlegen
     - >-
-      Backpapier, Backgewicht und eine Metallschüssel für das heisse Gewicht bereitstellen, denn hier bäckst du ohne Füllung
+      Backpapier, Backgewicht und eine Metallschüssel für das heisse Gewicht bereitstellen, denn hier bäckst du ohne Füllung. Lies dazu die Lektion «Blind backen»; die höhere Temperatur im Rezept gilt für gefüllte Wähen
     - >-
       Allergene beachten, der Teig enthält Gluten und Milch
     - >-
@@ -36,7 +36,7 @@
         Im Blech kühlen, Ofen vorheizen
       minuten: 30
     - taetigkeit: >-
-        Mit Papier und Gewicht backen, danach ohne Gewicht fertig backen
+        In der unteren Ofenhälfte bei 180 °C Ober- und Unterhitze oder 160 °C Umluft [Q19] backen: rund 10 bis 15 min mit Papier und Gewicht, dann ohne, bis auch die Mitte goldgelb ist
       minuten: 25
     - taetigkeit: >-
         Auskühlen lassen
@@ -73,7 +73,7 @@
       Ich habe die Bruchkanten verglichen und den Unterschied notiert.
     - >-
       Ich kann erklären, warum keiner der Teige geknetet wurde.
-  quellen: [Q26]
+  quellen: [Q19, Q26]
 - id: zwei-methoden-vergleichen
   stufe: 1
   lernziel: teig-mischen
@@ -84,7 +84,7 @@
   rezepte: [muerbeteig, zuckerteig-mandeln]
   mise_en_place:
     - >-
-      Von beiden Rezepten die Übungsmenge abwägen. Überzählige Platten nach dem Kühlen für die Aufgabe «Boden blind backen» verwenden
+      Von beiden Rezepten die Übungsmenge abwägen. Überzählige Platten nach dem Kühlen für die Aufgabe «Törtchenböden auslegen und blind backen» verwenden: zugedeckt, mit Datum, höchstens 5 °C; die Frist legt euer Hygienekonzept fest
     - >-
       Butter für den Mürbeteig kalt stellen, Butter für den Zuckerteig auf 18 bis 20 °C bringen [Q2]
     - >-
@@ -164,7 +164,7 @@
   rezept: muerbeteig
   mise_en_place:
     - >-
-      Mürbeteig nach Rezept herstellen und mindestens 60 min kühlen oder eine gekühlte Platte verwenden
+      Mürbeteig nach Rezept herstellen und mindestens 60 min kühlen, dafür rund 90 min zusätzlich einplanen. Oder eine gekühlte Platte verwenden
     - >-
       Sieben Ringe von 8 cm Ø dünn mit Butter ausstreichen und auf ein Blech mit Backpapier stellen
     - >-
@@ -267,7 +267,7 @@
         Kühlen
       minuten: 30
     - taetigkeit: >-
-        Zweite Tour geben, ein Stück von rund 60 g für die Probe abschneiden
+        Zweite Tour geben, rund 60 g für die Probe abschneiden, als geraden Streifen von einer kurzen Seite, damit der Block rechteckig bleibt
       minuten: 12
     - taetigkeit: >-
         Kühlen
@@ -360,7 +360,7 @@
         Stockgare, zugedeckt
       minuten: 60
     - taetigkeit: >-
-        Stücke abwägen und rund formen
+        Stücke abwägen und rund formen, Ofen vorheizen
       minuten: 15
     - taetigkeit: >-
         Stückgare, nach 20 min ein Stück für den Vergleich backen
@@ -387,7 +387,7 @@
     - >-
       Ich heize den Ofen so vor, dass reife Stücke nicht warten.
     - >-
-      Ich mache die Fingerprobe an mehreren Stücken.
+      Ich mache die Fingerprobe an mehreren Stücken. Nach höchstens 70 min Stückgare backe ich, auch wenn sie noch nicht ganz reif sind (eigene Festlegung).
     - >-
       Ich trage trockene Handschuhe, wenn ich das heisse Blech herausnehme und messe.
     - >-
@@ -398,7 +398,7 @@
     - >-
       Der Teig hatte nach dem Kneten 24 bis 26 °C, oder ich habe die Abweichung notiert.
     - >-
-      Vor dem Backen schloss sich die Fingerdelle nur langsam [Q27].
+      Vor dem Backen schloss sich die Fingerdelle nur langsam [Q27], oder ich habe notiert, dass die 70 min nicht reichten.
     - >-
       Der Kern der Brötchen erreichte 92 °C (eigene Festlegung).
     - >-
@@ -451,7 +451,7 @@
         Backen, ab 25 min prüfen, bis der Strudel goldbraun ist
       minuten: 35
     - taetigkeit: >-
-        Abkühlen lassen, denn die Füllung ist sehr heiss, dann schneiden und beurteilen
+        Abkühlen lassen, denn die Füllung ist sehr heiss. Inzwischen das erste Teigstück und die Ränder als Streifen goldbraun backen. Danach schneiden und beurteilen
       minuten: 20
     - taetigkeit: >-
         Aufräumen und reinigen
@@ -530,10 +530,10 @@
         Teig halbieren, eine Hälfte kühlen, ausrollen, schneiden und aufrollen
       minuten: 35
     - taetigkeit: >-
-        Garen, ab 120 min prüfen
+        Garen, ab 120 min prüfen, Ofen rechtzeitig vorheizen
       minuten: 150
     - taetigkeit: >-
-        Bestreichen und backen
+        Bestreichen und backen, ab 10 min prüfen
       minuten: 15
     - taetigkeit: >-
         Auskühlen und durchschneiden
@@ -581,6 +581,8 @@
     - >-
       Zweimal 1000 g Weissmehl, zweimal 600 g Wasser, zweimal 20 g Salz und zweimal 10 g Frischhefe abwägen (eigene Festlegung, einfacher Brotteig)
     - >-
+      Höchstmenge der Knetmaschine prüfen, ein Teig wiegt rund 1630 g. Ist sie kleiner, beide Teige gleich stark verkleinern
+    - >-
       Einstechthermometer, Uhr und Taschenrechner bereitlegen
     - >-
       Formel notieren: Wasser = 3 mal Ziel minus Raum minus Mehl minus Knetwärme [Q22]
@@ -605,13 +607,16 @@
         Zweiten Teig gleich lange kneten und messen
       minuten: 12
     - taetigkeit: >-
-        Beide Teige zugedeckt gehen lassen und vergleichen
-      minuten: 60
+        Ersten Teig beurteilen, 60 min nach seinem Knetende
+      minuten: 33
     - taetigkeit: >-
-        Teige formen und nochmals gehen lassen, Ofen vorheizen
+        Zweiten Teig beurteilen, 60 min nach seinem Knetende
+      minuten: 27
+    - taetigkeit: >-
+        Jeden Teig in zwei Laibe zu rund 800 g teilen, formen und nochmals gehen lassen, Ofen auf 220 °C Ober- und Unterhitze vorheizen
       minuten: 45
     - taetigkeit: >-
-        Zu Brot backen, bis der Kern 95 °C erreicht
+        Backen, ab 35 min den Kern messen, Ziel 95 °C (Ofentemperatur und Zeit: eigene Festlegung, nicht erprobt)
       minuten: 40
     - taetigkeit: >-
         Auswerten und Werte neben der Maschine notieren
@@ -628,6 +633,8 @@
       Ich knete beide Teige gleich lange und auf derselben Stufe.
     - >-
       Ich schalte die Maschine aus, bevor ich messe.
+    - >-
+      Ich beurteile jeden Teig 60 min nach seinem eigenen Knetende. Geformt wird er erst, wenn er doppelt so gross ist, nicht nach der Uhr.
     - >-
       Ich verwende kein Wasser über 37 °C [Q19].
     - >-

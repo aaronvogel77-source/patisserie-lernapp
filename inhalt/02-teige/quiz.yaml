@@ -1228,18 +1228,18 @@
   lernziel: hefeteig-fuehren
   nur_pruefung: ja
   frage: >-
-    Dein Hefeteig mit Ei hatte schon zwei Stunden warm. Jetzt ist der Ofen noch lange besetzt. Was ist die vorsichtige Lösung?
+    Dein Hefeteig mit Ei war erst eine Stunde warm und ist schon doppelt so gross. Jetzt ist der Ofen noch lange besetzt. Was ist die vorsichtige Lösung?
   antworten:
     - text: >-
         Den Teig flach drücken, zudecken und in den Kühlschrank stellen
       richtig: ja
       begruendung: >-
-        Kälte bremst Hefe und Keime. Wir planen alle warmen Phasen zusammen unter 3 Stunden, angelehnt an [Q10].
+        Kälte bremst Hefe und Keime. Wir planen alle warmen Phasen zusammen unter 3 Stunden, angelehnt an [Q10]. Die Zeit fürs Formen und die Stückgare zählt danach weiter.
     - text: >-
         Den Teig warm stehen lassen und vor dem Backen kräftig kneten
       richtig: nein
       begruendung: >-
-        Kneten macht die lange Zeit in der Wärme nicht ungeschehen.
+        Beim Warten wird der Teig überreif. Kneten setzt die Zeit in der Wärme nicht zurück.
     - text: >-
         Mehr Salz einkneten und den Teig neben den Ofen stellen
       richtig: nein
