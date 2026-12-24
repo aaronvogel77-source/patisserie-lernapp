@@ -3,6 +3,7 @@ titel: Hefe und süsser Hefeteig
 stufe: 2
 art: technik
 lernziele: [hefeteig-fuehren]
+regler: [hefe-temperatur, hefeteig-im-ofen]
 videos: [V16]
 quellen: [Q2, Q7, Q10, Q19, Q20, Q27, Q28]
 ---

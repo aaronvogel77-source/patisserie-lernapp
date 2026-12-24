@@ -3,6 +3,7 @@ titel: Tourieren, Butter innen, aussen oder in Stücken
 stufe: 2
 art: technik
 lernziele: [blaetterteig-tourieren, blaetterteig-verstehen]
+regler: [butter-tourieren]
 videos: [V13, V14]
 quellen: [Q2, Q7, Q20, Q21, Q23, Q29, Q30]
 ---

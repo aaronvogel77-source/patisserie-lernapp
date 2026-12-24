@@ -1,0 +1,255 @@
+- id: boden-zaeh
+  stufe: 1
+  produkt: >-
+    Mürbe- und Zuckerteig
+  fehlerbild: >-
+    Der gebackene Boden ist zäh statt mürb.
+  ursache: >-
+    Zu viel Kleber: Der Teig wurde zu lange gemischt, bekam zu viel Flüssigkeit oder enthält ein starkes Mehl [Q2, Q31].
+  rettbar: nein
+  rettung: >-
+    Gebacken bleibt er zäh. Dünn geschnitten und trocken gebacken, taugt er noch als Garnitur. Rohen, elastischen Teig lange kühl ruhen lassen; er wird besser, aber nicht ganz mürb.
+  vorbeugung: >-
+    Flüssigkeit genau abwägen und aufhören, sobald kein trockenes Mehl mehr zu sehen ist. Eine Mehlsorte mit weniger Eiweiss wählen und zuerst eine Probe backen.
+  lektionen: [kleber-verstehen, muerbeteig-zuckerteig]
+  quellen: [Q2, Q31]
+- id: boden-schrumpft
+  stufe: 1
+  produkt: >-
+    Alle Böden
+  fehlerbild: >-
+    Der Boden ist kleiner geworden, der Rand ist abgerutscht.
+  ursache: >-
+    Der Teig wurde beim Auslegen gezogen, ruhte zu wenig oder kam mit weicher Butter in den Ofen [Q22]. Auch ein lauwarmer Ofen kann der Grund sein.
+  rettbar: nein
+  rettung: >-
+    Der Rand kommt nicht zurück. Ist der Boden durchgebacken, verwende ihn für eine flache, feste Füllung oder als Unterlage.
+  vorbeugung: >-
+    Locker auslegen, Rand zugeben [Q19] und die Form kühlen, bis der Ofen heiss ist. Zieht sich der Teig noch zurück, länger ruhen lassen.
+  lektionen: [ausrollen-auslegen-ruhen, blind-backen]
+  quellen: [Q19, Q22]
+- id: boden-woelbt-sich
+  stufe: 1
+  produkt: >-
+    Blind gebackener Boden
+  fehlerbild: >-
+    Der Boden hebt sich in der Mitte und bildet Blasen.
+  ursache: >-
+    Unter dem Teig sammelt sich Dampf. Der Boden war nicht eingestochen oder hatte kein Gewicht [Q19, Q22].
+  rettbar: ja
+  rettung: >-
+    Solange der Teig noch weich ist: Form mit trockenen Handschuhen herausnehmen, Blasen mit der Gabel einstechen und vorsichtig flach drücken. Papier und Gewicht einlegen und weiterbacken (Erfahrung ohne Quelle). Achtung: Aus der Blase tritt heisser Dampf. Ist der Boden schon hart, bricht er.
+  vorbeugung: >-
+    Boden dicht einstechen, Backpapier darauflegen und Gewicht bis an den Rand einfüllen.
+  lektionen: [blind-backen]
+  quellen: [Q19, Q22]
+- id: boden-unten-teigig
+  stufe: 1
+  produkt: >-
+    Alle Böden
+  fehlerbild: >-
+    Der Rand ist braun, der Boden ist unten hell und teigig.
+  ursache: >-
+    Von unten kam zu wenig Hitze [Q22], oder das Gewicht blieb zu lange liegen.
+  rettbar: ja
+  rettung: >-
+    Ohne Füllung: ohne Papier und Gewicht in der unteren Ofenhälfte weiterbacken, bis auch die Mitte goldgelb ist. Dunkle Ränder mit Folie abdecken (Erfahrung ohne Quelle). Mit saftiger Füllung gelingt das oft nicht mehr.
+  vorbeugung: >-
+    In der unteren Ofenhälfte backen und den Boden prüfen, nicht nur den Rand. Das Gewicht entfernen, sobald der Teig nicht mehr nass aussieht.
+  lektionen: [blind-backen, geriebener-teig]
+  quellen: [Q22]
+- id: boden-durchgeweicht
+  stufe: 1
+  produkt: >-
+    Törtchen und Tartes
+  fehlerbild: >-
+    Der gefüllte Boden ist weich und pappig.
+  ursache: >-
+    Feuchtigkeit aus der Füllung ist in den Teig gezogen. Oft wurde zu früh oder auf warmem Boden gefüllt.
+  rettbar: nein
+  rettung: >-
+    Gefüllt wird der Boden nicht mehr knusprig. War das Törtchen durchgehend gekühlt, kannst du es am selben Tag als Dessert im Glas anrichten.
+  vorbeugung: >-
+    Den Boden durchbacken und ganz auskühlen lassen. Eine dünne Schicht Eiweiss mitbacken [Q19] oder Kakaobutter aufstreichen [Q7]. Kurz vor dem Servieren füllen.
+  lektionen: [blind-backen]
+  quellen: [Q7, Q19]
+- id: teig-bricht-beim-rollen
+  stufe: 1
+  produkt: >-
+    Mürbe- und Zuckerteig
+  fehlerbild: >-
+    Der kalte Teig reisst und bricht beim Ausrollen.
+  ursache: >-
+    Die Butter ist noch zu hart.
+  rettbar: ja
+  rettung: >-
+    Swissmilk lässt Guetzliteig 15 bis 30 min stehen und knetet ihn einmal durch [Q19]. Das gilt für süssen Teig, nicht für geriebenen. Kleine Risse flicken.
+  vorbeugung: >-
+    Den Teig vor dem Kühlen flach drücken oder gleich zwischen Papier ausrollen.
+  lektionen: [ausrollen-auslegen-ruhen, muerbeteig-zuckerteig]
+  quellen: [Q19]
+- id: buttermasse-griesig
+  stufe: 1
+  produkt: >-
+    Zuckerteig
+  fehlerbild: >-
+    Butter, Zucker und Ei trennen sich, die Masse sieht griesig aus.
+  ursache: >-
+    Das Ei kam zu schnell oder zu kalt zur Butter. Die Emulsion hat sich getrennt.
+  rettbar: ja
+  rettung: >-
+    Kurz weiterrühren. Bleibt die Masse griesig, 10 g vom abgewogenen Mehl einrühren, in der Produktion 50 g (Erfahrung ohne Quelle).
+  vorbeugung: >-
+    Butter auf 18 bis 20 °C bringen [Q2] und das verrührte Ei in etwa 5 Portionen zugeben.
+  lektionen: [sandmethode-creme-methode]
+  quellen: [Q2]
+- id: blaetterteig-steigt-nicht
+  stufe: 2
+  produkt: >-
+    Blätterteig
+  fehlerbild: >-
+    Das Gebäck bleibt niedrig und dicht.
+  ursache: >-
+    Die Fettschichten haben Löcher, und der Dampf entweicht [Q29]. Oder es waren zu wenige oder zu viele Touren [Q21].
+  rettbar: nein
+  rettung: >-
+    Gebacken steigt es nicht mehr. Gut durchgebacken kannst du es zerkrümeln und als knusprige Garnitur verwenden.
+  vorbeugung: >-
+    Butter und Teig gleich fest halten, mit leichtem Druck rollen und zwischen den Touren kühlen. Die Touren am Teig markieren.
+  lektionen: [wie-blaetterteig-aufgeht, tourieren]
+  quellen: [Q21, Q29]
+- id: tourierbutter-bricht
+  stufe: 2
+  produkt: >-
+    Tourierte Teige
+  fehlerbild: >-
+    Unter der Oberfläche sind gelbe Butterstücke mit Lücken zu sehen.
+  ursache: >-
+    Die Butter war zu kalt oder zu wenig durchgearbeitet und ist gebrochen [Q7, Q29].
+  rettbar: nein
+  rettung: >-
+    Die Schicht wird nicht mehr ganz. Den Teig kurz temperieren, bis sich Butter und Teig gleich anfühlen, und für flaches Gebäck verwenden.
+  vorbeugung: >-
+    Butter zwischen Papier geschmeidig klopfen. Beim Einschlagen soll sie 13 bis 15 °C haben [Q29] und so fest sein wie der Teig.
+  lektionen: [tourieren]
+  quellen: [Q7, Q29]
+- id: tourierbutter-tritt-aus
+  stufe: 2
+  produkt: >-
+    Tourierte Teige
+  fehlerbild: >-
+    Beim Rollen drückt es Butter aus dem Teig, die Oberfläche schmiert.
+  ursache: >-
+    Die Butter ist zu weich [Q21, Q29], der Druck zu stark oder der Rand nicht verschlossen.
+  rettbar: ja
+  rettung: >-
+    Sofort aufhören. Die Stelle dünn bemehlen und den Teig zugedeckt kühlen, bis Butter und Teig wieder gleich fest sind. Sind viele Schichten verschmiert, den Teig nur noch für flaches Gebäck verwenden.
+  vorbeugung: >-
+    In kühlem Raum zügig arbeiten, den Rand gut verschliessen und nach jeder Tour kühlen.
+  lektionen: [tourieren, croissant-plunder]
+  quellen: [Q21, Q29]
+- id: blaetterteig-schief
+  stufe: 2
+  produkt: >-
+    Blätterteig
+  fehlerbild: >-
+    Das Gebäck steigt auf einer Seite höher als auf der anderen.
+  ursache: >-
+    Der Teig wurde ungleich gerollt, oder die Ecken waren nicht rechtwinklig [Q21]. Auch ein stumpfes Messer drückt die Kante zusammen.
+  rettbar: nein
+  rettung: >-
+    Gebacken bleibt es schief. Waagrecht aufschneiden und die gerade Seite nach oben legen.
+  vorbeugung: >-
+    Gleichmässig rollen, nach jeder Tour um 90° drehen und mit einem scharfen Messer schneiden.
+  lektionen: [tourieren]
+  quellen: [Q21]
+- id: hefeteig-geht-nicht
+  stufe: 2
+  produkt: >-
+    Hefeteig
+  fehlerbild: >-
+    Der Teig ist nach der geplanten Zeit kaum grösser.
+  ursache: >-
+    Der Teig ist zu kühl, oder viel Zucker und Fett bremsen die Hefe [Q19, Q20]. War die Flüssigkeit über 37 °C, kann die Hefe geschädigt sein [Q19].
+  rettbar: ja
+  rettung: >-
+    Temperatur messen. Ist der Teig kühl, zugedeckt bei 26 bis 29 °C weitergehen lassen [Q2]. Teig mit Ei bleibt insgesamt unter 3 Stunden warm (eigene Festlegung). Tut sich dann noch nichts, ist die Hefe wohl tot: neu beginnen.
+  vorbeugung: >-
+    Flüssigkeit messen, Hefe auf ihr Datum prüfen und Salz nicht direkt auf die Hefe geben [Q2]. Den Teig zudecken.
+  lektionen: [hefe-suesser-hefeteig]
+  quellen: [Q2, Q19, Q20]
+- id: hefeteig-zerfliesst
+  stufe: 2
+  produkt: >-
+    Hefeteig
+  fehlerbild: >-
+    Der Teig ist warm, klebt stark und zerfliesst.
+  ursache: >-
+    Er wurde zu lange geknetet oder zu warm [Q20].
+  rettbar: nein
+  rettung: >-
+    Sofort stoppen, flach drücken und kühlen. Ist er nur zu warm, wird er in der Kälte wieder griffig. Ist der Kleber abgebaut, lässt er sich nicht retten [Q20].
+  vorbeugung: >-
+    Milch, Ei und Butter kalt verwenden, den Teig beim Kneten messen und mit dem Fenstertest prüfen.
+  lektionen: [hefe-suesser-hefeteig]
+  quellen: [Q20]
+- id: strudelteig-reisst
+  stufe: 2
+  produkt: >-
+    Strudelteig
+  fehlerbild: >-
+    Der Teig reisst beim Ausziehen oder schnellt zurück.
+  ursache: >-
+    Er wurde zu wenig geknetet, hat zu kurz geruht oder ist angetrocknet.
+  rettbar: ja
+  rettung: >-
+    Zudecken und nochmals ruhen lassen, dann vorsichtig weiterziehen. Kleine Löcher in Ruhe lassen und nach innen einrollen. Angetrockneten, brüchigen Teig kannst du nicht mehr ausziehen.
+  vorbeugung: >-
+    Kneten, bis der Teig weich und elastisch ist. Unter einer Schüssel 30 min ruhen lassen [Q19] und Schmuck ablegen.
+  lektionen: [strudelteig]
+  quellen: [Q19]
+- id: croissant-oelig
+  stufe: 3
+  produkt: >-
+    Croissant und Plunder
+  fehlerbild: >-
+    Auf dem Blech steht Fett, die Schichten sind verschwunden, die Krume gleicht Brot.
+  ursache: >-
+    Die Butter ist bei der Gare geschmolzen oder schon beim Tourieren im Teig verschmiert [Q7, Q20].
+  rettbar: nein
+  rettung: >-
+    Verlorene Schichten kommen nicht zurück. Ganz durchgebacken lassen sich die Stücke als einfaches Hefegebäck verwenden.
+  vorbeugung: >-
+    Mit Butter bei 26 bis 27 °C garen [Q7]. Die Temperatur im Gärschrank mit einem eigenen Thermometer prüfen.
+  lektionen: [croissant-plunder]
+  quellen: [Q7, Q20]
+- id: croissant-dichte-krume
+  stufe: 3
+  produkt: >-
+    Croissant und Plunder
+  fehlerbild: >-
+    Aussen goldbraun, innen dicht und klebrig.
+  ursache: >-
+    Meist war die Gare zu kurz [Q7]. Auch eine zu kurze Backzeit ist möglich.
+  rettbar: nein
+  rettung: >-
+    Gebackene Stücke werden nicht mehr locker. Sind geformte Stücke noch roh, bei 26 bis 27 °C weitergaren, bis sie wackeln [Q7].
+  vorbeugung: >-
+    Nach dem Bild entscheiden, nicht nur nach der Uhr. Ein Stück zur Probe backen und durchschneiden.
+  lektionen: [croissant-plunder]
+  quellen: [Q7]
+- id: teig-zu-warm-geknetet
+  stufe: 3
+  produkt: >-
+    Hefeteig und Croissantteig
+  fehlerbild: >-
+    Der Teig ist nach dem Kneten wärmer als geplant.
+  ursache: >-
+    Raum, Mehl, Wasser und Knetwärme haben zusammen zu viel Wärme gebracht [Q22].
+  rettbar: ja
+  rettung: >-
+    Teig flach drücken und sofort zugedeckt kühlen. Temperatur messen und früher weiterarbeiten. Croissantteig erst tourieren, wenn er kalt ist.
+  vorbeugung: >-
+    Knetwärme der eigenen Maschine messen und die Wassertemperatur vorher berechnen [Q22].
+  lektionen: [teigtemperatur-baeckerprozente]
+  quellen: [Q22]

@@ -1,0 +1,213 @@
+- id: geriebener-teig-ordnen
+  stufe: 1
+  lernziel: geriebenen-teig-herstellen
+  titel: >-
+    Geriebener Teig für eine Wähe
+  einleitung: >-
+    Bringe die Schritte in die richtige Reihenfolge. Butter und Wasser sind kalt, der Ofen ist rechtzeitig heiss.
+  schritte:
+    - text: >-
+        Butter mit Mehl und Salz krümelig reiben
+      warum: >-
+        Das Fett umhüllt das Mehl, bevor Wasser dazukommt [Q20]. So bildet sich weniger Kleber.
+    - text: >-
+        Wasser in eine Mulde giessen und den Teig zusammenfügen
+      warum: >-
+        Mehl und Butter sind bereit. Jetzt nur noch verbinden, nicht kneten [Q19].
+    - text: >-
+        Zwischen zwei Backpapieren rund ausrollen
+      warum: >-
+        Frisch ist der Teig biegsam. Kalt würde er brechen.
+    - text: >-
+        Mit dem unteren Papier ins Blech legen und den Rand formen
+      warum: >-
+        Die Platte ist noch weich und passt sich dem Blech an.
+    - text: >-
+        Im Blech 30 min kühl stellen
+      warum: >-
+        Der Teig entspannt sich in seiner fertigen Form [Q19, Q22].
+    - text: >-
+        Oberes Papier abziehen und den Boden einstechen
+      warum: >-
+        Der Boden ist kalt und fest. Durch die Löcher kann Dampf entweichen.
+    - text: >-
+        Füllen und in der unteren Ofenhälfte backen
+      warum: >-
+        Erst kurz vor dem Backen füllen, sonst weicht der Boden auf. Unten bekommt er genug Hitze.
+  quellen: [Q19, Q20, Q22]
+- id: blind-backen-ordnen
+  stufe: 1
+  lernziel: blind-backen
+  titel: >-
+    Einen Boden blind backen
+  einleitung: >-
+    Bringe die Schritte in die richtige Reihenfolge. Der Teig ist ausgerollt, die Form mit Butter ausgestrichen und der Ofen heiss, sobald du ihn brauchst.
+  schritte:
+    - text: >-
+        Teig locker in die Form sinken lassen und andrücken
+      warum: >-
+        Ohne Zug ausgelegt, schnellt er im Ofen nicht zurück.
+    - text: >-
+        Boden einstechen und die Form kalt stellen
+      warum: >-
+        Der Teig entspannt sich, und die Butter wird fest.
+    - text: >-
+        Backpapier und Gewicht bis an den Rand einfüllen
+      warum: >-
+        Auf dem kalten Teig drückt sich nichts ein. Das Gewicht stützt Boden und Wand [Q22].
+    - text: >-
+        Backen, bis der Teig unter dem Papier nicht mehr nass ist
+      warum: >-
+        Er ist jetzt fest genug, um ohne Stütze zu stehen [Q22].
+    - text: >-
+        Papier samt Gewicht in eine Metallschüssel heben
+      warum: >-
+        Trockene Handschuhe tragen. Das Gewicht ist sehr heiss.
+    - text: >-
+        Ohne Gewicht backen, bis die Mitte goldgelb ist
+      warum: >-
+        Unter dem Gewicht blieb der Boden feucht. Jetzt trocknet er.
+    - text: >-
+        Auf dem Gitter auskühlen lassen und ausformen
+      warum: >-
+        Warm bricht der Boden leicht.
+  quellen: [Q22]
+- id: blaetterteig-deutsch-ordnen
+  stufe: 2
+  lernziel: blaetterteig-tourieren
+  titel: >-
+    Butter innen einschlagen, erste einfache Tour
+  einleitung: >-
+    Bringe die Schritte in die richtige Reihenfolge. Die Butterplatte ist geformt und hat die richtige Festigkeit.
+  schritte:
+    - text: >-
+        Teig glatt kneten, flach drücken und kühlen
+      warum: >-
+        Der Teig muss vor dem Einschlagen entspannt und kühl sein.
+    - text: >-
+        Teig doppelt so gross ausrollen wie die Butter, plus Rand
+      warum: >-
+        Rundum bleiben 2 cm frei. So lässt sich die Butter ganz einhüllen.
+    - text: >-
+        Butter auflegen, Teig darüberklappen, Ränder verschliessen
+      warum: >-
+        Der geschlossene Rand hält die Butter innen.
+    - text: >-
+        Mit leichtem Druck zu einem langen Rechteck ausrollen
+      warum: >-
+        Butter und Teig dehnen sich gemeinsam. Starker Druck zerreisst die Butter.
+    - text: >-
+        Streumehl abbürsten und den Teig dreifach falten
+      warum: >-
+        Mehl zwischen den Lagen stört die Verbindung. Jetzt liegen 3 Fettschichten.
+    - text: >-
+        Zugedeckt 30 min kühlen
+      warum: >-
+        Beim Rollen wurde die Butter weicher. In der Kälte wird sie wieder fest.
+    - text: >-
+        Um 90° drehen und die zweite Tour beginnen
+      warum: >-
+        Der Teig ist entspannt und wird nun in die andere Richtung gedehnt.
+- id: strudelteig-ordnen
+  stufe: 2
+  lernziel: strudelteig-ziehen
+  titel: >-
+    Strudelteig ausziehen und füllen
+  einleitung: >-
+    Bringe die Schritte in die richtige Reihenfolge. Füllung und Butter sind bereit, der Ofen ist heiss.
+  schritte:
+    - text: >-
+        Zutaten mischen und zu einem elastischen Teig kneten
+      warum: >-
+        Kneten baut den Kleber auf. Ohne ihn reisst der Teig.
+    - text: >-
+        Kugeln unter einer Schüssel 30 min ruhen lassen
+      warum: >-
+        Der Kleber entspannt sich, der Teig trocknet nicht aus [Q19].
+    - text: >-
+        Auf dem bemehlten Tuch so weit wie möglich ausrollen
+      warum: >-
+        Eine gleichmässige Platte reisst beim Ziehen weniger.
+    - text: >-
+        Mit den Handrücken von der Mitte nach aussen ziehen
+      warum: >-
+        Das Rollholz genügt nicht für einen hauchdünnen Teig.
+    - text: >-
+        Dicke Ränder abschneiden
+      warum: >-
+        Sie entstehen beim Ziehen und würden im Strudel hart.
+    - text: >-
+        Mit Butter bestreichen, Brösel und Füllung daraufgeben
+      warum: >-
+        Die Butter trennt die Lagen, die Brösel saugen Saft auf. Der dünne Teig darf nicht warten.
+    - text: >-
+        Mit Hilfe des Tuchs einrollen und aufs Blech geben
+      warum: >-
+        Das Tuch schont den gefüllten Teig.
+  quellen: [Q19]
+- id: croissant-ordnen
+  stufe: 3
+  lernziel: croissant-herstellen
+  titel: >-
+    Croissants in zwei Tagen
+  einleitung: >-
+    Bringe die Schritte in die richtige Reihenfolge. Du arbeitest mit Butter innen.
+  schritte:
+    - text: >-
+        Teig glatt kneten, Ziel 22 bis 24 °C
+      warum: >-
+        Wärmer würde die Hefe zu früh stark arbeiten [Q7, Q20, Q29].
+    - text: >-
+        Flach drücken und über Nacht kühlen
+      warum: >-
+        Die Hefe arbeitet kaum noch, und der Kleber entspannt sich.
+    - text: >-
+        Butterplatte in den kalten Teig einschlagen
+      warum: >-
+        Kalter Teig und durchgearbeitete Butter sind etwa gleich fest.
+    - text: >-
+        Eine doppelte und eine einfache Tour geben, je mit Kühlpause
+      warum: >-
+        Jetzt entstehen 12 Fettschichten (berechnet). Die Kälte hält Butter und Hefe ruhig.
+    - text: >-
+        Dünn ausrollen, Dreiecke schneiden und aufrollen
+      warum: >-
+        Die Schichten sind fertig gelegt. Danach wird nicht mehr gefaltet.
+    - text: >-
+        Bei 26 bis 27 °C garen, bis die Stücke wackeln
+      warum: >-
+        Die Hefe lockert den Teig, und die Butter bleibt fest genug [Q7].
+    - text: >-
+        Oberfläche dünn mit Ei bestreichen und backen
+      warum: >-
+        Reife Stücke gehören sofort in den heissen Ofen.
+  quellen: [Q7, Q20, Q29]
+- id: mehlmenge-ordnen
+  stufe: 3
+  lernziel: teig-berechnen
+  titel: >-
+    Ein Rezept auf ein Teiggewicht umrechnen
+  einleitung: >-
+    Du hast ein Rezept in Gramm und weisst, wie viel Teig du brauchst. Bringe die Rechenschritte in die richtige Reihenfolge.
+  schritte:
+    - text: >-
+        Jede Zutat des Rezepts durch sein Mehl teilen, mal 100
+      warum: >-
+        So erhältst du Bäckerprozente [Q20].
+    - text: >-
+        Alle Bäckerprozente zusammenzählen, auch das Mehl
+      warum: >-
+        Die Summe zeigt, wie viele Teile der ganze Teig hat.
+    - text: >-
+        Gewünschtes Teiggewicht durch die Summe teilen, mal 100
+      warum: >-
+        Das Ergebnis ist die neue Mehlmenge [Q20].
+    - text: >-
+        Neue Mehlmenge mit den Prozenten der anderen Zutaten rechnen
+      warum: >-
+        Alle Mengen hängen am Mehl. Darum muss es bekannt sein.
+    - text: >-
+        Alle neuen Mengen addieren und mit dem Teiggewicht vergleichen
+      warum: >-
+        Stimmt die Summe nicht, steckt irgendwo ein Rechenfehler.
+  quellen: [Q20]

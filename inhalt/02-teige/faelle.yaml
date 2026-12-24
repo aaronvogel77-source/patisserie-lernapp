@@ -1,0 +1,495 @@
+- id: waehe-am-mittag
+  stufe: 1
+  lernziel: geriebenen-teig-herstellen
+  titel: >-
+    Gummiteig vor dem Mittag
+  szenen:
+    - id: start
+      text: >-
+        Dienstag, 9 Uhr, Restaurant in Thusis. Um 11.45 Uhr brauchst du zwei Gemüsewähen. Ein Lernender hat den geriebenen Teig kräftig geknetet. Er ist glatt und federt wie Gummi. Was machst du?
+      wahl:
+        - text: >-
+            Neuen Teig reiben, kalt und ohne Kneten
+          weiter: neu
+        - text: >-
+            Den Teig zugedeckt kühl ruhen lassen
+          weiter: ruhen
+        - text: >-
+            Mehr Mehl einkneten, bis er nicht mehr federt
+          weiter: mehl
+    - id: neu
+      text: >-
+        Um 9.20 Uhr ist der neue Teig leicht rau und hält zusammen. Wie geht es weiter?
+      wahl:
+        - text: >-
+            Sofort auswallen, ins Blech legen und dort 30 min kühlen
+          weiter: gut
+        - text: >-
+            Als Block kühlen und die Platte später auswallen
+          weiter: bricht
+    - id: ruhen
+      text: >-
+        Um 9.45 Uhr lässt sich der Teig besser auswallen. Er zieht sich aber noch leicht zusammen. Wie legst du ihn aus?
+      wahl:
+        - text: >-
+            Locker ins Blech legen, Rand zugeben und nochmals kühlen
+          weiter: essbar
+        - text: >-
+            Kräftig ziehen, bis er bis an den Rand reicht
+          weiter: geschrumpft
+    - id: mehl
+      text: >-
+        Der Teig ist jetzt fester und trocken. Es ist 9.15 Uhr. Was nun?
+      wahl:
+        - text: >-
+            Aufhören und neuen Teig reiben
+          weiter: umweg
+        - text: >-
+            So auswallen und backen, damit keine Zeit verloren geht
+          weiter: zaeh
+    - id: gut
+      text: >-
+        Um 10.15 Uhr ist der Teig im Blech gekühlt. Du füllst und bäckst in der unteren Ofenhälfte. Der Guss ist gestockt und hat im Kern über 70 °C. Vor 11.45 Uhr stehen die Wähen bereit.
+      ende: gut
+      lehre: >-
+        Kleber verschwindet nicht mehr. Neuer Teig kostet nur wenige Minuten Arbeit. Frisch auslegen und im Blech kühlen spart Zeit [Q19].
+    - id: bricht
+      text: >-
+        Der kalte Block reisst beim Auswallen, und die Platte bricht im Blech. Du flickst die Stellen. Die Wähen sind gut, aber ungleich dick, und du wirst knapp fertig.
+      ende: teilweise
+      lehre: >-
+        Geriebenen Teig wallst du gleich nach dem Mischen aus. Er ruht im Blech, nicht als Block [Q19].
+    - id: essbar
+      text: >-
+        Der Boden behält seine Form. Er ist fester als sonst, aber gut durchgebacken. Die Gäste bekommen ihre Wähe pünktlich.
+      ende: teilweise
+      lehre: >-
+        Ruhe entspannt den Kleber [Q22], entfernt ihn aber nicht. Der Boden bleibt weniger mürb als ein nicht gekneteter.
+    - id: geschrumpft
+      text: >-
+        Im Ofen schnellt der Teig zurück. Der Rand rutscht ab, der Guss läuft auf das heisse Blech und brennt an. Für neue Wähen reicht die Zeit nicht mehr.
+      ende: schlecht
+      lehre: >-
+        Gezogener Teig zieht sich im Ofen zusammen. Lass ihn immer locker in die Form sinken.
+    - id: umweg
+      text: >-
+        Der neue Teig gelingt, die Wähen werden rechtzeitig fertig. Teig und zusätzliches Mehl des ersten Versuchs sind verloren.
+      ende: teilweise
+      lehre: >-
+        Mehr Mehl behebt zu viel Kleber nicht. Es verschiebt nur das Verhältnis von 4 zu 2 zu 1 [Q19]. Beginne gleich neu.
+    - id: zaeh
+      text: >-
+        Der Boden ist hart und zäh. Mehrere Gäste lassen ihn liegen.
+      ende: schlecht
+      lehre: >-
+        Kneten baut Kleber auf, und mehr Mehl liefert weiteres Eiweiss dafür. Geriebener Teig wird nur zusammengefügt [Q19].
+  quellen: [Q19, Q22]
+- id: helle-toertchenboeden
+  stufe: 1
+  lernziel: blind-backen
+  titel: >-
+    Helle Böden vor dem Apéro
+  szenen:
+    - id: start
+      text: >-
+        Samstag, 14 Uhr, Catering in Lenzerheide. Um 17 Uhr sollen 24 Törtchen mit Crème pâtissière auf dem Buffet stehen. Die Böden backen mit Gewicht. Der Teig ist fest und nicht mehr nass, die Mitte aber noch hell. Was machst du?
+      wahl:
+        - text: >-
+            Papier und Gewicht herausheben und weiterbacken
+          weiter: gewicht
+        - text: >-
+            Mit dem Gewicht weiterbacken, bis die Mitte braun ist
+          weiter: laenger
+        - text: >-
+            Aus dem Ofen nehmen, die Creme verdeckt die Mitte
+          weiter: hell
+    - id: gewicht
+      text: >-
+        Die Keramikkugeln sind sehr heiss. Wohin damit?
+      wahl:
+        - text: >-
+            Mit trockenen Handschuhen in eine Metallschüssel
+          weiter: fuellen
+        - text: >-
+            Rasch in die Kunststoffbox neben dem Ofen
+          weiter: verbrannt
+    - id: fuellen
+      text: >-
+        Um 14.20 Uhr sind die Böden goldgelb. Die Creme ist kalt und glatt gerührt. Wann füllst du?
+      wahl:
+        - text: >-
+            Böden ganz auskühlen lassen und kurz vor 17 Uhr füllen
+          weiter: gut
+        - text: >-
+            Gleich jetzt füllen und bis 17 Uhr auf dem Tisch lassen
+          weiter: warm-gefuellt
+    - id: laenger
+      text: >-
+        Nach weiteren 10 min sind die Ränder dunkel. Die Mitte unter dem Gewicht ist noch immer hell. Was jetzt?
+      wahl:
+        - text: >-
+            Gewicht entfernen, fertig backen und dunkle Böden aussortieren
+          weiter: aussortiert
+        - text: >-
+            Alle Böden herausnehmen und füllen
+          weiter: teigig
+    - id: hell
+      text: >-
+        Du brichst einen Boden auf. Die Mitte ist weich und teigig. Was machst du?
+      wahl:
+        - text: >-
+            Alle Böden ohne Gewicht nochmals in den heissen Ofen geben
+          weiter: nachgebacken
+        - text: >-
+            Trotzdem füllen, die Zeit ist knapp
+          weiter: teigig
+    - id: gut
+      text: >-
+        Die Creme bleibt bis zum Füllen im Kühlschrank. Die Törtchen sind knusprig und gehen gekühlt aufs Buffet.
+      ende: gut
+      lehre: >-
+        Ohne Gewicht wird die Mitte trocken und goldgelb. Mit Creme gilt: Tagesprodukt, höchstens 5 °C [Q10]. Fülle erst den kalten Boden und möglichst spät.
+    - id: verbrannt
+      text: >-
+        Der Boden der Box schmilzt, heisse Kugeln rollen über die Arbeitsfläche. Du verbrennst dir die Hand und musst sie sofort unter fliessendem Wasser kühlen.
+      ende: schlecht
+      lehre: >-
+        Backgewicht speichert viel Hitze. Stelle die Metallschüssel bereit, bevor du den Ofen öffnest.
+    - id: warm-gefuellt
+      text: >-
+        Um 17 Uhr sind die Böden weich. Die Creme stand mehr als zweieinhalb Stunden ungekühlt auf warmem Gebäck. Du kannst die Törtchen so nicht anbieten.
+      ende: schlecht
+      lehre: >-
+        Feuchte Füllung weicht den Boden durch. Creme lagert bei höchstens 5 °C [Q10]. Auf warmem Boden schmilzt sie zudem.
+    - id: aussortiert
+      text: >-
+        Achtzehn Böden sind brauchbar, sechs sind zu dunkel. Du füllst sie kalt und kurz vor 17 Uhr. Für das Buffet fehlen sechs Törtchen.
+      ende: teilweise
+      lehre: >-
+        Unter dem Gewicht bleibt der Boden feucht und hell. Entferne es, sobald der Teig nicht mehr nass aussieht [Q22].
+    - id: nachgebacken
+      text: >-
+        Die Böden werden goldgelb. Zwei sind beim Auskühlen gebrochen und mehrere leicht gewölbt. Du füllst sie kalt und kurz vor 17 Uhr.
+      ende: teilweise
+      lehre: >-
+        Gut, dass du geprüft hast. Backe den Boden in einem Zug fertig: Gewicht weg und sofort zurück in den Ofen.
+    - id: teigig
+      text: >-
+        Die Gäste beissen auf rohen, klebrigen Teig. Die Törtchen kommen zurück.
+      ende: schlecht
+      lehre: >-
+        Eine Creme versteckt keinen rohen Boden. Rohes Mehl ist zudem nicht keimfrei [Q26]. Der Boden muss auch in der Mitte durchgebacken sein.
+  quellen: [Q10, Q22, Q26]
+- id: butter-in-der-warmen-kueche
+  stufe: 2
+  lernziel: blaetterteig-tourieren
+  titel: >-
+    Butter tritt aus
+  szenen:
+    - id: start
+      text: >-
+        Freitag, 10 Uhr, Hotelküche in Arosa. Für 18.30 Uhr planst du 30 Pasteten aus Blätterteig, Butter innen. Es ist warm in der Küche. Bei der zweiten Tour drückt es am Rand Butter heraus. Was machst du?
+      wahl:
+        - text: >-
+            Aufhören, Stelle dünn bemehlen und den Teig kühlen
+          weiter: kuehl
+        - text: >-
+            Zügig weiterrollen, bevor sie noch weicher wird
+          weiter: weiter
+        - text: >-
+            Butter abkratzen und alles nochmals durchkneten
+          weiter: geknetet
+    - id: kuehl
+      text: >-
+        Nach 30 min ist der Teig kühl. Ein Kollege rät: «Leg ihn noch zwei Stunden in den Tiefkühler, dann passiert das nie mehr.» Was machst du?
+      wahl:
+        - text: >-
+            Mit dem Finger prüfen und weiterrollen, wenn beide gleich fest sind
+          weiter: gut
+        - text: >-
+            In den Tiefkühler legen und danach sofort ausrollen
+          weiter: gebrochen
+    - id: weiter
+      text: >-
+        Die Butter klebt an der Walze, der Teig hat Löcher. Es ist 10.10 Uhr. Was jetzt?
+      wahl:
+        - text: >-
+            Stoppen, kühlen und flaches Käsegebäck daraus planen
+          weiter: flach
+        - text: >-
+            Alle Touren fertig legen und Pasteten daraus schneiden
+          weiter: niedrig
+    - id: geknetet
+      text: >-
+        Die Schichten sind weg. Vor dir liegt ein weicher, fetter Teig. Es ist 10.15 Uhr. Was machst du?
+      wahl:
+        - text: >-
+            Neu beginnen und nach jeder Tour kühlen
+          weiter: neu-begonnen
+        - text: >-
+            Ausrollen und Pasteten schneiden, Butter ist ja noch drin
+          weiter: niedrig
+    - id: gut
+      text: >-
+        Du arbeitest in kleineren Blöcken und kühlst nach jeder Tour. Die Pasteten steigen gerade. Beim Öffnen des Ofens hältst du Abstand, denn heisser Dampf tritt aus.
+      ende: gut
+      lehre: >-
+        Butter und Teig müssen gleich fest sein. Tritt Butter aus, hilft nur Kälte. Die gleiche Festigkeit zählt mehr als eine bestimmte Zahl.
+    - id: gebrochen
+      text: >-
+        Die harte Butter bricht beim Rollen. Die Pasteten steigen ungleich, ein Teil ist zu niedrig. Du sortierst aus und servierst weniger Stück.
+      ende: teilweise
+      lehre: >-
+        Zu kalt ist auch falsch: Harte Butter bricht oder reisst den Teig [Q21, Q29]. Prüfe die Festigkeit vor jeder Tour.
+    - id: flach
+      text: >-
+        Aus dem Teig entsteht gutes, flaches Käsegebäck. Für die Pasteten musst du neuen Teig ansetzen. Er wird erst knapp vor dem Service fertig.
+      ende: teilweise
+      lehre: >-
+        Verschmierte Schichten kommen nicht zurück. Flaches Gebäck ist eine gute Verwendung. Höre beim nächsten Mal schon beim ersten Butteraustritt auf.
+    - id: neu-begonnen
+      text: >-
+        Mit vier Touren, allen Kühlpausen und dem Backen bist du am späten Nachmittag fertig. Der erste Teig wird zu Gebäck, das nicht aufgehen muss.
+      ende: teilweise
+      lehre: >-
+        Kneten zerstört alle Schichten. Austretende Butter ist kein Grund, von vorn zu beginnen: bemehlen, kühlen, weiterfahren.
+    - id: niedrig
+      text: >-
+        Die Pasteten bleiben niedrig und fettig. Die Füllung passt nicht hinein, und für neue fehlt der Teig.
+      ende: schlecht
+      lehre: >-
+        Der Dampf hebt nur Schichten, die durch ganze Fettschichten getrennt sind [Q29]. Fehlen sie, hilft auch der heisseste Ofen nicht.
+  quellen: [Q21, Q29]
+- id: hefeteig-wartet-auf-den-ofen
+  stufe: 2
+  lernziel: hefeteig-fuehren
+  titel: >-
+    Der Ofen ist besetzt
+  szenen:
+    - id: start
+      text: >-
+        Sonntag, Berghotel in Pontresina. Um 10 Uhr beginnt der Brunch. Du hast um 6 Uhr süssen Hefeteig mit Ei gemischt. Um 7.20 Uhr ist er doppelt so gross. Der Ofen ist bis 8.45 Uhr mit Brot besetzt. Was machst du?
+      wahl:
+        - text: >-
+            Teig flach drücken und zugedeckt in den Kühlschrank stellen
+          weiter: kalt
+        - text: >-
+            Stehen lassen, lange Gare gibt mehr Aroma
+          weiter: stehen
+        - text: >-
+            Stücke formen und neben den warmen Ofen stellen
+          weiter: warm
+    - id: kalt
+      text: >-
+        Um 8 Uhr nimmst du den Teig heraus, formst Stücke und lässt sie bei 26 bis 27 °C garen. Um 9.10 Uhr schliesst sich die Fingerdelle nur langsam. Der Ofen ist frei und heiss. Was machst du?
+      wahl:
+        - text: >-
+            Dünn mit Ei bestreichen und sofort backen
+          weiter: gut
+        - text: >-
+            Noch 30 min warten, damit sie grösser werden
+          weiter: uebergart
+    - id: stehen
+      text: >-
+        Um 8.45 Uhr ist der Teig eingefallen und klebrig. Seit dem Mischen war er zwei Stunden und 45 min warm. Was machst du?
+      wahl:
+        - text: >-
+            Entsorgen und zum Brunch das frische Brot servieren
+          weiter: ersatz
+        - text: >-
+            Zusammenkneten, formen und nochmals eine Stunde garen
+          weiter: zu-lange
+    - id: warm
+      text: >-
+        Um 8 Uhr glänzen die Stücke fettig und laufen in die Breite. Was machst du?
+      wahl:
+        - text: >-
+            Sofort in den Kühlschrank stellen, bis der Ofen frei ist
+          weiter: flach-gebacken
+        - text: >-
+            Stehen lassen, bis der Ofen frei ist
+          weiter: zusammengefallen
+    - id: gut
+      text: >-
+        Um 9.30 Uhr sind die Brötchen goldbraun und haben 92 °C im Kern. Sie kühlen auf dem Gitter und kommen pünktlich zum Brunch.
+      ende: gut
+      lehre: >-
+        Die warmen Phasen dauerten zusammen zweieinhalb Stunden. Das liegt unter unserer vorsichtigen Grenze von 3 Stunden, angelehnt an [Q10]. Kälte verschafft dir Zeit. 92 °C sind eine eigene Festlegung.
+    - id: uebergart
+      text: >-
+        Die Stücke sind überreif und fallen beim Bestreichen zusammen. Die Brötchen sind flach und grob. Zudem war der Teig insgesamt 3 Stunden warm.
+      ende: schlecht
+      lehre: >-
+        Reife Stücke können nicht warten. Die Fingerprobe sagt dir, wann sie in den Ofen gehören [Q27].
+    - id: ersatz
+      text: >-
+        Der Brunch beginnt mit frischem Brot, Butter und Konfitüre. Die süssen Brötchen fehlen.
+      ende: teilweise
+      lehre: >-
+        Der Entscheid war richtig. Bis zum Backen wäre der Teig mit Ei weit über 3 Stunden warm gewesen. Um 7.20 Uhr hätte der Kühlschrank ihn gerettet.
+    - id: zu-lange
+      text: >-
+        Erst um 10.15 Uhr kommen dichte, säuerliche Brötchen aus dem Ofen. Der Teig mit rohem Ei war rund vier Stunden warm.
+      ende: schlecht
+      lehre: >-
+        Wie lange Teig mit Ei warm gehen darf, belegt keine unserer Quellen. Darum bleiben wir unter 3 Stunden, angelehnt an [Q10]. Neues Kneten setzt die Zeit nicht zurück.
+    - id: flach-gebacken
+      text: >-
+        Um 8.45 Uhr bäckst du die Stücke. Sie schmecken gut, sind aber flach und ungleich.
+      ende: teilweise
+      lehre: >-
+        Neben dem Ofen wird die Butter weich und die Hefe zu schnell. Kühlen hat die Stücke gerettet, nicht aber ihre Form.
+    - id: zusammengefallen
+      text: >-
+        Um 8.45 Uhr sind die Stücke zu einer flachen, fettigen Masse zusammengelaufen. Gebacken sind sie dicht und schwer.
+      ende: schlecht
+      lehre: >-
+        Mehr Wärme ist keine Lösung für ein Zeitproblem. Überreifer Teig verliert sein Gas. Bremse ihn früh in der Kälte.
+  quellen: [Q10, Q27]
+- id: croissants-noch-straff
+  stufe: 3
+  lernziel: croissant-herstellen
+  titel: >-
+    Straffe Croissants am Morgen
+  szenen:
+    - id: start
+      text: >-
+        Samstag, Hotel in Davos. Seit 4.30 Uhr stehen die Croissants im Gärschrank bei 26 °C. Frühstück ist ab 7.30 Uhr. Um 6 Uhr sind die Stücke noch straff und wackeln nicht. Was machst du?
+      wahl:
+        - text: >-
+            Bei 26 °C weitergaren und den Ofen auf die Zeit abstimmen
+          weiter: warten
+        - text: >-
+            Den Gärschrank auf 35 °C stellen, damit es schneller geht
+          weiter: heiss
+        - text: >-
+            Jetzt backen, damit sicher alles rechtzeitig fertig ist
+          weiter: frueh
+    - id: warten
+      text: >-
+        Um 6.50 Uhr wackeln die Stücke, die Schichten sind an der Kante sichtbar. Der Ofen ist heiss. Dein Kollege will viel Ei auftragen, auch auf die Kanten. Was sagst du?
+      wahl:
+        - text: >-
+            Nur die Oberfläche dünn bestreichen und sofort backen
+          weiter: gut
+        - text: >-
+            Einverstanden, mehr Ei gibt mehr Glanz
+          weiter: verklebt
+    - id: heiss
+      text: >-
+        Um 6.30 Uhr glänzt das Backpapier ölig. Was machst du?
+      wahl:
+        - text: >-
+            Kühlen, durchbacken und als einfaches Hefegebäck anbieten
+          weiter: umgeplant
+        - text: >-
+            Weitergaren, die Stücke sind noch nicht gross genug
+          weiter: oelig
+    - id: frueh
+      text: >-
+        Der Ofen ist heiss. Die Stücke sind noch immer straff. Wie gehst du vor?
+      wahl:
+        - text: >-
+            Ein Stück zur Probe backen, die anderen weitergaren
+          weiter: probe
+        - text: >-
+            Alle Bleche auf einmal einschieben
+          weiter: klebrig
+    - id: gut
+      text: >-
+        Um 7.05 Uhr kommen die Croissants goldbraun aus dem Ofen. Du öffnest ihn zuerst nur einen Spalt, wegen des Dampfs. Zum Frühstück sind sie noch leicht warm.
+      ende: gut
+      lehre: >-
+        Die Gare dauerte 2 Stunden und 20 min. Das liegt im Bereich von 2 bis 3 Stunden, den eine Fachquelle nennt [Q7]. Entschieden hat das Bild, nicht die Uhr.
+    - id: verklebt
+      text: >-
+        Die Croissants glänzen stark. An den Kanten kleben die Schichten zusammen, und die Stücke sind flacher als sonst.
+      ende: teilweise
+      lehre: >-
+        Gare und Zeitpunkt stimmten. Ei auf den Schnittkanten klebt die Schichten aber zusammen [Q19].
+    - id: umgeplant
+      text: >-
+        Du bietest weiches Hefegebäck an und sagst dem Service, dass es heute keine Croissants gibt. Die Gäste nehmen es gut auf.
+      ende: teilweise
+      lehre: >-
+        Geschmolzene Butter bildet keine Schichten mehr. Stelle den Gärschrank mit Butter auf 26 bis 27 °C [Q7]. Wärme ersetzt keine Zeit.
+    - id: oelig
+      text: >-
+        Die Croissants liegen im Fett und haben keine Blätter. Das Frühstück beginnt ohne sie.
+      ende: schlecht
+      lehre: >-
+        Je nach Quelle schmilzt Butter zwischen 32 und 38 °C [Q2, Q7]. Darum darf die Gare nie so warm werden.
+    - id: probe
+      text: >-
+        Das Probestück ist innen klebrig. Die anderen garen weiter und sind um 7.10 Uhr reif. Sie werden erst kurz nach Beginn des Frühstücks serviert.
+      ende: teilweise
+      lehre: >-
+        Eine Probe zeigt mehr als jede Vermutung. Das Rütteln am Blech hätte dir dasselbe ohne Verlust gesagt.
+    - id: klebrig
+      text: >-
+        Aussen sind die Croissants braun, innen dicht und klebrig. Du kannst sie nicht servieren.
+      ende: schlecht
+      lehre: >-
+        Zu wenig Gare ist laut Jimmy Griffin der häufigste Fehler [Q7]. Im Ofen lässt sie sich nicht nachholen.
+  quellen: [Q2, Q7, Q19]
+- id: plunder-am-markt
+  stufe: 3
+  lernziel: croissant-herstellen
+  titel: >-
+    Plunder am Wochenmarkt
+  szenen:
+    - id: start
+      text: >-
+        Samstag, 8.30 Uhr, Bäckerei in Chur. 48 Plunder mit Crème pâtissière sind gebacken, der Teig unter der Creme ist gar, die Creme erreichte über 70 °C im Kern. Sie sind ausgekühlt. Dein Marktstand hat von 9 bis 12.30 Uhr offen und keine Kühlung. Euer Hygienekonzept erlaubt höchstens 3 Stunden ohne Kühlung (angenommenes Beispiel). Wie planst du?
+      wahl:
+        - text: >-
+            In kleinen Mengen liefern, der Rest bleibt im Betrieb gekühlt
+          weiter: klein
+        - text: >-
+            Alle Plunder um 9 Uhr an den Stand bringen
+          weiter: alle
+    - id: klein
+      text: >-
+        Um 12.30 Uhr sind im Betrieb noch 10 Plunder übrig. Sie waren durchgehend gekühlt. Was machst du damit?
+      wahl:
+        - text: >-
+            Heute im Laden verkaufen und den Rest am Abend entsorgen
+          weiter: gut
+        - text: >-
+            Kühl lagern und morgen kurz aufbacken
+          weiter: vortag
+    - id: alle
+      text: >-
+        Um 12.30 Uhr liegen noch 14 Plunder am Stand. Seit 9 Uhr waren sie ungekühlt. Sie sehen gut aus. Was machst du?
+      wahl:
+        - text: >-
+            Entsorgen und die Menge für die nächste Planung notieren
+          weiter: entsorgt
+        - text: >-
+            In den Kühlschrank stellen und am Abend als Dessert geben
+          weiter: abend
+    - id: gut
+      text: >-
+        Bis zum Abend sind acht Plunder verkauft, zwei entsorgst du. Die Zahlen stehen im Protokoll. Nächste Woche bäckst du etwas weniger.
+      ende: gut
+      lehre: >-
+        Plunder mit Creme ist ein Tagesprodukt [Q10]. Graubünden verlangt für Cremefüllungen kühle Lagerung oder eine zeitlich beschränkte Abgabe [Q17].
+    - id: vortag
+      text: >-
+        Am Sonntag gehen die aufgebackenen Plunder an Gäste. Die Creme ist vom Vortag. Du hast die Regel für Tagesprodukte verletzt.
+      ende: schlecht
+      lehre: >-
+        Aufbacken macht aus einem Tagesprodukt kein frisches Gebäck. Plunder mit Creme wird am Herstellungstag verbraucht [Q10].
+    - id: entsorgt
+      text: >-
+        Du verlierst 14 Stück, aber kein Gast bekommt zu lange ungekühlte Creme. Für den nächsten Markt planst du kleinere Lieferungen.
+      ende: teilweise
+      lehre: >-
+        Dreieinhalb Stunden sind mehr, als euer Konzept erlaubt. Der Entscheid war richtig. Besser ist es, den Vorrat gekühlt zu lassen und nachzuliefern.
+    - id: abend
+      text: >-
+        Am Abend werden die Plunder serviert. Niemand sieht ihnen die lange Zeit ohne Kühlung an.
+      ende: schlecht
+      lehre: >-
+        Kühlen macht die Zeit in der Wärme nicht ungeschehen. Graubünden verlangt kühle Lagerung oder eine zeitlich beschränkte Abgabe [Q17]. Die Frist aus dem Hygienekonzept gilt.
+  quellen: [Q10, Q17]

@@ -1,0 +1,727 @@
+- id: geriebener-teig-ueben
+  stufe: 1
+  lernziel: geriebenen-teig-herstellen
+  titel: >-
+    Geriebener Teig, einmal grob und einmal fein
+  ziel: >-
+    Du reibst die Butter einmal grob und einmal fein ein. Nach dem Backen erkennst du, wie die Grösse der Butterstücke den Boden verändert.
+  rezept: geriebener-teig
+  mise_en_place:
+    - >-
+      Alle Zutaten der Übungsmenge in Gramm abwägen und in zwei gleiche Hälften teilen
+    - >-
+      Butter würfeln und mit dem Wasser kalt stellen
+    - >-
+      Zwei Bleche von 24 cm Ø und Backpapier bereitlegen
+    - >-
+      Backpapier, Backgewicht und eine Metallschüssel für das heisse Gewicht bereitstellen, denn hier bäckst du ohne Füllung
+    - >-
+      Allergene beachten, der Teig enthält Gluten und Milch
+    - >-
+      Trockene Handschuhe und Gitter bereitlegen
+  zeitplan:
+    - taetigkeit: >-
+        Bereitstellen, abwägen und Butter kühlen
+      minuten: 20
+    - taetigkeit: >-
+        Erste Hälfte grob reiben, bis zur Grösse von Erbsen, und zusammenfügen
+      minuten: 8
+    - taetigkeit: >-
+        Zweite Hälfte fein reiben wie Sand und zusammenfügen
+      minuten: 10
+    - taetigkeit: >-
+        Beide auswallen und ins Blech legen
+      minuten: 15
+    - taetigkeit: >-
+        Im Blech kühlen, Ofen vorheizen
+      minuten: 30
+    - taetigkeit: >-
+        Mit Papier und Gewicht backen, danach ohne Gewicht fertig backen
+      minuten: 25
+    - taetigkeit: >-
+        Auskühlen lassen
+      minuten: 20
+    - taetigkeit: >-
+        Aufbrechen, vergleichen und notieren
+      minuten: 10
+    - taetigkeit: >-
+        Aufräumen und reinigen
+      minuten: 15
+  checkliste:
+    - >-
+      Ich reibe mit den Fingerspitzen, nicht mit der Handfläche.
+    - >-
+      Ich höre auf, sobald kein trockenes Mehl mehr zu sehen ist.
+    - >-
+      Ich wäge für beide Böden gleich viel Teig ab.
+    - >-
+      Ich lege den Teig ohne Zug ein und beschrifte beide Bleche.
+    - >-
+      Ich steche den Boden ein, bevor Papier und Gewicht daraufkommen.
+    - >-
+      Ich hebe das heisse Gewicht mit trockenen Handschuhen in die Metallschüssel.
+    - >-
+      Ich probiere keinen rohen Teig, denn rohes Mehl ist nicht keimfrei [Q26].
+  kriterien:
+    - >-
+      Der rohe Teig hält zusammen und ist nicht glatt oder elastisch.
+    - >-
+      Im grob geriebenen Teig sind kleine Butterflecken sichtbar.
+    - >-
+      Beide Böden sind auch in der Mitte goldgelb und trocken.
+    - >-
+      Ich habe die Bruchkanten verglichen und den Unterschied notiert.
+    - >-
+      Ich kann erklären, warum keiner der Teige geknetet wurde.
+  quellen: [Q26]
+- id: zwei-methoden-vergleichen
+  stufe: 1
+  lernziel: teig-mischen
+  titel: >-
+    Sandmethode und Creme-Methode vergleichen
+  ziel: >-
+    Du stellst Mürbeteig mit der Sandmethode und Zuckerteig mit der Creme-Methode her. Du vergleichst Teig, Farbe und Bruch.
+  rezepte: [muerbeteig, zuckerteig-mandeln]
+  mise_en_place:
+    - >-
+      Von beiden Rezepten die Übungsmenge abwägen. Überzählige Platten nach dem Kühlen für die Aufgabe «Boden blind backen» verwenden
+    - >-
+      Butter für den Mürbeteig kalt stellen, Butter für den Zuckerteig auf 18 bis 20 °C bringen [Q2]
+    - >-
+      Eier erst kurz vor Gebrauch aus dem Kühlschrank nehmen, höchstens 5 °C gelagert [Q10]
+    - >-
+      Allergene beachten: Gluten, Milch, Eier und Mandeln
+    - >-
+      Backpapier, Lineal und Etiketten bereitlegen
+  zeitplan:
+    - taetigkeit: >-
+        Bereitstellen und abwägen
+      minuten: 25
+    - taetigkeit: >-
+        Mürbeteig mit der Sandmethode mischen
+      minuten: 10
+    - taetigkeit: >-
+        Zuckerteig mit der Creme-Methode mischen
+      minuten: 15
+    - taetigkeit: >-
+        Beide zwischen Papier flach rollen
+      minuten: 10
+    - taetigkeit: >-
+        Kühlen
+      minuten: 60
+    - taetigkeit: >-
+        Auf 3 mm ausrollen und je zehn gleiche Guetzli ausstechen
+      minuten: 20
+    - taetigkeit: >-
+        Nochmals kühlen, Ofen vorheizen
+      minuten: 30
+    - taetigkeit: >-
+        Backen und Farbe laufend prüfen
+      minuten: 15
+    - taetigkeit: >-
+        Auskühlen lassen
+      minuten: 15
+    - taetigkeit: >-
+        Vergleichen und notieren
+      minuten: 10
+    - taetigkeit: >-
+        Aufräumen und reinigen
+      minuten: 20
+  checkliste:
+    - >-
+      Ich messe die Temperatur der Butter für beide Methoden.
+    - >-
+      Ich gebe das Ei zur Butter in etwa 5 Portionen.
+    - >-
+      Ich stoppe die Maschine, bevor ich Teig vom Rand löse.
+    - >-
+      Ich backe beide Sorten auf demselben Blech, damit der Vergleich fair ist.
+    - >-
+      Ich fasse das heisse Blech nur mit trockenen Handschuhen an.
+    - >-
+      Ich probiere keinen rohen Teig, denn rohes Mehl ist nicht keimfrei [Q26].
+    - >-
+      Ich kühle den Teig zugedeckt.
+  kriterien:
+    - >-
+      Der Mürbeteig war nach dem Mischen krümelig bis fest, der Zuckerteig weich und glatt.
+    - >-
+      Beide Teige sind 3 mm dick, an drei Stellen gemessen.
+    - >-
+      Ich habe notiert, welche Sorte schneller braun wurde.
+    - >-
+      Ich habe beide gebrochen und kann den Unterschied beschreiben.
+    - >-
+      Ich kann erklären, wie jede Methode den Kleber klein hält.
+  quellen: [Q2, Q10, Q26]
+- id: boden-blind-backen
+  stufe: 1
+  lernziel: blind-backen
+  titel: >-
+    Törtchenböden auslegen und blind backen
+  ziel: >-
+    Du legst Böden ohne Zug aus und bäckst sie blind. Ein Boden ohne Gewicht zeigt dir, was das Gewicht bewirkt.
+  rezept: muerbeteig
+  mise_en_place:
+    - >-
+      Mürbeteig nach Rezept herstellen und mindestens 60 min kühlen oder eine gekühlte Platte verwenden
+    - >-
+      Sieben Ringe von 8 cm Ø dünn mit Butter ausstreichen und auf ein Blech mit Backpapier stellen
+    - >-
+      Papierstücke, Backgewicht und eine Metallschüssel bereitstellen
+    - >-
+      Allergene beachten: Gluten, Eier und Milch
+    - >-
+      Trockene Handschuhe und Gitter bereitlegen
+  zeitplan:
+    - taetigkeit: >-
+        Bereitstellen, Ringe ausstreichen
+      minuten: 15
+    - taetigkeit: >-
+        Teig auf 3 mm ausrollen und Scheiben ausstechen
+      minuten: 15
+    - taetigkeit: >-
+        Auslegen, in die Ecke drücken und einstechen
+      minuten: 20
+    - taetigkeit: >-
+        Kühlen, Ofen vorheizen, Rand bündig schneiden
+      minuten: 30
+    - taetigkeit: >-
+        Sechs Böden mit Gewicht, einen ohne Gewicht backen
+      minuten: 8
+    - taetigkeit: >-
+        Gewicht entfernen und fertig backen, laufend prüfen
+      minuten: 7
+    - taetigkeit: >-
+        Auskühlen und ausformen
+      minuten: 25
+    - taetigkeit: >-
+        Beurteilen und notieren
+      minuten: 10
+    - taetigkeit: >-
+        Aufräumen und reinigen
+      minuten: 15
+  checkliste:
+    - >-
+      Ich lasse den Teig in die Form sinken und ziehe nicht daran.
+    - >-
+      Die Ringe bleiben gekühlt, bis der Ofen heiss ist.
+    - >-
+      Das Gewicht reicht bis an den Rand.
+    - >-
+      Ich hebe das Gewicht mit trockenen Handschuhen in die Metallschüssel und lasse es dort auskühlen.
+    - >-
+      Ich entscheide nach der Farbe, nicht nur nach der Uhr.
+    - >-
+      Ich probiere keinen rohen Teig, denn rohes Mehl ist nicht keimfrei [Q26].
+  kriterien:
+    - >-
+      Mindestens fünf der sechs Böden mit Gewicht sind flach.
+    - >-
+      Die Ränder stehen und sind überall fast gleich hoch.
+    - >-
+      Die Mitte ist goldgelb und sieht trocken aus.
+    - >-
+      Ich habe den Boden ohne Gewicht mit den anderen verglichen und den Unterschied notiert.
+    - >-
+      Die Böden sind erst kalt aus dem Ring gelöst worden und ganz geblieben.
+  quellen: [Q26]
+- id: blaetterteig-ueben
+  stufe: 2
+  lernziel: blaetterteig-tourieren
+  titel: >-
+    Blätterteig mit Butter innen tourieren
+  ziel: >-
+    Du schlägst die Butter innen ein und legst vier einfache Touren. Nach zwei Touren bäckst du eine kleine Probe und siehst, was weitere Schichten bewirken.
+  rezept: blaetterteig-deutsch
+  mise_en_place:
+    - >-
+      Alle Zutaten der Übungsmenge in Gramm abwägen
+    - >-
+      Tourierbutter kalt stellen, Papier zum Klopfen bereitlegen
+    - >-
+      Einstechthermometer, Lineal, Mehlbesen und scharfes Messer bereitlegen
+    - >-
+      Allergene beachten: Gluten und Milch
+    - >-
+      Notizblatt für Touren, Uhrzeiten und Temperaturen vorbereiten
+    - >-
+      Trockene Handschuhe bereitlegen
+  zeitplan:
+    - taetigkeit: >-
+        Bereitstellen und abwägen
+      minuten: 15
+    - taetigkeit: >-
+        Teig kneten und flach drücken
+      minuten: 10
+    - taetigkeit: >-
+        Teig kühlen
+      minuten: 60
+    - taetigkeit: >-
+        Butterplatte formen und einschlagen
+      minuten: 20
+    - taetigkeit: >-
+        Erste Tour geben
+      minuten: 10
+    - taetigkeit: >-
+        Kühlen
+      minuten: 30
+    - taetigkeit: >-
+        Zweite Tour geben, ein Stück von rund 60 g für die Probe abschneiden
+      minuten: 12
+    - taetigkeit: >-
+        Kühlen
+      minuten: 30
+    - taetigkeit: >-
+        Dritte Tour geben
+      minuten: 10
+    - taetigkeit: >-
+        Kühlen
+      minuten: 30
+    - taetigkeit: >-
+        Vierte Tour geben
+      minuten: 10
+    - taetigkeit: >-
+        Kühlen
+      minuten: 60
+    - taetigkeit: >-
+        Teig und Probe auf 2.5 mm ausrollen, schneiden, beschriften
+      minuten: 20
+    - taetigkeit: >-
+        Kühl stellen, Ofen vorheizen
+      minuten: 30
+    - taetigkeit: >-
+        Backen
+      minuten: 15
+    - taetigkeit: >-
+        Auskühlen, aufschneiden und vergleichen
+      minuten: 25
+    - taetigkeit: >-
+        Aufräumen und reinigen
+      minuten: 20
+  checkliste:
+    - >-
+      Ich messe Butter und Teig vor dem Einschlagen und prüfe beide mit dem Finger.
+    - >-
+      Ich rolle mit leichtem Druck und halte die Ecken rechtwinklig.
+    - >-
+      Ich bürste das Streumehl vor jedem Falten ab.
+    - >-
+      Ich markiere jede Tour mit Fingermulden und notiere die Uhrzeit.
+    - >-
+      Ich drehe den Teig vor jeder Tour um 90°.
+    - >-
+      Ich halte beim Öffnen des Ofens Abstand, denn heisser Dampf tritt aus.
+    - >-
+      An der Ausrollmaschine arbeite ich nur mit Schutzgitter.
+    - >-
+      Ich probiere keinen rohen Teig, denn rohes Mehl ist nicht keimfrei [Q26].
+  kriterien:
+    - >-
+      An der rohen Schnittkante sind feine gelbe und weisse Linien sichtbar.
+    - >-
+      Beim Rollen ist keine Butter ausgetreten, oder ich habe notiert, wann und warum.
+    - >-
+      Die Stücke sind gerade aufgegangen und auch an den Seiten goldbraun.
+    - >-
+      Ich habe Höhe und Blätter der Probe mit dem fertigen Teig verglichen.
+    - >-
+      Ich kann die Zahl der Fettschichten nach zwei und nach vier Touren berechnen.
+  quellen: [Q26]
+- id: hefeteig-ueben
+  stufe: 2
+  lernziel: hefeteig-fuehren
+  titel: >-
+    Süsser Hefeteig mit Fenstertest und Fingerprobe
+  ziel: >-
+    Du knetest bis zum Fenstertest, beurteilst die Gare mit dem Finger und misst die Kerntemperatur. Ein zu früh gebackenes Stück dient dir als Vergleich.
+  rezept: suesser-hefeteig
+  mise_en_place:
+    - >-
+      Alle Zutaten der Übungsmenge in Gramm abwägen, Milch, Ei und Butter kalt halten
+    - >-
+      Eier höchstens 5 °C, Vollei aus der Packung höchstens 4 °C [Q10]
+    - >-
+      Einstechthermometer reinigen
+    - >-
+      Gärschrank auf 26 bis 27 °C stellen
+    - >-
+      Allergene beachten: Gluten, Eier und Milch
+    - >-
+      Notizblatt für Uhrzeit und Teigtemperatur vorbereiten
+  zeitplan:
+    - taetigkeit: >-
+        Bereitstellen und abwägen
+      minuten: 15
+    - taetigkeit: >-
+        Mischen, kneten, Butter zugeben und Fenstertest machen
+      minuten: 20
+    - taetigkeit: >-
+        Stockgare, zugedeckt
+      minuten: 60
+    - taetigkeit: >-
+        Stücke abwägen und rund formen
+      minuten: 15
+    - taetigkeit: >-
+        Stückgare, nach 20 min ein Stück für den Vergleich backen
+      minuten: 70
+    - taetigkeit: >-
+        Bestreichen und backen
+      minuten: 15
+    - taetigkeit: >-
+        Auskühlen lassen
+      minuten: 25
+    - taetigkeit: >-
+        Aufschneiden, vergleichen und notieren
+      minuten: 10
+    - taetigkeit: >-
+        Aufräumen und reinigen
+      minuten: 20
+  checkliste:
+    - >-
+      Ich schalte die Maschine aus, bevor ich Teig für den Fenstertest nehme.
+    - >-
+      Ich messe die Teigtemperatur mehrmals beim Kneten.
+    - >-
+      Ich notiere die Zeit ab dem Mischen. Alle warmen Phasen zusammen bleiben unter 3 Stunden (eigene Festlegung).
+    - >-
+      Ich heize den Ofen so vor, dass reife Stücke nicht warten.
+    - >-
+      Ich mache die Fingerprobe an mehreren Stücken.
+    - >-
+      Ich trage trockene Handschuhe, wenn ich das heisse Blech herausnehme und messe.
+    - >-
+      Ich probiere keinen rohen Teig, denn rohes Mehl ist nicht keimfrei [Q26].
+  kriterien:
+    - >-
+      Beim Fenstertest entsteht ein dünner Film ohne Riss [Q20].
+    - >-
+      Der Teig hatte nach dem Kneten 24 bis 26 °C, oder ich habe die Abweichung notiert.
+    - >-
+      Vor dem Backen schloss sich die Fingerdelle nur langsam [Q27].
+    - >-
+      Der Kern der Brötchen erreichte 92 °C (eigene Festlegung).
+    - >-
+      Ich habe das früh gebackene Stück mit den anderen verglichen und den Unterschied in der Krume beschrieben.
+  quellen: [Q10, Q20, Q26, Q27]
+- id: strudelteig-ueben
+  stufe: 2
+  lernziel: strudelteig-ziehen
+  titel: >-
+    Strudelteig hauchdünn ausziehen
+  ziel: >-
+    Du ziehst ein Teigstück nach kurzer und eines nach voller Ruhezeit aus. So spürst du, was die Ruhe mit dem Kleber macht.
+  rezept: strudelteig
+  mise_en_place:
+    - >-
+      Alle Zutaten der Übungsmenge in Gramm abwägen
+    - >-
+      Grosses Tuch auslegen, Streumehl bereitstellen
+    - >-
+      Schmuck ablegen und Hände waschen, auch die Handrücken
+    - >-
+      500 g Äpfel in dünne Scheiben schneiden, 25 g Butter zum Bestreichen und 20 g geröstete Brösel bereitstellen, wie im Rezept
+    - >-
+      Ofen rechtzeitig vorheizen
+    - >-
+      Allergene beachten: Gluten, Eier und Milch
+  zeitplan:
+    - taetigkeit: >-
+        Bereitstellen, abwägen und Äpfel schneiden
+      minuten: 25
+    - taetigkeit: >-
+        Mischen und kneten
+      minuten: 12
+    - taetigkeit: >-
+        Zu zwei Kugeln formen, unter einer Schüssel ruhen lassen
+      minuten: 5
+    - taetigkeit: >-
+        Erste Kugel nach kurzer Ruhe ausziehen und Verhalten notieren
+      minuten: 10
+    - taetigkeit: >-
+        Zweite Kugel fertig ruhen lassen
+      minuten: 15
+    - taetigkeit: >-
+        Zweite Kugel ausrollen und ausziehen
+      minuten: 15
+    - taetigkeit: >-
+        Mit Butter bestreichen, Brösel und Äpfel verteilen, einrollen
+      minuten: 8
+    - taetigkeit: >-
+        Backen, ab 25 min prüfen, bis der Strudel goldbraun ist
+      minuten: 35
+    - taetigkeit: >-
+        Abkühlen lassen, denn die Füllung ist sehr heiss, dann schneiden und beurteilen
+      minuten: 20
+    - taetigkeit: >-
+        Aufräumen und reinigen
+      minuten: 15
+  checkliste:
+    - >-
+      Ich knete, bis der Teig weich und elastisch ist.
+    - >-
+      Ich decke jede Kugel zu, damit sie nicht antrocknet.
+    - >-
+      Ich ziehe mit dem Handrücken von der Mitte nach aussen.
+    - >-
+      Ich lasse Löcher in Ruhe und ziehe an einer anderen Stelle weiter.
+    - >-
+      Ich schneide dicke Ränder ab und backe sie mit dem ersten Teigstück als Streifen, statt sie wegzuwerfen.
+    - >-
+      Ich schiebe das heisse Blech nur mit trockenen Handschuhen.
+    - >-
+      Ich probiere keinen rohen Teig, denn rohes Mehl ist nicht keimfrei [Q26].
+  kriterien:
+    - >-
+      Durch den zweiten Teig lässt sich eine Zeitung lesen [Q19].
+    - >-
+      Der zweite Teig, rund 275 g, misst etwa 75 × 100 cm.
+    - >-
+      Ich habe notiert, wie sich die beiden Kugeln beim Ziehen unterscheiden.
+    - >-
+      Im Anschnitt sind mehrere dünne, getrennte Lagen sichtbar.
+    - >-
+      Der Teig ist knusprig und auch in der Mitte nicht roh.
+  quellen: [Q19, Q26]
+- id: croissant-ueben
+  stufe: 3
+  lernziel: croissant-herstellen
+  titel: >-
+    Croissants in zwei Tagen
+  ziel: >-
+    Du führst einen Croissantteig über zwei Tage. Du misst jede Temperatur und entscheidest bei der Gare nach dem Bild.
+  rezept: croissantteig
+  mise_en_place:
+    - >-
+      Alle Zutaten der Übungsmenge in Gramm abwägen, Wasser und Milch kalt
+    - >-
+      Eiweissgehalt des Mehls auf der Packung prüfen, Ziel rund 12 % [Q7]
+    - >-
+      Protokoll vorbereiten für Teig, Butter, Raum, Gärschrank und Uhrzeiten
+    - >-
+      Gärschrank mit einem eigenen Thermometer prüfen
+    - >-
+      Allergene beachten: Gluten, Milch und Eier
+    - >-
+      Trockene Handschuhe und Gitter bereitlegen
+  zeitplan:
+    - taetigkeit: >-
+        Tag 1: Bereitstellen und kneten
+      minuten: 25
+    - taetigkeit: >-
+        Flach drücken, einpacken, kühlen bei 2 bis 4 °C
+      minuten: 720
+    - taetigkeit: >-
+        Tag 2: Butterplatte formen und einschlagen
+      minuten: 20
+    - taetigkeit: >-
+        Doppelte Tour geben
+      minuten: 10
+    - taetigkeit: >-
+        Kühlen
+      minuten: 30
+    - taetigkeit: >-
+        Einfache Tour geben
+      minuten: 10
+    - taetigkeit: >-
+        Kühlen
+      minuten: 30
+    - taetigkeit: >-
+        Teig halbieren, eine Hälfte kühlen, ausrollen, schneiden und aufrollen
+      minuten: 35
+    - taetigkeit: >-
+        Garen, ab 120 min prüfen
+      minuten: 150
+    - taetigkeit: >-
+        Bestreichen und backen
+      minuten: 15
+    - taetigkeit: >-
+        Auskühlen und durchschneiden
+      minuten: 25
+    - taetigkeit: >-
+        Aufräumen und reinigen
+      minuten: 25
+  checkliste:
+    - >-
+      Ich messe den Teig nach dem Kneten und kühle ihn sofort flach.
+    - >-
+      Ich schlage erst ein, wenn Butter und Teig gleich fest sind.
+    - >-
+      Ich kühle zwischen den Touren und höre bei weicher Butter auf.
+    - >-
+      Der Gärschrank bleibt bei 26 bis 27 °C [Q7].
+    - >-
+      Ich rüttle am Blech und beurteile die Kante, bevor ich backe.
+    - >-
+      Ich bestreiche nur die Oberfläche, nicht die Schnittkanten [Q19].
+    - >-
+      Ich öffne den Ofen zuerst einen Spalt, denn heisser Dampf tritt aus.
+    - >-
+      Ich probiere keinen rohen Teig, denn rohes Mehl ist nicht keimfrei [Q26].
+  kriterien:
+    - >-
+      Der Teig hatte nach dem Kneten 22 bis 24 °C, oder die Abweichung steht im Protokoll.
+    - >-
+      Nach der Gare lag kein Fett auf dem Blech.
+    - >-
+      Die Croissants wackelten vor dem Backen, und die Schichten waren sichtbar.
+    - >-
+      Aussen sind sie rundum goldbraun, auch an den Seiten.
+    - >-
+      Im Anschnitt sehe ich offene Waben und keinen dichten Streifen unten. Sonst habe ich die Ursache notiert.
+  quellen: [Q7, Q19, Q26]
+- id: knetwaerme-messen
+  stufe: 3
+  lernziel: teig-berechnen
+  titel: >-
+    Knetwärme messen und Wasser berechnen
+  ziel: >-
+    Du bestimmst die Knetwärme deiner Maschine und berechnest damit die Wassertemperatur für den nächsten Teig.
+  mise_en_place:
+    - >-
+      Zweimal 1000 g Weissmehl, zweimal 600 g Wasser, zweimal 20 g Salz und zweimal 10 g Frischhefe abwägen (eigene Festlegung, einfacher Brotteig)
+    - >-
+      Einstechthermometer, Uhr und Taschenrechner bereitlegen
+    - >-
+      Formel notieren: Wasser = 3 mal Ziel minus Raum minus Mehl minus Knetwärme [Q22]
+    - >-
+      Allergen beachten, der Teig enthält Gluten
+    - >-
+      Platz im Kühlschrank freimachen
+  zeitplan:
+    - taetigkeit: >-
+        Abwägen, Raum, Mehl und Wasser messen
+      minuten: 15
+    - taetigkeit: >-
+        Ersten Teig kneten und die Knetzeit notieren
+      minuten: 10
+    - taetigkeit: >-
+        Teigtemperatur messen, Knetwärme berechnen
+      minuten: 5
+    - taetigkeit: >-
+        Wassertemperatur für 24 °C berechnen und Wasser richten
+      minuten: 10
+    - taetigkeit: >-
+        Zweiten Teig gleich lange kneten und messen
+      minuten: 12
+    - taetigkeit: >-
+        Beide Teige zugedeckt gehen lassen und vergleichen
+      minuten: 60
+    - taetigkeit: >-
+        Teige formen und nochmals gehen lassen, Ofen vorheizen
+      minuten: 45
+    - taetigkeit: >-
+        Zu Brot backen, bis der Kern 95 °C erreicht
+      minuten: 40
+    - taetigkeit: >-
+        Auswerten und Werte neben der Maschine notieren
+      minuten: 10
+    - taetigkeit: >-
+        Aufräumen und reinigen
+      minuten: 15
+  checkliste:
+    - >-
+      Ich messe Raum, Mehl und Wasser unmittelbar vor dem Kneten.
+    - >-
+      Ich verändere beim zweiten Teig nur die Wassertemperatur.
+    - >-
+      Ich knete beide Teige gleich lange und auf derselben Stufe.
+    - >-
+      Ich schalte die Maschine aus, bevor ich messe.
+    - >-
+      Ich verwende kein Wasser über 37 °C [Q19].
+    - >-
+      Ich trage trockene Handschuhe beim Backen.
+    - >-
+      Ich probiere keinen rohen Teig, denn rohes Mehl ist nicht keimfrei [Q26].
+  kriterien:
+    - >-
+      Alle Messwerte stehen mit Uhrzeit auf dem Blatt.
+    - >-
+      Die Knetwärme ist mit der Formel nachvollziehbar berechnet.
+    - >-
+      Der zweite Teig liegt näher bei 24 °C als der erste, oder ich habe eine Erklärung notiert.
+    - >-
+      Ich habe Maschine, Teigmenge und Knetzeit zum Wert dazugeschrieben.
+    - >-
+      Der Kern des Brots erreichte 95 °C, der Wert stammt von Schweizer Brot [Q27].
+  quellen: [Q19, Q22, Q26, Q27]
+- id: rezeptur-pruefen
+  stufe: 3
+  lernziel: rezeptur-beurteilen
+  titel: >-
+    Eine Rezeptur prüfen und verbessern
+  ziel: >-
+    Du rechnest ein fremdes Rezept in Bäckerprozente um, sagst das Ergebnis voraus und backst zwei Proben, die sich nur in einem Punkt unterscheiden.
+  rezept: muerbeteig
+  mise_en_place:
+    - >-
+      Für Probe A abwägen: 250 g Mehl, 200 g Butter, 50 g Puderzucker, 50 g Ei und 2.5 g Salz
+    - >-
+      Für Probe B abwägen: gleich wie A, aber nur 125 g Butter
+    - >-
+      Prüfraster aus der Lektion «Vorteige und eigene Rezepturen» bereitlegen
+    - >-
+      Eier höchstens 5 °C gelagert [Q10]
+    - >-
+      Allergene beachten: Gluten, Milch und Eier
+    - >-
+      Neutrale Teller und verdeckte Etiketten für die Degustation vorbereiten
+  zeitplan:
+    - taetigkeit: >-
+        Prozente berechnen, mit dem Raster vergleichen und Erwartung aufschreiben
+      minuten: 20
+    - taetigkeit: >-
+        Abwägen und bereitstellen
+      minuten: 15
+    - taetigkeit: >-
+        Beide Teige mit der Sandmethode mischen
+      minuten: 20
+    - taetigkeit: >-
+        Flach drücken und kühlen
+      minuten: 60
+    - taetigkeit: >-
+        Auf 3 mm ausrollen und gleiche Formen ausstechen
+      minuten: 20
+    - taetigkeit: >-
+        Kühlen, Ofen vorheizen
+      minuten: 30
+    - taetigkeit: >-
+        Beide auf demselben Blech backen
+      minuten: 15
+    - taetigkeit: >-
+        Auskühlen lassen
+      minuten: 15
+    - taetigkeit: >-
+        Ohne Namen kosten lassen, Ergebnis notieren
+      minuten: 15
+    - taetigkeit: >-
+        Aufräumen und reinigen
+      minuten: 15
+  checkliste:
+    - >-
+      Ich schreibe meine Erwartung auf, bevor ich backe.
+    - >-
+      Ich ändere nur die Butter, alles andere bleibt gleich.
+    - >-
+      Ich beschrifte Teige und Blech eindeutig.
+    - >-
+      Ich backe beide Proben gleichzeitig und gleich dick.
+    - >-
+      Ich nehme das heisse Blech mit trockenen Handschuhen heraus.
+    - >-
+      Ich koste nur Durchgebackenes und keinen rohen Teig [Q26].
+    - >-
+      Ich frage vor der Degustation nach Allergien.
+  kriterien:
+    - >-
+      Die Prozente stimmen: Probe A hat 80 % Butter, Probe B 50 %, beide 20 % Zucker.
+    - >-
+      Ich habe erkannt, dass die Butter von A und der Zucker beider Proben ausserhalb der Spannen liegen.
+    - >-
+      Ich habe Ausrollen, Farbe und Bruch beider Proben notiert.
+    - >-
+      Mindestens zwei Personen haben gekostet, ohne die Proben zu kennen.
+    - >-
+      Ich nenne eine einzige nächste Änderung und begründe sie.
+  quellen: [Q10, Q26]

@@ -3,6 +3,7 @@ titel: Sandmethode und Creme-Methode
 stufe: 1
 art: technik
 lernziele: [teig-mischen, kleber-steuern]
+regler: [butter-creme-methode]
 quellen: [Q2, Q7, Q19, Q20, Q23, Q31]
 ---
 ## Merksatz

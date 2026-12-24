@@ -1,0 +1,1384 @@
+- id: teig-zu-viel-wasser
+  stufe: 1
+  lernziel: teigzutaten-erklaeren
+  frage: >-
+    Beim Mürbeteig ist dir viel zu viel Flüssigkeit in die Schüssel geraten. Du mischst weiter, bis alles glatt ist. Wie wird der Boden?
+  antworten:
+    - text: >-
+        Eher zäh, weil Wasser und Bewegung Kleber bilden
+      richtig: ja
+      begruendung: >-
+        Kleber entsteht erst, wenn Mehl nass wird und du es bewegst [Q2]. Mehr von beidem macht den Boden zäher.
+    - text: >-
+        Besonders mürb, weil Wasser das Mehl weich macht
+      richtig: nein
+      begruendung: >-
+        Wasser macht Kleber erst möglich [Q2]. Zart machen Butter und Zucker.
+    - text: >-
+        Unverändert, weil das Wasser im Ofen ganz verdampft
+      richtig: nein
+      begruendung: >-
+        Der Kleber ist schon beim Mischen entstanden. Er verschwindet im Ofen nicht mehr.
+  quellen: [Q2]
+- id: teig-mehr-zucker
+  stufe: 1
+  lernziel: teigzutaten-erklaeren
+  frage: >-
+    Du nimmst für Törtchenböden deutlich mehr Zucker als sonst und bäckst wie gewohnt. Worauf achtest du?
+  antworten:
+    - text: >-
+        Die Böden werden schneller dunkel und brechen leichter
+      richtig: ja
+      begruendung: >-
+        Zucker fördert die Bräunung und bremst den Kleber [Q2, Q20, Q31]. Prüfe die Farbe früher.
+    - text: >-
+        Die Böden bleiben heller und brauchen mehr Zeit
+      richtig: nein
+      begruendung: >-
+        Umgekehrt: Zucker fördert die Bräunung [Q20].
+    - text: >-
+        Die Böden werden elastisch und ziehen sich stark zusammen
+      richtig: nein
+      begruendung: >-
+        Dafür sorgt Kleber. Zucker bremst ihn [Q2, Q31].
+  quellen: [Q2, Q20, Q31]
+- id: teig-typenzahl
+  stufe: 1
+  lernziel: teigzutaten-erklaeren
+  frage: >-
+    Auf dem einen Mehlsack steht Typ 400, auf dem anderen Typ 1100. Was sagt dir die höhere Zahl?
+  antworten:
+    - text: >-
+        Das Mehl enthält mehr Mineralstoffe und ist dunkler
+      richtig: ja
+      begruendung: >-
+        Die Typenzahl nennt den Gehalt an Mineralstoffen [Q27]. Mehr Schale gibt ein dunkleres Mehl.
+    - text: >-
+        Das Mehl bildet mehr Kleber und passt besser zu Hefeteig
+      richtig: nein
+      begruendung: >-
+        Über den Kleber sagt die Typenzahl nichts. Lies den Eiweissgehalt auf der Packung.
+    - text: >-
+        Das Mehl ist feiner gemahlen und nimmt weniger Wasser auf
+      richtig: nein
+      begruendung: >-
+        Die Zahl beschreibt weder die Feinheit noch die Wasseraufnahme.
+  quellen: [Q27]
+- id: teig-warme-butter
+  stufe: 1
+  lernziel: teigzutaten-erklaeren
+  frage: >-
+    In der heissen Küche wird die Butter beim Reiben weich. Was passiert im geriebenen Teig?
+  antworten:
+    - text: >-
+        Sie verschmiert, statt in Stücken zwischen dem Mehl zu liegen
+      richtig: ja
+      begruendung: >-
+        Kalte Stücke schmelzen erst im Ofen und lassen feine Blätter zurück. Kühle alles und arbeite dann weiter.
+    - text: >-
+        Sie bildet mit dem Mehl sofort Kleber und macht den Teig zäh
+      richtig: nein
+      begruendung: >-
+        Kleber entsteht aus Mehl, Wasser und Bewegung [Q2], nicht aus Butter.
+    - text: >-
+        Sie verteilt sich besser, und der Boden wird stärker blättrig
+      richtig: nein
+      begruendung: >-
+        Fein verteiltes Fett macht mürb und sandig. Blättrig machen grobe Stücke [Q20].
+  quellen: [Q2, Q20]
+- id: kleber-teig-federt
+  stufe: 1
+  lernziel: kleber-steuern
+  frage: >-
+    Du rollst einen Mürbeteig aus. Er zieht sich immer wieder zusammen. Was hilft?
+  antworten:
+    - text: >-
+        Zudecken, kühl stellen und später weiterrollen
+      richtig: ja
+      begruendung: >-
+        In der Ruhe entspannt sich der Kleber [Q22]. Danach gibt der Teig nach.
+    - text: >-
+        Fester drücken, bis er in der Grösse bleibt
+      richtig: nein
+      begruendung: >-
+        Mehr Druck spannt den Teig weiter. Im Ofen schnellt er zurück.
+    - text: >-
+        Nochmals kräftig kneten, damit er lockerer wird
+      richtig: nein
+      begruendung: >-
+        Kneten baut zusätzlichen Kleber auf. Der Teig wird zäher.
+  quellen: [Q22]
+- id: kleber-butter-im-hefeteig
+  stufe: 1
+  lernziel: kleber-steuern
+  frage: >-
+    Beim Mürbeteig kommt die Butter zuerst ans Mehl, beim Hefeteig erst nach dem Kneten. Warum?
+  antworten:
+    - text: >-
+        Früh im Mehl hält sie den Kleber klein, spät stört sie das fertige Netz weniger
+      richtig: ja
+      begruendung: >-
+        Fett umhüllt das Mehl und hält Wasser fern [Q20]. Es verkürzt den Kleber [Q2]. Für Hefeteig willst du ihn aber stark.
+    - text: >-
+        Früh im Mehl schützt sie das Ei, spät schützt sie die Hefe vor zu viel Salz
+      richtig: nein
+      begruendung: >-
+        Die Butter schützt weder Ei noch Hefe. Es geht um den Kleber.
+    - text: >-
+        Früh im Mehl gibt sie Aroma, spät gibt sie nur noch Farbe und Glanz
+      richtig: nein
+      begruendung: >-
+        Der Zeitpunkt entscheidet über die Struktur, nicht über Aroma oder Farbe.
+  quellen: [Q2, Q20]
+- id: kleber-dinkel
+  stufe: 1
+  lernziel: kleber-steuern
+  frage: >-
+    Eine Person mit Zöliakie fragt nach einem Törtchen. Dein Kollege schlägt Dinkelmehl vor. Was sagst du?
+  antworten:
+    - text: >-
+        Nein, auch Dinkel enthält Gluten
+      richtig: ja
+      begruendung: >-
+        Dinkel ist bei Zöliakie kein Ersatz [Q25, Q27]. Gib das Allergen Gluten immer an.
+    - text: >-
+        Ja, Dinkel ist ein anderes Getreide als Weizen
+      richtig: nein
+      begruendung: >-
+        Beide enthalten Gluten [Q25, Q27]. Für diese Person ist Dinkel gefährlich.
+    - text: >-
+        Ja, wenn der Teig nur ganz kurz gemischt wird
+      richtig: nein
+      begruendung: >-
+        Kurzes Mischen hält den Kleber klein. Die Eiweisse bleiben trotzdem im Mehl.
+  quellen: [Q25, Q27]
+- id: mischen-sandmethode-butter
+  stufe: 1
+  lernziel: teig-mischen
+  frage: >-
+    Für die Sandmethode liegt nur weiche Butter bereit. Was machst du?
+  antworten:
+    - text: >-
+        Butter würfeln, kalt stellen und erst danach verreiben
+      richtig: ja
+      begruendung: >-
+        Kalte Butter lässt sich zu Krümeln reiben. Weiche verschmiert zu Klumpen.
+    - text: >-
+        Butter verwenden und zum Ausgleich mehr Mehl zugeben
+      richtig: nein
+      begruendung: >-
+        Mehr Mehl verändert das Rezept. Der Teig wird trocken, die Butter bleibt weich.
+    - text: >-
+        Butter schmelzen, damit sie sich gleichmässig verteilt
+      richtig: nein
+      begruendung: >-
+        Flüssige Butter lässt sich nicht zu Krümeln verreiben.
+- id: mischen-griesige-masse
+  stufe: 1
+  lernziel: teig-mischen
+  frage: >-
+    Bei der Creme-Methode kippst du das ganze kalte Ei auf einmal zur weichen Butter. Die Masse wird griesig. Was ist passiert?
+  antworten:
+    - text: >-
+        Butter und Ei haben sich getrennt, weil das Ei zu schnell und zu kalt kam
+      richtig: ja
+      begruendung: >-
+        Butter und Ei bilden eine Emulsion. Gib das Ei in kleinen Portionen zu.
+    - text: >-
+        Das Ei ist geronnen, weil der Zucker darin zu heiss geworden ist
+      richtig: nein
+      begruendung: >-
+        In dieser Masse wird nichts heiss. Ei gerinnt erst bei Hitze.
+    - text: >-
+        Es hat sich Kleber gebildet, weil zu lange gerührt wurde
+      richtig: nein
+      begruendung: >-
+        Das Mehl ist noch gar nicht dabei. Ohne Mehl entsteht kein Kleber.
+- id: mischen-alles-auf-einmal
+  stufe: 1
+  lernziel: teig-mischen
+  frage: >-
+    Es eilt. Ein Kollege wirft alle Zutaten für den Zuckerteig gleichzeitig in die Maschine. Was ist der Nachteil?
+  antworten:
+    - text: >-
+        Der Teig wird elastischer und lässt sich schlechter ausrollen
+      richtig: ja
+      begruendung: >-
+        Das Mehl trifft sofort auf das Wasser aus dem Ei. So bildet sich mehr Kleber [Q31].
+    - text: >-
+        Der Teig wird zu mürb und zerfällt beim Backen zu Sand
+      richtig: nein
+      begruendung: >-
+        Das Gegenteil ist zu erwarten: mehr Kleber, also weniger mürb [Q31].
+    - text: >-
+        Es gibt keinen Nachteil, solange alle Mengen genau stimmen
+      richtig: nein
+      begruendung: >-
+        Auch die Reihenfolge zählt. Sie bestimmt, wie viel Wasser das Mehl aufnimmt.
+  quellen: [Q31]
+- id: gerieben-glatt
+  stufe: 1
+  lernziel: geriebenen-teig-herstellen
+  frage: >-
+    Dein geriebener Teig ist ganz glatt und federt wie Gummi. Was ist geschehen?
+  antworten:
+    - text: >-
+        Er wurde geknetet und hat zu viel Kleber
+      richtig: ja
+      begruendung: >-
+        Guter geriebener Teig wirkt noch leicht rau und zeigt kleine Butterflecken. Er wird nie geknetet [Q19].
+    - text: >-
+        Er ist genau richtig und kann ins Blech
+      richtig: nein
+      begruendung: >-
+        Glatt und elastisch passt zu Hefeteig. Dieser Boden wird zäh.
+    - text: >-
+        Er enthält zu viel Butter und zu wenig Mehl
+      richtig: nein
+      begruendung: >-
+        Viel Butter macht weich und mürb, nicht elastisch.
+  quellen: [Q19]
+- id: gerieben-verhaeltnis
+  stufe: 1
+  lernziel: geriebenen-teig-herstellen
+  frage: >-
+    Du hast 600 g Mehl für geriebenen Teig. Das Verhältnis ist 4 zu 2 zu 1. Wie viel Butter und Wasser brauchst du?
+  antworten:
+    - text: >-
+        300 g Butter und 150 g Wasser
+      richtig: ja
+      begruendung: >-
+        600 geteilt durch 4 ergibt 150 g für einen Teil. Zwei Teile Butter sind 300 g, ein Teil Wasser 150 g [Q19].
+    - text: >-
+        300 g Butter und 300 g Wasser
+      richtig: nein
+      begruendung: >-
+        Das Wasser ist nur ein Teil. Mit doppelt so viel wird der Teig klebrig und zäh.
+    - text: >-
+        150 g Butter und 300 g Wasser
+      richtig: nein
+      begruendung: >-
+        Butter und Wasser sind vertauscht. Es sind zwei Teile Butter und ein Teil Wasser.
+  quellen: [Q19]
+- id: gerieben-kalte-platte
+  stufe: 1
+  lernziel: geriebenen-teig-herstellen
+  frage: >-
+    Du hast den geriebenen Teig ausgerollt und flach gekühlt. Beim Auslegen bricht er. Was machst du nächstes Mal anders?
+  antworten:
+    - text: >-
+        Frisch ausgerollt ins Blech legen und erst dort kühlen
+      richtig: ja
+      begruendung: >-
+        Frisch ist der Teig biegsam. Im Blech entspannt er sich zudem in der fertigen Form.
+    - text: >-
+        Mehr Wasser zugeben, damit die Platte elastisch wird
+      richtig: nein
+      begruendung: >-
+        Mehr Wasser gibt mehr Kleber. Der Boden wird zäh.
+    - text: >-
+        Die kalte Platte durchkneten und danach neu ausrollen
+      richtig: nein
+      begruendung: >-
+        Geriebener Teig wird nie geknetet [Q19].
+  quellen: [Q19]
+- id: muerbe-klebt
+  stufe: 1
+  lernziel: muerbeteig-herstellen
+  frage: >-
+    Dein Mürbeteig klebt und schmiert beim Ausrollen. Was ist der beste nächste Schritt?
+  antworten:
+    - text: >-
+        Den Teig zurück in den Kühlschrank legen
+      richtig: ja
+      begruendung: >-
+        Die Butter ist zu warm. In der Kälte wird sie wieder fest.
+    - text: >-
+        Mehl einarbeiten, bis nichts mehr klebt
+      richtig: nein
+      begruendung: >-
+        So verschiebst du das Verhältnis und baust Kleber auf. Der Boden wird trocken und zäh.
+    - text: >-
+        Schneller rollen, bevor er noch wärmer wird
+      richtig: nein
+      begruendung: >-
+        Weiche Butter reisst und klebt weiter. Durch die Reibung wird sie noch wärmer.
+- id: muerbe-oder-zuckerteig
+  stufe: 1
+  lernziel: muerbeteig-herstellen
+  frage: >-
+    Du brauchst einen stabilen, gut formbaren Boden für eine saftige Tarte. Was wählst du in dieser App?
+  antworten:
+    - text: >-
+        Mürbeteig, denn er enthält weniger Zucker und bricht weniger leicht
+      richtig: ja
+      begruendung: >-
+        Mehr Zucker macht den Boden zerbrechlicher. Für saftige Füllungen passt darum der Mürbeteig.
+    - text: >-
+        Zuckerteig, denn mehr Zucker macht den Boden stabiler
+      richtig: nein
+      begruendung: >-
+        Zuckerteig bricht leichter. Er passt zu feinen Törtchen und Guetzli.
+    - text: >-
+        Geriebenen Teig mit Ei, denn nur Ei macht einen Boden süss
+      richtig: nein
+      begruendung: >-
+        Ei bindet und gibt Struktur. Süss macht der Zucker.
+- id: muerbe-bricht-am-rand
+  stufe: 1
+  lernziel: muerbeteig-herstellen
+  frage: >-
+    Der süsse Mürbeteig kommt hart aus dem Kühlschrank und reisst beim Ausrollen am Rand. Was tust du?
+  antworten:
+    - text: >-
+        Kurz warten und ihn einmal sanft durchkneten
+      richtig: ja
+      begruendung: >-
+        Kalte Butter bricht. Swissmilk nennt für Guetzliteig 15 bis 30 min und einmaliges Durchkneten [Q19].
+    - text: >-
+        Kaltes Wasser in die Risse streichen und weiterrollen
+      richtig: nein
+      begruendung: >-
+        Zusätzliches Wasser macht die Stellen klebrig und zäh.
+    - text: >-
+        Den Teig wegwerfen, denn gerissener Teig ist verdorben
+      richtig: nein
+      begruendung: >-
+        Risse zeigen nur, dass die Butter zu hart ist.
+  quellen: [Q19]
+- id: auslegen-gezogen
+  stufe: 1
+  lernziel: teig-ausrollen
+  frage: >-
+    Der ausgerollte Teig ist etwas zu klein. Du ziehst ihn über den Rand der Form. Was passiert im Ofen?
+  antworten:
+    - text: >-
+        Er schnellt zurück, und der Rand rutscht ab
+      richtig: ja
+      begruendung: >-
+        Gezogener Teig steht unter Spannung. Lass ihn locker in die Form sinken.
+    - text: >-
+        Er bleibt stehen, weil die Hitze ihn sofort festigt
+      richtig: nein
+      begruendung: >-
+        Zuerst wird die Butter weich. Der gespannte Teig zieht sich vorher zusammen.
+    - text: >-
+        Er geht stärker auf, weil er dünner geworden ist
+      richtig: nein
+      begruendung: >-
+        Dünne Stellen bräunen nur schneller. Der Rand rutscht trotzdem.
+- id: ausrollen-drehen
+  stufe: 1
+  lernziel: teig-ausrollen
+  frage: >-
+    Deine Teigplatte wird oval und in der Mitte dicker als am Rand. Was änderst du?
+  antworten:
+    - text: >-
+        Von der Mitte nach aussen rollen und den Teig oft um 90° drehen
+      richtig: ja
+      begruendung: >-
+        So verteilt sich der Druck. Mit zwei gleich dicken Stäben triffst du die Dicke noch genauer.
+    - text: >-
+        Nur noch über den Rand rollen, bis er gleich dick ist wie die Mitte
+      richtig: nein
+      begruendung: >-
+        Der Rand ist schon dünner. Er würde noch dünner und reissen.
+    - text: >-
+        Mehr Streumehl unter den Teig geben und in eine Richtung rollen
+      richtig: nein
+      begruendung: >-
+        Viel Streumehl trocknet den Teig aus. In einer Richtung wird er noch länger.
+- id: auslegen-rand-schneiden
+  stufe: 1
+  lernziel: teig-ausrollen
+  frage: >-
+    Wann schneidest du den überstehenden Rand eines Mürbeteigs bündig ab?
+  antworten:
+    - text: >-
+        Nach dem Kühlen, wenn der Teig fest ist
+      richtig: ja
+      begruendung: >-
+        Fester Teig lässt sich sauber schneiden und behält seine Form.
+    - text: >-
+        Gleich nach dem Auslegen, solange er weich ist
+      richtig: nein
+      begruendung: >-
+        Weicher Teig verzieht sich unter dem Messer.
+    - text: >-
+        Nach dem Backen, sobald die Form aus dem Ofen kommt
+      richtig: nein
+      begruendung: >-
+        Heiss ist der Boden sehr zerbrechlich. Zudem kannst du dich verbrennen.
+- id: blind-mitte-hell
+  stufe: 1
+  lernziel: blind-backen
+  frage: >-
+    Du nimmst Papier und Gewicht heraus. Der Teig ist fest, in der Mitte aber noch hell und feucht. Die Füllung wird nicht gebacken. Was jetzt?
+  antworten:
+    - text: >-
+        Ohne Gewicht weiterbacken, bis auch die Mitte goldgelb ist
+      richtig: ja
+      begruendung: >-
+        Unter dem Gewicht bleibt der Boden feucht. Ohne Gewicht wird er trocken und knusprig.
+    - text: >-
+        Sofort füllen, denn die Creme deckt die helle Mitte ab
+      richtig: nein
+      begruendung: >-
+        Der Boden bleibt teigig. Rohes Mehl ist zudem nicht keimfrei [Q26].
+    - text: >-
+        Auskühlen lassen, denn beim Abkühlen bäckt er fertig
+      richtig: nein
+      begruendung: >-
+        Beim Abkühlen wird er fester, aber nicht durchgebacken.
+  quellen: [Q26]
+- id: blind-lauwarmer-ofen
+  stufe: 1
+  lernziel: blind-backen
+  frage: >-
+    Du schiebst die ausgelegten Formen in den Ofen, bevor er heiss ist. Womit rechnest du?
+  antworten:
+    - text: >-
+        Die Butter schmilzt, bevor der Teig fest wird, und der Rand rutscht
+      richtig: ja
+      begruendung: >-
+        Heize rechtzeitig vor. Die Form bleibt gekühlt, bis der Ofen heiss ist.
+    - text: >-
+        Der Boden wird gleichmässiger, weil er sich langsam erwärmt
+      richtig: nein
+      begruendung: >-
+        Langsame Wärme macht die Butter weich. Der Rand verliert seinen Halt.
+    - text: >-
+        Der Boden wird dunkler, weil er insgesamt länger im Ofen ist
+      richtig: nein
+      begruendung: >-
+        Das grössere Problem ist die Form. Sie geht verloren, bevor der Teig bräunt.
+- id: blind-heisses-gewicht
+  stufe: 1
+  lernziel: blind-backen
+  frage: >-
+    Du hebst Papier und Keramikkugeln aus den Formen. Wohin damit?
+  antworten:
+    - text: >-
+        In eine Metallschüssel, mit trockenen Handschuhen
+      richtig: ja
+      begruendung: >-
+        Das Gewicht speichert viel Hitze. Dort kann es gefahrlos auskühlen.
+    - text: >-
+        In die Kunststoffbox, in der es sonst gelagert wird
+      richtig: nein
+      begruendung: >-
+        Kunststoff kann schmelzen. Erst ganz ausgekühltes Gewicht gehört in die Box.
+    - text: >-
+        In kaltes Wasser, damit es sofort wieder bereit ist
+      richtig: nein
+      begruendung: >-
+        Es spritzt und dampft heiss. Lass es an der Luft auskühlen.
+- id: blaetterteig-ohne-hefe
+  stufe: 2
+  lernziel: blaetterteig-verstehen
+  frage: >-
+    Warum geht Blätterteig ohne Hefe auf?
+  antworten:
+    - text: >-
+        Wasser wird zu Dampf und drückt die Schichten auseinander
+      richtig: ja
+      begruendung: >-
+        Das Wasser steckt in Teig und Butter. Die Fettschichten halten den Dampf zurück [Q21, Q29].
+    - text: >-
+        Die Butter bläht sich beim Schmelzen auf und hebt den Teig
+      richtig: nein
+      begruendung: >-
+        Die Butter schmilzt und trennt die Schichten. Den Druck macht der Dampf [Q21].
+    - text: >-
+        Beim Falten wird Luft eingeschlossen, die im Ofen gärt
+      richtig: nein
+      begruendung: >-
+        Gären kann nur Hefe. Im Blätterteig hebt Dampf die Schichten [Q21].
+  quellen: [Q21, Q29]
+- id: blaetterteig-loecher
+  stufe: 2
+  lernziel: blaetterteig-verstehen
+  frage: >-
+    Beim Rollen ist die Butterschicht an vielen Stellen gerissen. Wie sieht das Gebäck aus?
+  antworten:
+    - text: >-
+        Es bleibt niedrig, weil der Dampf durch die Löcher entweicht
+      richtig: ja
+      begruendung: >-
+        Nur ganze Fettschichten halten den Dampf zurück [Q29].
+    - text: >-
+        Es wird höher, weil der Dampf überall frei aufsteigen kann
+      richtig: nein
+      begruendung: >-
+        Der Dampf soll die Schichten heben. Entweicht er, fehlt der Druck [Q29].
+    - text: >-
+        Es wird süsser, weil mehr Butter mit dem Teig verschmilzt
+      richtig: nein
+      begruendung: >-
+        Die Butter bringt keinen Zucker mit. Verändert wird die Höhe.
+  quellen: [Q29]
+- id: blaetterteig-zu-viele-touren
+  stufe: 2
+  lernziel: blaetterteig-verstehen
+  frage: >-
+    Ein Lernender will doppelt so viele Touren geben, damit der Blätterteig höher wird. Was antwortest du?
+  antworten:
+    - text: >-
+        Zu viele Touren schaden: Die Butter vermischt sich mit dem Teig.
+      richtig: ja
+      begruendung: >-
+        Sind die Fettschichten zu dünn, trennt nichts mehr die Lagen. Der Teig steigt schlechter [Q21].
+    - text: >-
+        Eine gute Idee: Mit jeder zusätzlichen Tour steigt der Teig höher.
+      richtig: nein
+      begruendung: >-
+        Das gilt nicht unbegrenzt. Der gute Bereich liegt in der Mitte.
+    - text: >-
+        Das ist egal: Die Zahl der Touren verändert nur die Farbe.
+      richtig: nein
+      begruendung: >-
+        Die Touren bestimmen Zahl und Dicke der Schichten, also auch die Höhe.
+  quellen: [Q21]
+- id: blaetterteig-schichten-rechnen
+  stufe: 2
+  lernziel: blaetterteig-verstehen
+  frage: >-
+    Du legst drei einfache Touren und eine doppelte. Wie viele Fettschichten sind es rechnerisch?
+  antworten:
+    - text: >-
+        108
+      richtig: ja
+      begruendung: >-
+        3 mal 3 mal 3 mal 4 ergibt 108. Eine einfache Tour hat Faktor 3, eine doppelte Faktor 4 [Q19, Q30].
+    - text: >-
+        13
+      richtig: nein
+      begruendung: >-
+        Hier sind die Faktoren zusammengezählt. Die Schichten vervielfachen sich aber mit jeder Tour.
+    - text: >-
+        81
+      richtig: nein
+      begruendung: >-
+        Das wären vier einfache Touren. Die doppelte Tour hat den Faktor 4.
+  quellen: [Q19, Q30]
+- id: tourieren-butter-bricht
+  stufe: 2
+  lernziel: blaetterteig-tourieren
+  frage: >-
+    Du rollst den eingeschlagenen Teig aus. Unter der Oberfläche siehst du gelbe Flecken mit Lücken. Was war falsch?
+  antworten:
+    - text: >-
+        Die Butter war zu kalt oder nicht genug durchgearbeitet
+      richtig: ja
+      begruendung: >-
+        Harte Butter bricht oder reisst den Teig [Q21, Q29]. Klopfe sie geschmeidig, bevor du sie einschlägst.
+    - text: >-
+        Die Butter war zu warm und hat den Teig aufgeweicht
+      richtig: nein
+      begruendung: >-
+        Zu warme Butter schmiert und tritt aus. Hier ist sie gebrochen.
+    - text: >-
+        Der Teig hatte zu viel Wasser und hat die Butter gelöst
+      richtig: nein
+      begruendung: >-
+        Butter löst sich nicht in Wasser. Die Lücken zeigen gebrochene Butter.
+  quellen: [Q21, Q29]
+- id: tourieren-butter-tritt-aus
+  stufe: 2
+  lernziel: blaetterteig-tourieren
+  frage: >-
+    Beim Rollen drückt es Butter seitlich aus dem Teig. Was tust du?
+  antworten:
+    - text: >-
+        Aufhören, die Stelle dünn bemehlen und den Teig kühlen
+      richtig: ja
+      begruendung: >-
+        Die Butter ist zu weich [Q21, Q29]. Erst wenn beide gleich fest sind, rollst du weiter.
+    - text: >-
+        Weiterrollen, damit sich die Butter gleichmässig verteilt
+      richtig: nein
+      begruendung: >-
+        So reissen noch mehr Schichten, und das Gebäck steigt schlechter.
+    - text: >-
+        Die Butter abkratzen und den Teig nochmals gut durchkneten
+      richtig: nein
+      begruendung: >-
+        Kneten zerstört alle Schichten, die du schon gelegt hast.
+  quellen: [Q21, Q29]
+- id: tourieren-lage-nennen
+  stufe: 2
+  lernziel: blaetterteig-tourieren
+  frage: >-
+    Im Rezept steht nur «französischer Blätterteig». Was klärst du vor dem Start?
+  antworten:
+    - text: >-
+        Ob die Butter innen oder aussen liegt
+      richtig: ja
+      begruendung: >-
+        Der Name wird uneinheitlich verwendet. Nur die Lage der Butter sagt dir, wie du einschlägst.
+    - text: >-
+        Ob das Mehl aus Frankreich stammt
+      richtig: nein
+      begruendung: >-
+        Die Herkunft des Mehls sagt nichts über das Einschlagen.
+    - text: >-
+        Ob Hefe in den Teig gehört
+      richtig: nein
+      begruendung: >-
+        Blätterteig enthält keine Hefe. Unklar ist die Lage der Butter.
+- id: tourieren-drehen
+  stufe: 2
+  lernziel: blaetterteig-tourieren
+  frage: >-
+    Warum drehst du den Teig vor jeder neuen Tour um 90°?
+  antworten:
+    - text: >-
+        Damit er in beide Richtungen gedehnt wird und sich weniger verzieht
+      richtig: ja
+      begruendung: >-
+        Immer gleich gerollt, wird das Gebäck leicht schief. Drehe nach jeder Tour [Q21].
+    - text: >-
+        Damit die Butter von der Unterseite auf die Oberseite wandert
+      richtig: nein
+      begruendung: >-
+        Beim Drehen auf dem Tisch bleibt oben oben. Es ändert sich nur die Rollrichtung.
+    - text: >-
+        Damit sich die Zahl der Schichten mit jeder Drehung verdoppelt
+      richtig: nein
+      begruendung: >-
+        Schichten entstehen durch Falten, nicht durch Drehen.
+  quellen: [Q21]
+- id: hefe-heisse-milch
+  stufe: 2
+  lernziel: hefeteig-fuehren
+  frage: >-
+    Du giesst 60 °C heisse Milch direkt auf die Hefe. Was erwartest du?
+  antworten:
+    - text: >-
+        Der Teig geht kaum auf, denn die Hefe ist abgetötet
+      richtig: ja
+      begruendung: >-
+        Bei 59 °C ist Hefe tot [Q2]. Flüssigkeit soll höchstens 37 °C haben [Q19].
+    - text: >-
+        Der Teig geht besonders rasch auf, denn Hefe liebt Hitze
+      richtig: nein
+      begruendung: >-
+        Hefe mag es lauwarm. Zu viel Hitze tötet sie [Q2].
+    - text: >-
+        Der Teig geht normal auf, denn das Mehl kühlt die Milch ab
+      richtig: nein
+      begruendung: >-
+        Die Hefe war schon in Kontakt mit der heissen Milch. Das Abkühlen kommt zu spät.
+  quellen: [Q2, Q19]
+- id: hefe-fingerprobe
+  stufe: 2
+  lernziel: hefeteig-fuehren
+  frage: >-
+    Du drückst leicht in ein geformtes Brötchen. Die Vertiefung schliesst sich nur langsam. Was heisst das?
+  antworten:
+    - text: >-
+        Es ist reif und gehört in den heissen Ofen
+      richtig: ja
+      begruendung: >-
+        Das ist das Zeichen für genug Gare [Q27]. Reife Stücke können nicht warten.
+    - text: >-
+        Es ist noch zu jung und braucht viel mehr Zeit
+      richtig: nein
+      begruendung: >-
+        Zu junger Teig ist noch straff und federt rasch zurück.
+    - text: >-
+        Es ist verdorben und muss entsorgt werden
+      richtig: nein
+      begruendung: >-
+        Die Probe zeigt die Gare, nicht den Verderb.
+  quellen: [Q27]
+- id: hefe-fenstertest
+  stufe: 2
+  lernziel: hefeteig-fuehren
+  frage: >-
+    Beim Fenstertest reisst der Hefeteig sofort. Er ist kühl und noch rau. Was machst du?
+  antworten:
+    - text: >-
+        Weiterkneten und nach kurzer Zeit nochmals prüfen
+      richtig: ja
+      begruendung: >-
+        Das Klebernetz ist noch nicht fertig. Genug geknetet ist, wenn ein dünner Film ohne Riss entsteht [Q20].
+    - text: >-
+        Den Teig formen, denn der Riss schliesst sich im Ofen
+      richtig: nein
+      begruendung: >-
+        Ein schwaches Netz hält das Gas nicht. Das Gebäck bleibt dicht.
+    - text: >-
+        Mehr Hefe einkneten, damit der Teig dehnbarer wird
+      richtig: nein
+      begruendung: >-
+        Hefe macht Gas. Dehnbar wird der Teig durch Kleber.
+  quellen: [Q20]
+- id: hefe-langsam-suess
+  stufe: 2
+  lernziel: hefeteig-fuehren
+  frage: >-
+    Dein sehr süsser Hefeteig geht viel langsamer als ein Brotteig. Was ist der wahrscheinliche Grund?
+  antworten:
+    - text: >-
+        Der Zucker entzieht der Hefe Wasser und bremst sie
+      richtig: ja
+      begruendung: >-
+        Schon ab rund 5 % Zucker im Teig wird die Hefe gebremst [Q20]. Gib ihm Zeit.
+    - text: >-
+        Der Zucker ernährt den Kleber, und der wird zu stark
+      richtig: nein
+      begruendung: >-
+        Kleber ist ein Eiweissnetz und braucht keine Nahrung. Zucker bremst ihn sogar [Q2].
+    - text: >-
+        Der Zucker macht den Teig zu warm für die Hefe
+      richtig: nein
+      begruendung: >-
+        Zucker erwärmt den Teig nicht.
+  quellen: [Q2, Q20]
+- id: strudel-reisst
+  stufe: 2
+  lernziel: strudelteig-ziehen
+  frage: >-
+    Der frisch geknetete Strudelteig schnellt beim Ausziehen zurück und reisst. Was fehlt?
+  antworten:
+    - text: >-
+        Die Ruhezeit, zugedeckt unter einer Schüssel
+      richtig: ja
+      begruendung: >-
+        In der Ruhe entspannt sich der Kleber. Swissmilk nennt 30 min [Q19].
+    - text: >-
+        Kalte Butter, in Stücken in den Teig gerieben
+      richtig: nein
+      begruendung: >-
+        Butterstücke im Teig stören das Netz. Strudelteig soll dehnbar sein.
+    - text: >-
+        Ein Teil des Mehls, um den Teig fester zu machen
+      richtig: nein
+      begruendung: >-
+        Fester Teig lässt sich noch schlechter ziehen.
+  quellen: [Q19]
+- id: strudel-handruecken
+  stufe: 2
+  lernziel: strudelteig-ziehen
+  frage: >-
+    Warum ziehst du Strudelteig mit dem Handrücken aus?
+  antworten:
+    - text: >-
+        Er verteilt den Zug, Fingerspitzen stechen Löcher
+      richtig: ja
+      begruendung: >-
+        Ziehe von der Mitte nach aussen und lege Schmuck vorher ab.
+    - text: >-
+        Er ist wärmer, und der Teig wird dadurch schneller gar
+      richtig: nein
+      begruendung: >-
+        Der Teig wird erst im Ofen gar. Es geht um die Form der Hand.
+    - text: >-
+        Er ist sauberer, darum ist Händewaschen nicht nötig
+      richtig: nein
+      begruendung: >-
+        Hände wäschst du immer, auch die Handrücken.
+- id: strudel-fuellung-fehlt
+  stufe: 2
+  lernziel: strudelteig-ziehen
+  frage: >-
+    Der Strudelteig ist hauchdünn ausgezogen, aber die Füllung kocht noch. Was ist das Problem?
+  antworten:
+    - text: >-
+        Der Teig trocknet und bricht, bevor du füllen kannst
+      richtig: ja
+      begruendung: >-
+        Dünner Teig trocknet rasch. Bereite Füllung und Ofen vor dem Ausziehen vor.
+    - text: >-
+        Der Teig geht beim Warten auf und wird wieder dick
+      richtig: nein
+      begruendung: >-
+        Strudelteig enthält keine Hefe. Er geht nicht auf.
+    - text: >-
+        Es gibt keines, denn heisse Füllung hält ihn geschmeidig
+      richtig: nein
+      begruendung: >-
+        Warme Füllung weicht den dünnen Teig auf. Sie muss zuerst ganz auskühlen.
+- id: croissant-gare-zu-warm
+  stufe: 3
+  lernziel: croissant-herstellen
+  frage: >-
+    Um Zeit zu sparen, stellst du Croissants mit Butter bei 36 °C zur Gare. Was siehst du bald auf dem Blech?
+  antworten:
+    - text: >-
+        Öligen Belag, weil die Butter ausläuft und die Schichten verschwinden
+      richtig: ja
+      begruendung: >-
+        Butter schmilzt je nach Quelle zwischen 32 und 38 °C [Q2, Q7]. Bleibe bei 26 bis 27 °C [Q7].
+    - text: >-
+        Schöne hohe Stücke, weil die Hefe bei 36 °C schnell arbeitet
+      richtig: nein
+      begruendung: >-
+        Die Hefe arbeitet schnell, aber die Butter hält das nicht aus.
+    - text: >-
+        Kleine harte Stücke, weil die Hefe bei 36 °C sofort abstirbt
+      richtig: nein
+      begruendung: >-
+        Hefe stirbt erst bei deutlich höherer Temperatur, tot ist sie bei 59 °C [Q2].
+  quellen: [Q2, Q7]
+- id: croissant-innen-klebrig
+  stufe: 3
+  lernziel: croissant-herstellen
+  frage: >-
+    Die Croissants sind aussen goldbraun, innen dicht und klebrig. Die Butter ist nicht ausgelaufen. Was prüfst du als Erstes?
+  antworten:
+    - text: >-
+        Ob die Gare lang genug war
+      richtig: ja
+      begruendung: >-
+        Zu wenig Gare ist laut Jimmy Griffin der häufigste Fehler [Q7]. Reife Stücke wackeln beim Rütteln.
+    - text: >-
+        Ob die Gare warm genug war, mindestens 35 °C
+      richtig: nein
+      begruendung: >-
+        Bei 35 °C schmilzt Butter [Q2, Q7]. Verlängere die Zeit, nicht die Wärme.
+    - text: >-
+        Ob genug Ei auf den Schnittkanten war
+      richtig: nein
+      begruendung: >-
+        Ei gehört nicht auf die Kanten [Q19]. Es klebt die Schichten zusammen.
+  quellen: [Q2, Q7, Q19]
+- id: croissant-ei-kante
+  stufe: 3
+  lernziel: croissant-herstellen
+  frage: >-
+    Ein Kollege pinselt das Ei grosszügig über die Schnittkanten der Croissants. Was ist die Folge?
+  antworten:
+    - text: >-
+        Die Schichten kleben zusammen und öffnen sich schlechter
+      richtig: ja
+      begruendung: >-
+        Bestreiche nur die Oberfläche dünn [Q19].
+    - text: >-
+        Die Schichten werden weicher und gehen höher auf
+      richtig: nein
+      begruendung: >-
+        Gerinnt das Ei, hält es die Kanten fest.
+    - text: >-
+        Die Butter bleibt besser im Teig und läuft nicht aus
+      richtig: nein
+      begruendung: >-
+        Dafür sorgt die richtige Temperatur, nicht das Ei.
+  quellen: [Q19]
+- id: croissant-flach-kuehlen
+  stufe: 3
+  lernziel: croissant-herstellen
+  frage: >-
+    Du stellst 4000 g Croissantteig als dicke Kugel über Nacht in den Kühlschrank. Was ist am Morgen los?
+  antworten:
+    - text: >-
+        Die Mitte blieb lange warm und ist weiter gegoren
+      richtig: ja
+      begruendung: >-
+        Drücke den Teig vor dem Kühlen flach. Dann wird er rasch und gleichmässig kalt.
+    - text: >-
+        Die Mitte ist gefroren, weil die Kälte sich dort sammelt
+      richtig: nein
+      begruendung: >-
+        Kälte dringt von aussen ein. Die Mitte wird als Letztes kalt.
+    - text: >-
+        Der ganze Teig ist gleich kalt, weil er so lange stand
+      richtig: nein
+      begruendung: >-
+        In den ersten Stunden war die Mitte warm. Dort hat die Hefe gearbeitet.
+- id: berechnen-wasser-sommer
+  stufe: 3
+  lernziel: teig-berechnen
+  frage: >-
+    Ziel sind 24 °C Teigtemperatur. Raum 26 °C, Mehl 23 °C, Knetwärme 11 °C. Wie warm muss das Wasser sein?
+  antworten:
+    - text: >-
+        12 °C
+      richtig: ja
+      begruendung: >-
+        3 mal 24 ergibt 72. Davon 26, 23 und 11 abziehen: 12 °C (berechnet nach [Q22]).
+    - text: >-
+        23 °C
+      richtig: nein
+      begruendung: >-
+        Hier fehlt die Knetwärme. Die Maschine würde den Teig zu warm machen.
+    - text: >-
+        24 °C
+      richtig: nein
+      begruendung: >-
+        Das Wasser muss Raum, Mehl und Knetwärme ausgleichen. Gleich warm wie das Ziel genügt nicht.
+  quellen: [Q22]
+- id: berechnen-knetwaerme
+  stufe: 3
+  lernziel: teig-berechnen
+  frage: >-
+    Dein Teig hat nach dem Kneten 26 °C. Raum 22 °C, Mehl 20 °C, Wasser 18 °C. Wie gross ist die Knetwärme deiner Maschine?
+  antworten:
+    - text: >-
+        18 °C
+      richtig: ja
+      begruendung: >-
+        3 mal 26 ergibt 78. Davon 22, 20 und 18 abziehen: 18 °C. Notiere den Wert mit Maschine und Teigmenge.
+    - text: >-
+        6 °C
+      richtig: nein
+      begruendung: >-
+        26 minus 20 vergleicht nur den Teig mit dem Mehl. Es braucht alle drei Temperaturen.
+    - text: >-
+        8 °C
+      richtig: nein
+      begruendung: >-
+        26 minus 18 vergleicht nur den Teig mit dem Wasser. Raum und Mehl fehlen.
+- id: berechnen-mehl-aus-teig
+  stufe: 3
+  lernziel: teig-berechnen
+  frage: >-
+    Du brauchst 2625 g geriebenen Teig mit 100 % Mehl, 50 % Butter und 25 % Wasser. Wie viel Mehl wägst du ab?
+  antworten:
+    - text: >-
+        1500 g
+      richtig: ja
+      begruendung: >-
+        Die Summe ist 175 %. 2625 geteilt durch 175 mal 100 ergibt 1500 g [Q20].
+    - text: >-
+        2625 g
+      richtig: nein
+      begruendung: >-
+        Das ist das Gewicht des ganzen Teigs. Butter und Wasser sind darin enthalten.
+    - text: >-
+        1313 g
+      richtig: nein
+      begruendung: >-
+        Hier ist einfach halbiert. Das Mehl macht aber 100 von 175 Teilen aus.
+  quellen: [Q20]
+- id: berechnen-salz-prozent
+  stufe: 3
+  lernziel: teig-berechnen
+  frage: >-
+    Im Rezept stehen 500 g Mehl, 250 g Wasser und 10 g Salz. Wie viel Salz ist das in Bäckerprozenten?
+  antworten:
+    - text: >-
+        2 %
+      richtig: ja
+      begruendung: >-
+        10 geteilt durch 500 mal 100 ergibt 2 %. Bezugsgrösse ist immer das Mehl [Q20].
+    - text: >-
+        1.3 %
+      richtig: nein
+      begruendung: >-
+        Hier ist durch den ganzen Teig von 760 g geteilt. Bäckerprozente rechnen nur mit dem Mehl.
+    - text: >-
+        4 %
+      richtig: nein
+      begruendung: >-
+        Hier ist durch das Wasser geteilt. Bezugsgrösse ist das Mehl.
+  quellen: [Q20]
+- id: rezeptur-poolish-abziehen
+  stufe: 3
+  lernziel: rezeptur-beurteilen
+  frage: >-
+    Dein Rezept hat 1000 g Mehl und 600 g Wasser. Ein Fünftel des Mehls geht in den Poolish. Wie viel Mehl und Wasser bleiben für den Hauptteig?
+  antworten:
+    - text: >-
+        800 g Mehl und 400 g Wasser
+      richtig: ja
+      begruendung: >-
+        Der Poolish nimmt 200 g Mehl und gleich viel Wasser [Q20]. Beides ziehst du ab, ebenso die Hefe im Poolish.
+    - text: >-
+        1000 g Mehl und 600 g Wasser
+      richtig: nein
+      begruendung: >-
+        So kämen Mehl und Wasser des Poolish zusätzlich dazu. Das Rezept wäre verändert.
+    - text: >-
+        800 g Mehl und 480 g Wasser
+      richtig: nein
+      begruendung: >-
+        Hier ist auch vom Wasser ein Fünftel abgezogen. Poolish braucht aber gleich viel Wasser wie Mehl [Q20].
+  quellen: [Q20]
+- id: rezeptur-ausserhalb
+  stufe: 3
+  lernziel: rezeptur-beurteilen
+  frage: >-
+    Eine Rezeptur für Mürbeteig liegt mit der Butter über den Spannen unserer Sammlung. Was machst du?
+  antworten:
+    - text: >-
+        Den Grund suchen, die Folge abschätzen und eine kleine Probe backen
+      richtig: ja
+      begruendung: >-
+        Ausserhalb heisst nicht falsch. Du musst aber wissen, warum.
+    - text: >-
+        Die Butter auf den Mittelwert setzen und gleich die ganze Menge backen
+      richtig: nein
+      begruendung: >-
+        Vielleicht ist die Butter gewollt. Zudem fehlt die Probe.
+    - text: >-
+        Das Rezept ablehnen, denn ausserhalb der Spanne gelingt kein Teig
+      richtig: nein
+      begruendung: >-
+        Die Spannen zeigen, was andere Rezepte verwenden. Sie sind keine Grenze des Möglichen.
+- id: rezeptur-vorteig-hefe
+  stufe: 3
+  lernziel: rezeptur-beurteilen
+  frage: >-
+    Dein Poolish soll über Nacht reifen statt nur wenige Stunden. Die Temperatur bleibt gleich. Was änderst du?
+  antworten:
+    - text: >-
+        Ich nehme deutlich weniger Hefe
+      richtig: ja
+      begruendung: >-
+        Weniger Hefe braucht länger. BAKERpedia nennt bei 26 bis 29 °C mit 0.25 % Frischhefe 12 bis 15 Stunden [Q20].
+    - text: >-
+        Ich nehme deutlich mehr Hefe
+      richtig: nein
+      begruendung: >-
+        Mehr Hefe verkürzt die Reife: Mit 3 % sind es 1 bis 2 Stunden [Q20].
+    - text: >-
+        Ich nehme deutlich mehr Salz
+      richtig: nein
+      begruendung: >-
+        Salz bremst zwar die Hefe [Q2]. Die Reife steuerst du aber über die Hefemenge.
+  quellen: [Q2, Q20]
+- id: teig-roh-probieren
+  stufe: 1
+  lernziel: teigzutaten-erklaeren
+  nur_pruefung: ja
+  frage: >-
+    Ein Lernender will vom Mürbeteig ohne Ei naschen. «Ohne Ei ist das kein Problem», sagt er. Was antwortest du?
+  antworten:
+    - text: >-
+        Lass es, auch rohes Mehl kann Keime enthalten
+      richtig: ja
+      begruendung: >-
+        In Schweizer Handelsproben gab es Hinweise auf krankmachende Kolibakterien [Q26]. Koste nur Gebackenes.
+    - text: >-
+        Das geht, denn nur rohe Eier sind im Teig heikel
+      richtig: nein
+      begruendung: >-
+        Auch Mehl ist nicht keimfrei [Q26].
+    - text: >-
+        Das geht, wenn der Teig vorher gut gekühlt war
+      richtig: nein
+      begruendung: >-
+        Kälte tötet Keime im Mehl nicht zuverlässig. Sicher ist nur Durchgebackenes.
+  quellen: [Q26]
+- id: waehe-garprobe
+  stufe: 1
+  lernziel: geriebenen-teig-herstellen
+  nur_pruefung: ja
+  frage: >-
+    Du bäckst eine Wähe mit Guss. Der Rand ist schön goldbraun. Was prüfst du, bevor du sie herausnimmst?
+  antworten:
+    - text: >-
+        Ob der Guss gestockt und der Boden unten gebräunt ist
+      richtig: ja
+      begruendung: >-
+        Der Guss mit Ei braucht mindestens 70 °C im Kern [Q10]. Hebe den Boden mit trockenen Handschuhen leicht an.
+    - text: >-
+        Ob genau 35 min vorbei sind, dann ist sie sicher fertig
+      richtig: nein
+      begruendung: >-
+        Die Zeit gilt für ein bestimmtes Rezept und Blech. Entscheide nach Boden und Guss.
+    - text: >-
+        Ob der Rand noch dunkler wird, der Boden folgt von selbst
+      richtig: nein
+      begruendung: >-
+        Der Rand bräunt schneller als der feuchte Boden. Er sagt nichts über die Mitte.
+  quellen: [Q10]
+- id: muerbe-prozente-lesen
+  stufe: 1
+  lernziel: muerbeteig-herstellen
+  nur_pruefung: ja
+  frage: >-
+    Teig A hat auf 500 g Mehl 150 g Zucker, Teig B 250 g. Beide enthalten gleich viel Butter und Ei. Welche Aussage passt?
+  antworten:
+    - text: >-
+        B ist süsser, bräunt schneller und bricht leichter
+      richtig: ja
+      begruendung: >-
+        Zucker fördert die Bräunung und bremst den Kleber [Q2, Q20].
+    - text: >-
+        B ist stabiler und passt besser zu saftigen Füllungen
+      richtig: nein
+      begruendung: >-
+        Mehr Zucker macht den Boden zerbrechlicher.
+    - text: >-
+        B bräunt langsamer, weil Zucker Feuchtigkeit hält
+      richtig: nein
+      begruendung: >-
+        Er hält zwar Feuchtigkeit, fördert aber die Bräunung [Q20, Q31].
+  quellen: [Q2, Q20, Q31]
+- id: blind-teilweise
+  stufe: 1
+  lernziel: blind-backen
+  nur_pruefung: ja
+  frage: >-
+    Eine flüssige Füllung soll im Boden mitbacken. Wie weit bäckst du den Boden vor?
+  antworten:
+    - text: >-
+        Bis er fest ist und nicht mehr nass aussieht, aber noch hell
+      richtig: ja
+      begruendung: >-
+        So bäckt er mit der Füllung fertig, ohne zu verbrennen [Q22].
+    - text: >-
+        Bis er rundum dunkelbraun ist, damit er ganz trocken bleibt
+      richtig: nein
+      begruendung: >-
+        Er kommt nochmals in den Ofen und würde verbrennen.
+    - text: >-
+        Gar nicht, denn die Füllung drückt den Boden von selbst flach
+      richtig: nein
+      begruendung: >-
+        Unter der feuchten Füllung bleibt der Boden leicht teigig.
+  quellen: [Q22]
+- id: ausrollen-gerieben-suess
+  stufe: 1
+  lernziel: teig-ausrollen
+  nur_pruefung: ja
+  frage: >-
+    Im Kühlschrank liegen ein harter Zuckerteig und eine Wähe mit ausgelegtem geriebenem Teig. Welchen knetest du vor dem Backen durch?
+  antworten:
+    - text: >-
+        Nur den Zuckerteig, und nur ein einziges Mal
+      richtig: ja
+      begruendung: >-
+        Sanftes Durchkneten macht harten süssen Teig rollbar. Geriebenen Teig knetest du nie [Q19].
+    - text: >-
+        Beide, damit die Butter überall gleich verteilt ist
+      richtig: nein
+      begruendung: >-
+        Beim geriebenen Teig zerstörst du die Butterstücke und baust Kleber auf.
+    - text: >-
+        Nur den geriebenen Teig, denn er enthält kein Ei
+      richtig: nein
+      begruendung: >-
+        Das Ei spielt keine Rolle. Geriebener Teig wird nie geknetet [Q19].
+  quellen: [Q19]
+- id: blitz-einsatz
+  stufe: 2
+  lernziel: blaetterteig-verstehen
+  nur_pruefung: ja
+  frage: >-
+    Du brauchst in kurzer Zeit flache Tarteböden und morgen hohe Pasteten. Wofür passt Blitzblätterteig?
+  antworten:
+    - text: >-
+        Für die Böden, denn er ist schnell gemacht und steigt weniger
+      richtig: ja
+      begruendung: >-
+        Die Butter liegt in Stücken, die Schichten sind unregelmässig [Q20].
+    - text: >-
+        Für die Pasteten, denn grosse Butterstücke heben den Teig höher
+      richtig: nein
+      begruendung: >-
+        Er steigt weniger als Teig mit durchgehender Butter [Q20].
+    - text: >-
+        Für keines von beiden, denn ohne Hefe geht er nicht auf
+      richtig: nein
+      begruendung: >-
+        Auch Blitzblätterteig geht durch Dampf auf.
+  quellen: [Q20]
+- id: tourieren-doppelte-tour
+  stufe: 2
+  lernziel: blaetterteig-tourieren
+  nur_pruefung: ja
+  frage: >-
+    Du klappst beide Enden der Teigbahn zur Mitte und schliesst sie dann wie ein Buch. Was hast du gelegt?
+  antworten:
+    - text: >-
+        Eine doppelte Tour, es liegen 4 Lagen
+      richtig: ja
+      begruendung: >-
+        Die doppelte Tour hat Faktor 4 [Q19, Q30].
+    - text: >-
+        Eine einfache Tour, es liegen 3 Lagen
+      richtig: nein
+      begruendung: >-
+        Dafür klappst du ein Drittel zur Mitte und das andere darüber.
+    - text: >-
+        Zwei einfache Touren, es liegen 9 Lagen
+      richtig: nein
+      begruendung: >-
+        Zwei einfache Touren ergeben Faktor 9. Du müsstest dazwischen ausrollen.
+  quellen: [Q19, Q30]
+- id: hefe-umrechnen
+  stufe: 2
+  lernziel: hefeteig-fuehren
+  nur_pruefung: ja
+  frage: >-
+    Im Rezept stehen 30 g Frischhefe. Du hast nur Instanthefe. Wie viel nimmst du ungefähr?
+  antworten:
+    - text: >-
+        10 g
+      richtig: ja
+      begruendung: >-
+        1000 g Frischhefe entsprechen rund 333 g Instanthefe [Q2]. 30 mal 0.333 ergibt rund 10 g.
+    - text: >-
+        30 g
+      richtig: nein
+      begruendung: >-
+        Instanthefe ist viel stärker. Der Teig würde zu schnell gehen.
+    - text: >-
+        90 g
+      richtig: nein
+      begruendung: >-
+        Hier ist mal 3 statt durch 3 gerechnet.
+  quellen: [Q2]
+- id: hefe-zu-lange-warm
+  stufe: 2
+  lernziel: hefeteig-fuehren
+  nur_pruefung: ja
+  frage: >-
+    Dein Hefeteig mit Ei hatte schon zwei Stunden warm. Jetzt ist der Ofen noch lange besetzt. Was ist die vorsichtige Lösung?
+  antworten:
+    - text: >-
+        Den Teig flach drücken, zudecken und in den Kühlschrank stellen
+      richtig: ja
+      begruendung: >-
+        Kälte bremst Hefe und Keime. Wir planen alle warmen Phasen zusammen unter 3 Stunden, angelehnt an [Q10].
+    - text: >-
+        Den Teig warm stehen lassen und vor dem Backen kräftig kneten
+      richtig: nein
+      begruendung: >-
+        Kneten macht die lange Zeit in der Wärme nicht ungeschehen.
+    - text: >-
+        Mehr Salz einkneten und den Teig neben den Ofen stellen
+      richtig: nein
+      begruendung: >-
+        Dort wird er noch wärmer. Salz macht ihn nicht sicher.
+  quellen: [Q10]
+- id: strudel-loch
+  stufe: 2
+  lernziel: strudelteig-ziehen
+  nur_pruefung: ja
+  frage: >-
+    Beim Ausziehen entsteht am Rand ein kleines Loch im Strudelteig. Wie gehst du vor?
+  antworten:
+    - text: >-
+        An einer anderen Stelle ziehen und das Loch nach innen einrollen
+      richtig: ja
+      begruendung: >-
+        In den vielen Lagen sieht es niemand.
+    - text: >-
+        Den Teig zusammenkneten und sofort nochmals neu ausziehen
+      richtig: nein
+      begruendung: >-
+        Frisch geknetet ist der Kleber gespannt. Er würde zurückschnellen und reissen.
+    - text: >-
+        Das Loch mit viel Mehl füllen und dort kräftig weiterziehen
+      richtig: nein
+      begruendung: >-
+        Mehl schliesst kein Loch. Durch den Zug reisst es weiter.
+- id: croissant-touren-pause
+  stufe: 3
+  lernziel: croissant-herstellen
+  nur_pruefung: ja
+  frage: >-
+    Zwischen zwei Touren lässt du den Croissantteig eine Stunde in der warmen Küche liegen. Was droht?
+  antworten:
+    - text: >-
+        Die Hefe arbeitet schon, und die Butter wird weich
+      richtig: ja
+      begruendung: >-
+        Beides schadet den Schichten [Q7]. Kühle zwischen den Touren.
+    - text: >-
+        Der Kleber verschwindet, und der Teig wird flüssig
+      richtig: nein
+      begruendung: >-
+        In einer Stunde baut sich der Kleber nicht ab. Das Problem sind Hefe und Butter.
+    - text: >-
+        Nichts, denn beim nächsten Rollen verteilt sich alles neu
+      richtig: nein
+      begruendung: >-
+        Zerstörte Schichten kommen nicht zurück.
+  quellen: [Q7]
+- id: croissant-plunder-vortag
+  stufe: 3
+  lernziel: croissant-herstellen
+  nur_pruefung: ja
+  frage: >-
+    Vom Vortag sind vier Plunder mit Crème pâtissière übrig, sie waren gekühlt. Was machst du?
+  antworten:
+    - text: >-
+        Entsorgen, denn sie sind ein Tagesprodukt
+      richtig: ja
+      begruendung: >-
+        Plunder mit Creme wird am Herstellungstag verbraucht [Q10].
+    - text: >-
+        Im Ofen kurz aufbacken und zum Frühstück geben
+      richtig: nein
+      begruendung: >-
+        Aufbacken macht aus einem Tagesprodukt kein frisches.
+    - text: >-
+        Himbeeren entfernen und die Stücke nochmals anbieten
+      richtig: nein
+      begruendung: >-
+        Heikel ist vor allem die Creme. Sie bleibt im Gebäck.
+  quellen: [Q10]
+- id: berechnen-mit-vorteig
+  stufe: 3
+  lernziel: teig-berechnen
+  nur_pruefung: ja
+  frage: >-
+    Ziel 24 °C, Raum 22 °C, Mehl 20 °C, Vorteig 21 °C, Knetwärme 11 °C. Wie warm muss das Wasser sein?
+  antworten:
+    - text: >-
+        22 °C
+      richtig: ja
+      begruendung: >-
+        Mit Vorteig rechnest du mal 4: 96 minus 22, 20, 21 und 11 ergibt 22 °C (berechnet nach [Q22]).
+    - text: >-
+        19 °C
+      richtig: nein
+      begruendung: >-
+        Das ist die Rechnung ohne Vorteig, mit dem Faktor 3.
+    - text: >-
+        43 °C
+      richtig: nein
+      begruendung: >-
+        Hier fehlt der Vorteig beim Abziehen. Über 37 °C schadet die Flüssigkeit zudem der Hefe [Q19].
+  quellen: [Q19, Q22]
+- id: berechnen-mehl-im-vorteig
+  stufe: 3
+  lernziel: teig-berechnen
+  nur_pruefung: ja
+  frage: >-
+    Dein Teig hat 800 g Mehl im Hauptteig, 200 g Mehl im Poolish und 20 g Salz. Wie viel Bäckerprozent Salz sind das?
+  antworten:
+    - text: >-
+        2 %
+      richtig: ja
+      begruendung: >-
+        Alles Mehl zählt: 20 geteilt durch 1000 mal 100 ergibt 2 %.
+    - text: >-
+        2.5 %
+      richtig: nein
+      begruendung: >-
+        Hier fehlt das Mehl im Poolish. Das Salz sieht dadurch zu hoch aus.
+    - text: >-
+        10 %
+      richtig: nein
+      begruendung: >-
+        Hier ist nur mit dem Mehl im Poolish gerechnet.
+- id: rezeptur-wenig-butter
+  stufe: 3
+  lernziel: rezeptur-beurteilen
+  nur_pruefung: ja
+  frage: >-
+    Mürbeteig mit 400 g Mehl, 140 g Butter, 120 g Zucker und 80 g Ei. Die Butter liegt in unserer Sammlung bei 48 bis 62.5 %. Was erwartest du?
+  antworten:
+    - text: >-
+        Mit 35 % Butter wird er weniger zart als üblich
+      richtig: ja
+      begruendung: >-
+        140 geteilt durch 400 ergibt 35 %. Weniger Fett lässt mehr Kleber zu [Q2, Q20].
+    - text: >-
+        Mit 35 % Butter wird er besonders weich und schmiert
+      richtig: nein
+      begruendung: >-
+        Weich und schwer auszurollen wird ein Teig mit viel Butter.
+    - text: >-
+        Mit 140 % Butter wird er kaum noch auszurollen sein
+      richtig: nein
+      begruendung: >-
+        140 ist die Menge in Gramm. In Prozent vom Mehl sind es 35.
+  quellen: [Q2, Q20]

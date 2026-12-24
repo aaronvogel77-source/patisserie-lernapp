@@ -1,0 +1,239 @@
+- id: butter-creme-methode
+  stufe: 1
+  lernziel: teig-mischen
+  titel: >-
+    Butter für die Creme-Methode
+  einleitung: >-
+    Stell die Temperatur der Butter ein. Finde den Bereich, in dem sie sich mit Zucker und Ei glatt rühren lässt. Die Übergänge sind fliessend.
+  einheit: °C
+  von: 5
+  bis: 35
+  start: 5
+  bereiche:
+    - bis: 11
+      zustand: fehler
+      titel: >-
+        Zu hart zum Rühren
+      text: >-
+        Um 10 °C ist Butter fast zu hart zum Bearbeiten [Q2]. Für die Creme-Methode bleibt sie in Stücken. Für die Sandmethode ist kalte Butter dagegen richtig.
+    - bis: 17
+      zustand: achtung
+      titel: >-
+        Noch fest
+      text: >-
+        Die Butter gibt nach, verbindet sich aber schlecht mit Zucker und Ei. Warte noch, statt länger zu rühren.
+    - bis: 20
+      zustand: gut
+      titel: >-
+        Gut formbar
+      text: >-
+        Um 18 bis 20 °C ist Butter gut formbar [Q2]. Rühre sie mit Puderzucker glatt, nicht schaumig. Gib das Ei in kleinen Portionen zu.
+    - bis: 26
+      zustand: achtung
+      titel: >-
+        Sie wird sehr weich
+      text: >-
+        Der Teig wird schmierig und braucht länger im Kühlschrank. Rühre nur kurz und kühle früh.
+    - bis: 35
+      zustand: fehler
+      titel: >-
+        Zu weich
+      text: >-
+        Um 27 °C ist Butter zu weich zum Bearbeiten [Q2]. Bei noch mehr Wärme beginnt sie zu schmelzen. Kühle sie, bevor du weiterarbeitest.
+  quellen: [Q2]
+- id: butter-tourieren
+  stufe: 2
+  lernziel: blaetterteig-tourieren
+  titel: >-
+    Butter beim Tourieren
+  einleitung: >-
+    Stell die Temperatur der Tourierbutter ein. Sie muss sich biegen lassen und gleich fest sein wie der Teig. Die Übergänge sind fliessend und hängen von der Butter ab.
+  einheit: °C
+  von: 4
+  bis: 36
+  start: 4
+  bereiche:
+    - bis: 10
+      zustand: fehler
+      titel: >-
+        Hart und spröde
+      text: >-
+        Um 10 °C ist Butter fast zu hart zum Bearbeiten [Q2]. Sie bricht oder reisst den Teig [Q21, Q29]. Klopfe sie zwischen Papier geschmeidig.
+    - bis: 12
+      zustand: achtung
+      titel: >-
+        Noch fest
+      text: >-
+        Gut durchgearbeitet und mit sehr kaltem Teig kann es gehen. Für inversen Blätterteig nennt Renan Zacchi 12 bis 15 °C; dort ist die Butter mit Mehl gemischt [Q7].
+    - bis: 15
+      zustand: gut
+      titel: >-
+        Biegsam
+      text: >-
+        Für Butter innen sind 13 bis 15 °C das Ziel [Q29]. Prüfe mit dem Finger: Butter und Teig sollen sich gleich fest anfühlen.
+    - bis: 20
+      zustand: achtung
+      titel: >-
+        Sie wird rasch weich
+      text: >-
+        BAKERpedia nennt allgemein 16 °C [Q20]. In der warmen Küche bleibt dir aber wenig Zeit. Arbeite zügig und kühle früher.
+    - bis: 31
+      zustand: fehler
+      titel: >-
+        Zu weich
+      text: >-
+        Die Butter tritt aus oder verschmiert im Teig [Q21, Q29]. Rolle nicht weiter, sondern kühle.
+    - bis: 36
+      zustand: fehler
+      titel: >-
+        Sie schmilzt
+      text: >-
+        Je nach Quelle schmilzt Butter zwischen 32 und 38 °C [Q2, Q7]. Ohne feste Butter gibt es keine Schichten.
+  quellen: [Q2, Q7, Q20, Q21, Q29]
+- id: hefe-temperatur
+  stufe: 2
+  lernziel: hefeteig-fuehren
+  titel: >-
+    Hefe und Temperatur
+  einleitung: >-
+    Stell die Temperatur des Teigs ein und beobachte die Hefe. Die Übergänge sind fliessend.
+  einheit: °C
+  von: 2
+  bis: 65
+  start: 4
+  bereiche:
+    - bis: 7
+      zustand: neutral
+      titel: >-
+        Fast im Schlaf
+      text: >-
+        Im Kühlschrank arbeitet die Hefe kaum noch. So ruht Croissantteig über Nacht bei 2 bis 4 °C [Q7].
+    - bis: 22
+      zustand: neutral
+      titel: >-
+        Langsam
+      text: >-
+        Bei 15 bis 20 °C arbeitet die Hefe langsam [Q2]. Darunter wird sie noch träger. Langsam geführte Teige haben mehr Aroma [Q19, Q27].
+    - bis: 30
+      zustand: gut
+      titel: >-
+        Normal
+      text: >-
+        Bei 26 bis 29 °C arbeitet die Hefe normal [Q2]. Der Teig geht stetig auf und lässt sich gut steuern.
+    - bis: 37
+      zustand: achtung
+      titel: >-
+        Schnell
+      text: >-
+        Bei 32 bis 38 °C arbeitet die Hefe schnell, das Aroma leidet eher [Q2]. In tourierten Teigen schmilzt zudem die Butter. Flüssigkeit für Hefe soll höchstens 37 °C haben [Q19].
+    - bis: 44
+      zustand: achtung
+      titel: >-
+        Über der Grenze
+      text: >-
+        Du bist über den 37 °C, die Swissmilk für die Flüssigkeit nennt [Q19]. Für alle Hefearten sicher ist weniger.
+    - bis: 58
+      zustand: fehler
+      titel: >-
+        Die Hefe gibt auf
+      text: >-
+        Zwischen 45 und 60 °C stellt die Hefe ihre Arbeit ein [Q27]. Im Ofen ist das normal. In der Schüssel geht der Teig danach kaum noch auf.
+    - bis: 65
+      zustand: fehler
+      titel: >-
+        Die Hefe ist tot
+      text: >-
+        Bei 59 °C ist Hefe tot [Q2]. Das ist nicht zu retten. Beginne neu und miss die Flüssigkeit.
+  quellen: [Q2, Q7, Q19, Q27]
+- id: hefeteig-im-ofen
+  stufe: 2
+  lernziel: hefeteig-fuehren
+  titel: >-
+    Hefegebäck im Ofen
+  einleitung: >-
+    Stell die Temperatur in der Mitte des Gebäcks ein. Beobachte, wie aus Teig eine feste Krume wird. Vieles läuft überlappend ab.
+  einheit: °C
+  von: 25
+  bis: 95
+  start: 25
+  bereiche:
+    - bis: 44
+      zustand: neutral
+      titel: >-
+        Der Teig wächst
+      text: >-
+        Das Gas dehnt sich aus, und die Hefe arbeitet noch. Der Teig ist innen roh.
+    - bis: 59
+      zustand: neutral
+      titel: >-
+        Die Hefe hört auf
+      text: >-
+        Um 45 bis 60 °C stellt die Hefe ihre Arbeit ein. Ab etwa 55 °C beginnt das Eiweiss zu gerinnen [Q27].
+    - bis: 70
+      zustand: neutral
+      titel: >-
+        Das Gerüst wird fest
+      text: >-
+        Bis etwa 70 °C gerinnt das Eiweiss. Gleichzeitig verkleistert die Stärke [Q27]. Innen ist das Gebäck noch teigig.
+    - bis: 88
+      zustand: achtung
+      titel: >-
+        Die Krume entsteht
+      text: >-
+        Die Stärke verkleistert bis etwa 88 °C [Q27]. Nimmst du das Gebäck jetzt heraus, kann es zusammenfallen.
+    - bis: 91
+      zustand: achtung
+      titel: >-
+        Fast gar
+      text: >-
+        Die Krume ist weitgehend fest. Miss nochmals in der Mitte des grössten Stücks. Trage trockene Handschuhe, das Blech ist heiss.
+    - bis: 95
+      zustand: gut
+      titel: >-
+        Gar
+      text: >-
+        Unser Ziel für süssen Hefeteig sind 92 °C im Kern (eigene Festlegung). Zum Vergleich: Panettone wird bis 90 bis 92 °C gebacken [Q7], das Innere von Brot erreicht 95 °C [Q27].
+  quellen: [Q7, Q27]
+- id: stueckgare-croissant
+  stufe: 3
+  lernziel: croissant-herstellen
+  titel: >-
+    Stückgare für Croissants mit Butter
+  einleitung: >-
+    Stell die Temperatur im Gärschrank ein. Die Hefe will Wärme, die Butter muss fest bleiben. Die Übergänge sind fliessend.
+  einheit: °C
+  von: 18
+  bis: 40
+  start: 18
+  bereiche:
+    - bis: 23
+      zustand: achtung
+      titel: >-
+        Sicher für die Butter, langsam für die Hefe
+      text: >-
+        Die Hefe arbeitet langsam. Nimmst du die Stücke nach der gewohnten Zeit heraus, sind sie zu wenig gegart und innen dicht. Gib mehr Zeit.
+    - bis: 25
+      zustand: neutral
+      titel: >-
+        Etwas kühler als unser Ziel
+      text: >-
+        Quellen nennen für die Stückgare 24 bis 29 °C [Q7, Q20, Q29]. Hier bleibt die Butter gut fest, die Gare dauert eher länger.
+    - bis: 27
+      zustand: gut
+      titel: >-
+        Unser Zielbereich
+      text: >-
+        Bei 26 bis 27 °C und 75 bis 80 % Luftfeuchtigkeit nennt eine Fachquelle 2 bis 3 Stunden [Q7]. Entscheide nach dem Bild: Reife Stücke wackeln.
+    - bis: 31
+      zustand: achtung
+      titel: >-
+        Riskant für die Butter
+      text: >-
+        Einzelne Quellen gehen bis 29 °C [Q7]. Die Butter ist aber schon weich, und jede Abweichung im Gärschrank schadet. Wir gehen nicht so hoch.
+    - bis: 40
+      zustand: fehler
+      titel: >-
+        Die Butter schmilzt
+      text: >-
+        Je nach Quelle schmilzt Butter zwischen 32 und 38 °C [Q2, Q7]. Fett läuft aufs Blech, die Schichten verkleben. Das ist nicht zu retten.
+  quellen: [Q2, Q7, Q20, Q29]

@@ -3,6 +3,7 @@ titel: Croissant und Plunder
 stufe: 3
 art: technik
 lernziele: [croissant-herstellen]
+regler: [stueckgare-croissant]
 videos: [V17]
 quellen: [Q2, Q7, Q10, Q17, Q19, Q20, Q27, Q29, Q33]
 ---

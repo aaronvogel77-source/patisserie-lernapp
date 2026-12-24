@@ -1,0 +1,341 @@
+- id: karte-gluten-entsteht
+  stufe: 1
+  lernziel: kleber-steuern
+  vorderseite: >-
+    Wie entsteht Kleber?
+  rueckseite: >-
+    Mehl wird nass und bewegt. Dabei verbinden sich die Eiweisse Gliadin und Glutenin zu einem dehnbaren Netz [Q2].
+  quellen: [Q2]
+- id: karte-kleber-bremsen
+  stufe: 1
+  lernziel: kleber-steuern
+  vorderseite: >-
+    Womit bremst du den Kleber?
+  rueckseite: >-
+    Mit Fett zuerst ans Mehl, wenig Wasser, kurzem Mischen und Zucker [Q2, Q20, Q31].
+  quellen: [Q2, Q20, Q31]
+- id: karte-kleber-ruhe
+  stufe: 1
+  lernziel: kleber-steuern
+  vorderseite: >-
+    Was geschieht in der Ruhezeit?
+  rueckseite: >-
+    Der Kleber entspannt sich, und die Butter wird wieder fest [Q22].
+  quellen: [Q22]
+- id: karte-butter-umhuellt
+  stufe: 1
+  lernziel: teigzutaten-erklaeren
+  vorderseite: >-
+    Warum macht Butter ein Gebäck zart?
+  rueckseite: >-
+    Sie umhüllt Stärke und Eiweiss [Q20]. Darum bildet sich weniger Kleber.
+  quellen: [Q20]
+- id: karte-ei-im-teig
+  stufe: 1
+  lernziel: teigzutaten-erklaeren
+  vorderseite: >-
+    Was bewirkt Ei im Teig?
+  rueckseite: >-
+    Es bindet, färbt und gibt Struktur, weil sein Eiweiss beim Backen gerinnt [Q2].
+  quellen: [Q2]
+- id: karte-salz-im-teig
+  stufe: 1
+  lernziel: teigzutaten-erklaeren
+  vorderseite: >-
+    Was macht Salz ausser würzen?
+  rueckseite: >-
+    Es stärkt den Kleber und bremst die Hefe [Q2].
+  quellen: [Q2]
+- id: karte-typenzahl
+  stufe: 1
+  lernziel: teigzutaten-erklaeren
+  vorderseite: >-
+    Was sagt die Typenzahl beim Mehl?
+  rueckseite: >-
+    Sie nennt den Gehalt an Mineralstoffen [Q27]. Über den Kleber sagt sie nichts.
+  quellen: [Q27]
+- id: karte-rohes-mehl
+  stufe: 1
+  lernziel: teigzutaten-erklaeren
+  vorderseite: >-
+    Warum probierst du keinen rohen Teig, auch ohne Ei?
+  rueckseite: >-
+    Rohes Mehl ist nicht keimfrei. Es kann krankmachende Kolibakterien enthalten [Q26].
+  quellen: [Q26]
+- id: karte-sandmethode
+  stufe: 1
+  lernziel: teig-mischen
+  vorderseite: >-
+    Was kommt bei der Sandmethode zusammen, bevor Flüssigkeit dazukommt?
+  rueckseite: >-
+    Mehl und kalte Butter, krümelig verrieben wie grober Sand.
+- id: karte-creme-methode
+  stufe: 1
+  lernziel: teig-mischen
+  vorderseite: >-
+    Warum kommt das Mehl bei der Creme-Methode zuletzt?
+  rueckseite: >-
+    So trifft wenig Wasser auf das Mehl. Es bildet sich wenig Kleber [Q31].
+  quellen: [Q31]
+- id: karte-butterstuecke-groesse
+  stufe: 1
+  lernziel: teig-mischen
+  vorderseite: >-
+    Butter fein oder grob verrieben: Wie wird der Boden?
+  rueckseite: >-
+    Fein verrieben wird er mürb und sandig, grob gelassen eher blättrig [Q20].
+  quellen: [Q20]
+- id: karte-gerieben-verhaeltnis
+  stufe: 1
+  lernziel: geriebenen-teig-herstellen
+  vorderseite: >-
+    Welches Verhältnis hat geriebener Teig?
+  rueckseite: >-
+    4 zu 2 zu 1: Mehl, Butter, Wasser [Q19].
+  quellen: [Q19]
+- id: karte-gerieben-nie-kneten
+  stufe: 1
+  lernziel: geriebenen-teig-herstellen
+  vorderseite: >-
+    Woran erkennst du guten geriebenen Teig?
+  rueckseite: >-
+    Er hält zusammen, ist noch leicht rau und zeigt kleine Butterflecken.
+- id: karte-gerieben-ruhe-im-blech
+  stufe: 1
+  lernziel: geriebenen-teig-herstellen
+  vorderseite: >-
+    Wo ruht geriebener Teig?
+  rueckseite: >-
+    Im Blech, frisch ausgerollt und ausgelegt. Eine kalte Platte würde beim Auslegen brechen.
+- id: karte-zuckerteig-begriff
+  stufe: 1
+  lernziel: muerbeteig-herstellen
+  vorderseite: >-
+    Was meint diese App mit Zuckerteig?
+  rueckseite: >-
+    Einen süssen Mürbeteig mit höherem Zuckeranteil, oft mit Mandeln. Das ist unsere eigene Verwendung des Worts.
+- id: karte-muerbeteig-schmiert
+  stufe: 1
+  lernziel: muerbeteig-herstellen
+  vorderseite: >-
+    Mürbeteig klebt und schmiert. Was tun?
+  rueckseite: >-
+    Kühl stellen, denn die Butter ist zu warm. Kein zusätzliches Mehl einarbeiten.
+- id: karte-zuckerteig-flicken
+  stufe: 1
+  lernziel: muerbeteig-herstellen
+  vorderseite: >-
+    Zuckerteig bricht beim Auslegen. Was tun?
+  rueckseite: >-
+    Flicken: Ein Stück Teig in die Lücke drücken und glatt streichen.
+- id: karte-auslegen-sinken
+  stufe: 1
+  lernziel: teig-ausrollen
+  vorderseite: >-
+    Wie kommt der Teig in die Ecke der Form?
+  rueckseite: >-
+    Locker sinken lassen und mit einem Teigrest andrücken. Nie ziehen, sonst schnellt er im Ofen zurück.
+- id: karte-auswallen
+  stufe: 1
+  lernziel: teig-ausrollen
+  vorderseite: >-
+    Was heisst «auswallen»?
+  rueckseite: >-
+    So sagt man in der Schweiz für ausrollen. Das Rollholz heisst auch Wallholz.
+- id: karte-blind-gewicht
+  stufe: 1
+  lernziel: blind-backen
+  vorderseite: >-
+    Wozu dient das Gewicht beim Blindbacken?
+  rueckseite: >-
+    Es hält den Boden flach und stützt den Rand [Q22].
+  quellen: [Q22]
+- id: karte-blind-gewicht-heiss
+  stufe: 1
+  lernziel: blind-backen
+  vorderseite: >-
+    Wohin mit dem heissen Backgewicht?
+  rueckseite: >-
+    Mit trockenen Handschuhen in eine Metallschüssel, nie in Kunststoff. Dort ganz auskühlen lassen.
+- id: karte-boden-schuetzen
+  stufe: 1
+  lernziel: blind-backen
+  vorderseite: >-
+    Wie schützt du einen Boden vor dem Durchweichen?
+  rueckseite: >-
+    Mit einer dünnen Schicht aus Eiweiss, das nochmals gebacken wird [Q19], oder mit Kakaobutter [Q7].
+  quellen: [Q7, Q19]
+- id: karte-blaetterteig-dampf
+  stufe: 2
+  lernziel: blaetterteig-verstehen
+  vorderseite: >-
+    Was hebt Blätterteig?
+  rueckseite: >-
+    Wasserdampf. Die Fettschichten halten ihn zurück und trennen die Teigschichten [Q21, Q29].
+  quellen: [Q21, Q29]
+- id: karte-tour-faktoren
+  stufe: 2
+  lernziel: blaetterteig-verstehen
+  vorderseite: >-
+    Mit welchem Faktor rechnest du je Tour?
+  rueckseite: >-
+    Einfache Tour mal 3, doppelte Tour mal 4 [Q19, Q30].
+  quellen: [Q19, Q30]
+- id: karte-schichten-81
+  stufe: 2
+  lernziel: blaetterteig-verstehen
+  vorderseite: >-
+    Wie viele Fettschichten ergeben vier einfache Touren?
+  rueckseite: >-
+    3 mal 3 mal 3 mal 3 ergibt 81 (berechnet).
+- id: karte-blaetterteig-arten
+  stufe: 2
+  lernziel: blaetterteig-tourieren
+  vorderseite: >-
+    Wo liegt die Butter: deutsch, invers, blitz?
+  rueckseite: >-
+    Deutsch: innen. Invers: aussen. Blitz: in Stücken im ganzen Teig.
+- id: karte-gleich-fest
+  stufe: 2
+  lernziel: blaetterteig-tourieren
+  vorderseite: >-
+    Was ist beim Einschlagen wichtiger als die genaue Temperatur?
+  rueckseite: >-
+    Butter und Teig müssen gleich fest sein. Prüfe beide mit dem Finger.
+- id: karte-butterplatte-klopfen
+  stufe: 2
+  lernziel: blaetterteig-tourieren
+  vorderseite: >-
+    Warum klopfst du die Tourierbutter?
+  rueckseite: >-
+    Sie wird geschmeidig, ohne warm zu werden [Q29]. So biegt sie sich, statt zu brechen.
+  quellen: [Q29]
+- id: karte-touren-markieren
+  stufe: 2
+  lernziel: blaetterteig-tourieren
+  vorderseite: >-
+    Wie merkst du dir die Zahl der Touren?
+  rueckseite: >-
+    Mit Fingermulden am Rand: eine für die erste Tour, zwei für die zweite.
+- id: karte-hefe-temperatur
+  stufe: 2
+  lernziel: hefeteig-fuehren
+  vorderseite: >-
+    Wie warm darf Flüssigkeit für Hefe höchstens sein?
+  rueckseite: >-
+    37 °C [Q19]. Bei 59 °C ist Hefe tot [Q2].
+  quellen: [Q2, Q19]
+- id: karte-fenstertest
+  stufe: 2
+  lernziel: hefeteig-fuehren
+  vorderseite: >-
+    Was zeigt der Fenstertest?
+  rueckseite: >-
+    Ob genug geknetet ist. Der Teig lässt sich zu einem dünnen Film ohne Riss ziehen [Q20].
+  quellen: [Q20]
+- id: karte-stockgare-stueckgare
+  stufe: 2
+  lernziel: hefeteig-fuehren
+  vorderseite: >-
+    Was ist der Unterschied zwischen Stockgare und Stückgare?
+  rueckseite: >-
+    Stockgare: Der ganze Teig geht. Stückgare: Die geformten Stücke gehen.
+- id: karte-hefe-reif
+  stufe: 2
+  lernziel: hefeteig-fuehren
+  vorderseite: >-
+    Wann ist ein Hefestück reif für den Ofen?
+  rueckseite: >-
+    Wenn sich eine leichte Fingerdelle nur langsam schliesst [Q27].
+  quellen: [Q27]
+- id: karte-strudel-kleber
+  stufe: 2
+  lernziel: strudelteig-ziehen
+  vorderseite: >-
+    Warum knetest du Strudelteig kräftig?
+  rueckseite: >-
+    Nur ein starkes, dehnbares Klebernetz lässt sich hauchdünn ziehen.
+- id: karte-strudel-broesel
+  stufe: 2
+  lernziel: strudelteig-ziehen
+  vorderseite: >-
+    Wozu dienen Brösel im Strudel?
+  rueckseite: >-
+    Sie saugen den Saft der Füllung auf.
+- id: karte-croissant-konflikt
+  stufe: 3
+  lernziel: croissant-herstellen
+  vorderseite: >-
+    Welcher Konflikt steckt im Croissantteig?
+  rueckseite: >-
+    Hefe liebt Wärme, Butter braucht Kälte.
+- id: karte-croissant-gare
+  stufe: 3
+  lernziel: croissant-herstellen
+  vorderseite: >-
+    Bei welcher Temperatur garen Croissants mit Butter?
+  rueckseite: >-
+    Richtwert sind 26 bis 27 °C [Q7]. Höher wird die Butter zu weich.
+  quellen: [Q7]
+- id: karte-croissant-wackeln
+  stufe: 3
+  lernziel: croissant-herstellen
+  vorderseite: >-
+    Woran erkennst du reife Croissants?
+  rueckseite: >-
+    Sie wackeln beim Rütteln am Blech, und die Schichten sind an der Kante sichtbar.
+- id: karte-plunder-tagesprodukt
+  stufe: 3
+  lernziel: croissant-herstellen
+  vorderseite: >-
+    Wie lange darfst du Plunder mit Creme anbieten?
+  rueckseite: >-
+    Nur am Herstellungstag [Q10].
+  quellen: [Q10]
+- id: karte-wasser-formel
+  stufe: 3
+  lernziel: teig-berechnen
+  vorderseite: >-
+    Wie berechnest du die Wassertemperatur?
+  rueckseite: >-
+    3 mal Zieltemperatur, minus Raum, minus Mehl, minus Knetwärme [Q22].
+  quellen: [Q22]
+- id: karte-baeckerprozent
+  stufe: 3
+  lernziel: teig-berechnen
+  vorderseite: >-
+    Worauf beziehen sich Bäckerprozente?
+  rueckseite: >-
+    Auf das Mehl. Es ist immer 100 % [Q20].
+  quellen: [Q20]
+- id: karte-mehl-aus-teiggewicht
+  stufe: 3
+  lernziel: teig-berechnen
+  vorderseite: >-
+    Wie kommst du vom Teiggewicht zur Mehlmenge?
+  rueckseite: >-
+    Teiggewicht geteilt durch die Summe aller Prozente, mal 100 [Q20].
+  quellen: [Q20]
+- id: karte-poolish
+  stufe: 3
+  lernziel: rezeptur-beurteilen
+  vorderseite: >-
+    Was ist ein Poolish?
+  rueckseite: >-
+    Ein flüssiger Vorteig mit gleich viel Wasser wie Mehl [Q20].
+  quellen: [Q20]
+- id: karte-biga
+  stufe: 3
+  lernziel: rezeptur-beurteilen
+  vorderseite: >-
+    Worin unterscheidet sich eine Biga vom Poolish?
+  rueckseite: >-
+    Sie enthält weniger Wasser, 50 bis 60 % [Q20]. Darum ist sie fest und krümelig.
+  quellen: [Q20]
+- id: karte-eine-aenderung
+  stufe: 3
+  lernziel: rezeptur-beurteilen
+  vorderseite: >-
+    Warum änderst du bei einer Probe nur eine Sache?
+  rueckseite: >-
+    Sonst weisst du nicht, was gewirkt hat.
