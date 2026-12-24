@@ -16,7 +16,7 @@ zutaten:
     uebung: 200
     produktion: 2000
     hinweis: >-
-      direkt aus dem Kühlschrank, höchstens 5 °C [Q10]
+      direkt aus dem Kühlschrank, unter 5 °C [Q18]
   - name: Zucker
     uebung: 10
     produktion: 100
@@ -93,4 +93,4 @@ geschmack:
     Luftig und glatt, weich fliessend oder mit klarem Stand.
 allergene:
   - Milch
-quellen: [Q1, Q2, Q5g, Q7, Q10]
+quellen: [Q1, Q2, Q5g, Q7, Q10, Q18]

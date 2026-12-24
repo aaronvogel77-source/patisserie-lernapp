@@ -3,7 +3,7 @@ titel: Rahm aufschlagen
 stufe: 1
 art: technik
 lernziele: [rahm-aufschlagen]
-quellen: [Q1, Q2, Q5f, Q5g, Q6, Q7, Q10]
+quellen: [Q1, Q2, Q5f, Q5g, Q6, Q7, Q10, Q18]
 ---
 ## Merksatz
 Nur kalter Rahm mit genügend Fett hält Luft. Zum Unterheben schlägst du ihn weich, nicht steif.
@@ -40,7 +40,20 @@ Beim **Unterheben** ziehst du die Masse mit dem Gummischaber von unten nach oben
 
 > Warnung: Verwende keinen Rahm, der flüssig eingefroren war. Das Eis beschädigt die Hüllen der Fettkügelchen. Erhitzt du den Rahm später, setzt sich Fett ab [Q7].
 
-> Hygiene: Rahm gehört zu den gekühlten Milchprodukten: höchstens 5 °C im Produkt (Empfehlung) [Q10]. Geschlagenen Rahm nennen die Merkblätter nicht einzeln. Wir behandeln ihn vorsichtig als Tagesprodukt. Schlage nur so viel, wie du sofort brauchst.
+> Hygiene: Rahm ist mikrobiologisch sehr heikel, Keime vermehren sich darin also leicht. Lagere ihn unter 5 °C, auch UHT-Rahm [Q18]. Für geschlagenen Rahm nennen die Merkblätter keine Frist. Wir behandeln ihn vorsichtig als Tagesprodukt, wie andere leicht verderbliche Süssspeisen [Q10]. Schlage nur so viel, wie du sofort brauchst.
+
+### Rahmbläser, Rahmdose und Rahmautomat
+Braucht ihr weniger als 1000 g Rahm pro Tag, empfiehlt der Kanton Graubünden Rahmbläser oder Rahmdosen [Q18].
+
+| Gerät | Hygiene laut Merkblatt [Q18] |
+|---|---|
+| Rahmbläser | Vor Gebrauch mit Wasser über 80 °C oder Desinfektionsmittel spülen. Tülle mindestens zweimal täglich mit warmem Wasser spülen. Vor jedem Neubefüllen einwandfrei reinigen. |
+| Rahmdose | Tülle vor und nach jedem Gebrauch gründlich mit heissem Wasser spülen. |
+| Rahmautomat | Vor dem Start spülen und desinfizieren. Täglich gleich nach Gebrauch reinigen, bevor Rahm eintrocknet. Zusätzlich einmal pro Woche mit saurem Reiniger. |
+
+Halte dich bei jedem Gerät an die Anleitung des Herstellers. Schlagrahm gehört als eigener Arbeitsschritt in das Selbstkontrollkonzept des Betriebs [Q18].
+
+> Warnung: Wasser über 80 °C verbrüht die Haut. Trage beim Ausspülen hitzefeste Handschuhe und giesse von dir weg.
 
 ## Profiwissen
 - Mindestens 30 % Fett sind nötig, damit ein fester Schaum entsteht [Q5f]. Rahm mit 35 bis 40 % Fett schlägt schnell und gibt gutes Volumen. Rahm mit rund 20 % Fett eignet sich schlecht [Q7]. Ein Lehrbuch setzt die Grenze höher, bei 32 bis 36 % [Q2]. Für die Arbeit heisst das: Mit Rahm von 35 % bist du auf der sicheren Seite.

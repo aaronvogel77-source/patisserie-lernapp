@@ -36,7 +36,20 @@ If you whip for too long, the fat separates from the liquid and you get butter [
 
 > Caution: Do not use cream that was frozen in liquid form. The ice damages the coatings of the fat globules. If you heat the cream later, fat separates out [Q7].
 
-> Hygiene: Cream is one of the chilled dairy products: 5 °C at most in the product (recommendation) [Q10]. The guidance sheets do not mention whipped cream separately. To be cautious, we treat it as a same-day product. Only whip as much as you need straight away.
+> Hygiene: Cream is microbiologically very delicate, which means germs multiply in it easily. Store it below 5 °C, UHT cream too [Q18]. The guidance sheets give no time limit for whipped cream. To be cautious, we treat it as a same-day product, like other highly perishable desserts [Q10]. Only whip as much as you need straight away.
+
+### Cream siphon, aerosol can and cream machine
+If you use less than 1000 g of cream a day, the canton of Graubünden recommends cream siphons or aerosol cans [Q18].
+
+| Equipment | Hygiene according to the guidance sheet [Q18] |
+|---|---|
+| Cream siphon | Before use, rinse with water above 80 °C or with disinfectant. Rinse the nozzle with warm water at least twice a day. Clean thoroughly before every refill. |
+| Aerosol can | Rinse the nozzle thoroughly with hot water before and after each use. |
+| Cream machine | Rinse and disinfect before starting. Clean every day straight after use, before cream dries on. In addition, use an acidic cleaner once a week. |
+
+Follow the manufacturer's instructions for every piece of equipment. Whipped cream belongs in the kitchen's self-monitoring plan as a work step of its own [Q18].
+
+> Caution: Water above 80 °C scalds the skin. Wear heat-resistant gloves when rinsing and pour away from yourself.
 
 ## Professional knowledge
 - At least 30% fat is needed for a firm foam [Q5f]. Cream with 35 to 40% fat whips quickly and gives good volume. Cream with about 20% fat is not very suitable [Q7]. One textbook sets the limit higher, at 32 to 36% [Q2]. For your work this means: with 35% cream you are on the safe side.

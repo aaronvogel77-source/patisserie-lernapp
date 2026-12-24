@@ -444,3 +444,17 @@ Von der Leitung am 24.12.2026 auf www.gr.ch gelesen. Geschrieben für Anlässe, 
 | Leicht verderbliche verpackte Produkte tragen «zu verbrauchen bis: Tag/Monat». [Q17] | Abschnitt Datierung |
 
 Zuständige Stelle laut Briefkopf 2026: Veterinär- und Lebensmittelamt Graubünden, Chur. Der frühere Name «Amt für Lebensmittelsicherheit und Tiergesundheit» kommt in einzelnen Texten noch vor.
+
+## 26. Hygiene bei Rahm: Merkblatt Kanton Graubünden (Q18)
+Von der Leitung am 24.12.2026 vollständig gelesen, Stand 11.06.2026.
+
+| Aussage | Art |
+|---|---|
+| Rahm ist mikrobiologisch sehr heikel. Schlag- und Halbrahm, pasteurisiert und UHT, unter 5 °C lagern. [Q18] | Vorgabe |
+| Bei weniger als 1 Liter pro Tag Rahmbläser oder Rahmdosen verwenden. [Q18] | Empfehlung |
+| Rahmbläser vor Gebrauch mit Wasser über 80 °C oder Desinfektionsmittel spülen, Tülle mindestens zweimal täglich warm spülen, vor dem Neubefüllen einwandfrei reinigen. [Q18] | Vorgabe |
+| Rahmdose: Tülle vor und nach Gebrauch gründlich mit heissem Wasser spülen. [Q18] | Vorgabe |
+| Rahmautomat: vor Inbetriebnahme spülen und desinfizieren, täglich unmittelbar nach Gebrauch alkalisch, einmal pro Woche sauer reinigen. [Q18] | Vorgabe |
+| Schlagrahmproduktion im Selbstkontrollkonzept berücksichtigen, Kontrollpunkte festlegen. [Q18] | Vorgabe |
+
+Keine Haltbarkeitsfrist für geschlagenen Rahm. «Tagesprodukt» bleibt unsere vorsichtige Zuordnung nach Q10. Der Verbrühungshinweis ist unsere Ergänzung.
