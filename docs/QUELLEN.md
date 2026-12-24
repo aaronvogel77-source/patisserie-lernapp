@@ -5,13 +5,13 @@ Q1 bis Q9 am 21.12.2026 vom Auftraggeber freigegeben. Ergebnis der Prüfung: Abs
 
 | ID | Quelle | Art | Nutzen | Rechte laut Suche | Status |
 |---|---|---|---|---|---|
-| Q1 | Modern Pastry and Plated Dessert Techniques, BCcampus: https://opentextbc.ca/modernpastryandplateddesserts/ | Fachschule | Cremen, Gelatine, Mousse, Dessertteller | CC BY 4.0, Übernahme mit Namensnennung | freigegeben |
-| Q2 | Understanding Ingredients for the Canadian Baker, BCcampus: https://opentextbc.ca/ingredients/ | Fachschule | Zutatenkunde, Schokolade | CC BY 4.0, sofern nicht anders vermerkt | freigegeben |
+| Q1 | Modern Pastry and Plated Dessert Techniques, The BC Cook Articulation Committee, BCcampus, 2015: https://opentextbc.ca/modernpastryandplateddesserts/ | Fachschule | Cremen, Gelatine, Mousse, Dessertteller | © 2015 go2HR, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), sofern nicht anders vermerkt. «Modern Pastry and Plated Dessert Techniques by The BC Cook Articulation Committee is used under a CC BY 4.0 International Licence.» Inhalte übersetzt und bearbeitet | freigegeben |
+| Q2 | Understanding Ingredients for the Canadian Baker, The BC Cook Articulation Committee, BCcampus, 2015: https://opentextbc.ca/ingredients/ | Fachschule | Zutatenkunde, Schokolade | © 2015 go2HR, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), sofern nicht anders vermerkt. «Understanding Ingredients for the Canadian Baker by the BC Cook Articulation Committee is used under a CC BY 4.0 Licence.» Inhalte übersetzt und bearbeitet | freigegeben |
 | Q3 | Ice Cream Technology e-Book, H. D. Goff, University of Guelph: https://books.lib.uoguelph.ca/icecreamtechnologyebook | Wissenschaft | Glace, spätere Kapitel | CC BY-NC-ND 4.0, keine Bearbeitung und keine kommerzielle Nutzung | freigegeben |
 | Q4 | Science and Cooking, Harvard: https://sciencecooking.seas.harvard.edu | Wissenschaft | Vorträge zum Warum | Nur verlinken oder einbetten | freigegeben |
 | Q5 | Offene Fachartikel auf PMC und MDPI, z. B. https://pmc.ncbi.nlm.nih.gov/articles/PMC11650135/ | Wissenschaft | Stärke, Eiweiss, Gele | Lizenz je Artikel prüfen | freigegeben |
-| Q6 | So Good Magazine, Artikel von und über Profi-Patissiers: https://www.sogoodmagazine.com | Profi-Patissiers | Ganache, Pralinen, moderne Rezepturen | Nur Fakten und Link | freigegeben |
-| Q7 | Pastry Arts Magazine: https://pastryartsmag.com | Profi-Patissiers | Profitechniken | Nur Fakten und Link | freigegeben |
+| Q6 | So Good Magazine, Rezepte von Antonio Bachour (Black Forest), Yann Duytsche (Suau), Nicolas Rouzaud (Hazelnut Paris Brest) und Sylvain Constans (Carré Chanel): https://www.sogoodmagazine.com | Profi-Patissiers | Ganache, Pralinen, moderne Rezepturen | Nur Fakten und Link | freigegeben |
+| Q7 | Pastry Arts Magazine, «Emulsions: A Togetherness Not Easily Achieved», «Leapin Lipids», «Water-Based Ganaches»; Rezepte von Sanjana Patel (Equinox), Aurelien Decaix (Red Fruit Charlotte), Emma Nemechek (Ube Paris-Brest), Shimrit Druskin (Golden Masala), Sally Camacho Mueller (Modern Marjolaine), Selina Progar (Honey and Corn Plated Petits Gateaux) und Nicolas Nikolakopoulos (Vanilla Oasis): https://pastryartsmag.com | Profi-Patissiers | Profitechniken | Nur Fakten und Link | freigegeben |
 | Q8 | OBC, Prüfungsunterlagen für Lernende: https://www.obc.ch/ausbildung/qualifikationsverfahren/fuer-lernende/ | Verband | Schweizer Anforderungen, keine Rezepte | Nur als Orientierung | freigegeben |
 | Q9 | Callebaut, Ganache-Bilanzierung: https://www.callebaut.com/en/ganache-balancing-understanding-functional-percentages | Hersteller | Zahlen zur Ganache für Stufe 3 | Nur Fakten und Link | freigegeben (Ausnahme: einziger Hersteller) |
 
@@ -51,13 +51,33 @@ Der Status folgt aus der Freigabe von Q5 für offene Fachartikel auf PMC. Lizenz
 
 Geprüft und nicht benutzt: PMC10326237 (Rahm mit Monoacylglycerinen; keine offene Lizenz, Rechte beim Verlag). PMC13633557 (Gelier- und Schaummittel; Abruf durch Captcha gesperrt, nicht umgangen). «Whipping Creams: Advances in Molecular Composition» (nur auf mdpi.com gefunden, dort gesperrt).
 
+### Benutzte Artikel und Rezepte (Q6 und Q7)
+Alle Seiten gehören zu den freigegebenen Websites und sind geöffnet worden. Die Kürzel stehen auch in `inhalt/01-cremen-ganache/fakten.md`. Im Text gilt weiter `[Q6]` oder `[Q7]`. Bewusst keine Unter-IDs wie Q6a: Die Inhaltsprüfung würde sonst jedes blosse `[Q6]` und `[Q7]` als Fehler melden.
+
+| Kürzel | Titel und Autor | Direktlink |
+|---|---|---|
+| Q6-Bachour | Black Forest with kirsch namelaka, cherry jelly and chocolate mousse, Antonio Bachour | https://www.sogoodmagazine.com/pastry-recipes/black-forest-kirsch-namelaka-cherry-jelly-chocolate-mousse-antonio-bachour/ |
+| Q6-Duytsche | Suau with banana, caramel coolant, and chocolate mousse, Yann Duytsche | https://www.sogoodmagazine.com/pastry-recipes/suau-banana-caramel-coolant-chocolate-mousse-yann-duytsche/ |
+| Q6-Rouzaud | Hazelnut Paris Brest, Nicolas Rouzaud | https://www.sogoodmagazine.com/pastry-recipes/hazelnut-paris-brest-nicolas-rouzaud/ |
+| Q6-Constans | Carré Chanel with chocolate and praline, Sylvain Constans | https://www.sogoodmagazine.com/pastry-recipes/carre-chanel-chocolate-praline-sylvain-constans/ |
+| Q7-Emulsion | Emulsions: A Togetherness Not Easily Achieved, Miranda Kohout | https://pastryartsmag.com/general/emulsions-a-togetherness-not-easily-achieved/ |
+| Q7-Fette | Leapin Lipids, Miranda Kohout | https://pastryartsmag.com/general/leapin-lipids/ |
+| Q7-Wasser | Water-Based Ganaches, Winter 2018 | https://pastryartsmag.com/general/water-based-ganaches/ |
+| Q7-Patel | Equinox, Sanjana Patel | https://pastryartsmag.com/recipes/equinox-by-sanjana-patel/ |
+| Q7-Decaix | Red Fruit Charlotte, Aurelien Decaix | https://pastryartsmag.com/recipes/red-fruit-charlotte-by-aurelien-decaix/ |
+| Q7-Nemechek | Ube Paris-Brest, Emma Nemechek | https://pastryartsmag.com/recipes/ube-paris-brest-by-emma-nemechek/ |
+| Q7-Druskin | Golden Masala, Shimrit Druskin | https://pastryartsmag.com/recipes/golden-masala-by-shimrit-druskin/ |
+| Q7-Camacho | Modern Marjolaine, Sally Camacho Mueller | https://pastryartsmag.com/recipes/modern-marjolaine-by-sally-camacho-mueller/ |
+| Q7-Progar | Honey and Corn Plated Petits Gateaux, Selina Progar | https://pastryartsmag.com/recipes/honey-and-corn-plated-petits-gateaux-by-selina-progar/ |
+| Q7-Nikolakopoulos | Vanilla Oasis, Nicolas Nikolakopoulos | https://pastryartsmag.com/recipes/vanilla-oasis-by-nicolas-nikolakopoulos/ |
+
 ## Neu vorgeschlagen
 Q10 und Q11 schliessen die Lücke Hygiene und Haltbarkeit in der Schweiz, Q12 und Q13 ergänzen Q9. Q10 bis Q13 hat der Auftraggeber am 21.12.2026 freigegeben; Stand der Prüfung unter «Detailprüfung». Q14 ist geöffnet, aber nicht als Beleg benutzt.
 
 | ID | Quelle | Art | Nutzen | Rechte | Status |
 |---|---|---|---|---|---|
-| Q10 | Kanton Aargau, Amt für Verbraucherschutz, Merkblätter zur Lebensmittelsicherheit: https://www.ag.ch/de/themen/gesundheit/lebensmittel-und-umweltsicherheit/lebensmittelsicherheit/merkblaetter-lebensmittelsicherheit, besonders Nr. 10 Kühllagerung, Nr. 12 Lagerung und Haltbarkeitsfristen, Nr. 15 Küchenhygiene | Behörde (nicht in den gewählten Quellenarten) | Kühltemperaturen, Fristen, Rahm | nicht geprüft | freigegeben |
-| Q11 | BLV, Leitfaden zur Reduktion von Lebensmittelverlusten bei der Datierung von Lebensmitteln: über https://www.blv.admin.ch | Behörde (nicht in den gewählten Quellenarten) | Einordnung und Datierung von Cremen | nicht geprüft | freigegeben |
+| Q10 | Kanton Aargau, Amt für Verbraucherschutz, Merkblätter zur Lebensmittelsicherheit: https://www.ag.ch/de/themen/gesundheit/lebensmittel-und-umweltsicherheit/lebensmittelsicherheit/merkblaetter-lebensmittelsicherheit, besonders Nr. 10 Kühllagerung, Nr. 12 Lagerung und Haltbarkeitsfristen, Nr. 15 Küchenhygiene | Behörde (nicht in den gewählten Quellenarten) | Kühltemperaturen, Fristen, Rahm | keine Lizenz angegeben, nur Fakten und Link; Merkblätter 10, 12 und 15 gelesen am 21.12.2026 | freigegeben |
+| Q11 | Leitfaden zur Reduktion von Lebensmittelverlusten bei der Datierung von Lebensmitteln: Rechtliche Aspekte und Lebensmittelsicherheit (Grundlagenbericht), G. Spielmann-Prada et al., ZHAW im Auftrag des BLV, November 2021: https://digitalcollection.zhaw.ch/bitstream/11475/23508/3/2021_Spielmann-Prada-etal_BLV-Datierungsleitfaden.pdf | Behörde (nicht in den gewählten Quellenarten) | Einordnung und Datierung von Cremen; dazu die verweisende BLV-Seite https://www.blv.admin.ch/de/lebensmitteletikette | keine Lizenz angegeben, nur Fakten und Link; massgebende Kapitel gelesen am 21.12.2026 | freigegeben |
 | Q12 | Callebaut, Ideal Formulation and Balancing Example: https://www.callebaut.com/en/ideal-formulation-and-balancing-example | Hersteller | Rechenbeispiel zur Ganache-Bilanz | gelesen, nur Fakten und Link | freigegeben |
 | Q13 | Callebaut, Extending Shelf Life, Controlling Moisture: https://www.callebaut.com/en/extending-shelf-life-controlling-moisture | Hersteller | Wasseraktivität und Haltbarkeit | gelesen, nur Fakten und Link | freigegeben |
 | Q14 | BLV, Informationsschreiben 2025/4.1 (Abgabe nach MHD, Einfrieren vor Ablauf des Verbrauchsdatums): https://www.blv.admin.ch/dam/de/sd-web/IUieIfx28tcn/informationsschreiben-2025-4-1-de.pdf, 2019/3.4 (offen verkaufte Lebensmittel, Allergene): https://www.blv.admin.ch/dam/de/sd-web/cNAn86ge8ELh/d%20Informationsschreiben%202019_3.4_%20Offen%20in%20Verkehr%20gebrachte%20Lebensmittel%20-%20Interpretation%20und%20Informationsvorgabe.pdf und Seite Hygiene im Umgang mit Lebensmitteln: https://www.blv.admin.ch/de/hygiene-im-umgang-mit-lebensmitteln | Behörde | Einfrieren mit Verbrauchsdatum, Allergenauskunft im Offenverkauf, allgemeine Küchenhygiene; keine Fristen für Cremen | «© BLV» auf der Hygieneseite | vorgeschlagen |

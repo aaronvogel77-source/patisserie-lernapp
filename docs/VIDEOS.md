@@ -4,22 +4,35 @@ Status: `vorgeschlagen`, `freigegeben` oder `abgelehnt`. Nur der Auftraggeber gi
 
 Entscheid vom 21.12.2026: Alle englischsprachigen Videos der Liste sind freigegeben. Ergänzung: Auch Videos mit englischen Untertiteln sind zulässig. V9 und V10 bleiben «vorgeschlagen», bis englischer Ton oder englische Untertitel belegt sind.
 
-**Stand 21.12.2026.** Existenz, Titel und Kanal sind über die oembed-Abfrage von YouTube geprüft. **Kein Video wurde angesehen**; Technik und Sprache sind aus Titel, Kanal und Suchauszug abgeleitet. Die Dauer war nicht ersichtlich, weil YouTube den Abruf der Videoseite umleitet. Einbetten «Code geliefert» heisst: oembed gab einen Einbettcode zurück; das Abspielen in der App ist nicht getestet.
+**Stand 21.12.2026.** Existenz, Titel und Kanal sind über die oembed-Abfrage von YouTube geprüft. **Kein Video wurde angesehen**; Technik und Sprache sind aus Titel, Kanal und Suchauszug abgeleitet, ausser bei V1 und V4 (siehe Prüfung vom 24.12.2026). Die Dauer war nicht ersichtlich, weil YouTube den Abruf der Videoseite umleitet. Einbetten «Code geliefert» heisst: oembed gab einen Einbettcode zurück; das Abspielen in der App ist nicht getestet.
 
 | ID | Titel | Kanal | Link | Sprache | Dauer | Technik | Einbetten | Hinweis | Status |
 |---|---|---|---|---|---|---|---|---|---|
-| V1 | How To Make Creme Patisserie | The Patisserie Box | https://www.youtube.com/watch?v=CqQOLr_82eM | Englisch (vermutet) | offen | Crème pâtissière | Code geliefert | Laut Suche mit Patissier Xavier Pelloux | freigegeben |
+| V1 | How To Make Creme Patisserie | The Patisserie Box | https://www.youtube.com/watch?v=CqQOLr_82eM | Englisch | offen | Crème pâtissière | Code geliefert | Laut Suche mit Patissier Xavier Pelloux | freigegeben |
 | V3 | How to Make Bavarian Cream Desserts | Hocking College | https://www.youtube.com/watch?v=2RhkQQGVjf4 | Englisch (vermutet) | offen | Bavaroise | Code geliefert | Fachschule | freigegeben |
-| V4 | Classic French Chocolate Mousse - Pâte à Bombe Technique Explained by CEPC M Kathleen Meisinger | M Kathleen Meisinger | https://www.youtube.com/watch?v=eS2VV09s-9I | Englisch (vermutet) | offen | Mousse mit Pâte à bombe | Code geliefert | Profi-Patissière | freigegeben |
+| V4 | Classic French Chocolate Mousse - Pâte à Bombe Technique Explained by CEPC M Kathleen Meisinger | M Kathleen Meisinger | https://www.youtube.com/watch?v=eS2VV09s-9I | Englisch | offen | Mousse mit Pâte à bombe | Code geliefert | Profi-Patissière | freigegeben |
 | V5 | Valrhona - How to make whipped ganache | Valrhona | https://www.youtube.com/watch?v=BOC_mjbtyYU | Englisch (vermutet) | offen | Aufgeschlagene Ganache | Code geliefert | **Hersteller**; laut Suche mit Frédéric Bau | freigegeben |
 | V6 | Ganache using the Cold-Cold Method - Fabian Sänger | Carma Chocolate | https://www.youtube.com/watch?v=EarbrJASfog | Englisch (vermutet) | offen | Ganache, Kalt-Kalt-Methode | Code geliefert | **Hersteller** | freigegeben |
-| V7 | Viscosity, Pastry and Chocolate, Marike van Beurden | Harvard John A. Paulson School of Engineering and Applied Sciences | https://www.youtube.com/watch?v=8HBTlXaLznQ | Englisch (gestützt durch Harvard-Seite) | offen | Viskosität, Schokolade (Stufe 3) | Code geliefert | Universität, Vortragsreihe Q4 | freigegeben |
+| V7 | Viscosity, Pastry and Chocolate, Marike van Beurden | Harvard John A. Paulson School of Engineering and Applied Sciences | https://www.youtube.com/watch?v=8HBTlXaLznQ | Englisch (vermutet) | offen | Viskosität, Schokolade (Stufe 3) | Code geliefert | Universität, Vortragsreihe Q4 | freigegeben |
 | V8 | How to make crème anglaise | Leiths Education | https://www.youtube.com/watch?v=9zKWNFkrnK8 | Englisch (vermutet) | offen | Crème anglaise | Code geliefert | Fachschule | freigegeben |
 | V9 | Vanilla Bavarian Cream - Bavarois à la vanille | Le Cordon Bleu Paris | https://www.youtube.com/watch?v=3nPrDiRB8WI | Englisch oder Französisch, prüfen | offen | Bavaroise | Code geliefert | Fachschule; bei französischem Ton nicht zulässig | vorgeschlagen |
 | V10 | DIPLOMAT CREAM - Italian recipe by Iginio Massari | Giallozafferano Italian Recipes | https://www.youtube.com/watch?v=_cVojV_DqxY | Englisch oder Italienisch, prüfen | offen | Diplomat | Code geliefert | Profi-Patissier; bei italienischem Ton nicht zulässig | vorgeschlagen |
 
-### Tonsprache: Stand der Prüfung am 21.12.2026
-Bei keinem Video ist die Tonsprache direkt belegt. YouTube leitet den Abruf der Videoseite um; die Websites der Kanäle sind im Netzwerk nicht freigeschaltet.
+### Tonsprache: Prüfung am 24.12.2026
+Jede Videoseite einmal ohne Anmeldung aufgerufen. Bei V1 und V4 kam die Seite mit Beschreibung und Seitendaten, der Player selbst verlangte eine Bestätigung («not a bot»). Bei den übrigen leitete YouTube auf eine Bot-Prüfung um. Beides wurde nicht umgangen.
+
+| ID | Ergebnis | Grundlage |
+|---|---|---|
+| V1 | belegt Englisch | Seitendaten: automatisch erstellte Untertitelspur, Sprache «en»; Beschreibung englisch |
+| V4 | belegt Englisch | Seitendaten: automatisch erstellte Untertitelspur, Sprache «en»; ausführliche englische Beschreibung mit Zeitmarken bis 39:05 |
+| V3, V5, V6, V8 | unklar | Seite nicht lesbar |
+| V7 | unklar, Englisch gut gestützt | Seite nicht lesbar; Harvard-Reihe, siehe unten |
+| V9, V10 | unklar | Seite nicht lesbar, **nicht zur Aufnahme vorgeschlagen** |
+
+«Belegt» stützt sich auf die Spracherkennung von YouTube: Automatische Untertitel entstehen aus dem gesprochenen Ton. Angehört hat die Videos niemand. Ob die Untertitel in der App erscheinen, ist nicht getestet.
+
+### Tonsprache: Stand der Prüfung am 21.12.2026 (für V1 und V4 überholt)
+Bei keinem Video war die Tonsprache direkt belegt. YouTube leitet den Abruf der Videoseite um; die Websites der Kanäle sind im Netzwerk nicht freigeschaltet.
 - **V7, gut gestützt:** Harvard verlinkt genau dieses Video auf https://sciencecooking.seas.harvard.edu/science-and-cooking-2020/. Es ist ein Vortrag vom 26. Oktober 2020 in einer englisch angekündigten Reihe. Die Sprache selbst nennt die Seite nicht.
 - **V1, V3, V4, V5, V8, vermutet:** nur englischer Titel und englischer Suchauszug.
 - **V6, vermutet, zuerst prüfen:** englischer Titel, Kanal der Schokoladenmarke Carma. Auch Deutsch ist denkbar.
