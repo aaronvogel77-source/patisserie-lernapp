@@ -22,6 +22,7 @@ Interaktives Fachbuch für Patisserie, Konfiserie und Glace. Es führt komplette
 | Küche | Profiküche mit Spezialgeräten, Kanton Graubünden |
 | Mengen | Übungsmenge und Produktionsmenge |
 | Team | Unter-Agenten; nur die Leitung spricht mit dem Auftraggeber |
+| Gesamtausbau | 25.12.2026: alle Kapitel ohne Zwischenfreigabe fertigstellen, mit Fachwissen aus Graubündner Quellen (Behörden, Fachstellen) und anderen Fachseiten; jedes Kapitel interaktiv mit einem kleinen Test am Ende (Stufenprüfung) |
 
 ## Feste Regeln
 1. Alle Zutatenmengen in Gramm, auch Flüssigkeiten, Eier, Gelatine, Salz und Gewürze. Keine TL, EL, Prisen, Stück oder «etwas». Temperaturen in °C, Zeiten in min.
@@ -61,7 +62,7 @@ Kapitel 1 deckt ab: 1) Crème pâtissière, Crème anglaise, Schlagrahm, einfach
 5. didaktiker erstellt Quiz, Karteikarten, Fehlerdiagnose und Praxisaufgaben aus dem geprüften Text.
 6. uebersetzer überträgt die geprüfte Fassung ins Englische.
 7. tester prüft die fertige App in beiden Sprachen.
-8. Leitung zeigt Bildschirmfotos und eine testbare Version. Erst nach Freigabe folgt das nächste Kapitel.
+8. Leitung zeigt Bildschirmfotos und eine testbare Version. Seit 25.12.2026 folgt das nächste Kapitel ohne Freigabe dazwischen; Stand in `docs/PLAN.md`.
 
 ## Führung des Teams
 - Jeder Auftrag nennt Ziel, Eingabedateien, Ausgabedateien und Abnahmekriterien.
