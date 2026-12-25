@@ -5,7 +5,7 @@ Ablauf je Kapitel: Fakten, Texte und Rezepte, Fachprüfung, Schemas, Übungen, F
 | Nr. | Kapitel | Ordner | Inhalt | Quellen-IDs | Stand |
 |---|---|---|---|---|---|
 | 1 | Cremen und Ganache | 01-cremen-ganache | | Q1 bis Q18 | fertig |
-| 2 | Teige | 02-teige | | Q19 bis Q33 | Übungen Englisch, Test |
+| 2 | Teige | 02-teige | | Q19 bis Q33 | fertig, auf der Testseite |
 | 3 | Massen | 03-massen | Brandmasse, Biskuit, Genoise, Roulade, Rührmasse, Japonais, Meringue (französisch, italienisch, schweizerisch), Macaron, Hippen | Q40 bis Q59 | Fakten |
 | 4 | Schokolade | 04-schokolade | Kakao, Couverture, Kristallformen, Temperieren (Tablieren, Impfen, Gerät), Giessen, Überziehen, Dekor, Lagerung | Q60 bis Q79 | Fakten |
 | 5 | Konfiserie | 05-konfiserie | Zuckerkochen, Caramel, Praliné, Gianduja, Marzipan, Gelees, Nougat, Pralinen füllen, aw | Q80 bis Q99 | Fakten |
