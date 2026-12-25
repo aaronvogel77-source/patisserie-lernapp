@@ -9,16 +9,21 @@ bereiche:
       - titel: Teige
         ordner: 02-teige
       - titel: Massen
+        ordner: 03-massen
   - id: schokolade-konfiserie
     titel: Schokolade und Konfiserie
     kapitel:
       - titel: Schokolade
+        ordner: 04-schokolade
       - titel: Konfiserie
+        ordner: 05-konfiserie
   - id: glace-sorbet
     titel: Glace und Sorbet
     kapitel:
       - titel: Glace
+        ordner: 06-glace
       - titel: Sorbet
+        ordner: 07-sorbet
   - id: dessertteller-torten
     titel: Dessertteller und Torten
     kapitel:
