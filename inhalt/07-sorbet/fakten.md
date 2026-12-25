@@ -446,3 +446,76 @@ Beim Neufrieren gilt: nur wenn die Masse nie warm stand. Sonst entsorgen.
 - **Rechtslage** zum Pasteurisieren von Fruchtpüree (Thema 17).
 - **Eiweiss** oder Italienische Meringue im Sorbet: Menge in Prozent nicht belegt.
 - Alle Rezepte sind Entwürfe, bis sie nachgekocht sind.
+
+## Nachtrag 25.12.2026
+Gelesen am 25.12.2026. Bei Widerspruch zum Text oben gilt der Nachtrag, ausser es steht anders da.
+
+**Fundstellen:** Q121 https://naehrwertdaten.ch/de/downloads/ (Schweizer Nährwertdatenbank, Excel, Version 7.1, 01.07.2026, Blatt «Generische Lebensmittel») · Q104 Handbuch Pacojet 4, siehe Nachtrag in Kapitel 6
+
+### Früchte: Wasser und Zucker (ergänzt Thema 12)
+Rohe Frucht, je 100 g essbarer Anteil. [Q121]
+| Frucht | Wasser g | Zucker g | Nahrungsfasern g |
+|---|---|---|---|
+| Erdbeere | 90.3 | 5.6 | 3.8 |
+| Himbeere | 86.8 | 5.4 | 4.3 |
+| Brombeere | 86.1 | 6.1 | 5.2 |
+| Heidelbeere | 85.7 | 10 | 1.5 |
+| Johannisbeere, rot | 82.1 | 6.6 | 4.6 |
+| Cassis | 80.5 | 9.7 | 5.8 |
+| Kirsche | 85.7 | 10 | 1.6 |
+| Zwetschge | 86.3 | 8.8 | 2.3 |
+| Aprikose | 87.1 | 6.7 | 1.7 |
+| Pfirsich, gelb | 87.3 | 8 | 1.9 |
+| Nektarine | 86.1 | 8.8 | 1.3 |
+| Apfel | 85.4 | 11.5 | 1.4 |
+| Birne | 83.5 | 9 | 2.9 |
+| Quitte | 84.5 | 7.3 | 5.9 |
+| Rhabarber | 92 | 1.5 | 2.5 |
+| Ananas | 86.4 | 10.5 | 1.2 |
+| Mango | 81.1 | 12.9 | 1.6 |
+| Passionsfrucht | 73.6 | 8.5 | 6.8 |
+| Banane | 75.8 | 15.6 | 2.7 |
+| Kiwi | 83.5 | 8.9 | 2.4 |
+| Honigmelone | 84.2 | 10.6 | 1.3 |
+| Wassermelone | 91 | 7.9 | 0.5 |
+| Orange | 87.3 | 7.6 | 2.7 |
+| Orangensaft | 88.2 | 9.6 | 0.3 |
+| Mandarine | 87 | 8.6 | 1.7 |
+| Grapefruit | 88.6 | 6.6 | 0.9 |
+| Zitronensaft | 92.3 | 2.5 | 0.3 |
+| Feige | 80.2 | 12.2 | 4.1 |
+
+- Die Datenbank nennt nur **Zucker total**. Fruktose, Glukose und Saccharose sind nicht getrennt. Limette fehlt.
+- Passionsfrucht: Wert für die essbare Frucht, vermutlich mit Kernen (Folgerung). Für gesiebtes Püree die 85 g Wasser aus Thema 12 nehmen.
+
+### Achtung: Brix ist nicht gleich Zucker
+| Frucht | Brix des Pürees [Q120] | Zucker laut Datenbank [Q121] |
+|---|---|---|
+| Himbeere | 13 | 5.4 |
+| Zitrone (Saft) | 8 | 2.5 |
+| Erdbeere | 9 bis 10 | 5.6 |
+| Aprikose | 14 | 6.7 |
+| Cassis | 16 | 9.7 |
+| Mango | 19 | 12.9 |
+
+- **Warum?** Das Refraktometer zeigt alles Gelöste, also auch Säuren und lösliche Fasern (Folgerung). Sorte, Reife und Püreeherstellung kommen dazu.
+- Die Überschrift «Brix = g Zucker auf 100 g» in Thema 12 ist darum **zu grob**. Richtig: «Brix = gelöste Stoffe, obere Schätzung für Zucker».
+- Das **Wasser** stimmt gut überein: Himbeere 86.8 statt 87, Mango 81.1 statt 80.5. Die Trockenmasse in den Bilanzen bleibt brauchbar.
+
+**Rezept B aus Thema 12 mit Datenbankwerten** (berechnet, 650 g Himbeere mit 5.4 % Zucker, 86.8 % Wasser)
+| | nach Brix | nach Datenbank |
+|---|---|---|
+| Zucker aus der Frucht | 84.5 g | 35.1 g |
+| Süsskraft (POD) auf 1000 g | 280 | 225 |
+| Gefrierwert auf 100 g Wasser | 55.6 g | 42.1 g |
+
+- Der wahre Gefrierwert liegt eher dazwischen, weil auch Säuren den Gefrierpunkt senken (Folgerung).
+- **Für die App:** Bilanzen weiter nach Brix rechnen, aber als «Vergleichswert, eher zu hoch» bezeichnen. Rezepte untereinander bleiben vergleichbar, wenn immer gleich gerechnet wird. Rezeptmengen nicht ändern.
+
+### Pacojet (ersetzt «nicht belegt» in Thema 11)
+- Becher höchstens bis zur Fülllinie, glatt streichen, bei −20 °C mindestens 24 h waagrecht einfrieren. Überdruck rund 1 bar. [Q104]
+- Den schnellen Modus (90 s) nicht für wasserreiche Rezepte verwenden, also in der Regel nicht für Fruchtsorbet. [Q104] (Q104-Pacossieren; Bezug auf Sorbet ist Folgerung)
+- Zu harte Masse kann das Gerät überlasten. [Q104] (Q104-Pacossieren)
+
+### Noch offen
+- Aufteilung in Fruktose, Glukose und Saccharose je Frucht; Säuregehalt und Ziel-pH.

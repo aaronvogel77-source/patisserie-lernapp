@@ -629,3 +629,25 @@ Zu tiefe und zu hohe Backtemperaturen beschreibt keine gelesene Quelle mit Zahle
 **Hygiene**
 - Haltbarkeit von rohem Teig mit Ei im Betrieb: nur Haushaltangaben (Thema 7), keine behördliche Frist.
 - Wie lange Teig mit Ei warm garen darf: nicht belegt.
+
+## Nachtrag 25.12.2026
+Gelesen am 25.12.2026. Bei Widerspruch zum Text oben gilt der Nachtrag, ausser es steht anders da.
+
+**Fundstellen:** Q52-Birnbrot https://www.patrimoineculinaire.ch/Produkt/Bundner-Birnbrot-Paun-cun-paira/383 · Q154-Birnbrot https://www.graubuendenviva.ch/de/kulinarische-schaetze/buendner-birnbrot · Q89 Höhenlage, siehe Kapitel 5
+
+### Bündner Birnbrot (Paun cun paira)
+- **Aufbau:** Eine Füllung aus gedörrten Birnen **und Ruchbrotteig**, eingeschlagen in dünnen Hefeteig. [Q52] (Q52-Birnbrot)
+- **Bündner Merkmal:** Die Dörrbirnen liegen über Nacht in Rosenwasser oder Birnenträsch und werden nicht gekocht. Die Füllung bleibt stückig, der Birnengeschmack kräftig. Im Glarnerland und Toggenburg werden sie gekocht und passiert. [Q52], [Q154] (Q154-Birnbrot)
+- **Birnbrot oder Birnenweggen?** Birnbrot: Füllung mit Teig gemischt und umwickelt. Birnenweggen (Luzern): Fruchtmasse ohne Teig auf den Teig gestrichen und gerollt, weicher. [Q52]
+- Füllung: dazu Orangeat, Zitronat, Baumnüsse, Feigen, Sultaninen, oft Apfelschnitze, Kirsch oder Trester, Koriander, Zimt, Sternanis, Anis, Nelken. Einschlagteig: Weissmehl, Milch, Hefe, Zucker, Salz, Butter. [Q52]
+- **Verfahren:** Einschlagteig gut 1½ h ruhen lassen, rechteckig ausrollen, Ränder mit Wasser bestreichen, Füllung einschlagen, **Naht nach unten**, mit Eigelb bestreichen, einstechen (Dampf entweicht, weniger Risse), 200 °C, rund 45 min (Ofenart nicht genannt). [Q52]
+- **Geschichte:** Dörrbirnen streckten das teure Mehl in den Bergen. Später Weihnachts- und Neujahrsgebäck, heute ganzjährig. Der Name «Bündner Birnbrot» steht 1944 in einem Fachbuch. [Q52]
+- Nicht als AOP oder IGP eingetragen, siehe Kapitel 9, Nachtrag.
+- **Hinweis:** Das Rezept von Swissmilk in `docs/GRAUBUENDEN.md` vor dem Übernehmen mit diesen Merkmalen vergleichen (Birnen eingelegt oder gekocht, Brotteig in der Füllung).
+
+### Nusstorte: Mürbeteig
+- Der Teig gleicht dem Engadiner Gebäck Fuatscha grassa, enthält aber weniger Butter. [Q154] (Factsheet Nusstorte), Einzelheiten in Kapitel 9, Nachtrag.
+
+### Hefeteig und Frittieren in der Höhe [Q89]
+- Hefeteig geht schneller auf. Nur bis zum doppelten Volumen gehen lassen oder zusammenschlagen und nochmals gehen lassen; sonst wenig Hefe weglassen. Trockenes Mehl braucht oft mehr Flüssigkeit.
+- Frittieren: je 305 m Höhe das Fett rund 1.7 °C tiefer (aus °F umgerechnet), sonst aussen braun und innen roh.

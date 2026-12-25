@@ -574,3 +574,57 @@ Grenzen zwischen den Quellenwerten sind unsere Festlegung.
 - **Zeit und Temperatur** für Ei-Zucker-Massen unter 70 °C.
 - **Schweizer Rezept** einer Fachschule (Richemont): nicht frei zugänglich gefunden.
 - Alle Rezepte sind Entwürfe, bis sie nachgekocht sind.
+
+## Nachtrag 25.12.2026
+Gelesen am 25.12.2026. Bei Widerspruch zum Text oben gilt der Nachtrag, ausser es steht anders da.
+
+**Fundstellen:** Q104-Allgemein https://manuals.pacojet.com/HTML5/Content/Resources/Topics/01-allgemeines.htm · Q104-Sicherheit …/02-sicherheitshinweise.htm · Q104-Pacossieren …/06-pacossieren.htm (Handbuch Pacojet 4, 2025) · Q121 https://naehrwertdaten.ch/de/downloads/ (Schweizer Nährwertdatenbank, Version 7.1, 01.07.2026)
+
+### Pacojet: Betriebswerte (ersetzt die offenen Punkte in Thema 13)
+Gilt für den **Pacojet 4**. Andere Modelle: eigene Anleitung lesen.
+
+| Punkt | Wert | Fundstelle |
+|---|---|---|
+| Einfrieren | bei **−20 °C, mindestens 24 h**, damit der ganze Becher −20 °C hat | [Q104] (Q104-Allgemein, Q104-Pacossieren) |
+| Lage im Tiefkühler | waagrecht, mit Deckel | [Q104] (Q104-Pacossieren) |
+| Füllhöhe | höchstens bis zur **Fülllinie** im Becher; Oberfläche glatt, keine Hohlräume, Lücken mit Flüssigkeit füllen | [Q104] (Q104-Allgemein, Q104-Pacossieren) |
+| Überdruck | rund **1 bar**; Standard, lässt sich ausschalten | [Q104] (Q104-Allgemein, Technische Daten) |
+| Wirkung des Überdrucks | mehr Volumen, stärkerer Geschmack | [Q104] (Q104-Allgemein) |
+| Schneller Modus (Jet) | 90 s, automatisch 2 Durchgänge; für weiche Rezepte mit viel Fett und Zucker, nicht für wasserreiche | [Q104] (Q104-Pacossieren) |
+| Portionen | in Zehnteln wählbar, Rest bleibt gefroren | [Q104] (Q104-Pacossieren) |
+| Rest im Becher | glatt streichen, dann wieder einfrieren | [Q104] (Q104-Allgemein) |
+| Aufschlagen (weiche Speisen) | höchstens 400 ml, wenige Durchgänge, sonst schäumt es über | [Q104] (Q104-Pacossieren) |
+| Dauerbetrieb | nach 15 ganzen Bechern ohne Unterbruch 2 h Pause | [Q104] (Q104-Sicherheit) |
+
+- **Prinzip, jetzt belegt:** Gefrorenes wird ohne Auftauen in einem Arbeitsgang fein püriert und mit Luft aufgelockert. [Q104] (Q104-Allgemein)
+- **Zu warm oder zu hart, beides schadet:** Ungenügend gefrorene Masse kann Gerät und Zubehör beschädigen; zu harte Masse löst einen Überlastfehler aus. [Q104] (Q104-Pacossieren) Einen unteren Grenzwert in °C nennt das Handbuch nicht.
+- **Nie** gefrorene Stücke nachträglich in den Becher legen. [Q104] (Q104-Pacossieren)
+- **Nie Flüssigstickstoff:** Der Becher kann brechen, Teile können Augen verletzen. [Q104] (Q104-Sicherheit)
+- **Hygiene:** Die Masse kann sich beim Verarbeiten erwärmen. Darum rasch weiterverarbeiten. [Q104] (Q104-Allgemein)
+- Tipp des Herstellers: Datum **und Uhrzeit** auf den Becher schreiben. [Q104] (Q104-Pacossieren)
+
+**Regler «Pacojet-Becher»** (Grenzen sind Folgerung)
+| Bereich | Bild |
+|---|---|
+| wärmer als −20 °C | zu weich, Schaden möglich |
+| −20 °C, mindestens 24 h | richtig |
+| deutlich kälter | zu hart, Überlast möglich; Grenze nicht belegt |
+
+### Milch, Rahm, Ei und Nüsse für die Bilanz
+Je 100 g essbarer Anteil. [Q121]
+| Zutat | Wasser | Fett | Zucker | Eiweiss |
+|---|---|---|---|---|
+| Vollmilch, pasteurisiert | 87.3 | 4.0 | 4.7 | 3.2 |
+| Vollrahm, pasteurisiert | 59.4 | 34.8 | 3.1 | 2.0 |
+| Magermilchpulver | 3.5 | 1.0 | 50.5 | 34.3 |
+| Eigelb, roh | 52.7 | 31.3 | 0.2 | 16.4 |
+| Baumnuss | 4.0 | 67.3 | 3.0 | 15.7 |
+| Haselnuss | 4.0 | 59.5 | 3.0 | 16.4 |
+| Mandel | 3.3 | 52.1 | 6.6 | 25.6 |
+| Pistazie | 4.1 | 50.3 | 7.2 | 25.5 |
+| Marronipüree für Vermicelles | 41.3 | 1.4 | 26.6 | 2.1 |
+
+Früchte: siehe Nachtrag in Kapitel 7. Weichen diese Werte leicht von der Bilanz in Thema 14 ab, Rezept nicht neu rechnen: Etikett des eigenen Produkts gilt.
+
+### Noch offen
+- Pacojet: Inhalt des Bechers an der Fülllinie in ml, Dauer im Normalmodus, tiefste erlaubte Temperatur, Overrun in Prozent. www.pacojet.com leitet auf pacojet.com um, dieser Host ist gesperrt.

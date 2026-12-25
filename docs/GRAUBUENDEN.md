@@ -8,7 +8,7 @@ Stand 25.12.2026, erstellt von quellen-scout. Jede Aussage mit Fundstelle stammt
 - **Brauchbar für Geschichte und Rezepte** ist die Sammlung «Rezeptsammlung 1524–2024» von graubündenVIVA mit Quellen aus dem Staatsarchiv.
 - **Technik** (Temperieren, Meringue, Glacebilanz) muss weiter aus den Fachquellen kommen.
 - Regionale Klassiker sind als Rezepte bei Swissmilk (Bern) lesbar. Das ist keine Bündner Quelle.
-- Die Seiten der Berufsschule, von graubünden.ch, graubündenVIVA und dem Kulinarischen Erbe waren gesperrt, siehe unten.
+- Kulinarisches Erbe (Q52) und graubündenVIVA (Q154) sind seit dem 25.12.2026 gelesen. Die Seiten der Berufsschule und von graubünden.ch wurden nicht gelesen, siehe unten.
 
 ## Was gibt es, und wofür?
 | Quelle | ID | Inhalt | Kapitel |
@@ -98,7 +98,7 @@ Einzellinks (alle unter `https://www.gr.ch/DE/institutionen/verwaltung/dvs/alt/a
 
 **Herkunft der Rohstoffe:** 1999 stammte nur noch ein kleiner Teil der Rohstoffe für Nusstorte und Birnbrot aus Graubünden. Im Domleschg waren rund 100 Apfel- und 40 Birnensorten bestimmt. 2022 trugen 1066 Produkte aus Graubünden das Gütesiegel «regio.garantie». [Q51] Beides sind ältere Zahlen, mit Jahr nennen.
 
-**Geschützt?** Einen Schutz als AOP oder IGP für Nusstorte, Birnbrot oder Engadiner Torte habe ich in keiner gelesenen Quelle gefunden. Das amtliche Register war nicht Teil der Prüfung. Also nicht «geschützt» schreiben, sondern «traditionell».
+**Geschützt?** Nusstorte, Birnbrot und Engadiner Torte stehen nicht im Register der AOP und IGP (Q152, Liste des Verbands, 25.12.2026). Also «traditionell» schreiben, nicht «geschützt». Die genaue Herkunft der Nusstorte ist unbekannt, gewerblich belegt ist sie ab 1881 in Toulouse [Q52].
 
 ## Vorschläge je Kapitel
 | Kapitel | Idee |
@@ -114,16 +114,16 @@ Einzellinks (alle unter `https://www.gr.ch/DE/institutionen/verwaltung/dvs/alt/a
 ## Nicht lesbar oder nicht gefunden
 | Stelle | Was dort zu erwarten wäre | Ergebnis |
 |---|---|---|
-| www.patrimoineculinaire.ch | Kulinarisches Erbe: Nusstorte, Birnbrot, Engadiner Torte | im Netz dieser Umgebung gesperrt |
+| www.patrimoineculinaire.ch | Kulinarisches Erbe: Nusstorte, Birnbrot, Engadiner Torte | gelesen am 25.12.2026, Q52 |
 | www.graubuenden.ch | Rezepte und Geschichte | gesperrt |
-| www.graubuendenviva.ch | Factsheets, zum Beispiel Birnbrot | gesperrt |
-| www.gbchur.ch | Gewerbliche Berufsschule Chur | gesperrt |
+| www.graubuendenviva.ch | Factsheets, zum Beispiel Birnbrot | Produktseiten gelesen, Q154; Factsheet Birnbrot nicht geöffnet |
+| www.gbchur.ch | Gewerbliche Berufsschule Chur | freigeschaltet, noch nicht gelesen |
 | portacultura.gr.ch, atom.kulturforschung.ch | Bündner Küche, Zuckerbäcker | gesperrt |
 | Plantahof (auf www.gr.ch) | Kurse, Fachunterlagen | nur Landwirtschaft und Alpkäse gesehen, nichts zu Patisserie; nicht vollständig durchsucht |
 | Bündner Bäcker-Confiseure | Rezepte, Fachunterlagen | in der Suche keine eigene lesbare Seite gefunden |
 | Kantonale Seite «glutenfrei» | Regeln für glutenfrei | Seite nicht vorhanden (404) |
 
-Nur in Suchtreffern gesehen und darum **nicht als Tatsache verwenden**: die genaue Herkunft der Nusstorte (umstritten) und Einzelheiten zu Lehrabschlussprüfungen in Chur.
+Nur in Suchtreffern gesehen und darum **nicht als Tatsache verwenden**: Einzelheiten zu Lehrabschlussprüfungen in Chur.
 
 ## Offen
 - Hat der Auftraggeber mit «Graubündner Datenbanken» eine bestimmte Datenbank gemeint, etwa eine Lernplattform der Berufsschule oder des Lehrbetriebs? Dann braucht es den Namen oder die Unterlagen als Datei.

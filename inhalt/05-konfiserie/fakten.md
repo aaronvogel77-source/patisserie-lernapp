@@ -34,6 +34,13 @@ Stand 25.12.2026. Jede Aussage stammt aus einer geöffneten Seite. Lizenzen und 
 | Q83 | https://dam.valrhona.com/m/63d67200581169b0/ (PDF, Nougat «Doka») |
 | Q84 | https://dam.valrhona.com/m/6d02608eaaf88685/ (PDF, «Simple & Versatile») |
 | Q85 | https://richemont.swiss/event/diplomlehrgang-confiserie-11/ (nur Fachbegriffe und Themenliste) |
+| Q86-Web | https://www.samariter.ch/de/verbrennungen |
+| Q86-Notfall | https://www.samariter.ch/sites/default/files/media/documents/Was%20tun%20im%20Notfall_0.pdf (Abschnitt «Verbrennung») |
+| Q87 | https://www.gesundheit.gv.at/krankheiten/verletzungen/verbrennung-verbruehung.html (Stand 26.02.2026, Österreich) |
+| Q88-2015 | https://www.rosenfluh.ch/arsmedici-2015-24/notfall-verbruehung (Ärztezeitschrift, Kinder) |
+| Q88-2023 | https://www.rosenfluh.ch/media/paediatrie/2023/05-06/Thermische-Verletzungen-Verbruehungen-und-Verbrennungen-im-Kindesalter.pdf (Ärztezeitschrift, Kinder) |
+| Q89 | https://foodsmartcolorado.colostate.edu/wp-content/uploads/2023/07/High-Elevation-Food-Preparation-info-sheet-updated-72023-1.pdf (Höhenlage) |
+| Q90 | https://ucanr.edu/media/246844 (PDF, Merkblatt G1604 «Fruit Jellies») |
 
 # Stufe 1
 
@@ -88,8 +95,12 @@ Temperaturen und Verwendung: [Q7] (Q7-Zuckerstufen). Die kleinen Lücken zwische
 | 1500 m | rund 95 °C | rund 113 °C |
 | 1800 m | rund 94 °C | rund 112 °C |
 
-Siedepunkt berechnet mit 0.5 °C je 150 m aus [Q82]. Die dritte Spalte ist eine **Folgerung**: Wasser verdampft in der Höhe leichter, also ist bei gleicher Temperatur weniger Wasser im Sirup.
-- **So korrigieren:** 1. Wasser am Ort kochen und messen. 2. Abstand zu 100 °C ausrechnen. 3. Diesen Abstand von der Zieltemperatur abziehen. 4. Mit der Wasserprobe bestätigen. (Folgerung; Fachseite dazu gesperrt, siehe Lücken)
+Siedepunkt berechnet mit 0.5 °C je 150 m aus [Q82]. Die dritte Spalte folgt der Regel unten [Q89], Werte berechnet.
+- **Warum?** In der Höhe ist der Luftdruck tiefer, Wasser verdampft schneller und bei tieferer Temperatur. Bei gleicher Endtemperatur bliebe zu wenig Wasser im Sirup. [Q89] (Tabelle 1, Abschnitt «Candy Making»)
+- **Kontrolle:** Q89 nennt rund 2 °F je 1000 Fuss, das sind rund 0.55 °C je 150 m (berechnet). Das passt zu Q82.
+- Siedepunkte laut Q89, umgerechnet: 610 m 97.8 °C, 1524 m 95 °C, 2286 m 92.2 °C, 3048 m 89.4 °C. [Q89] (Tabelle 1)
+- **So korrigieren:** 1. Wasser am Ort kochen und messen. 2. Abstand zu 100 °C ausrechnen. 3. Diesen Abstand von der Zieltemperatur abziehen. 4. Mit der Wasserprobe bestätigen; sie stimmt auf jeder Höhe. [Q89] (Abschnitt «Candy Making»)
+- Auch feuchte Luft beeinflusst das Zuckerkochen. [Q89] (gleicher Abschnitt, ohne Zahl)
 - **Nicht korrigieren** beim Caramelfärben ohne Wasser: Da zählt die Farbe, nicht der Siedepunkt. (Folgerung)
 - Schmelz- und Temperierkurven von Schokolade ändern sich mit der Höhe nicht. (Folgerung: Schmelzen ist kein Sieden)
 
@@ -213,9 +224,30 @@ Siedepunkt berechnet mit 0.5 °C je 150 m aus [Q82]. Die dritte Spalte ist eine 
 | Birne, als Füllung | 500 g | 550 g | 60 g Sirup | 12 g | 7 g | 104 °C, danach glatt mixen | 2.4 % | [Q7] (Q7-Birne) |
 
 - Das Mischverhältnis 1:1 der Säurelösung nennen nur Q7-Cassis und Q7-Birne. Bei den anderen beiden fehlt es.
-- **Warum Säure zuletzt?** Zucker und Säure lösen das Gelieren aus. Kommt die Säure früh, geliert die Masse in der Pfanne. (Folgerung aus Q7-Kumquat und Q1)
+- **Warum Säure zuletzt?** Zucker und Säure lösen das Gelieren aus. Kommt die Säure früh, geliert die Masse zu früh und das Pektin wird abgebaut. [Q90] (S. 4)
 - Die Endtemperatur steht für den Zuckergehalt. In der Höhe tiefer ansetzen: Bei 1500 m entsprechen 106 °C rund 101 °C. (Folgerung, Thema 3) Sicherer ist ein Refraktometer.
-- Brix und pH: nicht belegt, siehe Lücken.
+
+**Pektin, Trockenmasse und pH** [Q90] (PDF S. 1 bis 4)
+Die Werte gelten für **Gelee und Konfitüre** mit normalem (hochverestertem) Pektin. Für Pâte de fruit sind sie Anhaltspunkte, keine Rezeptwerte: Pâte de fruit wird fester gekocht (Folgerung).
+
+| Grösse | Zu tief | Ziel | Zu hoch |
+|---|---|---|---|
+| Lösliche Trockenmasse (Brix) | 63 bis 64 %: schwaches Gel | 65 bis 68 % | über 70 %: hartes Gel, Zuckerkristalle möglich |
+| pH | unter 3.0: oft hart, Gel gibt Wasser ab | 3.1 bis 3.3 | über 3.5: geliert oft schlecht |
+
+| Pektin | Grad der Methylierung | Am festesten bei | Oberste Grenze |
+|---|---|---|---|
+| langsam gelierend | 60 bis 65 | pH 3.0 bis 3.15 | pH 3.4 |
+| schnell gelierend | 68 bis 75 | pH 3.05 bis 3.3 | pH 3.6 |
+
+- **Säure bestimmt auch das Tempo:** Mehr Säure lässt das Gel schon bei höherer Temperatur fest werden. Schnelles Pektin: von pH 3.3 auf 3.1 rund 14 °C höher. Langsames: von pH 3.25 auf 3.0 rund 28 °C höher (aus °F umgerechnet).
+- **Säure am Ende des Kochens:** Der pH lässt sich besser steuern, die Masse geliert weniger zu früh, das Pektin wird weniger abgebaut. Das belegt den Schritt 5 im Ablauf oben.
+- Ist der pH über 3.3, mit Zitronensäure auf 3.1 bis 3.2 senken. Die Menge hängt von der Frucht ab: messen, nicht raten.
+- **Pektin lösen:** mit der 10-fachen Menge Zucker mischen, in heisse, nicht kochende Flüssigkeit von rund 77 bis 82 °C rühren. Ohne Zucker klumpt es fast unlösbar.
+- **Zügig kochen:** Langes Kochen baut Pektin ab, die Masse wird sirupartig, caramelig und verliert Fruchtgeschmack.
+- Menge: 0.5 bis 1.5 % **reines** Pektin auf die Masse. Haushaltpektin ist oft stark mit Zucker gestreckt.
+- **Niederverestertes Pektin** geliert mit Calcium, auch mit wenig oder ohne Zucker und über einen weiten pH-Bereich.
+- Endpunkt am sichersten mit dem Refraktometer, die Löffelprobe ist unzuverlässig.
 
 # Stufe 3
 
@@ -291,7 +323,29 @@ Siedepunkt berechnet mit 0.5 °C je 150 m aus [Q82]. Die dritte Spalte ist eine 
 - Beim Ablöschen steigt heisser Dampf auf und die Masse spritzt: Gesicht weg, langer Schwingbesen, hohe Pfanne, warmer Rahm. [Q7] (Q7-Birne, Q7-Caramel)
 - Milch- und Rahmmassen steigen stark hoch: höchstens halb volle, grosse Pfanne. [Q19] (Q19-Nidletäfeli: Volumen wächst um ein Mehrfaches; Füllhöhe ist eigene Festlegung)
 - Schüssel mit Eiswasser bereitstellen (für die Probe belegt, [Q80]).
-- **Erste Hilfe bei Verbrennungen:** keine Quelle vollständig gelesen, siehe Lücken. Vor der Freigabe des Kapitels ergänzen.
+
+**Erste Hilfe bei Verbrennungen und Verbrühungen**
+Kein Ersatz für einen Kurs. Text in der App vor der Freigabe durch eine Fachperson im Betrieb (Sicherheitsbeauftragte, Betriebssanität) prüfen lassen.
+
+| Schritt | Was tun | Fundstelle |
+|---|---|---|
+| 1. Sichern | Ruhe bewahren, Gefahr für sich und andere ausschliessen, Herd und Geräte ausschalten | [Q86] (Q86-Notfall) |
+| 2. Kühlen | Kleine Stelle **sofort mindestens 10 min** unter fliessendem Wasser; bei Erwachsenen rund 15 bis 20 min | [Q86] (Q86-Web, Q86-Notfall), [Q87] |
+| Wasser | **kühl bis lauwarm (handwarm), nie eiskalt, kein Eis**: Eis kann das Gewebe zusätzlich schädigen | [Q86] (Q86-Web), [Q87] |
+| 3. Kleidung, Schmuck, Zucker | Was an der Haut klebt, **nicht abreissen** | [Q86] (Q86-Notfall), [Q87]; für Zucker Folgerung, siehe unten |
+| 4. Blasen | nicht öffnen | [Q86] (Q86-Notfall), [Q87] |
+| 5. Abdecken | steriler, trockener Verband. Muss die Wunde zum Arzt: locker mit Plastikfolie oder sauberem Plastikbeutel | [Q86] (Q86-Web, Q86-Notfall) |
+| 6. Hilfe holen | Arzt oder **144**, siehe unten | [Q86], [Q87] |
+
+- **Klebender Zucker** (Folgerung, keine gelesene Quelle nennt Zucker): sofort unter Wasser halten. So kühlt er ab und löst sich langsam. Nicht abziehen und nicht abkratzen.
+- **Durchnässte heisse Kleidung:** Bei Verbrühungen vorsichtig ausziehen, wenn sie nicht klebt. [Q87] Der Samariterbund rät, Kleidung und Schmuck ganz zu belassen, siehe «Widersprüche».
+- **Grosse Flächen:** nicht oder nur vorsichtig kühlen, sonst droht Unterkühlung. Person warm halten, zum Beispiel mit Rettungsdecke, und 144 rufen. [Q87], [Q86] (Q86-Notfall)
+- **Grösse schätzen:** Die Handfläche der verletzten Person samt Fingern ist rund 1 % der Körperoberfläche. [Q88] (Q88-2015, Q88-2023)
+- **Zum Arzt:** ab Verbrennung 2. Grades (Blasen) oder bei grossflächiger Rötung, und immer bei Unsicherheit. [Q87]
+- **Sofort 144:** schwere Verbrennungen. [Q86], [Q87] Tiefe oder grosse Wunden sowie Verletzungen an Gesicht, Hals, Händen, Füssen, grossen Gelenken oder Genitalien und eingeatmeter heisser Rauch gehören oft in ein Zentrum. [Q87]
+- **144 sagen:** Wo, was, wann, wie viele Personen, besondere Gefahren, Rückrufnummer. Erst auflegen, wenn 144 bestätigt. [Q86] (Q86-Notfall)
+- Keine Hausmittel wie Butter, Mehl oder Zahnpasta. (Folgerung; in den gelesenen Quellen nicht behandelt)
+- **Kinder:** kürzer kühlen, höchstens 10 min. [Q87]
 
 ## 19. Hygiene und Allergene
 - Alles trocken und sauber: Fremdkörper lösen Kristalle aus. [Q1] (S. 18)
@@ -321,7 +375,9 @@ Siedepunkt berechnet mit 0.5 °C je 150 m aus [Q82]. Die dritte Spalte ist eine 
 | Nussfüllung bleibt weich | nicht vorkristallisiert, zu wenig Kakaobutter | bei 25 bis 26 °C, Kakaobutter dazu | [Q62] |
 | Pektin klumpt | trocken in Flüssigkeit gegeben | mit Zucker mischen | [Q20] (Q20-Pektin) |
 | Pâte de fruit geliert in der Pfanne | unter 85 °C oder Säure zu früh | Zucker langsam zugeben, Säure zuletzt, sofort giessen | [Q7] (Q7-Kumquat) |
-| Pâte de fruit bleibt weich | zu wenig gekocht, falsches Pektin oder zu wenig Säure | Endtemperatur prüfen, gelbes Pektin | [Q7], [Q1] (S. 17), Folgerung |
+| Pâte de fruit bleibt weich | zu wenig Säure (häufigste Ursache bei Gelee), zu wenig gekocht, zu lange gekocht oder falsches Pektin | pH und Brix messen, Säure zugeben, gelbes Pektin, zügig kochen | [Q90] (S. 4), [Q7], [Q1] (S. 17) |
+| Gelee gibt Wasser ab | zu sauer, pH unter 3.0 | weniger Säure, pH messen | [Q90] (S. 1) |
+| Zuckerkristalle im Gelee | über 70 % Trockenmasse | mit Refraktometer früher stoppen, Glucosesirup | [Q90] (S. 3, 4) |
 | Nougat klebt und läuft | Sirup zu kühl oder feuchte Luft | heisser kochen, luftdicht verpacken | Folgerung aus [Q80] |
 
 ## 21. Zahlen für Temperatur-Regler
@@ -357,6 +413,16 @@ Gilt auf Meereshöhe. In der App mit Höhenregler: je 150 m 0.5 °C abziehen (Th
 | 106 bis 107 °C | schnittfest | [Q7] (Q7-Kumquat, Q7-Bergamotte, Q7-Cassis) |
 | ab 110 °C | zäh, fest | Folgerung |
 
+**Pektingel, pH** (Gelee; für Pâte de fruit als Anhaltspunkt)
+| Bereich | Bild | Grundlage |
+|---|---|---|
+| unter 3.0 | hart, gibt Wasser ab | [Q90] (S. 1) |
+| 3.1 bis 3.3 | bestes Gel | [Q90] (S. 1) |
+| 3.4 bis 3.5 | wird unsicher, je nach Pektin | [Q90] (S. 2) |
+| über 3.5 | geliert schlecht | [Q90] (S. 1) |
+
+**Kühlwasser bei Verbrennungen:** Eis und Eiswasser falsch; kühl bis handwarm richtig. Nur als Quizfrage ohne Gradzahl, siehe «Widersprüche» 10.
+
 **Praliné mahlen:** bis 40 °C gut, 40 bis 45 °C Grenze, darüber fettig. [Q7] (Q7-Praliné)
 
 ## Themen für Schemas
@@ -379,21 +445,26 @@ Gilt auf Meereshöhe. In der App mit Höhenregler: je 150 m 0.5 °C abziehen (Th
 7. **Mengen Pektin:** 1.2 bis 2.4 % des Pürees. Die Pürees haben verschieden viel eigenes Pektin. **Empfehlung:** Rezept je Frucht, nicht umrechnen.
 8. **Marshmallow, Sirup:** 110 °C (Q7-Cassis), 112 bis 115 °C oder 132 bis 143 °C (Q7-Zuckerstufen). **Empfehlung:** 110 bis 115 °C für weiche Füllung.
 9. **Was Marzipan ist:** Q2 kennt keine Grenzwerte und nennt Marzipan eine Art der Mandelmasse; Q24 legt Grenzwerte fest. In der Schweiz gilt Q24.
+10. **Erste Hilfe, Wassertemperatur:** «handwarm» (Q86-Web), «kalt» (Q86-Notfall), «kühl bis lauwarm» (Q87), 15 bis 20 °C (Q88-2015, Kinder), 20 bis 25 °C (Q88-2023, Kinder). **Empfehlung:** «kühl bis lauwarm, nie eiskalt», ohne Gradzahl.
+11. **Erste Hilfe, Dauer:** mindestens 10 min (Q86), 15 bis 20 min bei Erwachsenen (Q87), 20 min (Q88-2015) und 5 bis 10 min (Q88-2023) bei Kindern. **Empfehlung:** Erwachsene «mindestens 10, besser 15 bis 20 min».
+12. **Erste Hilfe, grosse Fläche:** «vorsichtig kühlen» (Q86-Notfall) oder «nicht kühlen» (Q87). Prozentgrenzen (10 bis 20 %) nennen nur die Kinderartikel (Q88). **Empfehlung:** 144 rufen, warm halten, Anweisung der 144 befolgen.
+13. **Erste Hilfe, Kleidung:** belassen (Q86-Notfall) oder heisse, nicht klebende Kleidung vorsichtig entfernen (Q87). **Empfehlung:** Was klebt, bleibt. Der Rest nach Anweisung der 144.
+14. **Pektin einrühren:** bei 40 °C (Q7-Kumquat) oder bei 77 bis 82 °C (Q90). Beide mischen es zuerst mit Zucker. **Empfehlung:** Nach Rezept Q7 bei 40 °C einrühren und dann aufkochen.
 
 ## Lücken
 **Stufe 1**
-- **Erste Hilfe bei Verbrennungen durch Zucker:** Die gefundenen Fachartikel auf pmc.ncbi.nlm.nih.gov waren durch eine Browserprüfung gesperrt, einer auf link.springer.com nicht erreichbar. Suchauszüge nennen rund 20 min Kühlen mit fliessendem, kühlem, nicht eiskaltem Wasser. **Nicht gelesen, darum hier kein Fakt.** Vor der Freigabe mit einer Schweizer Quelle belegen.
-- Höhenkorrektur der Kochstufen: nur Siedepunkt belegt (Q82). Die Rechenregel ist eine Folgerung; die Fachseite der Colorado State University ist gesperrt.
+- Erste Hilfe: belegt seit 25.12.2026 (Q86 bis Q88, Thema 18). Keine gelesene Quelle behandelt **klebenden Zucker** ausdrücklich. Das genannte PDF der Zeitschrift «Dermatologie und ästhetische Medizin» (2005) ist nicht mehr vorhanden (404).
+- Höhenkorrektur: Regel belegt (Q89). Die ausführliche Seite «Candy Making at High Elevation» leitet auf extension.colostate.edu um, dieser Host ist gesperrt. Darum keine Tabelle je Kochstufe.
 - Gebrannte Mandeln: kein eigenes Profirezept, nur das gleiche Verfahren für caramelisierte Nüsse.
 - Nidletäfeli: keine Endtemperatur in der Quelle.
 
 **Stufe 2**
-- Pektin: Brix und pH für das Gelieren nicht belegt. Suchauszug (nicht gelesen): hochverestertes Pektin braucht pH unter rund 3.5 und über 55 % Zucker.
+- Pektin: Brix und pH für Gelee belegt (Q90). Zielwerte eigens für **Pâte de fruit** (Brix am Ende, pH) fehlen.
 - Gianduja: kein vollständiges Herstellungsrezept gelesen.
 - Marzipan: nur ein Rezept in Gramm, Haushaltquelle. Gekochter Marzipan fehlt.
 
 **Stufe 3**
 - Marshmallow: nur ein Rezept, als Füllung, mit Fruchtpüree. Klassischer Marshmallow zum Schneiden fehlt.
-- aw-Werte und Haltbarkeit von Caramel, Nougat, Marshmallow und Pâte de fruit: nicht belegt. Suchauszüge nennen Zahlen aus gesperrten Artikeln, nicht übernommen.
+- aw-Werte und Haltbarkeit von Caramel, Nougat, Marshmallow und Pâte de fruit: nicht belegt. Die Tabelle auf courses.ecolechocolat.com ist nicht mehr vorhanden (404, 25.12.2026); Zahlen aus Suchauszügen nicht übernommen.
 - Likörkugeln und Stängeli, Fondant, kandierter Marzipan: Schweizer Lehrthemen (Q85), keine Fakten gelesen.
 - Hygiene von Nougat mit Eiweiss: keine Quelle zur Kerntemperatur gelesen.

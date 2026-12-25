@@ -466,3 +466,33 @@ Der Regler braucht die Angabe «Erwärmen» oder «Abkühlen».
 
 **Hygiene**
 - Fristen in Tagen für Gele, Saucen und gefrorene Komponenten; rohes Eiweiss im warmen Espuma.
+
+## Nachtrag 25.12.2026
+Gelesen am 25.12.2026. Bei Widerspruch zum Text oben gilt der Nachtrag, ausser es steht anders da.
+
+**Fundstelle:** Q131 https://www.bafu.admin.ch/dam/de/sd-web/arpc98nMQxQt/Leitfaden_Gastronomie_2026_V2.pdf (Leitfaden Gastronomie im Auftrag des BAFU, Januar 2026, Verfasser United Against Waste mit ZHAW)
+
+### Food Waste in der Schweizer Gastronomie [Q131]
+- **Ziel der Branche:** vermeidbare Verluste bis 2030 mindestens halbieren. (Kap. 4)
+- **Messgrösse:** Gramm Verlust pro Hauptmahlzeit. Eine Hauptmahlzeit zählt 450 g. (Kap. 2, 2.1)
+
+| Betriebsgruppe | Zu hoch | Gute Praxis | Vorbild |
+|---|---|---|---|
+| Hotellerie und Individualgastronomie | über 120 g | unter 45 g | unter 20 g |
+| Gemeinschaftsverpflegung | über 120 g | unter 45 g | unter 20 g |
+| Systemgastronomie | über 100 g | unter 40 g | unter 10 g |
+
+Gramm pro Hauptmahlzeit (Tabelle 4). «Zu hoch» zählt vermeidbare **und** unvermeidbare Verluste, die anderen Spalten nur vermeidbare. Die Spalten darum nicht direkt vergleichen.
+
+- **Messen:** getrennt nach Küche und Lager, Gast, Rüstabfall (vermeidbar und unvermeidbar), mindestens 4 Wochen pro Jahr. (Kap. 2)
+- Desserts sind eine eigene Kategorie: Kuchen, Pudding, Glace, süsse Aufstriche. (Tabelle 9 und 11)
+- **Massnahmen, die zum Dessertposten passen** (Tabelle 5): Menge genauer planen, Karte kürzen, kleinere Portion mit Nachservice, kleinere Teller am Buffet, kurz vor Ablauf einfrieren, Rest an Mitarbeitende oder Gäste, Doggybag, Überschuss verkaufen oder spenden. Vermeiden kommt vor Verwerten.
+- **Übung** (berechnet): Bei 80 Gästen und 45 g pro Hauptmahlzeit fallen 3.6 kg vermeidbare Verluste an. Wie viel davon kommt vom Dessert? Eine Woche wiegen und notieren.
+- Einfrieren und Weitergeben nur, wenn die Kühlkette stimmt. Regeln in Thema 22.
+
+### Aromenpaarung: weiter offen
+- Alle Artikel auf flavourjournal.biomedcentral.com zeigten am 25.12.2026 nur eine Störungsseite (503): Spence et al. 2017 und zwei weitere von 2013. **Nichts gelesen, also kein Fakt.** Thema 17 bleibt unverändert: «gemeinsame Aromastoffe» nicht als Regel lehren.
+
+### Regionale Teller
+- Meringue mit Doppelrahm: Hintergrund im Nachtrag von Kapitel 3. Nusstorte und Birnbrot: Kapitel 9 und 2.
+- Wasser und Zucker der Früchte für Coulis und Gele: Tabelle im Nachtrag von Kapitel 7. [Q121]

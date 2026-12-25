@@ -466,3 +466,65 @@ LeDeore schmilzt seine Mischung auf 65 °C, nennt aber keine Sprühtemperatur.
 - Titandioxid und Lebensmittelfarben in der Schweiz.
 - Pflicht zur Alkoholangabe bei offenen Torten; Zuordnung der Torten zu «Feinbackwaren».
 - Kalkulation mit Schweizer Zahlen.
+
+## Nachtrag 25.12.2026
+Gelesen am 25.12.2026. Bei Widerspruch zum Text oben gilt der Nachtrag, ausser es steht anders da.
+
+**Fundstellen:** Q151 Pflichtenheft deutsch https://www.blw.admin.ch/dam/de/sd-web/fgPOXBVG6YlF/Zuger%20Kirschtorte%20Pflichtenheft.pdf · Q152 Register https://www.aop-igp.ch/en/about-pdo-pgi/register-of-the-swiss-designations-of-origin-and-geographical-indications · Q153 https://www.ige.ch/de/blog/blog-artikel/wie-man-eine-torte-schuetzen-kann · Q154-Nusstorte https://www.graubuendenviva.ch/de/kulinarische-schaetze/buendner-nusstorte und Factsheet https://www.graubuendenviva.ch/sites/graubuenden_viva/files/2026-08/B%C3%BCndner%20Nusstorte.pdf · Q52-Kirsch https://www.patrimoineculinaire.ch/Produkt/Zuger-Kirschtorte-GGAIGP/315 · Q52-Nuss https://www.patrimoineculinaire.ch/Produkt/Nusstorte-Turta-da-nuschs/260 · Q52-Engadiner https://www.patrimoineculinaire.ch/Produkt/Engadiner-Torte/428 · Q52-Rüebli https://www.patrimoineculinaire.ch/Produkt/Aargauer-Rueblitorte/198 (Nennung «© Patrimoine culinaire suisse»)
+
+### Zuger Kirschtorte GGA: Pflichtenheft [Q151]
+| Punkt | Vorgabe | Artikel |
+|---|---|---|
+| Schutz | GGA (IGP), Verfügung vom 6. März 2015 | Titel, Art. 1 |
+| Herstellung | nur im Kanton Zug | Art. 2 |
+| Form | rund, mindestens 8 cm Ø, höchstens 45 mm hoch | Art. 3 |
+| Alkohol | mindestens 4 Gewichtsprozent | Art. 4 |
+| Kirsch | nur Zuger Kirsch oder Rigi Kirsch | Art. 6 |
+| Verboten | Kirscharoma, Geschmacksverstärker und alles, was nicht aufgeführt ist | Art. 6 Abs. 3g |
+| Japonais | eben, knusprig gebacken; in der Torte weich oder knusprig erlaubt | Art. 5, 7 |
+| Biskuit | hell, eben, Scheibe 20 bis 28 mm, gleichmässig und reichlich getränkt, Struktur bleibt erhalten | Art. 5, 7, 8 |
+| Sirup | Zucker, Wasser, Glucosesirup aufkochen, Kirsch in den heissen Sirup mischen; dickflüssig, damit er im Biskuit bleibt; nicht zu süss | Art. 5, 7 |
+| Creme | Butter und/oder pflanzliche Fette, Ei, Zucker, Glucosesirup, Kirsch, Vanillecreme; nur natürliche Farbstoffe | Art. 6 |
+| Aufbau | von Hand: Japonais, Creme, Biskuit, Sirup, Creme, Japonais; ganz mit Creme abdichten, kühlen, nochmals dünn einstreichen | Art. 8 |
+| Dekor | Rand ganz mit gerösteten Mandelscheiben; oben Puderzucker mit Stärke und Rautenmuster | Art. 3, 8 |
+
+- **Folge für die App:** Übungsrezept nur «Kirschtorte» nennen. Auch «nach Zuger Art» meiden: Ob das erlaubt ist, wurde nicht geprüft. Ausserhalb des Kantons Zug darf niemand sie «Zuger Kirschtorte» nennen. [Q151] (Art. 2), [Q153], [Q52] (Q52-Kirsch) Der Schutz umfasst mehr als den blossen Namen. [Q153]
+- Die Swissmilk-Rezepte weichen auch bei Zutaten ab: Maisstärke in Biskuit und Japonais ist im Pflichtenheft nicht aufgeführt. (Vergleich)
+- **Warum Glucosesirup und Creme rundum?** Dicker Sirup haftet im Biskuit, die Creme verhindert, dass Kirsch ausläuft. [Q151] (Art. 7, 8)
+
+**Aus der Praxis** [Q52] (Q52-Kirsch)
+- Handprobe: Hand auf das getränkte Biskuit legen. Steigt Sirup auf, reicht die Menge.
+- Torte 900 g, 20 cm Ø: rund 3.5 dl Sirup, davon die Hälfte Kirsch. Das wären rund 6 Gewichtsprozent Alkohol (berechnet, Kirsch mit 40 Volumenprozent angenommen).
+- Vor dem Fertigstellen 2 h bei 5 °C kühlen. Rauten mit einem Drahtrahmen, 3 cm Abstand.
+- Rosa Farbe von Randensaft. Puderschnee ist Puderzucker mit Stärke, er löst sich nicht auf.
+- Schneiden: zuerst den oberen Boden sägen, dann mit glatter Klinge durch. Schnittstelle mit Folie abdecken.
+- **Geschichte:** Heinrich Höhn, Zug, ab 1915, heutiger Aufbau 1917. Früher weniger Kirsch als heute.
+
+### Bündner Nusstorte
+- **Schutz geprüft:** Im Register der Schweizer AOP und IGP steht als Torte nur die Zuger Kirschtorte. Nusstorte, Birnbrot und Engadiner Torte sind **nicht eingetragen**. [Q152] (Liste, gelesen am 25.12.2026) Kein AOP- oder IGP-Zeichen verwenden. Marken einzelner Betriebe sind nicht geprüft.
+- **Merkmale:** runde, flache Torte, ganz in Mürbeteig eingeschlossen, Füllung aus caramelisiertem Zucker, Rahm, grob gehackten Baumnüssen, manchmal Honig. [Q154], [Q52] (Q52-Nuss) Der Deckel verlängert die Haltbarkeit. [Q52]
+- **Füllung steuern:** Zucker langsam bei tiefer Hitze schmelzen, sonst wird er bitter. Mehr Vollrahm macht die Füllung weicher; Halbrahm oder Milch macht sie zu flüssig. Nüsse ungeröstet zugeben (ein befragter Bäcker). Swissmilk röstet 2 bis 3 min mit: beides möglich. [Q52]
+- Backen im befragten Betrieb: 200 °C, rund 35 min (Ofenart nicht genannt). Swissmilk: 170 bis 180 °C, 50 bis 60 min. **Empfehlung:** Rezept als Ganzes übernehmen, nicht mischen.
+- Haltbarkeit: nach zwei Monaten im Schrank noch gut. [Q154], [Q52] Das ist eine Erfahrung, keine geprüfte Frist. **Empfehlung:** 3 Wochen (Thema 14) bleiben.
+- **Geschichte, vorsichtig formulieren:** Die genaue Herkunft ist unbekannt. Ausgewanderte Bündner Zuckerbäcker entwickelten sie und brachten sie zurück. Belegt sind die Konditorei Heinz & Tester in Toulouse ab 1881, Ribi in Chur ab 1901 und Fausto Pult in Samedan ab 1926. Überregional bekannt ab Ende der 1950er-Jahre. [Q154] (Factsheet S. 1 und 2), [Q52]
+- **Nüsse:** Die meisten kommen aus dem Ausland. Die Genossenschaft «swiss nuss» (gegründet 2018) produziert jährlich rund 35 t, mit Knackanlage in Malans. [Q154] (Factsheet S. 3) Das ist aktueller als die Zahl von 1999 in Thema 14.
+- **Nicht verwechseln:** Die «Bündner Torte» ist etwas anderes: Haselnussbiskuit und Japonais mit Pralinémasse, mit Schokolade überzogen. [Q52] (Q52-Nuss)
+
+### Engadiner Torte [Q52] (Q52-Engadiner)
+- Erfunden in den 1930er-Jahren in Pontresina von Oscar Kochendörfer senior.
+- Zwei bis drei Mürbeteigböden, Creme aus Butter, Mandelmasse, Vanillecreme und Kirsch, Rand mit Krokant, Florentinerdeckel.
+- Im Betrieb wird die Vanillecreme mit **Wasser statt Milch** gemacht, damit sie länger hält.
+- Florentinerdeckel bei 180 °C backen, im runden Rahmen (dort aus Alufolie), damit er gleichmässig wird.
+- Obersten Boden dünn mit Creme bestreichen, dann hält der Deckel. **Deckel erst kurz vor dem Verpacken auflegen**, die Torte bis dahin kühlen. So bleibt er knusprig (Folgerung).
+- Haltbarkeit: 14 Tage im Kühlschrank laut Produzent, Swissmilk 3 bis 4 Tage. Die 14 Tage gelten für dessen Rezept mit Wasser und Kirsch. **Empfehlung:** 3 bis 4 Tage.
+
+### Rüeblitorte [Q52] (Q52-Rüebli)
+- Dem Aargau zugeordnet. Eines der ältesten gedruckten Rezepte: Haushaltungsschule Kaiseraugst, 1892: je 500 g Rüebli, Zucker und Nüsse, 8 Eier, nur 100 g Mehl, 10 g Backpulver, 1 Zitrone.
+- Gewerblich seit den 1940er- und 1950er-Jahren.
+- Konfitüre schliesst die Poren, darum läuft die Glasur nicht in den Kuchen. (belegt den Grund in Thema 12)
+- Backen im befragten Betrieb: 190 °C, rund 1 h.
+- Die Bezeichnung ist nicht als IGP eingetragen. [Q152]
+
+### Noch offen
+- Marken und Hausnamen (zum Beispiel Sachertorte) nicht geprüft.
+- Alkoholangabe bei offenen Torten, Titandioxid, Stützen für mehrstöckige Torten.
