@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" width="400" height="440" lang="de" role="img" aria-labelledby="t d">
+<title id="t">Gegossene Praline im Schnitt</title>
+<desc id="d">Oben die Pralinenform im Schnitt: Die Hülle kleidet die Mulde aus, die Füllung hat höchstens 28 °C und endet 1.5 mm unter dem Rand, damit der Deckel Platz hat. Die Form hat rund 20 °C. Unten die ausgeformte Praline: Hülle mit glänzender Oberseite, Füllung und Deckel als Unterseite.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="440" fill="#fff"/>
+<text class="s-text-stark" x="16" y="24">In der Form, vor dem Deckeln</text>
+<path d="M16 60H46L62 140Q66 160 86 160H166Q186 160 190 140L206 60H236V184H16Z" fill="#aeb6bc" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<path d="M46 60L62 140Q66 160 86 160H166Q186 160 190 140L206 60H194L179 136Q176 149 163 149H89Q76 149 73 136L58 60Z" fill="#6b4230" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<path d="M61.2 76H190.8L179 136Q176 149 163 149H89Q76 149 73 136Z" fill="#f1cfb6" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<path class="s-kontur" d="M40 60H212" stroke-dasharray="4 5" style="stroke-width:1.5"/>
+<text class="s-text" x="126" y="117" text-anchor="middle">Füllung</text>
+<text class="s-text" x="256" y="58">Rand frei:</text>
+<text class="s-text" x="256" y="77">1.5 mm</text>
+<path class="s-zeiger" d="M252 60L160 68"/>
+<text class="s-text" x="256" y="104">Füllung:</text>
+<text class="s-text" x="256" y="123">höchstens 28 °C</text>
+<path class="s-zeiger" d="M252 106L172 100"/>
+<text class="s-text" x="256" y="150">Hülle</text>
+<path class="s-zeiger" d="M252 145L188 137"/>
+<text class="s-text" x="256" y="176">Form:</text>
+<text class="s-text" x="256" y="195">rund 20 °C</text>
+<path class="s-zeiger" d="M252 174L212 170"/>
+<path class="s-raster" d="M16 212H384"/>
+<text class="s-text-stark" x="16" y="236">Ausgeformt und gewendet</text>
+<path d="M46 370L62 290Q66 270 86 270H166Q186 270 190 290L206 370Z" fill="#6b4230" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<path d="M61.2 354L73 294Q76 281 89 281H163Q176 281 179 294L190.8 354Z" fill="#f1cfb6" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<path class="s-kontur" d="M49.2 354H202.8"/>
+<text class="s-text" x="126" y="323" text-anchor="middle">Füllung</text>
+<text class="s-text" x="256" y="274">Hülle: aussen</text>
+<text class="s-text" x="256" y="293">glänzend</text>
+<path class="s-zeiger" d="M252 276L186 280"/>
+<text class="s-text" x="256" y="350">Deckel: jetzt</text>
+<text class="s-text" x="256" y="369">die Unterseite</text>
+<path class="s-zeiger" d="M252 354L198 362"/>
+<path class="s-kontur" d="M20 372H232" style="stroke-width:3"/>
+<text class="s-text" x="16" y="404">Der Rand bleibt sauber, sonst haftet</text>
+<text class="s-text" x="16" y="423">der Deckel nicht.</text>
+</svg>

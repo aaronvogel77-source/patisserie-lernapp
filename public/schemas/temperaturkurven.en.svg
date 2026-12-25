@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" lang="en" role="img" aria-labelledby="t d">
+<title id="t">Temperature curves for dark, milk and white couverture</title>
+<desc id="d">Three curves side by side, axis from 20 to 50 °C, each with melting, cooling and working. Dark 55.5%: 45 to 50, 28 to 29, 31 to 32 °C. Milk 36.5%: 40 to 45, 27 to 28, 30 to 31 °C. White 28%: 40 to 42, 25 to 26, 28 to 29 °C.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="400" fill="#fff"/>
+<path class="s-raster" d="M44 306H388"/>
+<text class="s-text" x="36" y="311" text-anchor="end">20</text>
+<path class="s-raster" d="M44 232H388"/>
+<text class="s-text" x="36" y="237" text-anchor="end">30</text>
+<path class="s-raster" d="M44 158H388"/>
+<text class="s-text" x="36" y="163" text-anchor="end">40</text>
+<path class="s-raster" d="M44 84H388"/>
+<text class="s-text" x="36" y="89" text-anchor="end">50</text>
+<text class="s-text" x="16" y="60">°C</text>
+<text class="s-text-stark" x="54" y="24">Dark</text>
+<text class="s-text" x="54" y="43">55.5%</text>
+<path class="s-verlauf" d="M66 102.5C80 142.5 82 243.1 102 243.1S120 220.9 138 220.9"/>
+<rect x="55" y="84" width="22" height="37" rx="1" fill="#6b4230" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text-stark" x="66" y="326" text-anchor="middle">1</text>
+<rect x="50" y="63" width="70" height="16" fill="#fff"/>
+<text class="s-text" x="52" y="76">45–50</text>
+<rect x="91" y="239.4" width="22" height="7.4" rx="1" fill="#6b4230" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text-stark" x="102" y="326" text-anchor="middle">2</text>
+<rect x="67" y="251.8" width="70" height="16" fill="#fff"/>
+<text class="s-text" x="102" y="264.8" text-anchor="middle">28–29</text>
+<rect x="127" y="217.2" width="22" height="7.4" rx="1" fill="#6b4230" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text-stark" x="138" y="326" text-anchor="middle">3</text>
+<text class="s-text" x="156" y="208.2" text-anchor="end">31–32</text>
+<path class="s-raster" d="M159 14V330"/>
+<text class="s-text-stark" x="168" y="24">Milk</text>
+<text class="s-text" x="168" y="43">36.5%</text>
+<path class="s-verlauf" d="M180 139.5C194 179.5 196 250.5 216 250.5S234 228.3 252 228.3"/>
+<rect x="169" y="121" width="22" height="37" rx="1" fill="#dcb68c" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text-stark" x="180" y="326" text-anchor="middle">1</text>
+<rect x="164" y="100" width="70" height="16" fill="#fff"/>
+<text class="s-text" x="166" y="113">40–45</text>
+<rect x="205" y="246.8" width="22" height="7.4" rx="1" fill="#dcb68c" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text-stark" x="216" y="326" text-anchor="middle">2</text>
+<rect x="181" y="259.2" width="70" height="16" fill="#fff"/>
+<text class="s-text" x="216" y="272.2" text-anchor="middle">27–28</text>
+<rect x="241" y="224.6" width="22" height="7.4" rx="1" fill="#dcb68c" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text-stark" x="252" y="326" text-anchor="middle">3</text>
+<text class="s-text" x="270" y="215.6" text-anchor="end">30–31</text>
+<path class="s-raster" d="M273 14V330"/>
+<text class="s-text-stark" x="282" y="24">White</text>
+<text class="s-text" x="282" y="43">28%</text>
+<path class="s-verlauf" d="M294 150.6C308 190.6 310 265.3 330 265.3S348 243.1 366 243.1"/>
+<rect x="283" y="143.2" width="22" height="14.8" rx="1" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text-stark" x="294" y="326" text-anchor="middle">1</text>
+<rect x="278" y="122.2" width="70" height="16" fill="#fff"/>
+<text class="s-text" x="280" y="135.2">40–42</text>
+<rect x="319" y="261.6" width="22" height="7.4" rx="1" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text-stark" x="330" y="326" text-anchor="middle">2</text>
+<rect x="295" y="274" width="70" height="16" fill="#fff"/>
+<text class="s-text" x="330" y="287" text-anchor="middle">25–26</text>
+<rect x="355" y="239.4" width="22" height="7.4" rx="1" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text-stark" x="366" y="326" text-anchor="middle">3</text>
+<text class="s-text" x="384" y="230.4" text-anchor="end">28–29</text>
+<path class="s-achse" d="M44 306H388"/>
+<path class="s-raster" d="M16 338H384"/>
+<text class="s-text-stark" x="16" y="362">1 melt</text>
+<text class="s-text-stark" x="150" y="362">2 cool</text>
+<text class="s-text-stark" x="280" y="362">3 work</text>
+<text class="s-text" x="16" y="386">Examples; the packet takes priority.</text>
+</svg>

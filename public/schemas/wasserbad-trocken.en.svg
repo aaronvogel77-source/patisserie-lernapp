@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" width="400" height="420" lang="en" role="img" aria-labelledby="t d">
+<title id="t">Melting couverture over a water bath without letting water in</title>
+<desc id="d">Cross-section: the bowl is wider than the pan and sits on its rim. It does not touch the water, and no steam rises at the rim. The water steams gently and does not boil. Melt: dark 45 to 50 °C, milk 40 to 45 °C, white 40 to 42 °C. Afterwards dry the outside and the base.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="420" fill="#fff"/>
+<text class="s-text-stark" x="16" y="24">Bowl wider than the pan</text>
+<path d="M70 210H230V252H70Z" fill="#cfe2f0" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<path d="M64 152H70V252H230V152H236V258H64Z" fill="#aeb6bc" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<path class="s-verlauf-2" d="M118 206q-5 -5 0 -10" style="stroke-width:2"/>
+<path class="s-verlauf-2" d="M150 206q-5 -4 0 -8q4 -3 0 -7" style="stroke-width:2"/>
+<path class="s-verlauf-2" d="M182 206q-5 -5 0 -10" style="stroke-width:2"/>
+<path d="M50.8 118H249.2A104 82 0 0 1 50.8 118Z" fill="#6b4230" stroke="none"/>
+<path d="M40 90A110 88 0 0 0 260 90H254A104 82 0 0 1 46 90Z" fill="#fff" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<path class="s-kontur" d="M52 118H248"/>
+<rect x="106" y="52" width="9" height="92" rx="4" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<path class="s-verlauf" d="M110.5 138V100"/>
+<circle cx="110.5" cy="143" r="6.5" fill="#7b1e4b" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text" x="172" y="150" text-anchor="middle" style="fill:#fff">Couverture</text>
+<path class="s-kontur" d="M20 259H266" style="stroke-width:3"/>
+<text class="s-text" x="278" y="94">no steam</text>
+<text class="s-text" x="278" y="113">at the rim</text>
+<path class="s-zeiger" d="M274 114L241 148"/>
+<text class="s-text" x="278" y="154">bowl does</text>
+<text class="s-text" x="278" y="173">not touch</text>
+<text class="s-text" x="278" y="192">the water</text>
+<path class="s-zeiger" d="M274 170L206 190"/>
+<text class="s-text" x="278" y="220">water</text>
+<text class="s-text" x="278" y="239">steams gently,</text>
+<text class="s-text" x="278" y="258">not boiling</text>
+<path class="s-zeiger" d="M274 222L214 228"/>
+<path class="s-raster" d="M16 278H384"/>
+<text class="s-text-stark" x="16" y="302">Melt to</text>
+<rect x="160" y="288" width="16" height="16" rx="2" fill="#6b4230" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text" x="186" y="302">dark</text>
+<text class="s-text-stark" x="262" y="302">45 to 50 °C</text>
+<rect x="160" y="312" width="16" height="16" rx="2" fill="#dcb68c" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text" x="186" y="326">milk</text>
+<text class="s-text-stark" x="262" y="326">40 to 45 °C</text>
+<rect x="160" y="336" width="16" height="16" rx="2" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<text class="s-text" x="186" y="350">white</text>
+<text class="s-text-stark" x="262" y="350">40 to 42 °C</text>
+<path class="s-raster" d="M16 364H384"/>
+<text class="s-text" x="16" y="388">Afterwards dry the outside and the base</text>
+<text class="s-text" x="16" y="407">of the bowl at once.</text>
+</svg>

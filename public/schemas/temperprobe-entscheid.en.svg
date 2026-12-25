@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 392" width="400" height="392" lang="en" role="img" aria-labelledby="t d">
+<title id="t">What does the temper test show?</title>
+<desc id="d">Decision tree. First question: is the test sample set and glossy, with a clean break? No: too few crystals, keep seeding and stirring, do not warm, test again. Yes: second question, is the couverture clearly thicker than before? Yes: too many crystals, warm very gently, test again. No: well tempered, start work.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="392" fill="#fff"/>
+<text class="s-text-stark" x="16" y="24">Do the temper test, then ask:</text>
+<rect x="16" y="48" width="180" height="96" rx="8" fill="#f8eef3" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text-stark" x="30" y="73">1. The sample</text>
+<text class="s-text" x="30" y="97">set, glossy,</text>
+<text class="s-text" x="30" y="116">clean break?</text>
+<rect x="244" y="40" width="140" height="138" rx="8" fill="#f1cfb6" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text-stark" x="256" y="65">Too few</text>
+<text class="s-text-stark" x="256" y="84">crystals</text>
+<text class="s-text" x="256" y="103">keep seeding</text>
+<text class="s-text" x="256" y="122">and stirring,</text>
+<text class="s-text" x="256" y="141">do not warm,</text>
+<text class="s-text" x="256" y="160">test again</text>
+<text class="s-text-stark" x="219" y="88" text-anchor="middle">no</text>
+<path class="s-verlauf" d="M202 98L238 98M231.4 93.5L238 98L231.4 102.5"/>
+<path class="s-verlauf" d="M106 150L106 194M110.5 187.4L106 194L101.5 187.4"/>
+<text class="s-text-stark" x="118" y="178">yes</text>
+<rect x="16" y="200" width="180" height="96" rx="8" fill="#f8eef3" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text-stark" x="30" y="225">2. The couverture</text>
+<text class="s-text" x="30" y="249">clearly thicker</text>
+<text class="s-text" x="30" y="268">than before?</text>
+<rect x="244" y="192" width="140" height="119" rx="8" fill="#f1cfb6" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text-stark" x="256" y="217">Too many</text>
+<text class="s-text-stark" x="256" y="236">crystals</text>
+<text class="s-text" x="256" y="255">warm very</text>
+<text class="s-text" x="256" y="274">gently,</text>
+<text class="s-text" x="256" y="293">test again</text>
+<text class="s-text-stark" x="219" y="240" text-anchor="middle">yes</text>
+<path class="s-verlauf" d="M202 250L238 250M231.4 245.5L238 250L231.4 254.5"/>
+<path class="s-verlauf" d="M106 302L106 334M110.5 327.4L106 334L101.5 327.4"/>
+<text class="s-text-stark" x="118" y="322">no</text>
+<rect x="16" y="340" width="368" height="40" rx="8" fill="#cfe3d6" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text-stark" x="30" y="365">Well tempered: start work</text>
+</svg>

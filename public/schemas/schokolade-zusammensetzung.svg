@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" width="400" height="460" lang="de" role="img" aria-labelledby="t d">
+<title id="t">Mindestwerte für Couverture in der Schweiz</title>
+<desc id="d">Einzelne Balken von 0 bis 30 % und mehr. Dunkle Couverture: Kakaobutter 31 %, fettfreier Kakao 16 %. Milchcouverture: Kakaotrockenmasse gesamt 25 %, Gesamtfett 31 %, fettfreier Kakao 2.5 %, Milchtrockenmasse 14 %, Milchfett 3.5 %. Weisse Couverture: Fett 31 %, Milchtrockenmasse 14 %, Milchfett 3.5 %, keine Kakaomasse. Die Werte überschneiden sich und werden nicht zusammengezählt.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="460" fill="#fff"/>
+<text class="s-text-stark" x="16" y="24">Dunkle Couverture</text>
+<path class="s-raster" d="M269 34V86"/>
+<path class="s-raster" d="M308 34V86"/>
+<path class="s-raster" d="M347 34V86"/>
+<text class="s-text" x="16" y="53">Kakaobutter</text>
+<rect x="230" y="38" width="120.9" height="18" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5"/>
+<rect x="355.9" y="38" width="44" height="18" fill="#fff"/>
+<text class="s-text" x="358.9" y="53">31 %</text>
+<text class="s-text" x="16" y="79">Fettfreier Kakao</text>
+<rect x="230" y="64" width="62.4" height="18" rx="0" fill="#6b4230" stroke="#20262b" stroke-width="1.5"/>
+<rect x="297.4" y="64" width="44" height="18" fill="#fff"/>
+<text class="s-text" x="300.4" y="79">16 %</text>
+<path class="s-achse" d="M230.0 34V86"/>
+<text class="s-text-stark" x="16" y="114">Milchcouverture</text>
+<path class="s-raster" d="M269 124V254"/>
+<path class="s-raster" d="M308 124V254"/>
+<path class="s-raster" d="M347 124V254"/>
+<text class="s-text" x="16" y="143">Kakaotrockenmasse gesamt</text>
+<rect x="230" y="128" width="97.5" height="18" rx="0" fill="#6b4230" stroke="#20262b" stroke-width="1.5"/>
+<rect x="332.5" y="128" width="44" height="18" fill="#fff"/>
+<text class="s-text" x="335.5" y="143">25 %</text>
+<text class="s-text" x="16" y="169">Gesamtfett</text>
+<rect x="230" y="154" width="120.9" height="18" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5"/>
+<rect x="355.9" y="154" width="44" height="18" fill="#fff"/>
+<text class="s-text" x="358.9" y="169">31 %</text>
+<text class="s-text" x="16" y="195">Fettfreier Kakao</text>
+<rect x="230" y="180" width="9.75" height="18" rx="0" fill="#6b4230" stroke="#20262b" stroke-width="1.5"/>
+<rect x="244.75" y="180" width="44" height="18" fill="#fff"/>
+<text class="s-text" x="247.75" y="195">2.5 %</text>
+<text class="s-text" x="16" y="221">Milchtrockenmasse</text>
+<rect x="230" y="206" width="54.6" height="18" rx="0" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<rect x="289.6" y="206" width="44" height="18" fill="#fff"/>
+<text class="s-text" x="292.6" y="221">14 %</text>
+<text class="s-text" x="16" y="247">Milchfett</text>
+<rect x="230" y="232" width="13.65" height="18" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5"/>
+<rect x="248.65" y="232" width="44" height="18" fill="#fff"/>
+<text class="s-text" x="251.65" y="247">3.5 %</text>
+<path class="s-achse" d="M230.0 124V254"/>
+<text class="s-text-stark" x="16" y="282">Weisse Couverture, ohne Kakaomasse</text>
+<path class="s-raster" d="M269 292V370"/>
+<path class="s-raster" d="M308 292V370"/>
+<path class="s-raster" d="M347 292V370"/>
+<text class="s-text" x="16" y="311">Fett</text>
+<rect x="230" y="296" width="120.9" height="18" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5"/>
+<rect x="355.9" y="296" width="44" height="18" fill="#fff"/>
+<text class="s-text" x="358.9" y="311">31 %</text>
+<text class="s-text" x="16" y="337">Milchtrockenmasse</text>
+<rect x="230" y="322" width="54.6" height="18" rx="0" fill="#fff" stroke="#20262b" stroke-width="1.5"/>
+<rect x="289.6" y="322" width="44" height="18" fill="#fff"/>
+<text class="s-text" x="292.6" y="337">14 %</text>
+<text class="s-text" x="16" y="363">Milchfett</text>
+<rect x="230" y="348" width="13.65" height="18" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="1.5"/>
+<rect x="248.65" y="348" width="44" height="18" fill="#fff"/>
+<text class="s-text" x="251.65" y="363">3.5 %</text>
+<path class="s-achse" d="M230.0 292V370"/>
+<path class="s-achse" d="M230.0 370H358.7"/>
+<path class="s-achse" d="M230 370v6"/>
+<text class="s-text" x="230" y="394" text-anchor="middle">0</text>
+<path class="s-achse" d="M269 370v6"/>
+<text class="s-text" x="269" y="394" text-anchor="middle">10</text>
+<path class="s-achse" d="M308 370v6"/>
+<text class="s-text" x="308" y="394" text-anchor="middle">20</text>
+<path class="s-achse" d="M347 370v6"/>
+<text class="s-text" x="347" y="394" text-anchor="middle">30 %</text>
+<text class="s-text" x="16" y="424">Nicht zusammenzählen: Die Werte</text>
+<text class="s-text" x="16" y="443">überschneiden sich.</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 352" width="400" height="352" lang="en" role="img" aria-labelledby="t d">
+<title id="t">Melting ranges of the six crystal forms</title>
+<desc id="d">Six horizontal bars rise like a staircase, axis from 10 to 40 °C. Form I 13 to 18 °C, form II 17.1 to 24 °C, form III 22.4 to 28 °C, form IV 21 to 33 °C, form V 30 to 34.5 °C, form VI 33.5 to 38.5 °C. Form V is highlighted: it is the target. The ranges overlap.</desc>
+<style>
+.s-kontur{fill:none;stroke:#20262b;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.s-achse{fill:none;stroke:#20262b;stroke-width:1.5}
+.s-raster{fill:none;stroke:#d6dbde;stroke-width:1}
+.s-verlauf{fill:none;stroke:#7b1e4b;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-verlauf-2{fill:none;stroke:#1b5687;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.s-zeiger{fill:none;stroke:#56606a;stroke-width:1.25}
+.s-punkt{fill:#7b1e4b;stroke:#fff;stroke-width:2}
+.s-text{fill:#20262b;font:500 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-text-stark{fill:#20262b;font:700 15px "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.s-wasser{fill:#cfe2f0}.s-fett{fill:#f5dc9a}.s-staerke{fill:#e9e4da}.s-eiweiss{fill:#e6bfd2}
+.s-schokolade{fill:#6b4230}.s-luft{fill:#fff}.s-hell{fill:#fff}
+</style>
+<rect width="400" height="352" fill="#fff"/>
+<path class="s-raster" d="M82 36V264"/>
+<path class="s-raster" d="M177 36V264"/>
+<path class="s-raster" d="M272 36V264"/>
+<path class="s-raster" d="M367 36V264"/>
+<text class="s-text-stark" x="16" y="24">Melting range of cocoa butter</text>
+<text class="s-text" x="18" y="60">Form VI</text>
+<rect x="305.25" y="42" width="47.5" height="26" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<rect x="199.25" y="44" width="103" height="22" fill="#fff"/>
+<text class="s-text" x="296.25" y="60" text-anchor="end">33.5 to 38.5 °C</text>
+<rect x="12" y="75" width="376" height="34" rx="4" fill="#f8eef3" stroke="none"/>
+<text class="s-text-stark" x="18" y="97">Form V</text>
+<rect x="272" y="79" width="42.75" height="26" rx="0" fill="#7b1e4b" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text-stark" x="263" y="97" text-anchor="end">30 to 34.5 °C</text>
+<text class="s-text-stark" x="323.75" y="97" style="fill:#7b1e4b">Target</text>
+<text class="s-text" x="18" y="134">Form IV</text>
+<rect x="186.5" y="116" width="114" height="26" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<text class="s-text" x="243.5" y="134" text-anchor="middle">21 to 33 °C</text>
+<text class="s-text" x="18" y="171">Form III</text>
+<rect x="199.8" y="153" width="53.2" height="26" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<rect x="256" y="155" width="103" height="22" fill="#fff"/>
+<text class="s-text" x="262" y="171">22.4 to 28 °C</text>
+<text class="s-text" x="18" y="208">Form II</text>
+<rect x="149.45" y="190" width="65.55" height="26" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<rect x="218" y="192" width="103" height="22" fill="#fff"/>
+<text class="s-text" x="224" y="208">17.1 to 24 °C</text>
+<text class="s-text" x="18" y="245">Form I</text>
+<rect x="110.5" y="227" width="47.5" height="26" rx="0" fill="#f5dc9a" stroke="#20262b" stroke-width="2" stroke-linejoin="round"/>
+<rect x="161" y="229" width="103" height="22" fill="#fff"/>
+<text class="s-text" x="167" y="245">13 to 18 °C</text>
+<path class="s-achse" d="M82 268H367"/>
+<path class="s-achse" d="M82 268v6"/>
+<text class="s-text" x="82" y="291" text-anchor="middle">10</text>
+<path class="s-achse" d="M177 268v6"/>
+<text class="s-text" x="177" y="291" text-anchor="middle">20</text>
+<path class="s-achse" d="M272 268v6"/>
+<text class="s-text" x="272" y="291" text-anchor="middle">30</text>
+<path class="s-achse" d="M367 268v6"/>
+<text class="s-text" x="367" y="291" text-anchor="middle">40 °C</text>
+<text class="s-text" x="16" y="321">The ranges overlap and depend</text>
+<text class="s-text" x="16" y="340">on the cocoa butter.</text>
+</svg>
