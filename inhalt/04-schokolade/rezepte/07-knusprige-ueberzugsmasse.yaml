@@ -1,0 +1,127 @@
+titel: Knusprige Überzugsmasse
+stufe: 3
+art: profirezept
+status: entwurf
+beschreibung: >-
+  Dunkle Couverture, dünner gemacht mit Kakaobutter, dazu Haselnusspraliné und feine Mandelsplitter. Sie bildet eine dünne, krosse Hülle um Rochers, Riegel oder kleine Rahmenstücke.
+
+  Eigene Festlegungen: Mengen, Mandelsplitter und das Temperieren mit Kakaobutterpulver. Das Vorbild ist ein Profirezept mit rund 60 % Couverture und 14 % Kakaobutter (berechnet) [Q7]. Unsere Masse enthält 60 % Couverture und 13 % zugegebene Kakaobutter (berechnet). Einen Beleg für eine Glasur mit Pflanzenöl haben wir nicht gefunden, darum ohne Öl.
+ergibt:
+  uebung: >-
+    1000 g. Bei rund 5 g Überzug je Stück reicht das für etwa 140 kleine Stücke; rund 300 g bleiben als Tauchtiefe in der Schüssel (Annahme, nicht erprobt).
+  produktion: >-
+    4000 g, etwa 560 Stücke; rund 1200 g bleiben in der Schüssel (Annahme, nicht erprobt).
+zutaten:
+  - name: Dunkle Couverture 64 %
+    uebung: 600
+    produktion: 2400
+    hinweis: >-
+      Drops oder gehackt
+  - name: Kakaobutter
+    uebung: 121
+    produktion: 484
+  - name: Kakaobutter in Pulverform (z. B. Mycryo)
+    uebung: 9
+    produktion: 36
+    hinweis: >-
+      rund 1 % der flüssigen Masse [Q60]
+  - name: Haselnusspraliné 60 %
+    uebung: 150
+    produktion: 600
+    hinweis: >-
+      aufgerührt, Raumtemperatur
+  - name: Mandelsplitter, geröstet
+    uebung: 117
+    produktion: 468
+    hinweis: >-
+      2 bis 3 mm, ohne Staub gesiebt
+  - name: Salz, fein
+    uebung: 3
+    produktion: 12
+summe:
+  uebung: 1000
+  produktion: 4000
+geraete:
+  - Digitalwaage und Feinwaage
+  - Wasserbad oder Schmelzgerät
+  - Einstechthermometer
+  - Sieb
+  - Hohe, schmale Schüssel
+  - Pralinengabel
+  - Bleche mit Backpapier
+schritte:
+  - titel: Splitter vorbereiten
+    text: >-
+      Geröstete Mandelsplitter sieben und auf Raumtemperatur bringen. Den Staub für Teig verwenden.
+    warum: >-
+      Staub macht die Masse dick. Kalte Splitter lassen sie rund um das Stück erstarren.
+  - titel: Schmelzen
+    text: >-
+      Couverture und Kakaobutter zusammen auf 45 bis 50 °C bringen [Q65]. Schüssel abheben und aussen abtrocknen. Achtung, heiss.
+    warum: >-
+      So lösen sich alle Kristalle, und die zusätzliche Kakaobutter verteilt sich.
+  - titel: Praliné und Salz einrühren
+    text: >-
+      Beides glatt einrühren und die Masse unter Rühren auf 34 °C abkühlen lassen.
+    warum: >-
+      Das Praliné kühlt mit. Salz löst sich im Fett nicht auf, darum muss es fein und gut verteilt sein.
+  - titel: Vorkristallisieren
+    text: >-
+      Kakaobutterpulver bei 34 °C darüberstreuen und einrühren [Q60]. Danach auf rund 31 °C bringen und die Temperprobe machen, noch ohne Splitter.
+    warum: >-
+      Die Masse wird wie temperierte Couverture behandelt [Q7]. Das Nussöl macht sie weicher, darum entscheidet die Probe, nicht die Zahl.
+  - titel: Splitter zugeben
+    text: >-
+      Splitter unterheben. Vor jedem Eintauchen umrühren.
+    warum: >-
+      Die Splitter sinken sonst ab, und die letzten Stücke bekommen nur Splitter.
+  - titel: Überziehen
+    text: >-
+      Stücke mit 16 bis 18 °C verwenden [Q61]. Eintauchen, auf der Oberfläche abtippen, abstreifen und auf Backpapier setzen. Dickt die Masse ein, in kleinen Schritten erwärmen, nie über 33 °C [Q7].
+    warum: >-
+      Zu kalte Stücke nehmen zu viel Masse auf. Zu heiss gehen die Kristalle verloren.
+  - titel: Fest werden lassen
+    text: >-
+      Bei 18 bis 20 °C stehen lassen, bis die Hülle nicht mehr klebt und sich vom Papier löst.
+    warum: >-
+      Durch das Nussöl dauert es länger als bei reiner Couverture (Folgerung).
+unterschiede_produktion:
+  - >-
+    Mit dem Stabmixer Praliné und flüssige Couverture mischen, bevor das Pulver dazukommt. Danach nicht mehr mixen, sonst erwärmt sich die Masse.
+  - >-
+    In zwei Behältern arbeiten: Aus einem wird getaucht, der andere steht bei Arbeitstemperatur bereit.
+  - >-
+    Das Abkühlen von 45 auf 34 °C dauert länger. Behälter in Wasser von 18 bis 20 °C stellen und den Rand abschaben [Q7].
+  - >-
+    Splitter erst portionsweise zugeben, damit der Vorrat ohne Einlage bleibt und neu temperiert werden kann.
+profitipp: >-
+  Tauche zuerst drei Probestücke und wäge sie vor und nach dem Überziehen. Liegt der Überzug über dem Ziel, gib wenig Kakaobutter dazu und temperiere neu, statt heisser zu arbeiten.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Luftdicht, dunkel und konstant bei 16 bis 18 °C lagern [Q61], nicht im Kühlschrank. Eine Frist ist nicht belegt. Für das fertige Stück zählt vor allem die Füllung.
+  quellen: [Q61]
+resteverwertung: >-
+  Fest werden lassen, hacken und als knusprige Einlage in Rochers oder Rührmasse geben. Nicht in reine Couverture zurückgeben, sie enthält jetzt Haselnuss und Mandel.
+anrichten: >-
+  Überzogene Stücke bei Raumtemperatur servieren, damit der Überzug fein bricht. Wenige Körner Fleur de Sel in der Mitte betonen die Nüsse.
+geschmack:
+  saeure: >-
+    Leicht, vom Kakao.
+  suesse: >-
+    Mittel.
+  salz: >-
+    Leicht, bewusst als Gegenspieler zur Süsse.
+  bitterkeit: >-
+    Deutlich, durch Kakao und Röstung.
+  umami: >-
+    Leicht, durch geröstete Nüsse.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Dünn, kross, mit kleinen Splittern.
+allergene:
+  - Hartschalenobst (Mandel, Haselnuss)
+  - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
+  - Milch (Spuren in dunkler Couverture möglich, Etikett prüfen)
+quellen: [Q7, Q60, Q61, Q65]

@@ -1,0 +1,129 @@
+titel: Bruchschokolade mit gerösteten Nüssen
+stufe: 1
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Eine dünne Platte aus dunkler Couverture mit ganzen Nüssen, in Stücke gebrochen. Ideal für das erste Temperieren: Du brauchst keine Form, und der Bruch zeigt sofort, ob es gelungen ist.
+
+  Eigene Festlegungen: Verhältnis 10 zu 3, Nussmischung und Dicke. Die Nüsse machen 23 % aus (berechnet). Erlaubt sind in Schokolade höchstens 40 % beigemischte Zutaten [Q24].
+ergibt:
+  uebung: >-
+    1300 g Einwaage. Das gibt zwei Platten von je rund 30 x 30 cm und 6 mm Dicke, etwa 24 Portionen zu 50 g; der Rest bleibt an Schüssel und Block (berechnet, nicht erprobt).
+  produktion: >-
+    5200 g Einwaage, acht Platten, etwa 96 Portionen zu 50 g (berechnet, nicht erprobt).
+zutaten:
+  - name: Dunkle Couverture 64 %, zum Schmelzen
+    gruppe: Couverture
+    uebung: 750
+    produktion: 3000
+    hinweis: >-
+      Drops oder gleichmässig gehackt
+  - name: Dunkle Couverture 64 %, Impfblock
+    gruppe: Couverture
+    uebung: 250
+    produktion: 1000
+    hinweis: >-
+      gleiche Sorte, am Block oder in grossen Stücken, 15 bis 20 °C [Q60]
+  - name: Haselnüsse, geröstet
+    gruppe: Einlage
+    uebung: 150
+    produktion: 600
+    hinweis: >-
+      ganz, ohne Haut
+  - name: Mandeln, geröstet
+    gruppe: Einlage
+    uebung: 150
+    produktion: 600
+    hinweis: >-
+      ganz
+summe:
+  uebung: 1300
+  produktion: 5200
+geraete:
+  - Digitalwaage
+  - Wasserbad oder Schmelzgerät
+  - Trockene Schüssel und Gummischaber
+  - Einstechthermometer
+  - Winkelpalette
+  - Bleche mit Backpapier
+schritte:
+  - titel: Nüsse vorbereiten
+    text: >-
+      Bereits geröstete Nüsse kaufen oder rohe selbst rösten: Ofen auf 160 °C Ober- und Unterhitze vorheizen, Nüsse auf Backpapier in einer Lage auf der mittleren Schiene 10 bis 15 min rösten, nach der Hälfte wenden. Sie sind fertig, wenn sie innen hellbraun sind und duften (eigene Festlegung). Achtung, Blech heiss. Ganz auskühlen lassen. Beim Einrühren sollen sie Raumtemperatur haben, 18 bis 22 °C.
+    warum: >-
+      Rösten gibt Geschmack und Biss. Warme Nüsse schmelzen die Kristalle, kalte lassen die Couverture zu schnell erstarren.
+  - titel: Arbeitsplatz richten
+    text: >-
+      Bleche mit Backpapier belegen und darauf je ein Feld von 30 x 30 cm anzeichnen, Strich nach unten. Winkelpalette bereitlegen.
+    warum: >-
+      Temperierte Couverture wartet nicht. Alles muss vorher bereit sein.
+  - titel: Couverture schmelzen
+    text: >-
+      Schüssel und Schaber ganz trocken reiben. Den Teil zum Schmelzen im Wasserbad oder Schmelzgerät unter Rühren auf 45 bis 50 °C [Q65] bringen. Die Schüssel darf das Wasser nicht berühren. Danach abheben und aussen abtrocknen. Achtung, heisser Dampf und heisse Schüssel: trockene Tücher verwenden.
+    warum: >-
+      Alle alten Kristalle müssen sich lösen. Schon wenig Wasser macht die Couverture dick und klumpig [Q22].
+  - titel: Temperieren durch Impfen
+    text: >-
+      Auf rund 40 °C abkühlen lassen [Q60]. Den Block zugeben und rühren, bis die Masse 31 bis 32 °C [Q63, Q65] hat. Rand oft abschaben. Den festen Rest des Blocks herausnehmen. Ist der Block vorher ganz geschmolzen, nochmals ein Stück zugeben.
+    warum: >-
+      Der Block kühlt und bringt die richtigen Kristalle mit. Ein fester Rest zeigt, dass genug Keime da sind.
+  - titel: Temperprobe
+    text: >-
+      Die Spitze eines Messers eintauchen und hinlegen. Nach höchstens 7 min bei 18 bis 20 °C muss sie fest sein und glänzen, ohne Schlieren [Q7, Q60]. Bleibt sie weich, weiterrühren und impfen, nicht erwärmen. Dickt die Masse beim Arbeiten ein, kurz auf das warme Wasserbad stellen und rühren. Nie über 33 °C erwärmen [Q7].
+    warum: >-
+      Das Thermometer zeigt nicht, ob gute Kristalle da sind. Nur die Probe zeigt es.
+  - titel: Mischen und ausstreichen
+    text: >-
+      Zwei Drittel der Nüsse unter die Couverture heben. Auf die Felder verteilen und rund 6 mm dick ausstreichen. Die übrigen Nüsse sofort daraufstreuen und leicht andrücken.
+    warum: >-
+      Solange die Oberfläche flüssig ist, haften die Nüsse. Eine gleichmässige Dicke wird gleichmässig fest.
+  - titel: Fest werden lassen
+    text: >-
+      Bei 18 bis 20 °C stehen lassen, bis die Unterseite sich vom Papier löst. Nach 1 Stunde zum ersten Mal prüfen (eigene Festlegung).
+    warum: >-
+      Beim Festwerden wird Wärme frei. Starke Kälte würde schlechte Kristalle und später Kondenswasser bringen.
+  - titel: Brechen
+    text: >-
+      Mit sauberen Handschuhen in Stücke brechen und sofort luftdicht verpacken.
+    warum: >-
+      Der Knack beim Brechen ist deine letzte Kontrolle. Handschuhe verhindern matte Fingerabdrücke.
+unterschiede_produktion:
+  - >-
+    Die Aufteilung für den Impfblock gilt ohne Gerät. Im Temperiergerät genügen 5 % Drops, bezogen auf die flüssige Menge [Q60]: 3810 g schmelzen und 190 g Drops zugeben (berechnet).
+  - >-
+    In vier Teilmengen mischen, immer nur für zwei Bleche. Sonst wird die Masse mit den Nüssen fest, bevor sie ausgestrichen ist.
+  - >-
+    Bleche mit Abstand stellen, damit die Wärme entweichen kann.
+  - >-
+    Probe vor jeder Teilmenge wiederholen und notieren.
+profitipp: >-
+  Lege die schönsten Nüsse vor dem Mischen zur Seite und setze sie einzeln auf die Oberfläche. Das kostet wenig Zeit, und die Platte wirkt sorgfältig gemacht.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Luftdicht, dunkel und konstant bei 16 bis 18 °C lagern [Q61], nicht im Kühlschrank. Eine Frist ist nicht belegt. Das Mindesthaltbarkeitsdatum legt dein Betrieb fest, auch nach der Frische der Nüsse; Nüsse werden mit der Zeit ranzig (Erfahrung ohne Quelle).
+  quellen: [Q61]
+resteverwertung: >-
+  Bruch und Krümel hacken und in Rührmasse, Mousse oder Guetzli verwenden. Den Impfblock und saubere Couverture ohne Nüsse fest werden lassen und wieder temperieren.
+anrichten: >-
+  Unregelmässige Stücke aufrecht in ein Glas stellen oder auf einem Brett zum Kaffee servieren. Einen flachen Splitter als Dekor auf ein Schokoladendessert setzen.
+geschmack:
+  saeure: >-
+    Leicht, je nach Kakaoherkunft.
+  suesse: >-
+    Mittel.
+  salz: >-
+    Keines zugesetzt.
+  bitterkeit: >-
+    Deutlich, durch den Kakao.
+  umami: >-
+    Leicht, durch die gerösteten Nüsse.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Knackige Schokolade, harte, krosse Nüsse.
+allergene:
+  - Hartschalenobst (Haselnuss, Mandel)
+  - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
+  - Milch (Spuren in dunkler Couverture möglich, Etikett prüfen)
+quellen: [Q7, Q22, Q24, Q60, Q61, Q63, Q65]

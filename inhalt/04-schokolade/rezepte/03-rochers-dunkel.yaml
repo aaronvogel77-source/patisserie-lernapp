@@ -1,0 +1,121 @@
+titel: Dunkle Rochers mit Mandeln
+stufe: 2
+art: variante
+status: entwurf
+beschreibung: >-
+  Knusprige Häufchen aus gerösteten Mandelstiften, Feuilletine und Orangeat, von wenig Couverture gehalten. Du temperierst mit Kakaobutterpulver, das ist bei kleinen Mengen einfacher als ein Block.
+
+  **Feuilletine** sind feine Splitter aus dünnen, knusprig gebackenen Waffeln. Eigene Festlegungen: Mengen, Orangeat und Stückgewicht. Der Schokoladenanteil von 40 % und das Vorgehen stützen sich auf ein Herstellerrezept [Q61].
+ergibt:
+  uebung: >-
+    500 g Einwaage, etwa 30 Rochers zu 15 g und Verlust an Schüssel und Löffel (berechnet, nicht erprobt).
+  produktion: >-
+    3000 g Einwaage, etwa 185 Rochers zu 15 g und Verlust (berechnet, nicht erprobt).
+zutaten:
+  - name: Dunkle Couverture 64 %
+    uebung: 200
+    produktion: 1200
+    hinweis: >-
+      Drops oder fein gehackt
+  - name: Kakaobutter in Pulverform (z. B. Mycryo)
+    uebung: 2
+    produktion: 12
+    hinweis: >-
+      1 % der Couverture [Q60], Feinwaage
+  - name: Mandelstifte, geröstet
+    uebung: 200
+    produktion: 1200
+  - name: Feuilletine
+    uebung: 50
+    produktion: 300
+  - name: Orangeat, klein gewürfelt
+    uebung: 48
+    produktion: 288
+    hinweis: >-
+      trocken, Würfel von 3 mm
+summe:
+  uebung: 500
+  produktion: 3000
+geraete:
+  - Digitalwaage und Feinwaage
+  - Wasserbad oder Schmelzgerät
+  - Einstechthermometer
+  - Trockene Schüssel und Gummischaber
+  - Zwei Löffel
+  - Bleche mit Backpapier
+schritte:
+  - titel: Mandeln rösten
+    text: >-
+      Bereits geröstete Mandelstifte verwenden oder rohe selbst rösten: Ofen auf 160 °C Ober- und Unterhitze vorheizen, auf Backpapier in einer Lage auf der mittleren Schiene 8 bis 12 min goldbraun rösten, zweimal wenden (eigene Festlegung). Achtung, Blech heiss. Auf 20 bis 25 °C abkühlen lassen.
+    warum: >-
+      Stifte bräunen schneller als ganze Mandeln. Heisse Mandeln würden die Kristalle schmelzen.
+  - titel: Trockene Zutaten mischen
+    text: >-
+      Mandeln, Feuilletine und Orangeat in einer grossen Schüssel mischen. Orangeat dabei einzeln trennen.
+    warum: >-
+      Später bleibt keine Zeit, Klumpen aufzulösen.
+  - titel: Couverture schmelzen
+    text: >-
+      Auf 45 bis 50 °C erwärmen [Q65], die Schüssel aussen abtrocknen und bei Raumtemperatur unter Rühren auf 34 °C abkühlen lassen [Q60].
+    warum: >-
+      Bei 34 °C bleiben die Kristalle des Pulvers erhalten. In heisserer Couverture würden sie schmelzen.
+  - titel: Mit Kakaobutterpulver temperieren
+    text: >-
+      Pulver darüberstreuen, gut einrühren und die Temperprobe machen. Sie muss nach höchstens 7 min fest sein und glänzen [Q7]. In der Zwischenzeit rühren und bei 31 bis 32 °C halten [Q63, Q65].
+    warum: >-
+      Das Pulver liefert fertige Kristalle der Form V. Zum Arbeiten gilt wieder die normale Temperatur.
+  - titel: Mischen
+    text: >-
+      Couverture über die trockenen Zutaten giessen und rasch von unten nach oben wenden, bis alles gleichmässig umhüllt ist.
+    warum: >-
+      Wenden statt rühren, sonst zerbricht die Feuilletine.
+  - titel: Portionieren
+    text: >-
+      Mit zwei Löffeln Häufchen von 15 g auf Backpapier setzen. Die ersten drei wägen. Nicht flach drücken.
+    warum: >-
+      Lockere Häufchen haben Luft und wirken knuspriger.
+  - titel: Fest werden lassen
+    text: >-
+      Mindestens 3 Stunden bei 18 °C fest werden lassen [Q61], dann luftdicht verpacken.
+    warum: >-
+      Kakaobutter braucht Zeit, bis das Netz aus Kristallen dicht ist. Offen gelagert wird die Feuilletine weich.
+unterschiede_produktion:
+  - >-
+    Couverture auf einmal temperieren, aber in sechs Teilmengen zu rund 500 g mischen. Eine grosse Masse wird fest, bevor sie portioniert ist.
+  - >-
+    Trockene Zutaten für jede Teilmenge im Voraus abwägen.
+  - >-
+    Im Temperiergerät statt des Pulvers 5 % Drops verwenden [Q60]: Von der Couverture 1143 g schmelzen und 57 g als Drops zugeben, das Pulver weglassen (berechnet).
+profitipp: >-
+  Wärme die Schüssel mit den Mandeln auf rund 25 °C, wenn die Küche kühl ist. Du gewinnst ein bis zwei Minuten, und die letzten Häufchen glänzen wie die ersten.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Luftdicht, dunkel und konstant bei 16 bis 18 °C lagern [Q61], nicht im Kühlschrank. Der Hersteller nennt für sein eigenes Rezept eine Haltbarkeit; sie gilt nicht für dieses Rezept. Eine eigene Frist ist nicht belegt.
+  quellen: [Q61]
+resteverwertung: >-
+  Zerbrochene Rochers als knusprige Schicht unter eine Mousse streuen oder in Glace einarbeiten. Beides erst kurz vor dem Servieren, sonst wird die Feuilletine weich.
+anrichten: >-
+  In kleinen Papierkapseln zum Kaffee servieren. Neben einer Kugel Orangensorbet zeigt der Rocher Biss und Bitterkeit.
+geschmack:
+  saeure: >-
+    Leicht, durch Orangeat.
+  suesse: >-
+    Mittel.
+  salz: >-
+    Kaum, wenig aus der Feuilletine.
+  bitterkeit: >-
+    Deutlich, durch Kakao und Orangenschale.
+  umami: >-
+    Leicht, durch geröstete Mandeln.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Sehr knusprig, locker, die Schokolade hält nur zusammen.
+allergene:
+  - Hartschalenobst (Mandel)
+  - Gluten (Feuilletine, Weizen)
+  - Milch (in der Feuilletine und als Spuren in der Couverture möglich, Etikett prüfen)
+  - Sulfite (im Orangeat möglich, Etikett prüfen)
+  - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
+quellen: [Q7, Q60, Q61, Q63, Q65]

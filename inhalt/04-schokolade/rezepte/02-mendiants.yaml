@@ -1,0 +1,142 @@
+titel: Dunkle Mendiants
+stufe: 1
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Kleine Schokoladentaler mit Nüssen und Früchten. Du übst, kleine gleiche Mengen zu spritzen und zügig zu belegen.
+
+  Eigene Festlegungen: Auswahl und Menge des Belags und das Stückgewicht. Der Belag macht 33 % aus (berechnet) und bleibt unter der Grenze von 40 % für beigemischte Zutaten [Q24]. Das Rezept eines Herstellers liegt mit 41 % darüber (berechnet) [Q61].
+ergibt:
+  uebung: >-
+    900 g Einwaage. Etwa 55 Taler zu 15 g, davon 10 g Couverture und 5 g Belag; der Rest bleibt an Schüssel, Beutel und Block (berechnet, nicht erprobt).
+  produktion: >-
+    3600 g Einwaage, etwa 220 Taler zu 15 g (berechnet, nicht erprobt).
+zutaten:
+  - name: Dunkle Couverture 64 %, zum Schmelzen
+    gruppe: Couverture
+    uebung: 450
+    produktion: 1800
+    hinweis: >-
+      Drops oder gleichmässig gehackt
+  - name: Dunkle Couverture 64 %, Impfblock
+    gruppe: Couverture
+    uebung: 150
+    produktion: 600
+    hinweis: >-
+      gleiche Sorte, am Block oder in grossen Stücken
+  - name: Haselnüsse, geröstet
+    gruppe: Belag
+    uebung: 100
+    produktion: 400
+    hinweis: >-
+      ganz, ohne Haut
+  - name: Mandeln, geröstet
+    gruppe: Belag
+    uebung: 100
+    produktion: 400
+    hinweis: >-
+      ganz
+  - name: Pistazien, geschält
+    gruppe: Belag
+    uebung: 40
+    produktion: 160
+    hinweis: >-
+      ungesalzen, geröstet
+  - name: Orangeat in Streifen
+    gruppe: Belag
+    uebung: 60
+    produktion: 240
+    hinweis: >-
+      trocken, nicht klebrig
+summe:
+  uebung: 900
+  produktion: 3600
+geraete:
+  - Digitalwaage
+  - Wasserbad oder Schmelzgerät
+  - Trockene Schüssel und Gummischaber
+  - Einstechthermometer
+  - Spritzbeutel oder Papiercornet
+  - Bleche mit Backpapier
+schritte:
+  - titel: Belag vorbereiten
+    text: >-
+      Bereits geröstete Nüsse kaufen oder rohe selbst rösten: Ofen auf 160 °C Ober- und Unterhitze vorheizen, Nüsse auf Backpapier in einer Lage auf der mittleren Schiene 10 bis 15 min rösten, nach der Hälfte wenden. Sie sind fertig, wenn sie innen hellbraun sind und duften (eigene Festlegung). Achtung, Blech heiss. Pistazien nur 5 bis 8 min rösten, sie werden sonst braun (eigene Festlegung). Alles auskühlen lassen. Orangeat mit Papier trocken tupfen. Belag nach Sorten getrennt in Schalen bereitstellen.
+    warum: >-
+      Der Belag muss sofort greifbar sein. Feuchte Früchte würden Flecken und Zuckerreif machen.
+  - titel: Schablone zeichnen
+    text: >-
+      Auf die Rückseite des Backpapiers Kreise von 5 cm zeichnen, mit 2 cm Abstand.
+    warum: >-
+      So werden alle Taler gleich gross und gleich schwer.
+  - titel: Couverture schmelzen
+    text: >-
+      Schüssel und Schaber ganz trocken reiben. Den Teil zum Schmelzen im Wasserbad oder Schmelzgerät unter Rühren auf 45 bis 50 °C [Q65] bringen. Die Schüssel darf das Wasser nicht berühren. Danach abheben und aussen abtrocknen. Achtung, heisser Dampf und heisse Schüssel: trockene Tücher verwenden.
+    warum: >-
+      Alle alten Kristalle müssen sich lösen. Schon wenig Wasser macht die Couverture dick und klumpig [Q22].
+  - titel: Temperieren durch Impfen
+    text: >-
+      Auf rund 40 °C abkühlen lassen [Q60]. Den Block zugeben und rühren, bis die Masse 31 bis 32 °C [Q63, Q65] hat. Rand oft abschaben. Den festen Rest des Blocks herausnehmen. Ist der Block vorher ganz geschmolzen, nochmals ein Stück zugeben.
+    warum: >-
+      Der Block kühlt und bringt die richtigen Kristalle mit. Ein fester Rest zeigt, dass genug Keime da sind.
+  - titel: Temperprobe
+    text: >-
+      Die Spitze eines Messers eintauchen und hinlegen. Nach höchstens 7 min bei 18 bis 20 °C muss sie fest sein und glänzen, ohne Schlieren [Q7, Q60]. Bleibt sie weich, weiterrühren und impfen, nicht erwärmen. Dickt die Masse beim Arbeiten ein, kurz auf das warme Wasserbad stellen und rühren. Nie über 33 °C erwärmen [Q7].
+    warum: >-
+      Das Thermometer zeigt nicht, ob gute Kristalle da sind. Nur die Probe zeigt es.
+  - titel: Taler spritzen
+    text: >-
+      Couverture in den Spritzbeutel füllen, nur kleine Öffnung schneiden. Den ersten Taler auf der Waage spritzen und die Zeit merken, bis 10 g erreicht sind. Danach immer 8 Taler hintereinander spritzen. Blech kurz auf den Tisch klopfen.
+    warum: >-
+      Das Klopfen macht die Taler rund und rund 4 mm dünn. Mehr als 8 Taler werden fest, bevor du sie belegst.
+  - titel: Belegen
+    text: >-
+      Sofort jede Sorte auflegen, zuerst Nüsse, dann Orangeat und Pistazien. Nur auflegen, nicht hineindrücken.
+    warum: >-
+      Die Oberfläche muss noch flüssig sein, sonst fällt der Belag später ab.
+  - titel: Fest werden lassen
+    text: >-
+      Bei 18 bis 20 °C stehen lassen, bis sich die Taler ohne Widerstand vom Papier lösen. Nach 30 min prüfen (eigene Festlegung).
+    warum: >-
+      Gut temperierte Couverture zieht sich zusammen und löst sich von selbst.
+unterschiede_produktion:
+  - >-
+    Die Aufteilung für den Impfblock gilt ohne Gerät. Im Temperiergerät genügen 5 % Drops, bezogen auf die flüssige Menge [Q60]: 2286 g schmelzen und 114 g Drops zugeben (berechnet).
+  - >-
+    Zu zweit arbeiten: eine Person spritzt, die andere belegt.
+  - >-
+    Spritzbeutel nur mit so viel Couverture füllen, wie in 3 bis 4 min verarbeitet ist. In der Hand wird der Beutel warm, am Rand kalt.
+  - >-
+    Couverture im Gerät auf Arbeitstemperatur halten und die Probe jede Stunde wiederholen.
+profitipp: >-
+  Stell für jede Sorte eine feste Reihenfolge auf und lege immer links beginnend. Nach zehn Talern arbeitest du ohne nachzudenken, und alle sehen gleich aus.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Luftdicht, dunkel und konstant bei 16 bis 18 °C lagern [Q61], nicht im Kühlschrank. Eine Frist ist nicht belegt. Kandierte Früchte bringen Feuchtigkeit mit; das Datum legt dein Betrieb nach einem Lagerversuch fest.
+  quellen: [Q61]
+resteverwertung: >-
+  Misslungene Taler hacken und in Guetzliteig oder Bruchschokolade geben. Saubere Couverture ohne Belag neu temperieren.
+anrichten: >-
+  In einer flachen Schachtel überlappend legen oder einzeln zum Kaffee reichen. Auf einer Schokoladenmousse steht ein Taler schräg im Tupfen; die Mousse bringt Milch und Eier als weitere Allergene mit.
+geschmack:
+  saeure: >-
+    Leicht, frisch durch Orangeat.
+  suesse: >-
+    Mittel, vom Orangeat betont.
+  salz: >-
+    Keines zugesetzt.
+  bitterkeit: >-
+    Deutlich, durch Kakao und Orangenschale.
+  umami: >-
+    Leicht, durch geröstete Nüsse.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Dünner Knack, krosse Nüsse, zähe Fruchtstreifen.
+allergene:
+  - Hartschalenobst (Haselnuss, Mandel, Pistazie)
+  - Sulfite (im Orangeat möglich, Etikett prüfen)
+  - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
+  - Milch (Spuren in dunkler Couverture möglich, Etikett prüfen)
+quellen: [Q7, Q22, Q24, Q60, Q61, Q63, Q65]

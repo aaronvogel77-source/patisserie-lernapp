@@ -1,0 +1,71 @@
+titel: Schokolade
+beschreibung: >-
+  Von der Kakaobohne bis zur eigenen Praline. Du lernst zuerst, wie du Couverture sicher schmilzt und temperierst. Danach giesst und überziehst du Pralinen, findest Fehler und planst eigene Rezepturen.
+lernziele:
+  - id: couverture-erklaeren
+    stufe: 1
+    text: Ich kann erklären, wie aus der Kakaobohne Couverture wird und was Kakaobutter und fettfreier Kakao bewirken.
+  - id: sorten-unterscheiden
+    stufe: 1
+    text: Ich kann dunkle, Milch- und weisse Couverture sowie Fettglasur unterscheiden und eine Prozentzahl richtig lesen.
+  - id: schokolade-schmelzen
+    stufe: 1
+    text: Ich kann Couverture bei der richtigen Temperatur schmelzen und vor Wasser und Dampf schützen.
+  - id: temperieren-begruenden
+    stufe: 1
+    text: Ich kann erklären, warum Schokolade temperiert wird und woran man den Unterschied erkennt.
+  - id: impfen-und-pruefen
+    stufe: 1
+    text: Ich kann Couverture durch Impfen temperieren und mit der Temperprobe prüfen.
+  - id: kristallformen-erklaeren
+    stufe: 2
+    text: Ich kann die sechs Kristallformen der Kakaobutter einordnen und die Temperaturkurve damit begründen.
+  - id: temperiermethode-waehlen
+    stufe: 2
+    text: Ich kann Tablieren, Kakaobutterpulver und Temperiergerät anwenden und die passende Methode auswählen.
+  - id: pralinen-giessen
+    stufe: 2
+    text: Ich kann Pralinenformen ausgiessen, füllen, deckeln und ausformen.
+  - id: pralinen-ueberziehen
+    stufe: 2
+    text: Ich kann Schnittpralinen vorbereiten und gleichmässig überziehen.
+  - id: dekor-herstellen
+    stufe: 2
+    text: Ich kann aus temperierter Couverture dünne Platten, Röllchen und gespritzte Ornamente herstellen.
+  - id: fliessverhalten-steuern
+    stufe: 3
+    text: Ich kann eine Couverture nach ihrem Fliessverhalten auswählen und die Ursache einer zu dicken Masse finden.
+  - id: reif-analysieren
+    stufe: 3
+    text: Ich kann Fettreif und Zuckerreif unterscheiden und die Ursache im Ablauf finden.
+  - id: lagerung-steuern
+    stufe: 3
+    text: Ich kann Raumklima, Kühlung und Lagerung für Schokolade festlegen und gefärbte Kakaobutter verarbeiten.
+  - id: praline-planen
+    stufe: 3
+    text: Ich kann eine eigene Praline planen, Mengen und Schokoladenanteil berechnen und offene Fragen zur Haltbarkeit benennen.
+geraete:
+  - name: Digitalwaage und Feinwaage
+    wozu: alle Zutaten in Gramm abwägen, Kakaobutterpulver und Salz genau
+  - name: Einstechthermometer
+    wozu: Couverture und Füllung messen; eine Nachkommastelle hilft beim Temperieren
+  - name: Schmelzgerät oder Wasserbad
+    wozu: Couverture schonend schmelzen
+  - name: Temperiergerät
+    wozu: grössere Mengen auf Arbeitstemperatur halten
+  - name: Marmorplatte, Winkelpalette und Spachtel
+    wozu: Couverture tablieren und Röllchen schaben
+  - name: Gummischaber und trockene Schüsseln
+    wozu: rühren und den Rand sauber halten
+  - name: Pralinenformen aus Polycarbonat
+    wozu: glänzende Hohlkörper giessen
+  - name: Spritzbeutel und Papiercornets
+    wozu: Pralinen füllen und Linien spritzen
+  - name: Rahmen und Gitarre
+    wozu: Schnittpralinen giessen und gleichmässig schneiden
+  - name: Pralinengabeln
+    wozu: Stücke von Hand überziehen
+  - name: Backpapier und glatte Folie
+    wozu: Mendiants, überzogene Stücke und Dekore absetzen
+  - name: Thermometer und Hygrometer für den Raum
+    wozu: Temperatur und Luftfeuchtigkeit überwachen

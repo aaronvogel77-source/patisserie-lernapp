@@ -1,0 +1,113 @@
+titel: Drei einfache Schokoladendekore
+stufe: 2
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Aus einer Schüssel temperierter Couverture entstehen dünne Platten, Röllchen und gespritzte Ornamente. Das ist die beste Übung für den richtigen Moment.
+
+  Eigene Festlegungen: Mengen, Masse und Dicke. Die Techniken stammen aus einem Fachschulbuch [Q1].
+ergibt:
+  uebung: >-
+    600 g Einwaage. Das gibt eine Platte von 30 x 40 cm und 1 mm mit höchstens 48 Quadraten von 5 cm, dazu Röllchen und rund 30 Ornamente (berechnet, nicht erprobt).
+  produktion: >-
+    2400 g Einwaage, vierfache Zahl (berechnet, nicht erprobt).
+zutaten:
+  - name: Dunkle Couverture 64 %, zum Schmelzen
+    uebung: 450
+    produktion: 1800
+    hinweis: >-
+      Drops oder gleichmässig gehackt
+  - name: Dunkle Couverture 64 %, Impfblock
+    uebung: 150
+    produktion: 600
+    hinweis: >-
+      gleiche Sorte, am Block
+summe:
+  uebung: 600
+  produktion: 2400
+geraete:
+  - Digitalwaage
+  - Wasserbad oder Schmelzgerät
+  - Einstechthermometer
+  - Glatte Folie, Backpapier und flache Bleche
+  - Marmorplatte
+  - Winkelpalette und breite Spachtel
+  - Lineal und kleines Messer
+schritte:
+  - titel: Arbeitsplatz richten
+    text: >-
+      Folie auf ein flaches, trockenes Blech legen und am Rand mit Klebeband befestigen. Zwei Papiercornets rollen. Marmorplatte bei Raumtemperatur bereitstellen und trocken reiben.
+    warum: >-
+      Alle drei Dekore haben nur kurze Zeitfenster.
+  - titel: Couverture schmelzen
+    text: >-
+      Schüssel und Schaber ganz trocken reiben. Den Teil zum Schmelzen im Wasserbad oder Schmelzgerät unter Rühren auf 45 bis 50 °C [Q65] bringen. Die Schüssel darf das Wasser nicht berühren. Danach abheben und aussen abtrocknen. Achtung, heisser Dampf und heisse Schüssel: trockene Tücher verwenden.
+    warum: >-
+      Alle alten Kristalle müssen sich lösen. Schon wenig Wasser macht die Couverture dick und klumpig [Q22].
+  - titel: Temperieren durch Impfen
+    text: >-
+      Auf rund 40 °C abkühlen lassen [Q60]. Den Block zugeben und rühren, bis die Masse 31 bis 32 °C [Q63, Q65] hat. Rand oft abschaben. Den festen Rest des Blocks herausnehmen. Ist der Block vorher ganz geschmolzen, nochmals ein Stück zugeben.
+    warum: >-
+      Der Block kühlt und bringt die richtigen Kristalle mit. Ein fester Rest zeigt, dass genug Keime da sind.
+  - titel: Temperprobe
+    text: >-
+      Die Spitze eines Messers eintauchen und hinlegen. Nach höchstens 7 min bei 18 bis 20 °C muss sie fest sein und glänzen, ohne Schlieren [Q7, Q60]. Bleibt sie weich, weiterrühren und impfen, nicht erwärmen. Dickt die Masse beim Arbeiten ein, kurz auf das warme Wasserbad stellen und rühren. Nie über 33 °C erwärmen [Q7].
+    warum: >-
+      Das Thermometer zeigt nicht, ob gute Kristalle da sind. Nur die Probe zeigt es.
+  - titel: Platte streichen
+    text: >-
+      Rund ein Viertel der Couverture auf die Folie giessen und 1 mm dünn auf 30 x 40 cm ausstreichen. Warten, bis sie matt wird und nicht mehr klebt. In Quadrate von 5 cm schneiden, Folie nicht verletzen. Backpapier und ein flaches Blech auflegen.
+    warum: >-
+      Dünnes Dekor erdrückt das Dessert nicht [Q1]. Das Blech verhindert, dass sich die Platte wölbt.
+  - titel: Ornamente spritzen
+    text: >-
+      Ein Cornet höchstens zur Hälfte füllen, die Spitze klein abschneiden und einfache Formen auf Folie spritzen. Alle Linien müssen sich berühren.
+    warum: >-
+      Offene Linien brechen beim Ablösen. Ein volles Cornet drückt hinten heraus.
+  - titel: Röllchen schaben
+    text: >-
+      Einen Streifen Couverture dünn auf Marmor streichen. Sobald er halb fest ist [Q1], die Spachtel flach ansetzen und Röllchen schieben. Splittert die Schicht, kurz mit der Hand wärmen; schmiert sie, noch warten. Vorsicht, die Spachtelkante ist scharf: immer vom Körper weg schieben.
+    warum: >-
+      Halb fest lässt sich die Schokolade biegen, ohne zu brechen.
+  - titel: Fest werden lassen und ablösen
+    text: >-
+      Alles bei 18 bis 20 °C ganz fest werden lassen, die Platte unter dem Blech mindestens 1 Stunde (eigene Festlegung). Mit Handschuhen oder Pinzette abheben.
+    warum: >-
+      Zu früh abgehoben, verbiegt sich das Dekor. Handwärme macht matte Flecken.
+unterschiede_produktion:
+  - >-
+    Zuerst alle Platten streichen, dann Ornamente, zuletzt Röllchen. So nutzt du die Couverture, solange sie dünn ist.
+  - >-
+    Die Aufteilung für den Impfblock gilt ohne Gerät. Im Temperiergerät genügen 5 % Drops, bezogen auf die flüssige Menge [Q60]: 2286 g schmelzen und 114 g Drops zugeben (berechnet).
+  - >-
+    Bleche mit den Platten bis fünf aufeinanderlegen, dazwischen Backpapier. Erst stapeln, wenn die Schokolade matt ist.
+profitipp: >-
+  Lege unter die Folie eine Vorlage auf Papier und spritze die Linien nach. Danach ziehst du das Papier heraus und benützt es für das nächste Blech.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Luftdicht, dunkel und konstant bei 16 bis 18 °C lagern [Q61], nicht im Kühlschrank. Flach zwischen Papier legen. Eine Frist ist nicht belegt; Dekor aus reiner Couverture verliert zuerst Glanz und Duft (Erfahrung ohne Quelle).
+  quellen: [Q61]
+resteverwertung: >-
+  Saubere Abschnitte sammeln, luftdicht lagern und neu temperieren. Es ist reine Couverture ohne Zusatz.
+anrichten: >-
+  Ein einzelnes Quadrat schräg an eine Nocke Mousse lehnen, ein Ornament auf eine Cremeschnitte setzen. Erst kurz vor dem Servieren auflegen: Auf feuchten Cremen wird Schokolade matt und weich. Mousse und Cremeschnitte bringen weitere Allergene mit, etwa Eier, Milch und Gluten.
+geschmack:
+  saeure: >-
+    Leicht, je nach Kakaoherkunft.
+  suesse: >-
+    Mittel.
+  salz: >-
+    Keines zugesetzt.
+  bitterkeit: >-
+    Deutlich, als Gegengewicht zu süssen Cremen.
+  umami: >-
+    Kaum vorhanden.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Hauchdünn, mit feinem Knack.
+allergene:
+  - Milch (Spuren in dunkler Couverture möglich, Etikett prüfen)
+  - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
+quellen: [Q1, Q7, Q22, Q60, Q61, Q63, Q65]

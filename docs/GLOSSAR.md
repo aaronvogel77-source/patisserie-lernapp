@@ -277,3 +277,57 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Fettschicht, Teigschicht | fat layer, dough layer | |
 | Schweinsöhrchen, Pasteten, Cremeschnitte | palmiers, vol-au-vents, custard slice | |
 | Rohes Mehl ist nicht keimfrei | raw flour is not free of germs | fester Satz in allen Rezepten |
+
+## Schokolade (Kapitel 4)
+| Deutsch | Englisch (britisch) | Hinweis |
+|---|---|---|
+| Couverture, Kuvertüre | couverture | nicht nur «chocolate»; dunkle, Milch-, weisse: dark, milk, white couverture |
+| Schokoladeüberzugsmasse | Schokoladeüberzugsmasse (Swiss legal term for couverture) | nicht mit Überzugsmasse verwechseln |
+| Knusprige Überzugsmasse | crunchy coating | |
+| Fettglasur | compound coating | darf nicht «chocolate» heissen |
+| Wasserglasur | water icing | |
+| Kakaomasse | cocoa mass | |
+| Kakaobutter | cocoa butter | |
+| Fettfreier Kakao, fettfreie Kakaotrockenmasse | fat-free cocoa solids | |
+| Kakaotrockenmasse gesamt | total cocoa solids | schliesst Kakaobutter ein |
+| Presskuchen | press cake | |
+| Conchieren | conching | |
+| Temperieren, vorkristallisieren | to temper, to pre-crystallise | |
+| Impfen, Impfblock | seeding, seeding block | |
+| Tablieren | tabling | beim ersten Mal: working on a marble slab |
+| Kakaobutterpulver, Kakaobutter in Pulverform | cocoa butter powder | Mycryo ist ein Markenname |
+| Temperiergerät, Radgerät | tempering machine, wheel machine | |
+| Arbeitstemperatur | working temperature | |
+| Temperprobe | temper test | |
+| Keim, Keime (Kristalle) | seed crystal, seed crystals | nie «germs»; Keime im Hygienetext: germs |
+| Kristallform V, Beta-V | crystal form V, beta-V | |
+| Knack | snap | |
+| Schlieren | streaks | |
+| Fettreif, Zuckerreif | fat bloom, sugar bloom | |
+| Fliessverhalten, Fliessgrenze | flow behaviour, yield stress | |
+| Dünnflüssig, dickflüssig | fluid, thick | Viskosität: viscosity |
+| Pralinenform, Mulde | chocolate mould, cavity | |
+| Hülle, Füllung, Deckel | shell, filling, cap | |
+| Deckeln | to cap | |
+| Ausformen | to demould | |
+| Gegossene Praline | moulded chocolate | Mehrzahl: moulded chocolates |
+| Schnittpraline | cut and enrobed chocolate | |
+| Praline, Praliné (Stück) | filled chocolate | Schweizer Rechtsbegriff im Text stehen lassen |
+| Praliné (Masse), Haselnusspraliné | praline paste, hazelnut praline paste | nie nur «praline» |
+| Überziehen, Trempieren | to enrobe, hand dipping | von Hand: to dip |
+| Überziehmaschine, Kühltunnel | enrober, cooling tunnel | |
+| Pralinengabel | dipping fork | |
+| Fuss | foot | breiter Rand unten |
+| Rahmen, Gitarre | frame, guitar cutter | |
+| Bruchschokolade | chocolate bark | |
+| Mendiants, Rochers | mendiants, rochers | |
+| Feuilletine | feuilletine | crisp wafer flakes |
+| Orangeat | candied orange peel | |
+| Papiercornet | paper piping cone | |
+| Gefärbte Kakaobutter | coloured cocoa butter | |
+| Samteffekt | velvet effect | |
+| Angleichen (Temperatur) | to bring to room temperature | bei 16 bis 18 °C: to let the temperature even out |
+| Beigemischte Zutaten, Einlage | added ingredients, inclusions | |
+| Einwaage | total weight of ingredients | |
+| Mindesthaltbarkeitsdatum, Verbrauchsdatum | best-before date, use-by date | |
+| Rückstellmuster | retained sample | |

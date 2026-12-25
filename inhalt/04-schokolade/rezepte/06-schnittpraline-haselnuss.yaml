@@ -1,0 +1,153 @@
+titel: Schnittpraline mit Haselnusspraliné
+stufe: 2
+art: variante
+status: entwurf
+beschreibung: >-
+  Eine knusprige Platte aus Haselnusspraliné, geschnitten und mit Milchcouverture überzogen. Die Füllung enthält kein zugesetztes Wasser und ist einfacher zu führen als Ganache. Praliné ist gemahlene Masse aus gerösteten Nüssen und karamellisiertem Zucker; die Herstellung folgt in Kapitel 5. Plane zwei Tage.
+
+  Eigene Festlegungen: Mengen und Stückmass. Die Kakaobutter macht 6 % der Füllung aus (berechnet), empfohlen sind 5 bis 6 % gegen Fettreif [Q60]. Ablauf nach Herstellerangaben [Q61, Q62].
+ergibt:
+  uebung: >-
+    1800 g Einwaage. Eine Platte von 29 x 29 cm und 8 mm gibt 108 Pralinen von 22.5 x 30 mm zu rund 9.5 g: 6.5 g Füllung und 3 g Couverture. Rund 100 g Randstücke und 676 g Couverture bleiben übrig (berechnet, nicht erprobt).
+  produktion: >-
+    7200 g Einwaage, vier Platten, 432 Pralinen zu rund 9.5 g. Rund 400 g Randstücke und 2700 g Couverture bleiben übrig (berechnet, nicht erprobt).
+zutaten:
+  - name: Haselnusspraliné 60 %
+    gruppe: Füllung
+    uebung: 450
+    produktion: 1800
+    hinweis: >-
+      fein gemahlen, vor dem Abwägen aufrühren
+  - name: Milchcouverture 40 %
+    gruppe: Füllung
+    uebung: 216
+    produktion: 864
+  - name: Kakaobutter
+    gruppe: Füllung
+    uebung: 48
+    produktion: 192
+  - name: Feuilletine
+    gruppe: Füllung
+    uebung: 86
+    produktion: 344
+  - name: Milchcouverture 40 %, zum Schmelzen
+    gruppe: Überzug
+    uebung: 750
+    produktion: 3000
+    hinweis: >-
+      Rest bleibt übrig und wird neu temperiert
+  - name: Milchcouverture 40 %, Impfblock
+    gruppe: Überzug
+    uebung: 250
+    produktion: 1000
+    hinweis: >-
+      gleiche Sorte, am Block
+summe:
+  uebung: 1800
+  produktion: 7200
+geraete:
+  - Digitalwaage
+  - Rahmen 29 x 29 cm, 8 mm hoch, auf glatter Folie
+  - Wasserbad oder Schmelzgerät
+  - Einstechthermometer
+  - Winkelpalette und kleines Rollholz
+  - Gitarre mit 22.5 und 30 mm, oder langes Messer und Lineal
+  - Pralinengabel
+  - Bleche mit Backpapier
+schritte:
+  - titel: Füllung schmelzen
+    text: >-
+      Milchcouverture und Kakaobutter für die Füllung auf 45 °C schmelzen [Q62]. Praliné glatt einrühren.
+    warum: >-
+      Bei 45 °C lösen sich alle Fettkristalle. Aufgerührtes Praliné enthält sein ganzes Öl, sonst stimmt die Festigkeit nicht.
+  - titel: Vorkristallisieren
+    text: >-
+      Schüssel in Wasser von 18 bis 20 °C stellen und rühren, Rand abschaben, bis die Masse 25 bis 26 °C hat [Q62] und leicht dicker wird. Kein Wasser in die Masse bringen, Schüssel danach aussen abtrocknen.
+    warum: >-
+      Die Kakaobutter bildet Keime. Sie hält später das Nussöl fest, das sonst in die Hülle wandert.
+  - titel: In den Rahmen geben
+    text: >-
+      Feuilletine unterheben, sofort in den Rahmen geben, glatt streichen und mit Folie und Rollholz eben drücken.
+    warum: >-
+      Die Feuilletine kommt zuletzt, damit sie ganz bleibt. Eine ebene Platte gibt gleich schwere Pralinen.
+  - titel: Ruhen lassen
+    text: >-
+      Mit Folie abdecken und 24 bis 36 Stunden bei 16 bis 18 °C fest werden lassen (Dauer für Praliné [Q62], Temperatur für Ganache aus derselben Quelle [Q62]).
+    warum: >-
+      Nussfüllungen werden langsam fest. Zu früh geschnitten, schmieren sie an den Drähten.
+  - titel: Couverture schmelzen
+    text: >-
+      Schüssel und Schaber ganz trocken reiben. Den Teil zum Schmelzen im Wasserbad oder Schmelzgerät unter Rühren auf 40 bis 45 °C [Q60, Q65] bringen. Die Schüssel darf das Wasser nicht berühren. Danach abheben und aussen abtrocknen. Achtung, heisser Dampf und heisse Schüssel: trockene Tücher verwenden.
+    warum: >-
+      Alle alten Kristalle müssen sich lösen. Schon wenig Wasser macht die Couverture dick und klumpig [Q22].
+  - titel: Temperieren durch Impfen
+    text: >-
+      Auf rund 40 °C abkühlen lassen [Q60]. Den Block zugeben und rühren, bis die Masse 29 bis 31 °C [Q7, Q60, Q65] hat. Rand oft abschaben. Den festen Rest des Blocks herausnehmen. Ist der Block vorher ganz geschmolzen, nochmals ein Stück zugeben.
+    warum: >-
+      Der Block kühlt und bringt die richtigen Kristalle mit. Ein fester Rest zeigt, dass genug Keime da sind.
+  - titel: Temperprobe
+    text: >-
+      Die Spitze eines Messers eintauchen und hinlegen. Bei 18 bis 20 °C muss sie fest werden und glänzen, ohne Schlieren; Milchcouverture braucht etwas länger als 7 min [Q7, Q60]. Bleibt sie weich, weiterrühren und impfen, nicht erwärmen. Dickt die Masse beim Arbeiten ein, kurz auf das warme Wasserbad stellen und rühren. Nie bis 32 °C erwärmen [Q7].
+    warum: >-
+      Das Thermometer zeigt nicht, ob gute Kristalle da sind. Nur die Probe zeigt es.
+  - titel: Boden bestreichen
+    text: >-
+      Rahmen entfernen. Eine dünne Schicht Couverture auf die Platte streichen und fest werden lassen. Platte mit dem Boden nach unten auf die Gitarre drehen.
+    warum: >-
+      Ohne diese Schicht klebt das Stück an der Gabel [Q61].
+  - titel: Schneiden und angleichen
+    text: >-
+      In Stücke von 22.5 x 30 mm schneiden und mit Abstand auf Backpapier setzen. Ist die Platte zu weich, vorher 15 bis 20 min kühlen und die Stücke danach 15 bis 20 min bei 16 bis 18 °C stehen lassen [Q61]. Vorsicht, die Drähte sind scharf gespannt: Finger weg.
+    warum: >-
+      Auf kalten Stücken wird die Couverture zu schnell fest und verliert Glanz.
+  - titel: Überziehen
+    text: >-
+      Stücke einzeln mit der Gabel bis zum Rand eintauchen [Q61], mehrmals auf die Oberfläche tippen, abstreifen und langsam auf Backpapier absetzen. Alle 10 min rühren und messen. Mit der Gabel ein Muster zeichnen.
+    warum: >-
+      Das Tippen zieht den Überschuss ab. Sonst entsteht ein breiter Fuss.
+  - titel: Fest werden lassen
+    text: >-
+      Bei 18 bis 20 °C mindestens 1 Stunde stehen lassen, bis sich die Pralinen vom Papier lösen (eigene Festlegung).
+    warum: >-
+      Dann ist auch der Boden fest, und die Pralinen kleben in der Schachtel nicht.
+unterschiede_produktion:
+  - >-
+    Füllung in vier Portionen vorkristallisieren, eine je Rahmen. Eine grosse Schüssel kühlt innen viel langsamer.
+  - >-
+    Die Aufteilung für den Impfblock gilt ohne Gerät. Im Temperiergerät genügen 5 % Drops, bezogen auf die flüssige Menge [Q60]: 3810 g schmelzen und 190 g Drops zugeben (berechnet).
+  - >-
+    Den Boden gleich mit der ersten Couverture des Tages bestreichen, alle Platten hintereinander.
+  - >-
+    Mit Überziehmaschine: Anleitung des Geräts verwenden. Das Gewicht des Überzugs an 10 Stücken nachwägen.
+profitipp: >-
+  Erwärme das Messer mit dem Föhn statt mit Wasser, wenn du keine Gitarre hast. So kommt keine Feuchtigkeit an Schnitt und Couverture.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Luftdicht, dunkel und konstant bei 16 bis 18 °C lagern [Q61], nicht im Kühlschrank. Eine eigene Frist ist nicht belegt. Auch ohne Rahm die Wasseraktivität messen lassen, bevor du ein langes Datum aufdruckst.
+  quellen: [Q61]
+resteverwertung: >-
+  Randstücke fein hacken und als knusprige Schicht in Torten oder unter Glace verwenden. Couverture mit Krümeln nur noch für Füllungen mit Haselnuss, Gluten und Milch brauchen, nicht zurück in die reine Couverture geben.
+anrichten: >-
+  Mit einem halben, gerösteten Haselnusskern in der Mitte verzieren, solange der Überzug feucht ist. In Reihen in die Schachtel legen.
+geschmack:
+  saeure: >-
+    Kaum vorhanden.
+  suesse: >-
+    Deutlich, durch Praliné und Milchcouverture.
+  salz: >-
+    Kaum; wenig Salz im Praliné hebt den Nussgeschmack.
+  bitterkeit: >-
+    Leicht, durch Röstung und Karamell.
+  umami: >-
+    Leicht, durch geröstete Nüsse.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Feiner Knack, zart schmelzend und knusprig.
+allergene:
+  - Hartschalenobst (Haselnuss; weitere Nüsse als Spuren möglich)
+  - Milch
+  - Gluten (Feuilletine, Weizen)
+  - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
+quellen: [Q7, Q22, Q24, Q60, Q61, Q62, Q65]

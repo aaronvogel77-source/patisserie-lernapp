@@ -1,0 +1,162 @@
+titel: Gegossene Praline mit Milchganache
+stufe: 3
+art: profirezept
+status: entwurf
+beschreibung: >-
+  Milchcouverture aussen und innen. Sie arbeitet kühler, und die Füllung braucht mehr Couverture als bei dunkler Ganache. Die Rechnung steht in der Lektion «Eigene Pralinen planen und rechnen». Plane zwei Tage.
+
+  Eigene Festlegungen: Rezeptur der Ganache, Stückgewicht und Formgrösse. Berechnet mit Milchcouverture zu 40 % Kakao [Q9]. Probecharge und aw-Messung stehen aus. Schokoladenanteil aussen 42 % (berechnet), verlangt sind mindestens 25 % [Q24].
+ergibt:
+  uebung: >-
+    1400 g Einwaage für zwei Formen zu 24 Mulden, also 48 Pralinen zu rund 12 g: 5 g Hülle und Deckel, 7 g Füllung. Rund 760 g Couverture und 64 g Ganache sind Arbeitsmenge und Reserve (berechnet, nicht erprobt).
+  produktion: >-
+    5600 g Einwaage für acht Formen, 192 Pralinen zu rund 12 g. Rund 3040 g Couverture und 256 g Ganache sind Arbeitsmenge und Reserve (berechnet, nicht erprobt).
+zutaten:
+  - name: Milchcouverture 40 %, zum Schmelzen
+    gruppe: Hülle und Deckel
+    uebung: 750
+    produktion: 3000
+    hinweis: >-
+      dünnflüssige Sorte; Rest bleibt übrig und wird neu temperiert
+  - name: Milchcouverture 40 %, Impfblock
+    gruppe: Hülle und Deckel
+    uebung: 250
+    produktion: 1000
+    hinweis: >-
+      gleiche Sorte, am Block
+  - name: Milchcouverture 40 %
+    gruppe: Ganache
+    uebung: 240
+    produktion: 960
+  - name: Rahm mit 35 % Fett
+    gruppe: Ganache
+    uebung: 110
+    produktion: 440
+    hinweis: >-
+      direkt aus dem Kühlschrank, unter 5 °C [Q18]
+  - name: Glucosesirup DE 42
+    gruppe: Ganache
+    uebung: 25
+    produktion: 100
+  - name: Invertzucker
+    gruppe: Ganache
+    uebung: 25
+    produktion: 100
+summe:
+  uebung: 1400
+  produktion: 5600
+geraete:
+  - Digitalwaage
+  - Zwei Pralinenformen aus Polycarbonat zu 24 Mulden, Inhalt rund 12 g Schokolade je Mulde
+  - Wasserbad oder Schmelzgerät
+  - Einstechthermometer
+  - Pfanne
+  - Stabmixer und hoher Mixbecher
+  - Spritzbeutel
+  - Breite Spachtel, zwei Leisten, Backpapier
+  - Messgerät für Wasseraktivität
+schritte:
+  - titel: Formen vorbereiten
+    text: >-
+      Formen mit weicher Watte polieren und auf rund 20 °C bringen [Q60]. Leisten, Spachtel und Backpapier bereitlegen.
+    warum: >-
+      Flecken sieht man später auf der Praline. An kalten Formen erstarrt die Couverture zu schnell und wird grau [Q60].
+  - titel: Couverture schmelzen
+    text: >-
+      Schüssel und Schaber ganz trocken reiben. Den Teil zum Schmelzen im Wasserbad oder Schmelzgerät unter Rühren auf 40 bis 45 °C [Q60, Q65] bringen. Die Schüssel darf das Wasser nicht berühren. Danach abheben und aussen abtrocknen. Achtung, heisser Dampf und heisse Schüssel: trockene Tücher verwenden.
+    warum: >-
+      Alle alten Kristalle müssen sich lösen. Schon wenig Wasser macht die Couverture dick und klumpig [Q22].
+  - titel: Temperieren durch Impfen
+    text: >-
+      Auf rund 40 °C abkühlen lassen [Q60]. Den Block zugeben und rühren, bis die Masse 29 bis 31 °C [Q7, Q60, Q65] hat. Rand oft abschaben. Den festen Rest des Blocks herausnehmen. Ist der Block vorher ganz geschmolzen, nochmals ein Stück zugeben.
+    warum: >-
+      Der Block kühlt und bringt die richtigen Kristalle mit. Ein fester Rest zeigt, dass genug Keime da sind.
+  - titel: Temperprobe
+    text: >-
+      Die Spitze eines Messers eintauchen und hinlegen. Bei 18 bis 20 °C muss sie fest werden und glänzen, ohne Schlieren; Milchcouverture braucht etwas länger als 7 min [Q7, Q60]. Bleibt sie weich, weiterrühren und impfen, nicht erwärmen. Dickt die Masse beim Arbeiten ein, kurz auf das warme Wasserbad stellen und rühren. Nie bis 32 °C erwärmen [Q7].
+    warum: >-
+      Das Thermometer zeigt nicht, ob gute Kristalle da sind. Nur die Probe zeigt es.
+  - titel: Hüllen giessen
+    text: >-
+      Mulden randvoll füllen, klopfen, bis keine Blasen mehr kommen, und die Form über der Schüssel umdrehen. An die Seite klopfen, bis die Hülle dünn ist, und die Oberfläche abziehen. Umgekehrt auf Leisten legen, nach rund 3 min nochmals abziehen und umdrehen. Bei 18 bis 20 °C fest werden lassen, bis die Hülle matt ist und nicht mehr klebt. Ziel: rund 3.5 g Couverture je Mulde (eigene Festlegung); Form vorher und nachher wägen.
+    warum: >-
+      Eine dünne Hülle bricht fein im Mund. Umgekehrt abgetropft, sammelt sich nichts am Boden.
+  - titel: Ganache herstellen
+    text: >-
+      Couverture für die Füllung schmelzen und auf 35 °C bringen [Q61]. Rahm, Glucosesirup und Invertzucker unter Rühren erhitzen, bis der Rahm fast kocht, dann auf 40 °C abkühlen lassen [Q61]. In drei Teilen zur Couverture geben und von der Mitte aus rühren. Mit dem Stabmixer glatt mixen, Mixkopf immer eingetaucht. Achtung, Verbrühungsgefahr beim Rahm; Becher höchstens zur Hälfte füllen.
+    warum: >-
+      Beide Teile sind ähnlich warm, so bleibt das Fett flüssig und verteilt sich fein. Das Erhitzen löst die Zucker und senkt die Keimzahl im Rahm.
+  - titel: Ganache abkühlen
+    text: >-
+      In eine flache, saubere Schüssel geben, Folie direkt auflegen und unter gelegentlichem Rühren auf 26 bis 28 °C abkühlen lassen. Nicht kälter, sonst lässt sie sich nicht spritzen (eigene Festlegung).
+    warum: >-
+      Bis 28 °C bleibt die Hülle fest [Q60]. Die Folie schützt vor Haut und Keimen aus der Luft.
+  - titel: Füllen
+    text: >-
+      Ganache in einen sauberen Spritzbeutel füllen und nochmals messen: höchstens 28 °C [Q60]. Jede Mulde mit rund 7 g füllen, bis 1.5 mm unter den Rand [Q60]. Rand sauber lassen, Form leicht rütteln.
+    warum: >-
+      Wärmere Ganache schmilzt die Hülle. Auf einem verschmierten Rand haftet der Deckel nicht.
+  - titel: Ganache fest werden lassen
+    text: >-
+      Form abdecken und über Nacht bei 18 °C und 60 % Luftfeuchtigkeit ruhen lassen [Q7]. Diese Ruhe geht nur mit dokumentierter Selbstkontrolle des Betriebs. Bis die Wasseraktivität gemessen ist, dient die Charge dem Test und wird nicht abgegeben.
+    warum: >-
+      Die feste, leicht trockene Oberfläche trägt den Deckel. Auf weicher Ganache sinkt er ein.
+  - titel: Deckeln
+    text: >-
+      Von der übrigen, festen Couverture ein Viertel als Block zurückbehalten, den Rest schmelzen, impfen und prüfen, Arbeitstemperatur 29 bis 31 °C. Auf die Form geben und in einem Zug abziehen. Nicht nachstreichen.
+    warum: >-
+      Der Deckel schliesst die Ganache ein. Mehrfaches Streichen zieht Füllung nach oben.
+  - titel: Kühlen und ausformen
+    text: >-
+      Bei 18 bis 20 °C anziehen lassen, bis der Deckel matt ist. Danach 15 bis 20 min in den Kühlschrank stellen, bis die Form von unten silbrig matt aussieht (eigene Festlegung). Form umdrehen und auf Backpapier klopfen. Mit Handschuhen anfassen.
+    warum: >-
+      Die Couverture zieht sich zusammen und löst sich. Nur kurz kühlen, sonst schlägt sich danach Wasser nieder.
+  - titel: Messen und notieren
+    text: >-
+      Drei Pralinen durchschneiden und Hülle, Rand und Boden prüfen. Eine Probe der Ganache auf Wasseraktivität messen. Gewicht, Datum und Temperaturen notieren.
+    warum: >-
+      Nur die Messung zeigt, wie frei das Wasser ist. Die Notizen brauchst du für die nächste Charge.
+unterschiede_produktion:
+  - >-
+    8 Formen in zwei Gruppen giessen. So ist die erste fest, wenn die zweite fertig ist.
+  - >-
+    Die Aufteilung für den Impfblock gilt ohne Gerät. Im Temperiergerät genügen 5 % Drops, bezogen auf die flüssige Menge [Q60]: 3810 g schmelzen und 190 g Drops zugeben (berechnet).
+  - >-
+    Ganache in Teilmengen von höchstens 800 g emulgieren und jede vor dem Einfüllen messen. Grosse Mengen bleiben lange über 28 °C.
+  - >-
+    Beim Deckeln Formen mit Abstand stellen, nicht stapeln. Die frei werdende Wärme muss entweichen.
+  - >-
+    Von jeder Charge die Wasseraktivität messen und Rückstellmuster aufbewahren.
+  - >-
+    Milchcouverture nach jeder Form umrühren und messen. Der Arbeitsbereich liegt tiefer als bei dunkler Couverture.
+profitipp: >-
+  Rechne die Bilanz mit dem Datenblatt deiner Milchcouverture nach, bevor du die Marke wechselst. Enthält sie weniger Kakaobutter, wird die Füllung weicher.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Fertige Pralinen luftdicht, dunkel und konstant bei 16 bis 18 °C lagern [Q61]; Werte für die Schokolade, kein Beleg für die Sicherheit der Füllung. Für Patisserie mit Creme- oder Rahmfüllung gilt in Graubünden: kühl lagern oder nur zeitlich beschränkt abgeben [Q17]. Ob diese Praline dazuzählt, beim Veterinär- und Lebensmittelamt Graubünden klären. Eine Frist ist nicht belegt: aw messen und Haltbarkeit prüfen lassen, siehe Kapitel 1. Gekühlte Pralinen verpackt angleichen lassen.
+  quellen: [Q17, Q61]
+resteverwertung: >-
+  Couverture ohne Füllung neu temperieren. Übrige Milchganache am gleichen Tag in Füllungen verwenden, die sofort gekühlt werden.
+anrichten: >-
+  Hell und dunkel gemischt in einer Schachtel anordnen. Auf dem Teller passt eine säuerliche Beilage wie frische Himbeeren.
+geschmack:
+  saeure: >-
+    Kaum, darum eine säuerliche Beilage.
+  suesse: >-
+    Deutlich, durch Milch und Zucker.
+  salz: >-
+    Keines zugesetzt; wenig Salz in der Ganache wäre eine Variante.
+  bitterkeit: >-
+    Mild.
+  umami: >-
+    Leicht, durch Milchpulver.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Feiner Knack, sehr zarte, cremige Füllung.
+allergene:
+  - Milch
+  - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
+  - Hartschalenobst (Spuren in der Couverture möglich, Etikett prüfen)
+quellen: [Q7, Q9, Q17, Q18, Q22, Q24, Q60, Q61, Q65]
