@@ -549,3 +549,52 @@ Eine sensorische Beschreibung der Massen nennt keine gelesene Quelle. Folgerunge
 **Haltbarkeit und Hygiene**
 - Fristen für gefüllte Macarons, Biskuit, Dacquoise und Joconde: keine behördliche Angabe.
 - Behördliche Aussage, ob italienische Meringue mit rohem Eiweiss zulässig oder sicher ist: nicht gefunden.
+
+## Nachtrag 25.12.2026
+Gelesen am 25.12.2026. Bei Widerspruch zum Text oben gilt der Nachtrag, ausser es steht anders da.
+
+**Fundstellen:** Q52-Meringues https://www.patrimoineculinaire.ch/Produkt/Meringues/108 · Q52-Zungen https://www.patrimoineculinaire.ch/Produkt/Schaffhauserzungen/287 (Kulinarisches Erbe der Schweiz, Nennung «© Patrimoine culinaire suisse») · Q89 Merkblatt Höhenlage der Colorado State University, siehe Kapitel 5 · Q151 Pflichtenheft Zuger Kirschtorte, siehe Kapitel 9
+
+### Meringue: Herkunft und Praxis [Q52] (Q52-Meringues)
+- **Herkunft ungeklärt.** Das Wort ist 1691 in Frankreich belegt. Dass die Meringue aus Meiringen (BE) stammt, ist eine Annahme ohne Beleg. In der App nicht als Tatsache schreiben.
+- Rezepte aus der Schweiz: Handschrift in Lausanne 1753, gedruckt in Genf 1817. Epizentrum heute: Freiburg, Bern, Waadt.
+- Klassisch mit Doppelrahm, in Freiburg ein Abschluss des Bénichon-Essens.
+- **Trocknen im Betrieb:** 80 bis 120 °C, rund 2 h für mittlere Grösse. Bis in die 1960er-Jahre galten 100 °C als Grenze; 120 °C caramelisiert leicht und gibt mehr Farbe und Geschmack.
+- Zu heiss: aussen Kruste, innen noch feucht.
+- Nach dem Dressieren sofort in den Ofen: Sonst zieht der Zucker Wasser, bildet Sirup und die Meringues kleben am Blech.
+- Je mehr Zucker, desto fester.
+- Schweizerische Meringue: Eiweiss und Zucker im Wasserbad auf rund 50 °C, dann schlagen, 110 bis 130 °C backen. **Nicht keimsicher**, siehe Thema 19.
+- Weich gewordene Meringues einige Minuten bei 100 °C auffrischen.
+- Haltbarkeit laut Quelle gut 2 Jahre (Handelsware, trocken). Swissmilk nennt 2 Wochen. **Empfehlung:** 2 Wochen für den eigenen Betrieb.
+- Eigelb senkt das Volumen stark; keine Kunststoffschüssel, weil Fettspuren haften.
+
+### Schaffhauserzungen: Japonais im Kleinen [Q52] (Q52-Zungen)
+- Ovales Doppelgebäck, 6 × 10 cm, **ohne Mehl**: Böden aus Eischnee, Zucker, gemahlenen gerösteten Mandeln und Haselnüssen; Füllung aus Butter, Pflanzenfett, Nougat, Vanillezucker.
+- Böden 170 °C, 18 bis 20 min. Der Zucker kristallisiert aus, das macht sie fest.
+- Füllung 2 Tage kühl lagern, bis sie streichfest ist.
+- Trockene Luft: knusprig, bricht leicht. Feuchte Luft: rasch weich. Haltbar bis 2 Wochen (Angabe des Herstellers).
+- **Name ist eine Marke** (geschützt seit 1902), nur eine Confiserie in Schaffhausen darf ihn verwenden. In der App heisst eine eigene Übung «Japonais-Züngli». Das genaue Rezept ist geheim.
+- Erfunden Ende des 19. Jahrhunderts von Jean Reber. Die Quelle widerspricht sich beim Jahr (1886 oder nach 1896), darum kein Jahr nennen.
+
+### Japonais für die Kirschtorte [Q151] (Art. 6 und 7)
+- Eiweiss oder Eiweisspulver, Zucker, Mandeln und/oder Haselnüsse; mit Schablone aufstreichen, knusprig backen, Oberfläche eben. Mehl oder Stärke ist für die Böden nicht vorgesehen.
+
+### Backen in der Höhe (schliesst eine Lücke) [Q89]
+Bis rund 900 m brauchen Kuchen meist keine Anpassung. Darüber dehnt sich Luft stärker aus, Wasser verdampft schneller, die Masse geht zu stark auf und fällt zusammen. Umgerechnet aus Fuss, Tassen und Löffeln:
+
+| Höhe | Backpulver | Zucker | Flüssigkeit |
+|---|---|---|---|
+| rund 1070 bis 1980 m | −12.5 % | 0 bis −6 % | +6 bis +12.5 % |
+| rund 1980 bis 2590 m | −12.5 bis −25 % | 0 bis −12.5 % | +12.5 bis +25 % |
+| rund 2590 bis 3050 m | −25 % | −6 bis −19 % | +19 bis +25 % |
+
+- Ofen 8 bis 14 °C heisser, damit die Masse fest wird, bevor die Blasen zu gross sind. Backzeit früher prüfen.
+- **Biskuit und andere Schaummassen:** Eiweiss nur schlagen, bis die Spitze glänzt und sich leicht neigt, nicht trocken. Etwas weniger Zucker, etwas mehr Mehl, heisser backen.
+- Fett und Zucker schwächen das Gerüst, mehr Ei stärkt es.
+- Zuerst das normale Rezept probieren, dann mit der kleinsten Änderung beginnen und notieren.
+- Hefeteig geht schneller auf: nur bis zum doppelten Volumen, oder zweimal gehen lassen. (für Kapitel 2)
+- Die Werte sind Richtwerte für amerikanische Haushaltkuchen. Für Meringue, Macaron und Brandmasse nennt die Quelle nichts.
+- Orte zur Einordnung, zum Beispiel Chur, Davos, St. Moritz: Höhe vor der Verwendung nachschlagen, hier nicht belegt.
+
+### Noch offen
+- Schweizer Fachquelle zu Japonais und Dacquoise; Zielwerte für Luftfeuchtigkeit.

@@ -1,0 +1,134 @@
+titel: Biskuit für Roulade
+stufe: 1
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Ein dünnes, biegsames Biskuit mit getrennt geschlagenen Eiern. Du füllst es mit Konfitüre, Schlagrahm oder einer Creme aus Kapitel 1.
+
+  Eigene Festlegungen: die Mengen, ein höherer Anteil Eigelb und das Salz. Zucker (56 %) und Mehl (41 % vom Ei) liegen nahe bei der Roulade von Swissmilk (berechnet) [Q19]. Mehr Eigelb verbessert das Rollen [Q2].
+ergibt:
+  uebung: >-
+    546 g mit Zucker zum Bestreuen, reicht für 1 Biskuit von 40 × 30 cm, rund 1 cm hoch gestrichen. Das gibt 1 Roulade von 40 cm Länge, etwa 12 Tranchen zu 3 cm (berechnet, nicht erprobt).
+  produktion: >-
+    2184 g, reicht für 4 Biskuits von 40 × 30 cm, etwa 48 Tranchen (berechnet, nicht erprobt).
+zutaten:
+  - name: Eigelb
+    gruppe: Eigelbmasse
+    uebung: 120
+    produktion: 480
+    hinweis: >-
+      ohne Schale gewogen, höchstens 5 °C gelagert; Ei aus der Packung höchstens 4 °C [Q10]
+  - name: Zucker für das Eigelb
+    gruppe: Eigelbmasse
+    uebung: 80
+    produktion: 320
+  - name: Eiweiss
+    gruppe: Eischnee
+    uebung: 150
+    produktion: 600
+    hinweis: >-
+      ohne Schale gewogen, höchstens 5 °C gelagert; Ei aus der Packung höchstens 4 °C [Q10]
+  - name: Zucker für den Eischnee
+    gruppe: Eischnee
+    uebung: 70
+    produktion: 280
+  - name: Salz
+    gruppe: Eischnee
+    uebung: 1
+    produktion: 4
+  - name: Weissmehl
+    gruppe: Trockenes
+    uebung: 110
+    produktion: 440
+    hinweis: >-
+      Typ 400 oder 550, gesiebt
+  - name: Zucker zum Bestreuen
+    gruppe: Fertigstellen
+    uebung: 15
+    produktion: 60
+summe:
+  uebung: 546
+  produktion: 2184
+geraete:
+  - Digitalwaage und Feinwaage
+  - Rührmaschine mit 2 fettfreien Kesseln und Schwingbesen
+  - Feines Sieb und Gummischaber
+  - Lange Winkelpalette
+  - Blech mit Backpapier, Fläche von 40 × 30 cm eingezeichnet
+  - Zweites Backpapier und zweites Blech
+  - Hitzefeste Handschuhe
+schritte:
+  - titel: Vorbereiten
+    text: >-
+      Ofen auf 220 °C Ober- und Unterhitze oder 200 °C Umluft vorheizen [Q19]. Fläche von 40 × 30 cm auf die Rückseite des Papiers zeichnen, Blech damit belegen. Das zweite Papier mit Zucker bestreuen.
+    warum: >-
+      Nach dem Backen hast du nur Sekunden Zeit.
+  - titel: Eigelb aufschlagen
+    text: >-
+      Eigelb mit seinem Zucker 5 bis 8 min hell und dick schlagen (eigene Festlegung).
+    warum: >-
+      Der Zucker löst sich, und erste Luft kommt in die Masse.
+  - titel: Eischnee schlagen
+    text: >-
+      Eiweiss mit Salz schaumig schlagen, Zucker einrieseln lassen und bis zum Vogelschnabel schlagen.
+    warum: >-
+      Geschmeidiger Eischnee verbindet sich besser als trockener. Das hält die Luft im Biskuit.
+  - titel: Unterheben
+    text: >-
+      Ein Drittel des Eischnees in die Eigelbmasse rühren. Den Rest und das gesiebte Mehl in je 2 Teilen abwechselnd unterheben. Rohe Masse nicht probieren: Sie enthält rohes Ei und rohes Mehl, und rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Schonende Bewegungen halten die Luftblasen ganz. Sie sind hier das einzige Triebmittel, zusammen mit dem Dampf.
+  - titel: Ausstreichen und backen
+    text: >-
+      Mit der Winkelpalette in wenigen Zügen rund 1 cm hoch auf die Fläche streichen. Sofort in der Mitte des Ofens 8 bis 10 min backen [Q19]. Fertig ist es, wenn es hellbraun ist und auf Fingerdruck zurückfedert.
+    warum: >-
+      Kurze, starke Hitze gart das Biskuit, bevor es austrocknet.
+  - titel: Stürzen und zudecken
+    text: >-
+      Mit Handschuhen auf das gezuckerte Papier stürzen, Backpapier abziehen und sofort mit dem heissen Blech zudecken. Ganz auskühlen lassen [Q19].
+    warum: >-
+      Der Dampf bleibt im Biskuit, und es bleibt biegsam.
+  - titel: Füllen und rollen
+    text: >-
+      Erst kalt füllen. Füllung 5 mm dick streichen, an der hinteren Längsseite 2 cm frei lassen. Von der vorderen Längsseite her satt aufrollen, Naht nach unten legen und im Papier festziehen.
+    warum: >-
+      Warm schmilzt die Creme. Der freie Rand fängt die Füllung auf, die nach hinten geschoben wird.
+unterschiede_produktion:
+  - >-
+    Höchstens so viel Masse schlagen, wie sofort in den Ofen passt. Fertige Masse verliert Luft.
+  - >-
+    Auf Blechen von 60 × 40 cm rund 1060 g Masse ausstreichen (berechnet). Mehrere Bleche gleichzeitig nur mit Umluft backen.
+  - >-
+    Heisse Bleche zum Zudecken gestaffelt bereithalten, sonst trocknen die ersten Biskuits aus.
+profitipp: >-
+  Biskuitränder sind trockener als die Mitte. Schneide vor dem Rollen rundum einen schmalen Streifen weg, dann reisst nichts ein.
+haltbarkeit:
+  status: belegt
+  dauer: >-
+    Mit Rahm oder Creme gefüllt ein Tagesprodukt: am Herstellungstag verbrauchen (Empfehlung für leicht verderbliche Süssspeisen) [Q10]. Für das ungefüllte Biskuit ist keine Frist belegt.
+  kuehlung: >-
+    Gefüllt lückenlos unter 5 °C halten [Q16]. Stand die Roulade 3 Stunden ungekühlt, entsorgen [Q10]. Ungefüllt gut eingepackt lagern.
+  quellen: [Q10, Q16]
+resteverwertung: >-
+  Ränder und Abschnitte würfeln und mit Creme und Früchten in Gläser schichten. Trockene Reste mahlen und als Brösel unter saftige Früchte streuen.
+anrichten: >-
+  Enden gerade schneiden, Messer nach jedem Schnitt in heisses Wasser tauchen und abwischen. Tranchen flach legen, damit man die Spirale sieht. Eine Rahm- oder Cremefüllung bringt das Allergen Milch mit.
+geschmack:
+  saeure: >-
+    Keine. Eine Beerenfüllung bringt sie dazu.
+  suesse: >-
+    Mittel.
+  salz: >-
+    Kaum spürbar.
+  bitterkeit: >-
+    Keine, solange es hell bleibt.
+  umami: >-
+    Leicht, vom Eigelb.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Weich, feucht und biegsam.
+allergene:
+  - Gluten (Weizen)
+  - Eier
+quellen: [Q2, Q10, Q16, Q19, Q26]

@@ -1,0 +1,71 @@
+titel: Massen
+beschreibung: >-
+  Von der Meringue bis zum Macaron. Du lernst, wie Luft und Dampf eine Masse heben, und stellst Biskuit, Brandmasse, Japonais und Hippen sicher her.
+lernziele:
+  - id: eischaum-steuern
+    stufe: 1
+    text: Ich kann erklären, wie Eischaum entsteht, was ihn stärkt und was ihn zerstört.
+  - id: meringue-franzoesisch-herstellen
+    stufe: 1
+    text: Ich kann eine französische Meringue schlagen, dressieren und trocknen.
+  - id: ruehrmasse-herstellen
+    stufe: 1
+    text: Ich kann eine Rührmasse herstellen, ohne dass sie gerinnt oder zäh wird.
+  - id: biskuit-rollen
+    stufe: 1
+    text: Ich kann ein Biskuit mit getrennt geschlagenen Eiern backen und zur Roulade rollen.
+  - id: brandmasse-herstellen
+    stufe: 1
+    text: Ich kann eine Brandmasse abbrennen, die Eimenge nach Konsistenz bestimmen und sie trocken backen.
+  - id: genoise-aufschlagen
+    stufe: 2
+    text: Ich kann eine Genoise warm aufschlagen und Mehl und Butter unterheben, ohne viel Luft zu verlieren.
+  - id: meringues-vergleichen
+    stufe: 2
+    text: Ich kann die drei Meringues unterscheiden, herstellen und die passende auswählen.
+  - id: zuckersirup-sicher-kochen
+    stufe: 2
+    text: Ich kann Zuckersirup auf Temperatur kochen und kenne die Verbrennungsgefahr.
+  - id: japonais-herstellen
+    stufe: 2
+    text: Ich kann Japonaisböden streichen, knusprig backen und trocken lagern.
+  - id: brandmasse-fuellen
+    stufe: 2
+    text: Ich kann Choux mit Craquelin backen, passend füllen und richtig kühlen.
+  - id: hippen-formen
+    stufe: 2
+    text: Ich kann Hippen dünn streichen, backen und heiss formen.
+  - id: macaron-herstellen
+    stufe: 3
+    text: Ich kann Macarons mit italienischer Meringue herstellen und Fehler der richtigen Ursache zuordnen.
+  - id: nussbiskuit-herstellen
+    stufe: 3
+    text: Ich kann Dacquoise und Joconde herstellen und von der Japonais unterscheiden.
+  - id: massen-beurteilen
+    stufe: 3
+    text: Ich kann die Dichte messen, das Ofenklima steuern und eine Rezeptur in Prozent beurteilen.
+geraete:
+  - name: Digitalwaage und Feinwaage
+    wozu: alle Zutaten in Gramm abwägen, Weinstein und Salz genau
+  - name: Rührmaschine mit Schwingbesen und Flachrührer
+    wozu: Eischaum schlagen, Butter schaumig rühren, Brandmasse rühren
+  - name: Fettfreier Kessel
+    wozu: Eiweiss schlagen; Fettreste verhindern festen Schaum
+  - name: Einstechthermometer und Zuckerthermometer
+    wozu: Eimasse, Sirup und Kern messen
+  - name: Wasserbad
+    wozu: Ei und Zucker schonend erwärmen
+  - name: Kleine Pfanne mit dickem Boden
+    wozu: Zuckersirup kochen und Brandmasse abbrennen
+  - name: Gummischaber und feines Sieb
+    wozu: Mehl sieben und unterheben
+  - name: Spritzsäcke, Loch- und Sterntüllen
+    wozu: Meringues, Choux und Macarons dressieren
+  - name: Winkelpalette und Schablonen
+    wozu: Roulade, Japonais, Joconde und Hippen gleichmässig streichen
+  - name: Bleche, Backpapier, Silikonmatten und Backringe
+    wozu: Massen formen und backen
+  - name: Umluft- oder Etagenofen mit Zug
+    wozu: backen und trocknen; der Zug ist die Klappe, die Dampf hinauslässt
+  - name: Hitzefeste Handschuhe und trockene Tücher
+    wozu: Schutz bei heissem Zucker und heissen Blechen

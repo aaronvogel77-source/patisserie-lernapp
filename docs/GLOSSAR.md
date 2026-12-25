@@ -331,3 +331,75 @@ Für die Übersetzung nach britischem Englisch. Der erste englische Begriff ist 
 | Einwaage | total weight of ingredients | |
 | Mindesthaltbarkeitsdatum, Verbrauchsdatum | best-before date, use-by date | |
 | Rückstellmuster | retained sample | |
+
+## Massen (Kapitel 3)
+| Deutsch | Englisch (britisch) | Hinweis |
+|---|---|---|
+| Massen (Kapiteltitel) | batters, meringues and sponges | nie «masses»; einzelne Masse: batter, mixture oder meringue, je nach Produkt |
+| Schaummasse | foam-based mixture | |
+| Eischaum, Eischnee, Schnee | egg white foam, whisked egg whites | |
+| Eiweiss | egg white | |
+| Protein, Eiweissstoff | protein | im Deutschen steht «Protein» für den Stoff, «Eiweiss» für die Zutat |
+| Pasteurisiertes Eiweiss | pasteurised egg white | |
+| Eiweisspulver | dried egg white | |
+| Weinstein | cream of tartar | nicht mit Backpulver verwechseln; Weinsteinbackpulver: baking powder made with cream of tartar |
+| Meringue, Meringues | meringue, meringues | «Baiser» als deutsches Wort stehen lassen |
+| Französische, schweizerische, italienische Meringue | French, Swiss, Italian meringue | |
+| Meringuehaube, Haube | meringue topping | |
+| Abflämmen | brown with a blowtorch | |
+| Weiche Spitze, Vogelschnabel, überschlagen | soft peak, bird's beak, over-whipped | Vogelschnabel beim ersten Mal erklären |
+| Mittlere Spitzen, feste Spitzen | medium peaks, firm peaks | |
+| Rührmasse, Rührteig | creamed cake batter | |
+| Cake (Kastenform) | loaf cake | «cake» allein ist im Englischen zu weit |
+| Pound Cake | pound cake | |
+| Schaumig rühren | cream until light and fluffy | |
+| Geronnen (Rührmasse) | curdled | |
+| Kelle | wooden spoon | |
+| Zitronencake | lemon loaf cake | |
+| Tuorta da limun | Tuorta da limun (lemon and almond cake from Graubünden) | rätoromanischer Name bleibt; «Citron Tourte» ist die Schreibweise von 1855 |
+| Pastizier, Zuckerbäcker | pastizier (pastry cook) | |
+| Biskuit (getrennt geschlagen) | sponge, separated-egg method | nicht «biscuit» |
+| Roulade | Swiss roll | |
+| Tranche | slice | |
+| Genoise | genoise | |
+| Warm aufschlagen | whisk over heat, warm-foam method | |
+| Bandprobe, fällt wie ein Band | ribbon test, falls in a ribbon | |
+| Krume | crumb | |
+| Angleichen (Butter, Eischnee) | lighten the butter with a little batter | nicht «temper» |
+| Brandmasse, Brandteig | choux pastry | wie im Hauptglossar |
+| Abbrennen | cook out the paste on the hob, dry the paste | beim ersten Mal erklären; nie «burn» |
+| Windbeutel | choux buns (cream puffs) | |
+| Choux | choux buns | |
+| Brandteigring | choux ring | |
+| Craquelin | craquelin | |
+| Tupfen (Brandmasse, Macaron) | piped mound | wie im Hauptglossar |
+| Zug (Ofen) | oven vent | Zug zu: vent closed; Zug offen: vent open |
+| Einschub, Schiene | oven shelf, shelf position | |
+| Japonais, Japonaisboden | japonais, japonais disc | |
+| Kirschtorte | Swiss Kirschtorte (kirsch layer cake) | nicht «Black Forest gateau» |
+| Hartschalenobst | tree nuts | wie im Inhaltsformat |
+| Baumnuss | walnut | |
+| Hippen | tuiles | |
+| Schablone | stencil | |
+| Macaron, Macaronschale | macaron, macaron shell | nicht «macaroon» |
+| Tant pour tant | tant pour tant | «equal parts» als Erklärung |
+| Mandelmehl | finely ground almonds | britisch gebräuchlich; «almond flour» ist US |
+| Macaronage, macaronieren | macaronage, to work the batter | |
+| Haut, Füsschen | skin, foot (feet) | |
+| Reifen (Macaron) | mature | nicht «ripen» |
+| Dacquoise, Joconde | dacquoise, joconde | |
+| Opéra-Schnitte | opera cake | |
+| Entremets | entremets | |
+| Tränken, Sirup | soak, syrup | |
+| Zuckersirup kochen | boil the sugar syrup | |
+| Verbrennungsgefahr | risk of burns | nicht «scalding», das ist Verbrühung |
+| Dichte | density relative to water (specific gravity) | danach «density» |
+| Litergewicht | nicht verwenden | |
+| Ofenklima | oven humidity and venting | |
+| Fingerprobe (Biskuit) | press test | nicht «poke test», das ist Hefeteig |
+| Holzstäbchen | wooden skewer | |
+| Nachtrocknen | finish drying | |
+| Rohzucker | fine raw cane sugar | |
+| Feiner Zucker | caster sugar | |
+| Friandises | petits fours | |
+| Unsere Folgerung, Folgerung | our own conclusion | |

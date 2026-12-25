@@ -1,0 +1,132 @@
+titel: Macaronschalen mit italienischer Meringue
+stufe: 3
+art: profirezept
+status: entwurf
+beschreibung: >-
+  Glatte Schalen mit Füsschen, ohne Farbe. Du füllst sie mit einer Ganache aus Kapitel 1.
+
+  Eigene Festlegungen: die Mengen und der Backverlauf. Auf das Mandelmehl kommen 100 % Puderzucker, 80 % Eiweiss und 93 % Zucker. Das liegt in den Spannen der Profirezepte (berechnet) [Q7].
+ergibt:
+  uebung: >-
+    600 g Einwaage, nach dem Sirupkochen rund 580 g Masse. Mit 10 % Verlust etwa 42 Schalen zu 12 g, also 21 Macarons von rund 4 cm Ø, ohne Füllung (berechnet, nicht erprobt).
+  produktion: >-
+    3000 g Einwaage, rund 2900 g Masse, etwa 210 Schalen zu 12 g, also 105 Macarons ohne Füllung (berechnet, nicht erprobt).
+zutaten:
+  - name: Mandelmehl, fein, ohne Haut
+    gruppe: Mandelbasis
+    uebung: 150
+    produktion: 750
+  - name: Puderzucker
+    gruppe: Mandelbasis
+    uebung: 150
+    produktion: 750
+    hinweis: >-
+      enthält er Stärke, Etikett auf Gluten prüfen
+  - name: Eiweiss, ungeschlagen
+    gruppe: Mandelbasis
+    uebung: 60
+    produktion: 300
+    hinweis: >-
+      pasteurisiert, aus der Packung; höchstens 4 °C gelagert, nach dem Öffnen innert 1 bis 2 Tagen verbraucht [Q45]
+  - name: Eiweiss für die Meringue
+    gruppe: Italienische Meringue
+    uebung: 60
+    produktion: 300
+    hinweis: >-
+      pasteurisiert, aus der Packung; höchstens 4 °C gelagert, nach dem Öffnen innert 1 bis 2 Tagen verbraucht [Q45]
+  - name: Zucker
+    gruppe: Italienische Meringue
+    uebung: 140
+    produktion: 700
+  - name: Wasser
+    gruppe: Italienische Meringue
+    uebung: 40
+    produktion: 200
+summe:
+  uebung: 600
+  produktion: 3000
+geraete:
+  - Digitalwaage
+  - Cutter und feines Sieb
+  - Kleine Pfanne und Zuckerthermometer
+  - Rührmaschine mit kleinem Kessel und Schwingbesen
+  - Gummischaber
+  - Spritzsack mit Lochtülle 8 mm
+  - 2 flache Bleche mit Backpapier oder Silikonmatte
+  - Hitzefeste Handschuhe und trockene Tücher
+schritte:
+  - titel: Mandelbasis
+    text: >-
+      Mandelmehl und Puderzucker kurz mixen, sieben und mit dem ungeschlagenen Eiweiss zu einer festen Paste rühren. Zudecken. Kreise von 3.5 cm Ø mit 3 cm Abstand auf das Papier zeichnen und es umdrehen.
+    warum: >-
+      Feines Pulver gibt glatte Schalen. Ungeschlagenes Eiweiss bringt Feuchtigkeit ohne Luft [Q22].
+  - titel: Meringue herstellen
+    text: >-
+      Wasser und Zucker auf 118 °C kochen [Q22]. Das Eiweiss für die Meringue ab 110 °C anschlagen [Q7], pasteurisiertes früher. Sirup in dünnem Faden an den Kesselrand giessen und schlagen, bis die Meringue rund 40 °C hat [Q7] und als Vogelschnabel hängt. **Achtung, schwere Verbrennungsgefahr:** Sirup nie berühren oder kosten, nicht auf den Besen giessen.
+    warum: >-
+      Der heisse Sirup macht den Schaum so stabil, dass er das kräftige Mischen aushält.
+  - titel: Macaronage
+    text: >-
+      Ein Drittel der Meringue kräftig in die Paste rühren. Den Rest unterheben und die Masse am Kesselrand flach drücken, bis sie rund 10 Sekunden lang in einem langsamen, breiten Strom fliesst [Q22].
+    warum: >-
+      Du zerstörst gezielt die grossen Blasen. Die kleinen bleiben und geben eine feine Krume.
+  - titel: Dressieren
+    text: >-
+      Tupfen von rund 12 g und 3.5 cm Ø dressieren, Tülle senkrecht. Blech mehrmals kräftig aufklopfen. Papier an den Ecken mit Masse festkleben.
+    warum: >-
+      Das Klopfen treibt grosse Blasen heraus. Loses Papier flattert, und die Schalen werden schief [Q22].
+  - titel: Trocknen
+    text: >-
+      Offen stehen lassen, bis beim Berühren nichts klebt, meist 15 bis 30 min (eigene Festlegung; ein Test nennt 20 min [Q22]). Inzwischen Ofen auf 145 °C Umluft oder 150 °C Ober- und Unterhitze vorheizen (eigene Festlegung zwischen [Q7, Q22]).
+    warum: >-
+      Die Haut hält oben dicht. Der Dampf muss unten hinaus und bildet das Füsschen.
+  - titel: Probeblech und Backen
+    text: >-
+      Zuerst 6 Schalen in der Mitte backen und ab 11 min prüfen; 14 min sind möglich. Fertig sind sie, wenn sie sich auf Druck nicht mehr auf dem Füsschen verschieben und sich ausgekühlt vom Papier lösen. Kleben sie, tiefere Schiene wählen und länger backen. Dann das ganze Blech backen.
+    warum: >-
+      Jeder Ofen verhält sich anders. Das Probeblech kostet wenig und rettet die Charge.
+  - titel: Auskühlen, füllen, reifen
+    text: >-
+      Auf dem Papier ganz auskühlen lassen. Gleich grosse Schalen paaren, füllen und zugedeckt 12 bis 24 Stunden im Kühlschrank reifen lassen [Q7, Q22].
+    warum: >-
+      Feuchtigkeit aus der Füllung macht das Innere weich. Die Schale bleibt aussen zart knusprig.
+unterschiede_produktion:
+  - >-
+    Die Übungsmenge braucht einen kleinen Kessel, sonst fasst der Besen das Eiweiss nicht. In der Produktion entfällt das.
+  - >-
+    Macaronage in zwei Kesseln machen. Eine grosse Menge ist unten schon flüssig, während oben noch Meringue steht.
+  - >-
+    Nach jeder Kesselfüllung zuerst ein Probeblech backen.
+  - >-
+    Bleche gestaffelt dressieren, damit alle gleich lange trocknen.
+profitipp: >-
+  Stich gleich nach dem Aufklopfen sichtbare Blasen mit einem Zahnstocher auf. Nach dem Trocknen ist es zu spät, dann reisst die Haut.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Gefüllt zugedeckt unter 5 °C lagern [Q16]. Für gefüllte Macarons haben wir keine behördliche Frist gefunden; dein Hygienekonzept richtet sich nach der Füllung. Ungefüllte Schalen trocken und luftdicht lagern.
+  quellen: [Q16]
+resteverwertung: >-
+  Misslungene Schalen 60 min bei 100 °C trocknen und mahlen. Nicolas Dutertre macht aus dem Pulver mit rund 30 % Eiweiss neue Böden (berechnet), 15 min bei 170 °C gebacken [Q7].
+anrichten: >-
+  Bei Zimmertemperatur servieren, 15 bis 20 min nach dem Kühlschrank. Zwei Macarons leicht versetzt aneinanderlehnen, eine Beere dazu. Die Füllung bringt eigene Allergene mit, meist Milch.
+geschmack:
+  saeure: >-
+    Keine in der Schale. Eine säuerliche Füllung gleicht aus.
+  suesse: >-
+    Sehr hoch.
+  salz: >-
+    Keines in der Schale. Gesalzene Füllungen passen gut.
+  bitterkeit: >-
+    Fein, von der Mandel.
+  umami: >-
+    Leicht, von der Mandel.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Zarte, knusprige Haut, innen weich und leicht zäh.
+allergene:
+  - Eier
+  - Hartschalenobst (Mandel)
+  - Gluten (Spuren möglich, wenn im Raum mit Mehl gearbeitet wird)
+quellen: [Q7, Q16, Q22, Q45]

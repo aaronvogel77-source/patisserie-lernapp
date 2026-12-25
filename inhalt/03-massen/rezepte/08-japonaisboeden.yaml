@@ -1,0 +1,114 @@
+titel: Japonaisböden mit Haselnuss
+stufe: 2
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Dünne, knusprige Böden aus Eischaum und gerösteten Haselnüssen, wie man sie für die traditionelle Kirschtorte braucht. Ohne Weizenmehl.
+
+  Eigene Festlegungen: die Mengen, 10 % Maisstärke vom Eiweiss, Grösse und Gewicht der Böden. Eiweiss, Zucker und Nüsse stehen im Verhältnis 1 zu 1 zu 1 (berechnet) [Q7].
+ergibt:
+  uebung: >-
+    620 g Masse, reicht für etwa 6 Böden von 18 cm Ø zu 95 g, rund 6 mm hoch gestrichen, mit 5 % Verlust und Reserve gerechnet (berechnet, nicht erprobt).
+  produktion: >-
+    3100 g Masse, reicht für etwa 30 Böden von 18 cm Ø zu 95 g (berechnet, nicht erprobt).
+zutaten:
+  - name: Eiweiss
+    gruppe: Eischnee
+    uebung: 200
+    produktion: 1000
+    hinweis: >-
+      pasteurisiert, aus der Packung; höchstens 4 °C gelagert, nach dem Öffnen innert 1 bis 2 Tagen verbraucht [Q45]
+  - name: Feiner Zucker
+    gruppe: Eischnee
+    uebung: 200
+    produktion: 1000
+  - name: Haselnüsse, geröstet und gemahlen
+    gruppe: Trockenes
+    uebung: 200
+    produktion: 1000
+    hinweis: >-
+      nach dem Rösten ganz ausgekühlt, dann fein gemahlen
+  - name: Maisstärke
+    gruppe: Trockenes
+    uebung: 20
+    produktion: 100
+summe:
+  uebung: 620
+  produktion: 3100
+geraete:
+  - Digitalwaage
+  - Rührmaschine mit Schwingbesen, fettfreier Kessel
+  - Gummischaber
+  - Schablone oder Ring 18 cm Ø
+  - Winkelpalette oder Spritzsack mit Lochtülle 8 mm
+  - 3 Bleche mit Backpapier
+  - Gut schliessende Dose
+schritte:
+  - titel: Vorbereiten
+    text: >-
+      Ganze Haselnüsse bei 160 °C rund 10 min rösten, bis sie duften und innen hellbraun sind (eigene Festlegung). Auskühlen lassen, mahlen, mit der Stärke mischen. Ofen auf 120 °C Ober- und Unterhitze oder 100 °C Umluft stellen [Q19]. Kreise auf das Papier zeichnen und es umdrehen.
+    warum: >-
+      Rösten gibt Tiefe. Warm gemahlene Nüsse geben Öl ab, und Öl zerstört den Schaum.
+  - titel: Eischnee schlagen
+    text: >-
+      Eiweiss schaumig schlagen, Zucker einrieseln lassen und bis zu mittleren Spitzen schlagen [Q7]. Pasteurisiertes Eiweiss braucht länger [Q43].
+    warum: >-
+      Mittelfester Schaum verbindet sich glatt mit den Nüssen. Fester Schaum bricht.
+  - titel: Nüsse unterheben
+    text: >-
+      Nüsse in 2 Teilen rasch unterheben, bis keine Schlieren mehr sichtbar sind. Die Masse ist roh, nicht probieren.
+    warum: >-
+      Das Fett der Nüsse schwächt den Schaum mit jeder Minute.
+  - titel: Aufstreichen
+    text: >-
+      Sofort je 95 g in die Schablone geben und rund 6 mm hoch glatt streichen. Papier an den Ecken festkleben.
+    warum: >-
+      Ungleiche Dicke gibt dunkle Ränder und eine weiche Mitte.
+  - titel: Backen und trocknen
+    text: >-
+      50 bis 60 min backen, Zug offen [Q7, Q19]. Nach der halben Zeit Bleche tauschen. Einen Probetupfen auskühlen lassen: Bricht er sauber, sind die Böden bereit. Sonst in Schritten von 10 min weitertrocknen (eigene Festlegung).
+    warum: >-
+      Heiss sind sie immer weich. Erst kalt zeigt sich, ob genug Wasser draussen ist.
+  - titel: Nachformen und auskühlen
+    text: >-
+      Noch warm mit dem Ring rund ausstechen. Bei leicht offener Ofentür auskühlen lassen [Q19]. Ganz kalt vom Papier lösen.
+    warum: >-
+      Kalt splittert der Rand. Im trockenen Ofen zieht der Boden keine Feuchtigkeit.
+unterschiede_produktion:
+  - >-
+    In Ansätzen von höchstens 10 Böden arbeiten. Die letzten Böden fallen sonst schon vor dem Backen zusammen.
+  - >-
+    Mit Schablonenmatten für mehrere Böden streichen. Jeden Boden kurz wägen.
+  - >-
+    Ein voller Ofen enthält viel Feuchtigkeit. Zug ganz öffnen und länger trocknen.
+profitipp: >-
+  Bestreiche jeden Boden vor dem Füllen auf der Cremeseite hauchdünn mit flüssiger Couverture oder Kakaobutter. So bleibt er unter der Buttercreme länger knusprig.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Trocken und luftdicht bei Raumtemperatur lagern, mit Papier dazwischen. Eine Frist ist nicht belegt; sie legt dein Hygienekonzept fest. Mit Buttercreme gefüllt unter 5 °C halten [Q16].
+  quellen: [Q16]
+resteverwertung: >-
+  Abschnitte grob hacken und als knusprige Schicht in ein Dessert im Glas geben. Oder fein mahlen und unter Praliné mischen.
+anrichten: >-
+  Runde Tranche aufrecht neben eine Kugel Haselnussglace stellen. Oder als Boden unter eine Nocke Kaffeecreme legen. Glace und Creme bringen eigene Allergene mit, meist Milch.
+geschmack:
+  saeure: >-
+    Keine.
+  suesse: >-
+    Hoch.
+  salz: >-
+    Keines. Eine Creme mit Salz passt gut dazu.
+  bitterkeit: >-
+    Fein, von gerösteten Nüssen.
+  umami: >-
+    Leicht, von den Nüssen.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Trocken, knusprig, bricht sauber.
+allergene:
+  - Eier
+  - Hartschalenobst (Haselnuss)
+  - Gluten (Spuren möglich, wenn im Raum mit Mehl gearbeitet wird)
+quellen: [Q7, Q16, Q19, Q43, Q45]

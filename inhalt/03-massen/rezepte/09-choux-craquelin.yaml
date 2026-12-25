@@ -1,0 +1,169 @@
+titel: Choux mit Craquelin
+stufe: 2
+art: variante
+status: entwurf
+beschreibung: >-
+  Runde Choux mit knuspriger Zuckerdecke. Die Brandmasse ist dieselbe wie bei den Windbeuteln in Stufe 1.
+
+  Eigene Festlegungen: die Mengen, die Grösse und der Backverlauf. Der Craquelin hat Butter, Zucker und Mehl im Verhältnis 1 zu 1 zu 1 und eine Dicke von 2 mm, nahe bei Adriano Zumbo (berechnet) [Q7].
+ergibt:
+  uebung: >-
+    909 g Einwaage, davon 181 g Craquelin. Reicht für etwa 18 Choux aus 35 g Brandmasse, mit 10 % Verlust gerechnet; Craquelin-Abschnitte nochmals ausrollen (berechnet, nicht erprobt).
+  produktion: >-
+    4545 g Einwaage, davon 905 g Craquelin. Reicht für etwa 90 Choux aus 35 g Brandmasse (berechnet, nicht erprobt).
+zutaten:
+  - name: Butter für den Craquelin
+    gruppe: Craquelin
+    uebung: 60
+    produktion: 300
+    hinweis: >-
+      rund 20 °C, weich
+  - name: Rohzucker, fein
+    gruppe: Craquelin
+    uebung: 60
+    produktion: 300
+  - name: Salz für den Craquelin
+    gruppe: Craquelin
+    uebung: 1
+    produktion: 5
+  - name: Weissmehl für den Craquelin
+    gruppe: Craquelin
+    uebung: 60
+    produktion: 300
+    hinweis: >-
+      Typ 400 oder 550
+  - name: Wasser
+    gruppe: Brandmasse
+    uebung: 125
+    produktion: 625
+  - name: Milch
+    gruppe: Brandmasse
+    uebung: 125
+    produktion: 625
+  - name: Butter
+    gruppe: Brandmasse
+    uebung: 100
+    produktion: 500
+    hinweis: >-
+      in Würfeln
+  - name: Salz
+    gruppe: Brandmasse
+    uebung: 3
+    produktion: 15
+  - name: Zucker
+    gruppe: Brandmasse
+    uebung: 5
+    produktion: 25
+  - name: Weissmehl
+    gruppe: Brandmasse
+    uebung: 140
+    produktion: 700
+    hinweis: >-
+      Typ 400 oder 550, rund 10 % Protein, gesiebt
+  - name: Ei
+    gruppe: Brandmasse
+    uebung: 230
+    produktion: 1150
+    hinweis: >-
+      ohne Schale gewogen, höchstens 5 °C gelagert; Ei aus der Packung höchstens 4 °C [Q10]. Verquirlt; nicht immer braucht es alles
+summe:
+  uebung: 909
+  produktion: 4545
+geraete:
+  - Digitalwaage und Feinwaage
+  - Rollholz oder Ausrollmaschine und Backpapier
+  - Runder Ausstecher 5.5 cm Ø
+  - Pfanne mit dickem Boden und Holzkelle
+  - Rührmaschine mit Flachrührer
+  - Einstechthermometer
+  - Spritzsack mit Lochtülle 14 mm und Fülltülle
+  - 2 Bleche mit Backpapier
+  - Gitter
+schritte:
+  - titel: Craquelin herstellen
+    text: >-
+      Weiche Butter, Zucker und Salz glatt rühren, Mehl kurz einrühren. Zwischen zwei Backpapieren auf 2 mm und rund 28 × 28 cm ausrollen (berechnet). Flach tiefkühlen, bis die Platte hart ist, rund 30 min. Scheiben von 5.5 cm Ø ausstechen und gefroren halten. Teig nicht probieren, rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Gefroren lassen sich die Scheiben sauber lösen und auflegen.
+  - titel: Vorbereiten
+    text: >-
+      Ofen auf 175 °C Umluft vorheizen, Zug geschlossen. Kreise von 5 cm Ø mit 4 cm Abstand auf die Rückseite des Papiers zeichnen.
+    warum: >-
+      Die Scheibe soll ein wenig grösser sein als der Tupfen [Q7]. Dafür müssen alle Tupfen gleich sein.
+  - titel: Aufkochen
+    text: >-
+      Wasser, Milch, Butter, Salz und Zucker in der Pfanne erhitzen. Sobald die Butter geschmolzen ist und alles kocht, vom Herd nehmen. Achtung, Verbrühungsgefahr.
+    warum: >-
+      Kocht es lange, fehlt später Wasser für den Dampf.
+  - titel: Abbrennen
+    text: >-
+      Das Mehl auf einmal zugeben und mit der Kelle glatt rühren. Zurück auf mittlere Hitze und 1 bis 2 min rühren [Q7], bis sich ein Ballen löst und ein weisser Belag am Boden liegt [Q19].
+    warum: >-
+      Die Stärke quillt ganz auf. Nur so nimmt die Masse viel Ei auf.
+  - titel: Abkühlen
+    text: >-
+      In der Maschine mit dem Flachrührer auf kleiner Stufe rühren, bis die Masse 55 bis 60 °C hat [Q7].
+    warum: >-
+      Ab 60 °C beginnt Ei zu gerinnen [Q1]. Die Masse soll aber noch warm sein, damit sie geschmeidig bleibt.
+  - titel: Ei einrühren
+    text: >-
+      Drei Viertel vom Ei in 4 Portionen einrühren, jede ganz aufnehmen lassen. Den Rest in kleinen Mengen zugeben, bis die Masse glänzt, langsam wie ein Band fällt und am Rührer ein Dreieck stehen lässt. Rohe Masse nicht probieren: Sie enthält rohes Ei und rohes Mehl, und rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Wie viel Ei nötig ist, hängt vom verdampften Wasser ab. Zu viel Ei lässt sich nicht mehr herausnehmen.
+  - titel: Dressieren und belegen
+    text: >-
+      Tupfen von rund 35 g und 5 cm Ø dressieren. Je eine gefrorene Scheibe genau mittig auflegen und nur leicht andrücken.
+    warum: >-
+      Liegt die Scheibe schief, geht das Choux schief auf [Q7].
+  - titel: Backen
+    text: >-
+      15 min bei 175 °C Umluft mit geschlossenem Zug, Tür nicht öffnen. Dann 165 °C, Zug offen, weitere 20 bis 25 min (eigene Festlegung nach [Q7, Q20]). Fertig sind sie, wenn die Risse in der Decke goldbraun sind, sie hohl klingen und ein aufgeschnittenes Choux innen trocken ist. Achtung: Beim Öffnen tritt heisser Dampf aus.
+    warum: >-
+      Die Zuckerdecke wird schneller braun als das Choux darunter. Darum zählt die Farbe in den Rissen.
+  - titel: Auskühlen und füllen
+    text: >-
+      Auf dem Gitter ganz auskühlen lassen. Unten ein kleines Loch stechen und mit einer kalten Creme aus Kapitel 1 füllen, zum Beispiel Crème diplomat. Sofort kühlen.
+    warum: >-
+      Warme Choux schmelzen die Creme und werden innen feucht.
+unterschiede_produktion:
+  - >-
+    Craquelin auf der Ausrollmaschine zwischen Papier rollen und in Platten auf Vorrat tiefkühlen.
+  - >-
+    In der grossen Pfanne dauert das Abbrennen länger. Der Belag am Boden zählt, nicht die Zeit.
+  - >-
+    Scheiben blechweise aus dem Tiefkühler nehmen. Weiche Scheiben kleben und reissen.
+  - >-
+    Belegte, rohe Choux lassen sich tiefkühlen, die Technik ist belegt, eine Dauer nicht [Q20]. Backzeit mit einem Probeblech neu bestimmen.
+profitipp: >-
+  Stich die Scheiben aus der gefrorenen Platte aus, aber löse sie noch nicht. Friere die ganze Platte nochmals kurz ein, dann fallen die Scheiben von selbst heraus.
+haltbarkeit:
+  status: belegt
+  dauer: >-
+    Gefüllt ein Tagesprodukt: am Herstellungstag verbrauchen (Empfehlung für leicht verderbliche Süssspeisen) [Q10]. Ein Profirezept nennt für seine gefüllten Choux höchstens 48 Stunden gekühlt [Q7]; das gilt nur mit eigener, dokumentierter Selbstkontrolle.
+  kuehlung: >-
+    Gefüllt lückenlos unter 5 °C halten [Q16]. Stand das Gebäck 3 Stunden ungekühlt, entsorgen [Q10].
+  quellen: [Q7, Q10, Q16]
+resteverwertung: >-
+  Gebackene, ungefüllte Choux tiefkühlen und 2 min bei 180 °C auffrischen [Q7]. Craquelin-Abschnitte dünn ausrollen, goldbraun backen und als Streusel verwenden.
+anrichten: >-
+  Ein Choux aufrecht auf einen kleinen Tupfen Creme setzen, damit es nicht rutscht. Eine säuerliche Fruchtsauce gleicht die süsse Decke aus.
+geschmack:
+  saeure: >-
+    Keine.
+  suesse: >-
+    Mittel, vor allem in der Decke.
+  salz: >-
+    Fein, passt zur Zuckerdecke.
+  bitterkeit: >-
+    Leichte Röst- und Karamellnoten.
+  umami: >-
+    Leicht, von Ei und Bräunung.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Knackige Decke, zarte Hülle, hohler Kern.
+allergene:
+  - Gluten (Weizen)
+  - Eier
+  - Milch
+quellen: [Q1, Q7, Q10, Q16, Q19, Q20, Q26]

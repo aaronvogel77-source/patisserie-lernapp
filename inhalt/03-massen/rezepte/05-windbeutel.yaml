@@ -1,0 +1,142 @@
+titel: Brandmasse für Windbeutel
+stufe: 1
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Die Grundmasse für Windbeutel, Eclairs und Ringe. Aussen knusprig, innen hohl und bereit für eine Creme aus Kapitel 1.
+
+  Eigene Festlegungen: die Mengen und der Backverlauf. Wasser und Milch (179 %), Butter (71 %) und Ei (164 % vom Mehl) liegen innerhalb der Spannen unserer Rezepte (berechnet) [Q7, Q19].
+ergibt:
+  uebung: >-
+    728 g Einwaage. Mit 10 % Verlust durch Verdampfen und Reste etwa 26 Windbeutel zu 25 g Masse (berechnet, nicht erprobt).
+  produktion: >-
+    3640 g Einwaage, etwa 130 Windbeutel zu 25 g Masse (berechnet, nicht erprobt).
+zutaten:
+  - name: Wasser
+    gruppe: Brandmasse
+    uebung: 125
+    produktion: 625
+  - name: Milch
+    gruppe: Brandmasse
+    uebung: 125
+    produktion: 625
+  - name: Butter
+    gruppe: Brandmasse
+    uebung: 100
+    produktion: 500
+    hinweis: >-
+      in Würfeln
+  - name: Salz
+    gruppe: Brandmasse
+    uebung: 3
+    produktion: 15
+  - name: Zucker
+    gruppe: Brandmasse
+    uebung: 5
+    produktion: 25
+  - name: Weissmehl
+    gruppe: Brandmasse
+    uebung: 140
+    produktion: 700
+    hinweis: >-
+      Typ 400 oder 550, rund 10 % Protein, gesiebt
+  - name: Ei
+    gruppe: Brandmasse
+    uebung: 230
+    produktion: 1150
+    hinweis: >-
+      ohne Schale gewogen, höchstens 5 °C gelagert; Ei aus der Packung höchstens 4 °C [Q10]. Verquirlt; nicht immer braucht es alles
+summe:
+  uebung: 728
+  produktion: 3640
+geraete:
+  - Digitalwaage und Feinwaage
+  - Pfanne mit dickem Boden und Holzkelle
+  - Rührmaschine mit Flachrührer
+  - Einstechthermometer
+  - Spritzsack mit Lochtülle 12 mm
+  - 2 Bleche mit Backpapier
+  - Gitter
+schritte:
+  - titel: Vorbereiten
+    text: >-
+      Ofen auf 175 °C Umluft vorheizen, Zug geschlossen. Kreise von 4.5 cm Ø mit 4 cm Abstand auf die Rückseite des Papiers zeichnen. Alles abwägen, Mehl sieben.
+    warum: >-
+      Die Masse wird rasch verarbeitet. Gleich grosse Windbeutel sind gleichzeitig fertig.
+  - titel: Aufkochen
+    text: >-
+      Wasser, Milch, Butter, Salz und Zucker in der Pfanne erhitzen. Sobald die Butter geschmolzen ist und alles kocht, vom Herd nehmen. Achtung, Verbrühungsgefahr.
+    warum: >-
+      Kocht es lange, fehlt später Wasser für den Dampf.
+  - titel: Abbrennen
+    text: >-
+      Das Mehl auf einmal zugeben und mit der Kelle glatt rühren. Zurück auf mittlere Hitze und 1 bis 2 min rühren [Q7], bis sich ein Ballen löst und ein weisser Belag am Boden liegt [Q19].
+    warum: >-
+      Die Stärke quillt ganz auf. Nur so nimmt die Masse viel Ei auf.
+  - titel: Abkühlen
+    text: >-
+      In der Maschine mit dem Flachrührer auf kleiner Stufe rühren, bis die Masse 55 bis 60 °C hat [Q7].
+    warum: >-
+      Ab 60 °C beginnt Ei zu gerinnen [Q1]. Die Masse soll aber noch warm sein, damit sie geschmeidig bleibt.
+  - titel: Ei einrühren
+    text: >-
+      Drei Viertel vom Ei in 4 Portionen einrühren, jede ganz aufnehmen lassen. Den Rest in kleinen Mengen zugeben, bis die Masse glänzt, langsam wie ein Band fällt und am Rührer ein Dreieck stehen lässt. Rohe Masse nicht probieren: Sie enthält rohes Ei und rohes Mehl, und rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Wie viel Ei nötig ist, hängt vom verdampften Wasser ab. Zu viel Ei lässt sich nicht mehr herausnehmen.
+  - titel: Dressieren
+    text: >-
+      Tupfen von rund 25 g und 4.5 cm Ø dressieren. Die Tülle steht senkrecht, rund 1 cm über dem Blech. Spitzen mit nassem Finger flach drücken.
+    warum: >-
+      Spitzen verbrennen, und schiefe Tupfen gehen schief auf.
+  - titel: Backen
+    text: >-
+      15 min bei 175 °C Umluft mit geschlossenem Zug backen, Tür nicht öffnen. Dann auf 165 °C stellen, Zug öffnen und 15 bis 20 min weiterbacken (eigene Festlegung nach [Q7, Q20]). Fertig sind sie, wenn sie rundum goldbraun sind, hohl klingen und ein aufgeschnittenes Stück innen trocken ist. Achtung: Beim Öffnen tritt heisser Dampf aus.
+    warum: >-
+      Zuerst bläst der Dampf sie auf. Danach muss die Hülle trocknen, sonst fällt sie zusammen.
+  - titel: Auskühlen
+    text: >-
+      Unten mit einem spitzen Messer einstechen und auf dem Gitter auskühlen lassen.
+    warum: >-
+      Restlicher Dampf entweicht und macht die Hülle nicht mehr weich.
+unterschiede_produktion:
+  - >-
+    In der grossen Pfanne dauert das Abbrennen länger. Der Belag am Boden zählt, nicht die Zeit.
+  - >-
+    Die Masse kühlt langsamer ab. Länger rühren und an mehreren Stellen messen, bevor das Ei dazukommt.
+  - >-
+    Die Eimenge für jede Charge neu bestimmen und notieren.
+  - >-
+    Nur so viel dressieren, wie in den Ofen passt. Den Rest im Kessel mit Folie direkt auf der Masse decken und zügig verarbeiten. Die Masse mit rohem Ei steht nie länger als 3 Stunden warm (eigene Festlegung).
+profitipp: >-
+  Schneide vor dem Ausschalten des Ofens ein Stück auf. Ist es innen noch feucht, gib allen nochmals 5 min. Zusammengefallene Windbeutel rettest du nicht mehr.
+haltbarkeit:
+  status: belegt
+  dauer: >-
+    Mit Creme oder Rahm gefüllt ein Tagesprodukt: am Herstellungstag verbrauchen (Empfehlung für leicht verderbliche Süssspeisen) [Q10]. Ungefüllt sind sie frisch am besten; tiefkühlen ist möglich, eine Dauer nennt die Quelle nicht [Q20].
+  kuehlung: >-
+    Gefüllt lückenlos unter 5 °C halten [Q16]. Stand das Gebäck 3 Stunden ungekühlt, entsorgen [Q10].
+  quellen: [Q10, Q16, Q20]
+resteverwertung: >-
+  Ungefüllte Windbeutel vom Vortag halbieren, im Ofen trocknen und als knusprige Beilage zu Glace oder Kompott servieren.
+anrichten: >-
+  Mit Crème pâtissière füllen und mit Puderzucker bestäuben. Drei kleine Windbeutel wirken auf dem Teller lebendiger als ein grosser.
+geschmack:
+  saeure: >-
+    Keine.
+  suesse: >-
+    Kaum, die Füllung bestimmt sie.
+  salz: >-
+    Fein, hebt Butter und Ei.
+  bitterkeit: >-
+    Leichte Röstnoten.
+  umami: >-
+    Leicht, von Ei und Bräunung.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Aussen knusprig, innen hohl und zart.
+allergene:
+  - Gluten (Weizen)
+  - Eier
+  - Milch
+quellen: [Q1, Q7, Q10, Q16, Q19, Q20, Q26]

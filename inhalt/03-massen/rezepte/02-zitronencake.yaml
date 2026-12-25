@@ -1,0 +1,151 @@
+titel: Zitronencake aus Rührmasse
+stufe: 1
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Ein saftiger Cake mit feiner Krume. An ihm übst du das Schaumigrühren und das langsame Zugeben von Ei.
+
+  Eigene Festlegungen: alle Mengen. Butter, Zucker und Ei machen je 80 % des Mehls aus. Das liegt zwischen der Grundform des Pound Cake mit 100 % [Q20] und dem Rührteig von Swissmilk [Q19] (berechnet).
+ergibt:
+  uebung: >-
+    920 g mit der Butter für die Form, reicht für 1 Cake in einer Kastenform von 25 × 11 cm und 7 cm Höhe, etwa 12 Tranchen zu 2 cm (berechnet, nicht erprobt).
+  produktion: >-
+    5520 g, reicht für 6 Cakes in Kastenformen von 25 × 11 cm und 7 cm Höhe, etwa 72 Tranchen zu 2 cm (berechnet, nicht erprobt).
+zutaten:
+  - name: Butter
+    gruppe: Masse
+    uebung: 200
+    produktion: 1200
+    hinweis: >-
+      18 bis 20 °C, formbar [Q2]
+  - name: Zucker
+    gruppe: Masse
+    uebung: 200
+    produktion: 1200
+  - name: Salz
+    gruppe: Masse
+    uebung: 2
+    produktion: 12
+  - name: Zitronenschale
+    gruppe: Masse
+    uebung: 5
+    produktion: 30
+    hinweis: >-
+      fein abgerieben, nur das Gelbe; unbehandelte Früchte, heiss gewaschen
+  - name: Ei
+    gruppe: Masse
+    uebung: 200
+    produktion: 1200
+    hinweis: >-
+      ohne Schale gewogen, höchstens 5 °C gelagert; Ei aus der Packung höchstens 4 °C [Q10]. Erst kurz vor der Arbeit auf rund 20 °C bringen
+  - name: Weissmehl
+    gruppe: Masse
+    uebung: 250
+    produktion: 1500
+    hinweis: >-
+      Typ 400 oder 550
+  - name: Backpulver
+    gruppe: Masse
+    uebung: 5
+    produktion: 30
+  - name: Milch
+    gruppe: Masse
+    uebung: 50
+    produktion: 300
+    hinweis: >-
+      rund 20 °C
+  - name: Butter für die Form
+    gruppe: Form
+    uebung: 8
+    produktion: 48
+    hinweis: >-
+      weich
+summe:
+  uebung: 920
+  produktion: 5520
+geraete:
+  - Digitalwaage und Feinwaage
+  - Rührmaschine mit Flachrührer
+  - Feines Sieb
+  - Gummischaber
+  - Kastenform 25 × 11 × 7 cm
+  - Backpapier
+  - Einstechthermometer
+  - Holzstäbchen
+  - Gitter
+schritte:
+  - titel: Vorbereiten
+    text: >-
+      Ofen auf 180 °C Ober- und Unterhitze oder 160 °C Umluft vorheizen [Q19]. Form mit Butter ausstreichen und mit Backpapier auslegen. Mehl und Backpulver zusammen sieben. Verquirltes Ei in einer Schüssel im 30 °C warmen Wasserbad unter Rühren auf rund 20 °C bringen.
+    warum: >-
+      Kaltes Ei macht die Butter hart, und die Masse gerinnt.
+  - titel: Schaumig rühren
+    text: >-
+      Butter, Zucker, Salz und Zitronenschale auf hoher Stufe rund 10 min schlagen [Q7], bis die Masse fast weiss ist. Zweimal den Kesselrand abstreichen.
+    warum: >-
+      Der Zucker trägt Luftzellen in die Butter. Sie lockern den Cake [Q20].
+  - titel: Ei zugeben
+    text: >-
+      Ei in etwa 6 Portionen zugeben, jede rund 30 s einrühren [Q19]. Erst weitergiessen, wenn die Masse wieder glatt ist.
+    warum: >-
+      Butter kann das Wasser im Ei nur langsam aufnehmen. Zu schnell trennt sich beides.
+  - titel: Mehl und Milch zugeben
+    text: >-
+      Mehl in 3 Teilen und Milch in 2 Teilen abwechselnd auf kleiner Stufe zugeben. Aufhören, sobald kein Mehl mehr sichtbar ist. Rohe Masse nicht probieren: Sie enthält rohes Ei und rohes Mehl, und rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Zu langes Rühren macht den Cake dicht und zäh [Q20].
+  - titel: Einfüllen
+    text: >-
+      Form zu rund zwei Dritteln füllen, glatt streichen und in die Ecken drücken. Die Mitte ein wenig tiefer streichen als den Rand.
+    warum: >-
+      Die Masse geht auf und braucht Platz. Die Mitte steigt am stärksten.
+  - titel: Backen
+    text: >-
+      Auf einem Gitter in der unteren Ofenhälfte backen. Swissmilk nennt für einen ähnlich schweren Rührteig 40 bis 45 min [Q19]. Ab 40 min mit dem Holzstäbchen prüfen; es kann bis 55 min dauern (eigene Festlegung). Fertig ist der Cake, wenn das Stäbchen sauber herauskommt. Wird er zu dunkel, locker mit Backpapier decken.
+    warum: >-
+      In der dicken Mitte braucht die Hitze am längsten. Aussen dunkel heisst noch nicht innen gar.
+  - titel: Auskühlen
+    text: >-
+      10 min in der Form stehen lassen, dann am Papier herausheben und auf dem Gitter ganz auskühlen lassen. Form nur mit Handschuhen anfassen.
+    warum: >-
+      Heiss bricht die Krume. In der Form würde der Cake unten feucht.
+unterschiede_produktion:
+  - >-
+    Mehr Masse erwärmt sich beim langen Schlagen. Butter bei 18 °C statt 20 °C starten.
+  - >-
+    Mehl zuletzt von Hand am Kesselboden kontrollieren, dort bleibt oft trockenes Mehl.
+  - >-
+    Jede Form wägen, rund 910 g Masse. So sind alle Cakes gleichzeitig fertig.
+  - >-
+    Zwischen den Formen rundum 5 cm Platz lassen und 5 bis 10 min mehr Backzeit einrechnen (eigene Festlegung).
+profitipp: >-
+  Reibe die Zitronenschale direkt in den Zucker und zerdrücke beides mit den Fingern. Der Zucker nimmt die Öle auf, und der Cake duftet viel stärker.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Gut eingepackt bei Raumtemperatur lagern. Eine Schweizer Frist ist nicht belegt. BAKERpedia nennt für ungefüllten gerührten Kuchen in den USA bis 7 Tage im Kühlschrank und 4 bis 6 Monate im Tiefkühler [Q20]. Die Frist für den Betrieb legt dein Hygienekonzept fest.
+  quellen: [Q20]
+resteverwertung: >-
+  Trockene Tranchen würfeln, im Ofen rösten und als Croûtons über Fruchtkompott geben. Oder zerbröseln und als Boden im Glas mit Creme schichten.
+anrichten: >-
+  Eine 2 cm dicke Tranche kurz toasten und mit säuerlichen Beeren und einer Nocke Crème fraîche servieren.
+geschmack:
+  saeure: >-
+    Leicht, Duft von Zitrone, keine echte Säure.
+  suesse: >-
+    Mittel.
+  salz: >-
+    Fein, hebt die Butter.
+  bitterkeit: >-
+    Leicht aus der Kruste und der Schale.
+  umami: >-
+    Kaum vorhanden.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Feinporig, saftig, zart am Gaumen.
+allergene:
+  - Gluten (Weizen)
+  - Eier
+  - Milch
+quellen: [Q2, Q7, Q10, Q19, Q20, Q26]

@@ -1,0 +1,105 @@
+titel: Französische Meringue, getrocknet
+stufe: 1
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Kleine, helle Meringues zum Aufbewahren. Der Zucker kommt roh in den Schaum, der Ofen trocknet nur.
+
+  Eigene Festlegungen: die Mengen, Umluft und Trocknungsverlauf für diese Grösse. Der Zucker macht 175 % des Eiweisses aus und liegt im Bereich von 1.5 bis 2 zu 1 [Q1]. Der Weinstein entspricht mit 0.9 % einem Profirezept (berechnet) [Q7].
+ergibt:
+  uebung: >-
+    551.8 g Masse, reicht für etwa 34 Meringues von 5 bis 6 cm Ø zu 15 g Masse, mit 5 % Verlust gerechnet. Getrocknet wiegen sie zusammen rund 360 g (berechnet, nicht erprobt).
+  produktion: >-
+    2759 g Masse, reicht für etwa 170 Meringues von 5 bis 6 cm Ø zu 15 g Masse. Getrocknet rund 1800 g (berechnet, nicht erprobt).
+zutaten:
+  - name: Eiweiss
+    uebung: 200
+    produktion: 1000
+    hinweis: >-
+      pasteurisiert, aus der Packung; höchstens 4 °C gelagert, nach dem Öffnen innert 1 bis 2 Tagen verbraucht [Q45]
+  - name: Weinstein
+    uebung: 1.8
+    produktion: 9
+    hinweis: >-
+      reiner Weinstein (Cream of Tartar), kein Weinsteinbackpulver; auf der Feinwaage gewogen
+  - name: Feiner Zucker
+    uebung: 350
+    produktion: 1750
+    hinweis: >-
+      feinkörniger Kristallzucker; löst sich schneller [Q20]
+summe:
+  uebung: 551.8
+  produktion: 2759
+geraete:
+  - Digitalwaage und Feinwaage
+  - Rührmaschine mit Schwingbesen, fettfreier Kessel
+  - Spritzsack mit Sterntülle 10 mm
+  - 2 Bleche mit Backpapier
+  - Gut schliessende Dose
+schritte:
+  - titel: Vorbereiten
+    text: >-
+      Ofen auf 90 °C Ober- und Unterhitze oder 80 °C Umluft vorheizen (eigene Festlegung im Bereich von [Q1, Q19]). Bleche mit Backpapier belegen. Kessel und Besen heiss waschen und trocknen.
+    warum: >-
+      Der Schaum wartet nicht. Fettreste verhindern, dass das Eiweiss steif wird [Q19].
+  - titel: Eiweiss anschlagen
+    text: >-
+      Eiweiss mit dem Weinstein auf mittlerer Stufe schlagen, bis es weiss und schaumig ist. Pasteurisiertes Eiweiss braucht dafür länger; im Versuch waren es 6 bis 12 min auf höchster Stufe [Q43].
+    warum: >-
+      Die Säure stärkt das Netz aus Protein. Die milde Hitze beim Pasteurisieren hat es vorher geschwächt.
+  - titel: Zucker einrieseln
+    text: >-
+      Zucker in kleinen Portionen über rund 5 min einrieseln lassen (eigene Festlegung). Auf hoher Stufe schlagen, bis die Masse glänzt, die Spitze sich nur am Ende biegt und zwischen den Fingern keine Körner zu spüren sind. Danach Hände waschen, nicht probieren.
+    warum: >-
+      Gelöster Zucker bindet Wasser und macht den Schaum fest. Ungelöste Körner ziehen später Tropfen.
+  - titel: Dressieren
+    text: >-
+      Papier mit Masse am Blech festkleben. Rosetten von 5 bis 6 cm Ø mit 2 cm Abstand dressieren.
+    warum: >-
+      Gleich grosse Stücke trocknen gleich schnell. Umluft hebt loses Papier an.
+  - titel: Trocknen
+    text: >-
+      Auf zwei Einschüben trocknen, bei Ober- und Unterhitze nach der halben Zeit tauschen. Ab 105 min prüfen [Q19]. Fertig sind sie, wenn sie sich leicht vom Papier lösen und unten trocken klingen.
+    warum: >-
+      Tiefe Hitze treibt das Wasser hinaus, ohne den Zucker zu bräunen.
+  - titel: Im Ofen auskühlen
+    text: >-
+      Ofen ausschalten, Tür einen Spalt öffnen und die Meringues darin ganz auskühlen lassen. Ein Stück aufbrechen: Ist die Mitte noch klebrig, nochmals 30 min bei gleicher Hitze trocknen (eigene Festlegung).
+    warum: >-
+      Die Restwärme trocknet den Kern. An feuchter Luft würden heisse Meringues sofort Wasser anziehen.
+unterschiede_produktion:
+  - >-
+    Der grosse Kessel braucht länger, bis die Masse steif ist. Prüfe die Spitze, nicht die Uhr.
+  - >-
+    In zwei Ansätzen schlagen, wenn das Dressieren länger als rund 20 min dauert (eigene Festlegung). Stehende Masse verliert Wasser.
+  - >-
+    Viele volle Bleche bringen viel Feuchtigkeit in den Ofen. Zug öffnen, Einschübe tauschen und mehr Zeit einrechnen.
+profitipp: >-
+  Streiche vor dem Füllen drei Linien Lebensmittelfarbe innen in den Spritzsack. So bekommt jede Meringue feine Streifen, ohne dass die Masse flüssiger wird.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Kein Kühlschrank: Dort werden sie weich. Trocken und luftdicht bei Raumtemperatur lagern [Q1]. Swissmilk nennt für den Haushalt rund 2 Wochen [Q19]. Eine Frist für den Betrieb ist nicht belegt; sie legt dein Hygienekonzept fest.
+  quellen: [Q1, Q19]
+resteverwertung: >-
+  Bruchstücke trocken aufbewahren und erst beim Anrichten unter geschlagenen Rahm oder über Glace streuen. Weich gewordene Meringues nochmals bei 90 °C trocknen (Erfahrung ohne Quelle).
+anrichten: >-
+  Zwei Meringues mit ungesüsstem Schlagrahm zusammensetzen und mit säuerlichen Beeren servieren. Erst im letzten Moment füllen. Schlagrahm bringt das Allergen Milch mit.
+geschmack:
+  saeure: >-
+    Kaum spürbar. Serviere darum etwas Saures dazu.
+  suesse: >-
+    Sehr hoch.
+  salz: >-
+    Keines.
+  bitterkeit: >-
+    Keine, solange sie hell bleibt.
+  umami: >-
+    Keines.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Leicht, knusprig, schmilzt auf der Zunge.
+allergene:
+  - Eier
+quellen: [Q1, Q7, Q19, Q20, Q43, Q45]

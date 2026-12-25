@@ -1,0 +1,147 @@
+titel: Tuorta da limun, Zitronentorte aus Graubünden
+stufe: 1
+art: variante
+status: entwurf
+beschreibung: >-
+  Eine kräftige Zitronen-Mandel-Torte nach einem Rezept im Buch von Leonardo Caderas aus dem Jahr 1855. Er war Pastizier aus dem Engadin und arbeitete in Genua [Q50]. Der Name ist rätoromanisch.
+
+  Die Verhältnisse von Ei, Zucker, Mehl und Mandeln folgen der heutigen Fassung in der Bündner Rezeptsammlung [Q50]. Eigene Festlegungen: Saft und Schale in Gramm (die Quelle zählt Früchte), der geteilte Zucker, Form und Ofenart.
+ergibt:
+  uebung: >-
+    1188 g mit Butter und Mehl für die Form, reicht für 1 Torte von 24 cm Ø, etwa 12 Stücke zu rund 90 g (berechnet, nicht erprobt).
+  produktion: >-
+    4752 g, reicht für 4 Torten von 24 cm Ø, etwa 48 Stücke zu rund 90 g (berechnet, nicht erprobt).
+zutaten:
+  - name: Eigelb
+    gruppe: Eigelbmasse
+    uebung: 100
+    produktion: 400
+    hinweis: >-
+      ohne Schale gewogen, höchstens 5 °C gelagert; Ei aus der Packung höchstens 4 °C [Q10]
+  - name: Zucker für das Eigelb
+    gruppe: Eigelbmasse
+    uebung: 170
+    produktion: 680
+  - name: Zitronenschale
+    gruppe: Eigelbmasse
+    uebung: 6
+    produktion: 24
+    hinweis: >-
+      fein abgerieben, nur das Gelbe; unbehandelte Früchte, heiss gewaschen
+  - name: Zitronensaft
+    gruppe: Eigelbmasse
+    uebung: 120
+    produktion: 480
+    hinweis: >-
+      frisch gepresst und gesiebt
+  - name: Mandeln, gemahlen
+    gruppe: Trockenes
+    uebung: 300
+    produktion: 1200
+  - name: Weissmehl
+    gruppe: Trockenes
+    uebung: 250
+    produktion: 1000
+    hinweis: >-
+      Typ 400 oder 550
+  - name: Eiweiss
+    gruppe: Eischnee
+    uebung: 150
+    produktion: 600
+    hinweis: >-
+      ohne Schale gewogen, höchstens 5 °C gelagert; Ei aus der Packung höchstens 4 °C [Q10]
+  - name: Zucker für den Eischnee
+    gruppe: Eischnee
+    uebung: 80
+    produktion: 320
+  - name: Butter für die Form
+    gruppe: Form
+    uebung: 8
+    produktion: 32
+    hinweis: >-
+      weich
+  - name: Mehl für die Form
+    gruppe: Form
+    uebung: 4
+    produktion: 16
+summe:
+  uebung: 1188
+  produktion: 4752
+geraete:
+  - Digitalwaage
+  - Rührmaschine mit 2 fettfreien Kesseln und Schwingbesen
+  - Feines Sieb und Gummischaber
+  - Springform 24 cm Ø, mindestens 6 cm hoch
+  - Backpapier
+  - Einstechthermometer und Holzstäbchen
+  - Gitter
+schritte:
+  - titel: Vorbereiten
+    text: >-
+      Ofen auf 180 °C Ober- und Unterhitze vorheizen (Temperatur [Q50], Ofenart eigene Festlegung). Boden der Form mit Backpapier belegen, Rand mit Butter ausstreichen und mit Mehl bestäuben. Mandeln und Mehl mischen.
+    warum: >-
+      Fertiger Eischnee muss sofort verarbeitet werden.
+  - titel: Eigelb aufschlagen
+    text: >-
+      Eigelb, Zucker für das Eigelb und Zitronenschale 8 bis 10 min hell und dick schlagen (eigene Festlegung). Zitronensaft langsam einrühren.
+    warum: >-
+      Caderas schreibt, je mehr man schlage, desto besser [Q50]. Luft und gelöster Zucker machen die schwere Masse lockerer.
+  - titel: Eischnee schlagen
+    text: >-
+      In einem sauberen Kessel das Eiweiss schaumig schlagen, Zucker für den Eischnee einrieseln lassen und bis zum Vogelschnabel schlagen.
+    warum: >-
+      Diese Torte enthält kein Backpulver. Der Eischnee trägt die ganze Lockerung.
+  - titel: Massen verbinden
+    text: >-
+      Mandeln und Mehl in die Eigelbmasse rühren; sie wird sehr dick. Ein Drittel des Eischnees kräftig einrühren, den Rest in zwei Teilen unterheben. Rohe Masse nicht probieren: Sie enthält rohes Ei und rohes Mehl, und rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Das erste Drittel macht die Masse weich. Erst dann lässt sich der Rest ohne grossen Luftverlust unterheben.
+  - titel: Backen
+    text: >-
+      In die Form füllen, glatt streichen und in der unteren Ofenhälfte rund 45 min backen [Q50]. Ab 40 min prüfen: 95 °C im Kern, wie für Biskuit üblich [Q20], und das Stäbchen kommt sauber heraus. Wird sie zu dunkel, mit Backpapier decken.
+    warum: >-
+      Die dichte Masse braucht Zeit. In der Höhe, zum Beispiel in Davos, sind 95 °C schwer zu erreichen; dort zählt das Stäbchen.
+  - titel: Auskühlen
+    text: >-
+      10 min stehen lassen, Rand mit dem Messer lösen, Form öffnen und auf dem Gitter auskühlen lassen.
+    warum: >-
+      Heiss ist die Torte brüchig.
+unterschiede_produktion:
+  - >-
+    Eigelb und Eiweiss in zwei Maschinen gleichzeitig schlagen. Der Eischnee soll genau dann fertig sein, wenn die Eigelbmasse bereit ist.
+  - >-
+    Mandeln und Mehl für alle 4 Torten nicht auf einmal mit dem ganzen Eischnee mischen. Besser zwei Ansätze machen.
+  - >-
+    Jede Form wägen, rund 1175 g Masse. Mit 4 Formen im Ofen 5 bis 10 min mehr einrechnen (eigene Festlegung).
+profitipp: >-
+  Backe die Torte einen Tag früher und packe sie gut ein. Die Mandeln geben Feuchtigkeit und Öl ab, und die Zitrone schmeckt runder (Erfahrung ohne Quelle).
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Ungefüllt gut eingepackt bei Raumtemperatur lagern. Eine Frist ist nicht belegt; sie legt dein Hygienekonzept fest. Mit Schlagrahm gefüllt lückenlos unter 5 °C halten [Q16] und am Herstellungstag verbrauchen [Q10].
+  quellen: [Q10, Q16]
+resteverwertung: >-
+  Reste in Würfel schneiden, trocknen und mahlen. Die Brösel als Unterlage für saftige Früchte auf einem Kuchenboden verwenden.
+anrichten: >-
+  Dünn mit Puderzucker bestäuben und mit Schlagrahm und Zitronenfilets servieren. Auf der Karte: «nach einem Bündner Rezeptbuch von 1855». Schlagrahm bringt mehr vom Allergen Milch mit.
+geschmack:
+  saeure: >-
+    Deutlich, frisch von Saft und Schale.
+  suesse: >-
+    Hoch, durch die Zitrone ausgeglichen.
+  salz: >-
+    Keines zugegeben.
+  bitterkeit: >-
+    Fein, von Schale und Mandelhaut.
+  umami: >-
+    Kaum vorhanden.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Dicht, saftig, leicht körnig von den Mandeln.
+allergene:
+  - Gluten (Weizen)
+  - Eier
+  - Milch
+  - Hartschalenobst (Mandel)
+quellen: [Q10, Q16, Q20, Q26, Q50]

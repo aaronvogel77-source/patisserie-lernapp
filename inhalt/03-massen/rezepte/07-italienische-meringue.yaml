@@ -1,0 +1,111 @@
+titel: Italienische Meringue
+stufe: 2
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Die stabilste Meringue, mit heissem Zuckersirup. Für Hauben zum Abflämmen, Mousses und als Teil von Buttercremen.
+
+  Eigene Festlegungen: die Mengen und das Ziel von 118 °C. Zucker (200 % vom Eiweiss) und Wasser (30 % vom Zucker) liegen in den Spannen der Profirezepte (berechnet) [Q7]. Die Rezepte unserer Sammlung kochen auf 115 bis 121 °C [Q7, Q20].
+ergibt:
+  uebung: >-
+    540 g Einwaage. Nach dem Kochen rund 495 g Meringue, wenn der Sirup noch 13 % Wasser enthält [Q22]. Reicht für etwa 23 Törtchenhauben zu 20 g, mit Resten im Kessel gerechnet (berechnet, nicht erprobt).
+  produktion: >-
+    3240 g Einwaage, rund 2970 g Meringue, etwa 140 Törtchenhauben zu 20 g (berechnet, nicht erprobt).
+zutaten:
+  - name: Eiweiss
+    gruppe: Schaum
+    uebung: 150
+    produktion: 900
+    hinweis: >-
+      pasteurisiert, aus der Packung; höchstens 4 °C gelagert, nach dem Öffnen innert 1 bis 2 Tagen verbraucht [Q45]
+  - name: Zucker
+    gruppe: Sirup
+    uebung: 300
+    produktion: 1800
+  - name: Wasser
+    gruppe: Sirup
+    uebung: 90
+    produktion: 540
+summe:
+  uebung: 540
+  produktion: 3240
+geraete:
+  - Digitalwaage
+  - Kleine Pfanne mit dickem Boden
+  - Zuckerthermometer
+  - Rührmaschine mit Schwingbesen, fettfreier Kessel
+  - Backpinsel und Schale mit Wasser
+  - Hitzefeste Handschuhe und trockene Tücher
+  - Spritzsack mit Tülle
+  - Gasbrenner zum Abflämmen
+schritte:
+  - titel: Arbeitsplatz sichern
+    text: >-
+      Pfanne, Thermometer, Tücher und freien Weg zur Maschine vorbereiten. Lange Ärmel tragen. Das Eiweiss in den fettfreien Kessel geben. Kläre, wo im Betrieb die Anleitung zur Ersten Hilfe hängt.
+    warum: >-
+      Heisser Sirup klebt auf der Haut und verbrennt sie schwer. Mit dem Sirup in der Hand sucht man nichts mehr.
+  - titel: Sirup kochen
+    text: >-
+      Zuerst Wasser, dann Zucker in die Pfanne geben und rühren, bis alles gelöst ist. Sobald es kocht, nicht mehr rühren. Spritzer am Rand mit nassem Pinsel lösen.
+    warum: >-
+      Zuckerkristalle am Rand können den Sirup körnig machen.
+  - titel: Eiweiss anschlagen
+    text: >-
+      Bei 110 °C das Eiweiss auf hoher Stufe schlagen [Q7]. Pasteurisiertes Eiweiss braucht länger [Q43]: schon beim Aufkochen des Sirups auf mittlerer Stufe beginnen (eigene Festlegung). Ziel sind weiche Spitzen.
+    warum: >-
+      Ist der Schaum zu früh fertig, wird er trocken. Ist er noch flüssig, sinkt der Sirup zu Boden.
+  - titel: Sirup eingiessen
+    text: >-
+      Bei 118 °C vom Herd nehmen (eigene Festlegung zwischen [Q7, Q20], Wert nach [Q22]). Maschine auf mittlere Stufe stellen und den Sirup in dünnem Faden zwischen Besen und Kesselrand giessen. **Achtung, schwere Verbrennungsgefahr:** nicht auf den Besen giessen, nichts berühren, nichts kosten.
+    warum: >-
+      Der heisse Sirup festigt das Protein im Schaum. Auf dem Besen würde er spritzen und Fäden bilden.
+  - titel: Kühl schlagen
+    text: >-
+      Auf hoher Stufe schlagen, bis die Meringue dick und glänzend ist. Auf mittlerer Stufe weiterschlagen, bis sie rund 30 °C hat (eigene Festlegung) und als Vogelschnabel am Besen hängt.
+    warum: >-
+      Die Bewegung hält die Luft fein verteilt, während das Gerüst fest wird.
+  - titel: Sofort verwenden
+    text: >-
+      Auf Törtchen dressieren und mit dem Brenner goldbraun abflämmen. Brenner nie auf Papier oder Folie richten, brennbare Sachen entfernen.
+    warum: >-
+      Frisch ist sie glatt und formbar. Später bricht die Struktur beim Dressieren.
+unterschiede_produktion:
+  - >-
+    Eine grössere Pfanne nehmen; der Sirup soll sie höchstens zur Hälfte füllen, weil er hochkocht.
+  - >-
+    Beim Giessen zu zweit arbeiten: Eine Person giesst, die andere sichert den Weg und bedient die Maschine.
+  - >-
+    Die grosse Menge kühlt langsam ab. Mehr Zeit einrechnen und die Temperatur in der Mitte messen.
+  - >-
+    Mehr Sirup kocht nach dem Herunternehmen länger nach. Den Verlauf am Thermometer beobachten und knapp vor dem Ziel vom Herd nehmen.
+profitipp: >-
+  Arbeitest du in der Höhe, miss zuerst kochendes Wasser. Je 150 m siedet es rund 0.5 °C tiefer [Q82]. Zieh den Abstand zu 100 °C vom Ziel ab: in Chur sind das rund 116 °C, in Davos rund 113 °C (berechnet, eigene Folgerung, nicht erprobt).
+haltbarkeit:
+  status: belegt
+  dauer: >-
+    Tagesprodukt: am Herstellungstag verbrauchen. Das ist die Empfehlung für leicht verderbliche Süssspeisen [Q10]; die Zuordnung ist unsere vorsichtige Auslegung.
+  kuehlung: >-
+    Mit Meringue bedeckte Desserts unter 5 °C halten [Q16]. Offenes Eiweiss höchstens 4 °C und innert 1 bis 2 Tagen verbrauchen [Q45].
+  quellen: [Q10, Q16, Q45]
+resteverwertung: >-
+  Reste sofort als kleine Tupfen auf Backpapier dressieren und bei 90 °C trocknen, bis auch der Kern knusprig ist. Als Dekor verwenden.
+anrichten: >-
+  In Wellen auf eine Zitronencreme dressieren und kurz abflämmen. Die Röstnoten und die Säure brechen die Süsse. Törtchen und Creme bringen eigene Allergene mit, meist Gluten und Milch.
+geschmack:
+  saeure: >-
+    Keine. Sie braucht einen sauren Partner.
+  suesse: >-
+    Sehr hoch.
+  salz: >-
+    Keines.
+  bitterkeit: >-
+    Leicht, wenn sie abgeflämmt ist.
+  umami: >-
+    Keines.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Dicht, cremig, sehr glatt.
+allergene:
+  - Eier
+quellen: [Q7, Q10, Q16, Q20, Q22, Q43, Q45, Q82]

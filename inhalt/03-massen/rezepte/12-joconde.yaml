@@ -1,0 +1,138 @@
+titel: Biskuit Joconde
+stufe: 3
+art: profirezept
+status: entwurf
+beschreibung: >-
+  Ein dünnes, biegsames Mandelbiskuit für Opéra-Schnitten und Tortenränder. Es kombiniert warm geschlagenes Ei und Eischnee.
+
+  Eigene Festlegungen: die Mengen und die Umluft. Alle Anteile liegen in den Spannen der Profirezepte. Auf das gesamte Ei kommen 43 % Mandelmehl, 57 % Zucker, 15 % Mehl und 8 % Butter (berechnet) [Q7].
+ergibt:
+  uebung: >-
+    670 g, reicht für 1 Fläche von 50 × 35 cm, rund 7 mm hoch gestrichen (Fläche und Höhe nach [Q7], Ausbeute berechnet, nicht erprobt).
+  produktion: >-
+    2680 g, reicht für 4 Flächen von 50 × 35 cm. Für ein ganzes Blech von 60 × 40 cm brauchst du rund 920 g (berechnet, nicht erprobt).
+zutaten:
+  - name: Ei
+    gruppe: Mandelmasse
+    uebung: 180
+    produktion: 720
+    hinweis: >-
+      ohne Schale gewogen, höchstens 5 °C gelagert; Ei aus der Packung höchstens 4 °C [Q10]
+  - name: Mandelmehl, fein
+    gruppe: Mandelmasse
+    uebung: 130
+    produktion: 520
+  - name: Puderzucker
+    gruppe: Mandelmasse
+    uebung: 130
+    produktion: 520
+    hinweis: >-
+      enthält er Stärke, Etikett auf Gluten prüfen
+  - name: Eiweiss
+    gruppe: Eischnee
+    uebung: 120
+    produktion: 480
+    hinweis: >-
+      ohne Schale gewogen, höchstens 5 °C gelagert; Ei aus der Packung höchstens 4 °C [Q10]
+  - name: Zucker
+    gruppe: Eischnee
+    uebung: 40
+    produktion: 160
+  - name: Weissmehl
+    gruppe: Fertigstellen
+    uebung: 45
+    produktion: 180
+    hinweis: >-
+      Typ 400 oder 550, gesiebt
+  - name: Butter
+    gruppe: Fertigstellen
+    uebung: 25
+    produktion: 100
+    hinweis: >-
+      geschmolzen, 40 bis 50 °C
+summe:
+  uebung: 670
+  produktion: 2680
+geraete:
+  - Digitalwaage
+  - Rührmaschine mit 2 Kesseln und Schwingbesen
+  - Pfanne für das Wasserbad
+  - Einstechthermometer
+  - Feines Sieb und Gummischaber
+  - Lange Winkelpalette
+  - Blech mit Backpapier oder Silikonmatte, Fläche von 50 × 35 cm eingezeichnet
+schritte:
+  - titel: Vorbereiten
+    text: >-
+      Ofen auf 170 °C Umluft vorheizen (Temperatur nach [Q7], Ofenart eigene Festlegung). Mandelmehl und Puderzucker zusammen sieben. Butter schmelzen. Blech bereitstellen.
+    warum: >-
+      Die Masse ist dünn und verliert rasch Luft.
+  - titel: Mandelmasse aufschlagen
+    text: >-
+      Ei, Mandelmehl und Puderzucker im Wasserbad unter Rühren auf 40 °C erwärmen [Q7]. In der Maschine auf hoher Stufe 8 bis 10 min hell und dick schlagen (eigene Festlegung).
+    warum: >-
+      Wärme löst den Zucker, und die schwere Mandelmasse nimmt mehr Luft auf.
+  - titel: Eischnee schlagen
+    text: >-
+      Eiweiss schaumig schlagen, Zucker einrieseln lassen und bis zum Vogelschnabel schlagen.
+    warum: >-
+      Geschmeidiger Schnee verteilt sich in der Mandelmasse, ohne Flocken zu bilden.
+  - titel: Verbinden
+    text: >-
+      Ein Drittel des Eischnees einrühren, den Rest unterheben, dann das Mehl darübersieben und unterheben. Einen kleinen Teil der Masse mit der Butter glatt rühren und zurückgeben [Q7]. Rohe Masse nicht probieren: Sie enthält rohes Ei und rohes Mehl, und rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Fett zerstört Schaum. Darum kommt die Butter zuletzt und schon angeglichen dazu.
+  - titel: Ausstreichen
+    text: >-
+      Masse auf die Fläche geben und mit wenigen langen Zügen rund 7 mm hoch streichen. Dicke an mehreren Stellen mit einem Holzstäbchen prüfen.
+    warum: >-
+      Dünne Stellen werden trocken und brechen.
+  - titel: Backen
+    text: >-
+      Sofort in der Mitte des Ofens backen und ab 9 min prüfen; ein Rezept mit gleicher Dicke nennt rund 12 min [Q7]. Fertig ist sie, wenn sie hellbraun ist, auf Fingerdruck zurückfedert und sich der Rand vom Papier löst.
+    warum: >-
+      Zu lange gebacken, bricht sie beim Einlegen in den Tortenring.
+  - titel: Auskühlen
+    text: >-
+      Mit dem Papier sofort auf ein Gitter ziehen und mit einem zweiten Papier decken.
+    warum: >-
+      Das heisse Blech würde weiterbacken. Zugedeckt bleibt sie biegsam.
+unterschiede_produktion:
+  - >-
+    Nur so viel Masse fertigstellen, wie gleichzeitig in den Ofen passt. Mandelmasse und Eischnee für den zweiten Ansatz erst danach verbinden.
+  - >-
+    Jedes Blech wägen. Gleiches Gewicht gibt gleiche Dicke und gleiche Backzeit.
+  - >-
+    Mit Rahmen und langer Palette ausstreichen, das ist schneller und genauer.
+profitipp: >-
+  Drehe das ausgekühlte Biskuit um, bevor du das Papier abziehst. Die glatte Unterseite saugt Kaffeesirup am gleichmässigsten auf.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Flach zwischen Papier und gut eingepackt lagern. Eine Frist ist nicht belegt; sie legt dein Hygienekonzept fest. Mit Creme oder Mousse gefüllt unter 5 °C halten [Q16] und am Herstellungstag verbrauchen [Q10].
+  quellen: [Q10, Q16]
+resteverwertung: >-
+  Abschnitte ausstechen und als kleine Böden für Friandises verwenden. Trockene Reste mahlen und im nächsten Nussboden einen kleinen Teil der Mandeln ersetzen.
+anrichten: >-
+  Für eine Opéra-Schnitte dünne Lagen mit Kaffeesirup tränken und mit Buttercreme und dunkler Ganache schichten. Ränder mit heissem, trockenem Messer schneiden. Füllungen enthalten Milch, oft auch Eier.
+geschmack:
+  saeure: >-
+    Keine.
+  suesse: >-
+    Mittel.
+  salz: >-
+    Keines zugegeben.
+  bitterkeit: >-
+    Fein, von der Mandel.
+  umami: >-
+    Leicht, von Mandel und Ei.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Dünn, weich und biegsam, leicht feucht.
+allergene:
+  - Gluten (Weizen)
+  - Eier
+  - Milch
+  - Hartschalenobst (Mandel)
+quellen: [Q7, Q10, Q16, Q26]

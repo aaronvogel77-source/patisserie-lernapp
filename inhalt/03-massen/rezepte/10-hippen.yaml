@@ -1,0 +1,125 @@
+titel: Hippen, Grundmasse
+stufe: 2
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Hauchdünne, knusprige Blätter zum Formen. Vier Zutaten zu gleichen Teilen, dazu Salz.
+
+  Eigene Festlegungen: Mengen, Salz, Ruhezeit und Backtemperatur. Das Verhältnis 1 zu 1 zu 1 zu 1 folgt Yana Todorova (berechnet) [Q7].
+ergibt:
+  uebung: >-
+    401 g Masse, reicht für etwa 45 runde Hippen von 10 cm Ø und 1 mm Dicke zu rund 8 g, mit 10 % Verlust gerechnet (berechnet, nicht erprobt).
+  produktion: >-
+    2005 g Masse, reicht für etwa 225 runde Hippen von 10 cm Ø und 1 mm Dicke zu rund 8 g (berechnet, nicht erprobt).
+zutaten:
+  - name: Puderzucker
+    uebung: 100
+    produktion: 500
+    hinweis: >-
+      gesiebt; enthält er Stärke, Etikett auf Gluten prüfen
+  - name: Weissmehl
+    uebung: 100
+    produktion: 500
+    hinweis: >-
+      Typ 400 oder 550, gesiebt
+  - name: Salz
+    uebung: 1
+    produktion: 5
+  - name: Eiweiss
+    uebung: 100
+    produktion: 500
+    hinweis: >-
+      pasteurisiert, aus der Packung; höchstens 4 °C gelagert, nach dem Öffnen innert 1 bis 2 Tagen verbraucht [Q45]. Vor dem Mischen auf rund 20 °C bringen
+  - name: Butter
+    uebung: 100
+    produktion: 500
+    hinweis: >-
+      geschmolzen, 35 bis 40 °C
+summe:
+  uebung: 401
+  produktion: 2005
+geraete:
+  - Digitalwaage und Feinwaage
+  - Schüssel und Schwingbesen
+  - Feines Sieb
+  - Einstechthermometer
+  - Schablone 10 cm Ø, 1 mm dick
+  - Winkelpalette
+  - Silikonmatte und Blech
+  - Dünne, saubere Baumwollhandschuhe
+  - Rollholz oder Rohr zum Formen
+  - Gut schliessende Dose mit Trockenmittel
+schritte:
+  - titel: Masse rühren
+    text: >-
+      Puderzucker, Mehl und Salz mischen. Eiweiss glatt einrühren, dann die flüssige Butter. Nicht schaumig schlagen. Rohe Masse nicht probieren, rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Kaltes Eiweiss lässt die Butter in Flocken erstarren. Luftblasen geben später Löcher.
+  - titel: Kühlen
+    text: >-
+      Zugedeckt bei höchstens 4 °C 60 min kühlen (eigene Festlegung, Temperatur nach [Q45]). Vor dem Streichen glatt rühren.
+    warum: >-
+      Das Mehl nimmt Wasser auf, die Butter wird fester. So lässt sich die Masse sauber abziehen.
+  - titel: Vorbereiten
+    text: >-
+      Ofen auf 170 °C Ober- und Unterhitze vorheizen (Temperatur nach [Q1], Ofenart eigene Festlegung). Rollholz, Palette und Handschuhe neben den Ofen legen.
+    warum: >-
+      Nach dem Backen bleiben nur Sekunden zum Formen.
+  - titel: Streichen
+    text: >-
+      Schablone auf die Silikonmatte legen, Masse mit der Winkelpalette flach abziehen, Schablone senkrecht abheben. Höchstens 6 Hippen pro Blech.
+    warum: >-
+      Gleiche Dicke bräunt gleichmässig. Mehr als 6 formst du nicht rechtzeitig.
+  - titel: Backen
+    text: >-
+      In der Mitte des Ofens backen und ab 5 min jede Minute prüfen. Die Quellen nennen je nach Rezept 5 bis 15 min [Q1, Q7]. Fertig sind sie, wenn der Rand goldbraun und die Mitte hellgelb ist.
+    warum: >-
+      Hell gebackene Hippen bleiben weich, dunkle schmecken bitter.
+  - titel: Heiss formen
+    text: >-
+      Blech aus dem Ofen nehmen. Mit Handschuhen jede Hippe sofort lösen, über das Rollholz legen und 10 Sekunden halten. Sind die letzten hart, das Blech 1 min zurück in den Ofen schieben. Achtung, Blech und Hippen sind sehr heiss.
+    warum: >-
+      Heisser Zucker ist biegsam. Kalt wird er hart und hält die Form.
+  - titel: Auskühlen und verpacken
+    text: >-
+      Ganz auskühlen lassen und sofort luftdicht mit Trockenmittel verpacken [Q7]. Das Trockenmittel darf das Gebäck nicht berühren.
+    warum: >-
+      Zucker zieht Feuchtigkeit an, und die Hippe wird weich.
+unterschiede_produktion:
+  - >-
+    Masse in flachen Behältern kühlen. Nur die Menge herausnehmen, die du gerade streichst.
+  - >-
+    Zu zweit arbeiten: Eine Person bäckt, die andere formt. Bleche im Abstand von 3 min in den Ofen schieben.
+  - >-
+    Mit grossen Schablonenmatten streichen. Trotzdem nur so viele pro Blech backen, wie ihr heiss formen könnt.
+profitipp: >-
+  Backe zuerst eine einzige Hippe und lass sie auskühlen. Sie zeigt dir Farbe, Dicke und Biss, bevor du ein ganzes Blech streichst.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Gebackene Hippen luftdicht und trocken lagern. Eine Frist ist nicht belegt; sie legt dein Hygienekonzept fest. Rohe Masse bei höchstens 4 °C und innert 1 bis 2 Tagen nach dem Öffnen des Eiweisses verbrauchen [Q45].
+  quellen: [Q45]
+resteverwertung: >-
+  Gebrochene Hippen zerkleinern und als knusprige Unterlage für Glace verwenden, damit die Kugel nicht rutscht.
+anrichten: >-
+  Erst im letzten Moment auf den Teller stellen, denn auf Creme und Glace wird die Hippe rasch weich. Schräg angelehnt gibt sie dem Dessert Höhe.
+geschmack:
+  saeure: >-
+    Keine.
+  suesse: >-
+    Mittel bis hoch.
+  salz: >-
+    Fein, hebt die Butter.
+  bitterkeit: >-
+    Leicht am braunen Rand.
+  umami: >-
+    Kaum vorhanden.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Hauchdünn, splittrig, bricht mit hellem Knacken.
+allergene:
+  - Gluten (Weizen)
+  - Eier
+  - Milch
+quellen: [Q1, Q7, Q26, Q45]

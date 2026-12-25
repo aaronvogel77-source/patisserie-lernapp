@@ -1,0 +1,131 @@
+titel: Genoise mit Butter
+stufe: 2
+art: grundrezept
+status: entwurf
+beschreibung: >-
+  Ein feines, warm geschlagenes Biskuit für Schichttorten. Butter macht es aromatisch, Maisstärke zart.
+
+  Eigene Festlegungen: die Mengen und das Salz. Zucker, Mehl und Stärke machen je 60 % des Eis aus, die Butter 15 %. Zucker und Mehl passen zu den Rezepten unserer Sammlung, die Butter liegt zwischen 6 und 60 % (berechnet) [Q7, Q19].
+ergibt:
+  uebung: >-
+    706 g, reicht für 1 Genoise von 24 cm Ø, nach dem Backen rund 4 bis 5 cm hoch, also 3 Böden (berechnet, nicht erprobt).
+  produktion: >-
+    2824 g, reicht für 4 Genoises von 24 cm Ø, also 12 Böden (berechnet, nicht erprobt).
+zutaten:
+  - name: Ei
+    gruppe: Schaummasse
+    uebung: 300
+    produktion: 1200
+    hinweis: >-
+      ohne Schale gewogen, höchstens 5 °C gelagert; Ei aus der Packung höchstens 4 °C [Q10]
+  - name: Zucker
+    gruppe: Schaummasse
+    uebung: 180
+    produktion: 720
+  - name: Salz
+    gruppe: Schaummasse
+    uebung: 1
+    produktion: 4
+  - name: Weissmehl
+    gruppe: Trockenes
+    uebung: 140
+    produktion: 560
+    hinweis: >-
+      Typ 400 oder 550
+  - name: Maisstärke
+    gruppe: Trockenes
+    uebung: 40
+    produktion: 160
+  - name: Butter
+    gruppe: Butter
+    uebung: 45
+    produktion: 180
+    hinweis: >-
+      geschmolzen, beim Zugeben rund 60 °C [Q7]
+summe:
+  uebung: 706
+  produktion: 2824
+geraete:
+  - Digitalwaage und Feinwaage
+  - Rührmaschine mit Schwingbesen
+  - Pfanne für das Wasserbad
+  - Einstechthermometer
+  - Feines Sieb und Gummischaber
+  - Backring 24 cm Ø, 6 cm hoch, auf Blech mit Backpapier
+  - Gitter
+schritte:
+  - titel: Vorbereiten
+    text: >-
+      Ofen auf 180 °C Ober- und Unterhitze oder 160 °C Umluft vorheizen [Q19]. Papier unter dem Ring aussen hochfalten, damit nichts ausläuft. Den Ring nicht einfetten. Mehl und Stärke zweimal zusammen sieben. Butter schmelzen und bei rund 60 °C warm halten [Q7].
+    warum: >-
+      Am trockenen Ring hält sich die Masse beim Steigen fest. Fertige Masse wartet nicht.
+  - titel: Warm schlagen
+    text: >-
+      Ei, Zucker und Salz im Kessel über dem Wasserbad unter ständigem Rühren auf 40 bis 43 °C erwärmen [Q7, Q20]. Achtung, heisser Dampf.
+    warum: >-
+      Der Zucker löst sich, und der Schaum wird leichter und stabiler [Q20]. Ab 60 °C beginnt Ei zu gerinnen [Q1].
+  - titel: Aufschlagen
+    text: >-
+      Sofort in der Maschine auf hoher Stufe schlagen, bis die Masse hell und dick ist, rund 8 min. Auf mittlerer Stufe rund 5 min weiterschlagen (Zeiten eigene Festlegung), bis sie höchstens 34 °C hat und wie ein Band fällt. Dichte messen: Ziel ist 0.40 bis 0.60 [Q20].
+    warum: >-
+      Langsames Schlagen am Schluss macht grosse Blasen klein. So bricht die Krume nicht.
+  - titel: Mehl unterheben
+    text: >-
+      Mehl und Stärke in 3 Teilen darübersieben [Q19] und mit dem Gummischaber von unten nach oben unterheben. Rohe Masse nicht probieren: Sie enthält rohes Ei und rohes Mehl, und rohes Mehl ist nicht keimfrei [Q26].
+    warum: >-
+      Auf einmal zugegeben, sinkt das Mehl ab und bildet Nester.
+  - titel: Butter angleichen
+    text: >-
+      Etwa ein Zehntel der Masse mit der flüssigen Butter glatt rühren. Zurück zur Masse geben und mit wenigen Zügen unterheben [Q7].
+    warum: >-
+      Die Mischung ist leichter als pure Butter und sinkt nicht auf den Boden.
+  - titel: Backen
+    text: >-
+      Sofort in den Ring füllen und in der Mitte des Ofens backen. Swissmilk nennt 20 bis 30 min für eine etwas kleinere Menge [Q19]. Ab 25 min prüfen; bis 35 min sind möglich (eigene Festlegung). Fertig: 95 °C im Kern [Q20], goldbraun, federt auf Fingerdruck zurück.
+    warum: >-
+      Erst wenn Stärke und Protein fest sind, trägt die Krume sich selbst.
+  - titel: Auskühlen
+    text: >-
+      5 min stehen lassen, auf ein gezuckertes Papier stürzen und im Ring auskühlen lassen. Kalt mit dem Messer dem Ring entlang lösen. Waagrecht in 3 Böden schneiden, am besten am nächsten Tag.
+    warum: >-
+      Der Ring hält den Rand gerade. Kalt krümelt die Genoise weniger.
+unterschiede_produktion:
+  - >-
+    Im Wasserbad braucht die grosse Eimasse länger. Ständig rühren und an mehreren Stellen messen.
+  - >-
+    Mehl von Hand oder auf kleinster Stufe mit dem Besen unterheben, dann den Kesselboden mit dem Schaber prüfen.
+  - >-
+    Jeden Ring wägen, rund 700 g Masse. So werden alle gleich hoch.
+  - >-
+    Dichte jeder Charge notieren. Sinkt die Höhe der Genoise, siehst du sofort, ob die Luft schon in der Masse fehlte.
+profitipp: >-
+  Lege die Genoise nach dem Auskühlen für 30 min in den Tiefkühler. Sie wird fester, und du schneidest saubere, gerade Böden.
+haltbarkeit:
+  status: offen
+  kuehlung: >-
+    Ungefüllt gut eingepackt lagern, damit sie nicht austrocknet. Eine Frist ist nicht belegt; sie legt dein Hygienekonzept fest. Mit Creme oder Rahm gefüllt unter 5 °C halten [Q16] und am Herstellungstag verbrauchen [Q10].
+  quellen: [Q10, Q16]
+resteverwertung: >-
+  Abschnitte trocknen und zu feinen Bröseln mahlen. Damit den Rand einer Torte einstreuen oder Saft unter Früchten binden.
+anrichten: >-
+  Für den Teller 1 cm dicke Scheiben ausstechen, mit Fruchtsirup beträufeln und mit einer Creme aus Kapitel 1 schichten. Die Creme kann weitere Allergene enthalten.
+geschmack:
+  saeure: >-
+    Keine.
+  suesse: >-
+    Mittel.
+  salz: >-
+    Kaum spürbar.
+  bitterkeit: >-
+    Keine.
+  umami: >-
+    Leicht, vom Ei.
+  schaerfe: >-
+    Keine.
+  textur: >-
+    Fein, zart und elastisch, saugt Sirup gut auf.
+allergene:
+  - Gluten (Weizen)
+  - Eier
+  - Milch
+quellen: [Q1, Q7, Q10, Q16, Q19, Q20, Q26]
