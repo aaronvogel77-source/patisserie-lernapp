@@ -28,4 +28,6 @@ bereiche:
     titel: Dessertteller und Torten
     kapitel:
       - titel: Dessertteller
+        ordner: 08-dessertteller
       - titel: Torten
+        ordner: 09-torten

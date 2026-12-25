@@ -41,9 +41,9 @@ Stand 25.12.2026. Jede Aussage mit Quelle stammt aus einer geöffneten Seite. Re
 | Q19-Soufflé | https://www.swissmilk.ch/de/rezepte-kochideen/rezepte/LM200905_50/vanille-souffle-mit-frischen-erdbeeren/ |
 | Q19-Soufflétipps | https://www.swissmilk.ch/de/rezepte-kochideen/tipps-tricks/wie-gelingen-souffles/ |
 | Q23-Dessert | https://dam.valrhona.com/m/6c5f85c540b04975/original/TELLERDESSERTS.pdf |
-| Q130-Moelleux | https://www.americastestkitchen.com/recipes/5382-individual-molten-chocolate-cakes |
-| Q130-Soufflé | https://www.americastestkitchen.com/recipes/1576-chocolate-souffle |
-| Q131-Gel | https://www.callebaut.com/en-US/recipes/belgitude-blonde/2065 |
+| Q22-Moelleux | https://www.americastestkitchen.com/recipes/5382-individual-molten-chocolate-cakes |
+| Q22-Soufflé | https://www.americastestkitchen.com/recipes/1576-chocolate-souffle |
+| Q130-Gel | https://www.callebaut.com/en-US/recipes/belgitude-blonde/2065 |
 
 # Stufe 1
 
@@ -70,6 +70,7 @@ Stand 25.12.2026. Jede Aussage mit Quelle stammt aus einer geöffneten Seite. Re
 - **Süss auf süss** verdeckt die Aromen beider Teile. Weniger Zucker hebt andere Aromen. [Q1] (Kap. 9, S. 46)
 - **Fett** trägt Aroma, zu viel überdeckt es. Reiche Teile mit mageren verbinden: Crème mit Sorbet oder Granité, warmer Kuchen mit Glace und leichter Sauce. [Q7] (Q7-Schick)
 - **Bitterkeit:** Je dunkler der Caramel, desto bitterer. [Q1] (Kap. 9, S. 45)
+- Weniger süss kommt bei Gästen an: So beschreibt es Patrice Demers für den eigenen Laden. [Q6] (Q6-Demers)
 - Teile zuerst einzeln, dann zusammen probieren. [Q1] (Kap. 7, S. 37)
 
 | Zu … | Hilft … | Beispiel mit Beleg |
@@ -153,7 +154,7 @@ Zwei Wege:
 | Birnengel | 250 g Birnenpüree, 70 g Zucker, 2.5 g Agar | Agar 0.8 %; 1 % vom Püree | aufkochen, 1 bis 2 min kochen, über Nacht kühlen, mixen | [Q7] (Q7-Satterwhite) |
 | Passionsfruchtgel | 150 g Püree, 150 g Zucker, 150 g Wasser, 4 g Agar | Agar 0.9 % | nur Wasser mit Agar kochen, 30 s köcheln, Püree mit Zucker (35 °C) einrühren, fest werden lassen, mixen | [Q7] (Q7-Laiskonis) |
 | Limettengel, sehr sauer | 610 g Limettensaft, 30 g Zucker, 12 g Agar, 20 g Kräuterblätter | Agar 1.8 % | aufkochen, kühlen, mit Blättern mixen | [Q7] (Q7-Blaineau) |
-| Exotisches Gel | je 1 Teil Püree, Wasser, Zucker (je 1.5 lb), 0.7 oz Agar | Agar 1.0 % | aufkochen, kühlen, mixen | [Q131] (Q131-Gel) |
+| Exotisches Gel | je 1 Teil Püree, Wasser, Zucker (je 1.5 lb), 0.7 oz Agar | Agar 1.0 % | aufkochen, kühlen, mixen | [Q130] (Q130-Gel) |
 | Birnenconfit | 250 g Püree, 15 g Zucker, 6 g Pektin NH | Pektin 2.2 % | Pektin mit Zucker in warmes Püree, 2 min kochen, in Formen einfrieren | [Q7] (Q7-Marchand) |
 | Himbeerconfit | 150 g Himbeermark, 25 g Glukose, 45 g Zucker, 4 g Pektin NH, 15 g Zitronensaft | Pektin 1.7 % | auf 40 °C, Zucker mit Pektin dazu, aufkochen, Zitronensaft zuletzt | [Q23] (Q23-Dessert) |
 | Himbeerkompott | 1000 g Püree, 1000 g zerdrückte Beeren, 110 g Zucker, 80 g Zitronensaft, 40 g Kräuter, 20 g Pektin NH | Pektin 0.9 % | bei 45 °C Pektin mit Zucker einrühren, 1 min kochen, mixen, Beeren unterheben | [Q7] (Q7-Blaineau) |
@@ -219,23 +220,23 @@ Zwei Wege:
 | Weissmehl | 18 g | 3 % |
 | Salz | ¼ TL, Gramm nicht angegeben | – |
 
-- Quelle: [Q130] (Q130-Moelleux). Masse rund 675 g, also rund 84 g je Form (berechnet).
-- Ablauf: Schokolade und Butter schmelzen; Eier mit Zucker schlagen, bis das Volumen fast dreifach ist (5 bis 10 min); Mehl darübersieben, unterheben. Form mit Butter und Kakao auspinseln. [Q130] (Q130-Moelleux)
-- Backen bei 204 °C (400 °F, Ofenart nicht angegeben): gekühlt 11 bis 14 min, gefroren 12 bis 15 min, ohne Auftauen. Fertig: 1 cm über dem Rand, dünne Kruste, Mitte zittert leicht. 1 min stehen lassen, dann stürzen. [Q130] (Q130-Moelleux)
-- Warum: Hohe Hitze gart den Rand zu Kuchen, bevor die Mitte fest wird. [Q130] (Q130-Moelleux, «Why This Recipe Works»)
-- Vorbereitet, gut verpackt: 8 h im Kühlschrank oder 1 Monat tiefgekühlt. [Q130] (Q130-Moelleux) Haushaltangabe, im Betrieb gilt die Selbstkontrolle.
+- Quelle: [Q22] (Q22-Moelleux). Masse rund 675 g, also rund 84 g je Form (berechnet).
+- Ablauf: Schokolade und Butter schmelzen; Eier mit Zucker schlagen, bis das Volumen fast dreifach ist (5 bis 10 min); Mehl darübersieben, unterheben. Form mit Butter und Kakao auspinseln. [Q22] (Q22-Moelleux)
+- Backen bei 204 °C (400 °F, Ofenart nicht angegeben): gekühlt 11 bis 14 min, gefroren 12 bis 15 min, ohne Auftauen. Fertig: 1 cm über dem Rand, dünne Kruste, Mitte zittert leicht. 1 min stehen lassen, dann stürzen. [Q22] (Q22-Moelleux)
+- Warum: Hohe Hitze gart den Rand zu Kuchen, bevor die Mitte fest wird. [Q22] (Q22-Moelleux, «Why This Recipe Works»)
+- Vorbereitet, gut verpackt: 8 h im Kühlschrank oder 1 Monat tiefgekühlt. [Q22] (Q22-Moelleux) Haushaltangabe, im Betrieb gilt die Selbstkontrolle.
 - **Hygiene:** Der flüssige Kern erreicht 70 °C [Q10] (Merkblatt 15) nicht sicher. Empfehlung: pasteurisiertes Vollei und Eigelb, höchstens 4 °C gelagert [Q10] (Merkblatt 10), Temperatur im Kern messen.
 
 ### Soufflé
 | Rezept | Basis | Eier | Backen | Fundstelle |
 |---|---|---|---|---|
 | Vanille, 6 Tassen zu 150 g | 250 g Milch, 50 g Butter, 50 g Mehl, 20 g Maisstärke, 90 g Zucker, Vanille | 1 Ei, 3 Eigelb, 3 Eiweiss | vorgeheizt 180 °C, untere Hälfte, 25 bis 30 min | [Q19] (Q19-Soufflé) |
-| Schokolade ohne Mehl, 6 bis 8 Portionen | 227 g dunkle Schokolade, rund 57 g Butter, rund 66 g Zucker | 6 Eigelb, 8 Eiweiss | 191 °C (375 °F), Form 1.9 l rund 25 min, Portionsformen 16 bis 18 min | [Q130] (Q130-Soufflé) |
+| Schokolade ohne Mehl, 6 bis 8 Portionen | 227 g dunkle Schokolade, rund 57 g Butter, rund 66 g Zucker | 6 Eigelb, 8 Eiweiss | 191 °C (375 °F), Form 1.9 l rund 25 min, Portionsformen 16 bis 18 min | [Q22] (Q22-Soufflé) |
 
-- Milch dämpft den Schokoladengeschmack, darum die zweite Basis ohne Milch und Mehl. [Q130] (Q130-Soufflé)
-- Ein Viertel des Eischnees kräftig einrühren, den Rest sorgfältig unterheben. [Q130] (Q130-Soufflé)
+- Milch dämpft den Schokoladengeschmack, darum die zweite Basis ohne Milch und Mehl. [Q22] (Q22-Soufflé)
+- Ein Viertel des Eischnees kräftig einrühren, den Rest sorgfältig unterheben. [Q22] (Q22-Soufflé)
 - Masse nicht zu dünn, sonst fällt das Soufflé zusammen; Ofentür nicht öffnen; sofort servieren. [Q19] (Q19-Soufflétipps)
-- Fertig: aussen fest, innen noch leicht cremig. [Q130] (Q130-Soufflé)
+- Fertig: aussen fest, innen noch leicht cremig. [Q22] (Q22-Soufflé)
 - Vorbereiten: Basis ohne Eischnee einen halben Tag kühl, 60 min vor dem Backen herausnehmen. [Q19] (Q19-Soufflé)
 - Warum es aufgeht und zusammenfällt: Luft im Eischnee dehnt sich aus, Wasser wird zu Dampf, beim Abkühlen zieht sich beides zusammen (Folgerung, keine gelesene Quelle; Dampf bei Teigen siehe Kapitel 2, Thema 8).
 
@@ -291,7 +292,7 @@ Alle Prozentwerte aus Rezepten berechnet. Vor dem Betrieb Datenblatt des eigenen
 
 ## 17. Aromenpaarung: was belegt ist
 - **Praxisregeln von Fachleuten, keine Beweise:** Was am gleichen Ort und zur gleichen Zeit wächst, passt oft zusammen [Q1] (Kap. 7, S. 38), [Q7] (Q7-Laiskonis); von klassischen Paaren aus in kleinen Schritten weitergehen [Q1] (Kap. 7, S. 39).
-- **Bekannte Paare aus den gelesenen Seiten:** Birne mit Vanille, Schokolade, Caramel, Marroni, brauner Butter, Haselnuss [Q7] (Q7-Marchand); Clementine mit Brombeere, Ananas, Rahm, Vanille, Pistazie, Koriander, Verbene [Q7] (Q7-Citrus). Das sind Empfehlungen aus gesponserten Beiträgen eines Püreeherstellers.
+- **Bekannte Paare aus den gelesenen Seiten:** Birne mit Vanille, Schokolade, Caramel, Marroni, brauner Butter, Haselnuss [Q7] (Q7-Marchand); Clementine mit Brombeere, Ananas, Rahm, Vanille, Pistazie, Koriander, Verbene und Kalamansi mit Blutorange [Q7] (Q7-Citrus). Das sind Empfehlungen aus gesponserten Beiträgen eines Püreeherstellers.
 - **Die Hypothese «gemeinsame Aromastoffe = gutes Paar»:** Die passenden Fachartikel konnten nicht geöffnet werden (Springer meldete Störung 503, PMC eine Browserprüfung). Suchauszüge aus Spence et al. 2017, «Pairing flavours and the temporal order of tasting», deuten darauf, dass ein Versuch von Kort et al. keine Stütze fand. **Nicht gelesen, darum in der App nur als «umstritten, Beleg ausstehend» oder gar nicht zeigen.** Siehe Lücken.
 - Empfehlung für den Lerntext: Paarungen probieren und mit Balance begründen (Säure, Fett, Bitterkeit), nicht mit Chemie.
 
@@ -340,6 +341,7 @@ Keine gelesene Quelle behandelt Bankette. Folgerungen aus belegten Eigenschaften
 | Von 50 auf 10 °C in höchstens 2 h kühlen | [Q10] (Merkblatt 15) |
 | Kern mindestens 70 °C, Warmhalten mindestens 65 °C | [Q10] (Merkblatt 15) |
 | Eiprodukte höchstens 4 °C | [Q10] (Merkblatt 10) |
+| Pasteurisiertes Flüssigei nach dem Öffnen in 1 bis 2 Tagen verbrauchen | [Q45], vom Scout «Massen» erfasst |
 
 - Q16 bis Q18 gelten im Kanton Graubünden; Q16 und Q17 sind für Anlässe, Märkte und Direktverkauf geschrieben. Q10 ist vom Kanton Aargau. Einordnung in Kapitel 1, Themen 24 bis 26.
 - Haltbarkeit von Fruchtgel, Coulis oder Crumble in Tagen: keine Behörde nennt eine Zahl. Gekühlte Teile vorsichtig als Tagesprodukt führen, trockene Teile luftdicht.
@@ -372,8 +374,8 @@ Pflichtangaben nach [Q25] (Anhang 6). Im Offenverkauf und auf der Karte: schrift
 | Espuma läuft flüssig | zu warm (kalter Espuma), zu wenig Stütze oder Gas | ganz durchkühlen, 60 min ruhen, schütteln | [Q7] (Q7-Citrus), [Q6] (Q6-Escalera); Ursache Folgerung |
 | Crumble weich | Feuchtigkeit | luftdicht lagern, zuletzt anrichten, mit Schokolade überziehen | [Q7] (Q7-Citrus, Q7-Thieffine) |
 | Tuile bricht beim Formen | abgekühlt | kurz zurück in den Ofen, sofort formen | [Q1] (Anhang, S. 62); Rettung Folgerung |
-| Moelleux ohne Kern | zu lange gebacken | Zeit für gekühlt und gefroren getrennt testen; als Schokoladenküchlein mit Sauce servieren | [Q130] (Q130-Moelleux); Rettung Folgerung |
-| Moelleux zerfällt beim Stürzen | zu kurz gebacken, Form nicht ausgepinselt, nicht geruht | 1 min stehen lassen, Rand lösen; im Förmchen servieren | [Q130] (Q130-Moelleux) |
+| Moelleux ohne Kern | zu lange gebacken | Zeit für gekühlt und gefroren getrennt testen; als Schokoladenküchlein mit Sauce servieren | [Q22] (Q22-Moelleux); Rettung Folgerung |
+| Moelleux zerfällt beim Stürzen | zu kurz gebacken, Form nicht ausgepinselt, nicht geruht | 1 min stehen lassen, Rand lösen; im Förmchen servieren | [Q22] (Q22-Moelleux) |
 | Soufflé fällt sofort zusammen | Masse zu dünn, Tür geöffnet, gewartet | dickere Basis, Tür zu, sofort servieren | [Q19] (Q19-Soufflétipps) |
 | Birne zerfällt | zu reif oder zu lange über 83 °C | feste Frucht, früher prüfen; Reste als Püree oder Gel | [Q1] (Kap. 5, S. 33), [Q7] (Q7-Lam) |
 | Dessert zu süss | süsse Sauce auf süssem Hauptteil | saure Sauce, Salz, weniger Zucker | [Q1] (Kap. 9, S. 46) |
@@ -430,10 +432,10 @@ Der Regler braucht die Angabe «Erwärmen» oder «Abkühlen».
 10. Direkte und umgekehrte Sphärisierung.
 
 ## Widersprüche
-1. **Soufflé-Form:** nur den Boden fetten, damit es klettert (Q19-Soufflétipps); Form ganz buttern und zuckern (Q130-Soufflé); auch das Rezept Q19-Soufflé verlangt Butter und Zucker für die Tassen. **Empfehlung:** ganz buttern und zuckern. Zucker gibt Griff.
-2. **Füllhöhe:** höchstens zwei Drittel (Q19-Soufflétipps) oder randvoll mit sauberem Rand (Q130-Soufflé, Portionsformen). **Empfehlung:** Einsteiger zwei Drittel.
+1. **Soufflé-Form:** nur den Boden fetten, damit es klettert (Q19-Soufflétipps); Form ganz buttern und zuckern (Q22-Soufflé); auch das Rezept Q19-Soufflé verlangt Butter und Zucker für die Tassen. **Empfehlung:** ganz buttern und zuckern. Zucker gibt Griff.
+2. **Füllhöhe:** höchstens zwei Drittel (Q19-Soufflétipps) oder randvoll mit sauberem Rand (Q22-Soufflé, Portionsformen). **Empfehlung:** Einsteiger zwei Drittel.
 3. **Agarmenge:** Rezepte 0.8 bis 1.8 % der Mischung; [Q1] nennt 15 bis 30 g auf 1 l für ein festes Gel (Kap. 2, S. 16), [Q2] 1 % (Kapitel 1, Thema 19). **Empfehlung:** Fluid Gel 1 %, stark saure Säfte bis 1.8 % testen.
-4. **Agar mit der Frucht kochen oder nicht:** alles kochen (Q7-Satterwhite, Q7-Blaineau, Q131-Gel) oder nur das Wasser (Q7-Laiskonis). **Empfehlung:** Einsteiger alles kochen, das ist sicherer; Profi die zweite Methode für frisches Aroma.
+4. **Agar mit der Frucht kochen oder nicht:** alles kochen (Q7-Satterwhite, Q7-Blaineau, Q130-Gel) oder nur das Wasser (Q7-Laiskonis). **Empfehlung:** Einsteiger alles kochen, das ist sicherer; Profi die zweite Methode für frisches Aroma.
 5. **Birnen pochieren:** 20 bis 25 min (Q19-Birnen) oder 90 min (Q7-Lam). Unterschied durch Sorte, Reife und gewünschte Farbe. **Empfehlung:** ab 20 min mit der Messerspitze prüfen; für Farbe im Sud auskühlen lassen.
 6. **Hitze der Tuiles:** 160 oder 170 °C, 5 bis 15 min. **Empfehlung:** 160 °C Umluft, ab 5 min beobachten. Ofenart nennt keine der beiden Quellen, Umluft ist unsere Wahl.
 7. **Pektin NH und Gellan «wärmefest»:** [Q1] nennt niederverestertes Pektin und Gellan nicht wieder schmelzbar (Kap. 2, S. 17; Kap. 4, S. 28), Profis erwärmen NH-Glasuren aber auf 30 bis 40 °C und giessen sie neu (Q7-Blaineau, Q7-Hawke). **Empfehlung:** Pektin NH als wieder schmelzbar lehren; bei Gellan das Datenblatt prüfen.
@@ -455,7 +457,7 @@ Der Regler braucht die Angabe «Erwärmen» oder «Abkühlen».
 - Rösten bei hoher Hitze (Pfanne, 200 °C) für Steinobst, Ananas: kein Rezept gelesen.
 
 **Stufe 3**
-- **Aromenpaarung:** Spence et al. 2017, https://link.springer.com/article/10.1186/s13411-017-0053-0, viermal versucht, Störung 503. Später nochmals öffnen.
+- **Aromenpaarung:** Spence et al. 2017, https://link.springer.com/article/10.1186/s13411-017-0053-0, fünfmal versucht, Störung 503. Später nochmals öffnen.
 - **Hydrokolloide:** Übersichtsartikel Saha und Bhattacharya 2010 (DOI 10.1007/s13197-010-0162-6) aus gleichem Grund nicht gelesen. Darum nur Prozentwerte aus Rezepten und keine Dosierung für Iota, Lecithin, Maltodextrin.
 - Gellan: Typ (high oder low acyl) im Rezept nicht angegeben.
 - Bankett: keine Fachquelle.
