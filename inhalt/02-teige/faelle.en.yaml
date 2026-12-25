@@ -1,0 +1,391 @@
+- id: waehe-am-mittag
+  titel: >-
+    Rubbery dough before lunch
+  szenen:
+    - id: start
+      text: >-
+        Tuesday, 9.00, a restaurant in Thusis. You need two vegetable Wähen at 11.45. An apprentice has kneaded the rubbed-in pastry hard. It is smooth and springs back like rubber. What do you do?
+      wahl:
+        - text: >-
+            Rub in a new dough, cold and without kneading
+        - text: >-
+            Cover the dough and let it rest in the fridge
+        - text: >-
+            Knead in more flour until it no longer springs back
+    - id: neu
+      text: >-
+        At 9.20 the new dough is slightly rough and holds together. What next?
+      wahl:
+        - text: >-
+            Roll it out at once, line the tins and chill it there for 30 min
+        - text: >-
+            Chill it as a block and roll it out later
+    - id: ruhen
+      text: >-
+        At 9.45 the dough is easier to roll out. But it still shrinks back a little. How do you line the tins?
+      wahl:
+        - text: >-
+            Lay it loosely in the tin, allow extra at the edge and chill again
+        - text: >-
+            Pull it hard until it reaches the edge
+    - id: mehl
+      text: >-
+        The dough is now firmer and dry. It is 9.15. What now?
+      wahl:
+        - text: >-
+            Stop and rub in a new dough
+        - text: >-
+            Roll it out and bake it as it is, to lose no time
+    - id: gut
+      text: >-
+        At 10.15 the dough has chilled in the tin. You fill it and bake it in the lower half of the oven. The topping is set and is over 70 °C in the core. The Wähen are ready before 11.45.
+      lehre: >-
+        Once formed, gluten does not disappear. A new dough takes only a few minutes of work. Lining the tin with fresh dough and chilling it there saves time [Q19].
+    - id: bricht
+      text: >-
+        The cold block cracks when you roll it, and the sheet breaks in the tin. You patch the gaps. The Wähen are good but uneven in thickness, and you only just finish on time.
+      lehre: >-
+        You roll out rubbed-in pastry straight after mixing. It rests in the tin, not as a block [Q19].
+    - id: essbar
+      text: >-
+        The base keeps its shape. It is firmer than usual but well baked through. The guests get their Wähe on time.
+      lehre: >-
+        Rest relaxes gluten [Q22] but does not remove it. The base is still less short than one that was not kneaded.
+    - id: geschrumpft
+      text: >-
+        In the oven the dough springs back. The sides slide down, the topping runs onto the hot tray and burns. There is no time left for new Wähen.
+      lehre: >-
+        Stretched dough shrinks in the oven. Always let it sink loosely into the tin.
+    - id: umweg
+      text: >-
+        The new dough works, and the Wähen are ready on time. The dough and extra flour from the first attempt are lost.
+      lehre: >-
+        More flour does not fix too much gluten. It only changes the ratio of 4 to 2 to 1 [Q19]. Start again straight away.
+    - id: zaeh
+      text: >-
+        The base is hard and tough. Several guests leave it on the plate.
+      lehre: >-
+        Kneading builds gluten, and more flour supplies more protein for it. Rubbed-in pastry is only brought together [Q19].
+- id: helle-toertchenboeden
+  titel: >-
+    Pale cases before the reception
+  szenen:
+    - id: start
+      text: >-
+        Saturday, 14.00, a catering job in Lenzerheide. At 17.00, 24 tartlets with crème pâtissière should be on the buffet. The cases are baking with weights. The dough is set and no longer wet, but the middle is still pale. What do you do?
+      wahl:
+        - text: >-
+            Lift out the paper and weights and carry on baking
+        - text: >-
+            Carry on baking with the weights until the middle is brown
+        - text: >-
+            Take them out of the oven, the custard will cover the middle
+    - id: gewicht
+      text: >-
+        The ceramic beads are very hot. Where do they go?
+      wahl:
+        - text: >-
+            Into a metal bowl, with dry gloves
+        - text: >-
+            Quickly into the plastic box next to the oven
+    - id: fuellen
+      text: >-
+        At 14.20 the cases are golden yellow. The custard is cold and stirred smooth. When do you fill them?
+      wahl:
+        - text: >-
+            Let the cases cool completely and fill them shortly before 17.00
+        - text: >-
+            Fill them right now and leave them on the table until 17.00
+    - id: laenger
+      text: >-
+        After another 10 min the edges are dark. The middle under the weights is still pale. What now?
+      wahl:
+        - text: >-
+            Remove the weights, finish baking and sort out the dark cases
+        - text: >-
+            Take all the cases out and fill them
+    - id: hell
+      text: >-
+        You break one case open. The middle is soft and doughy. What do you do?
+      wahl:
+        - text: >-
+            Put all the cases back in the hot oven without weights
+        - text: >-
+            Fill them anyway, time is short
+    - id: gut
+      text: >-
+        The custard stays in the fridge until you fill the cases. The tartlets are crisp and go onto the buffet chilled.
+      lehre: >-
+        Without weights the middle turns dry and golden yellow. With custard the rule is: same-day product, 5 °C at most [Q10]. Only fill cold cases, and as late as possible.
+    - id: verbrannt
+      text: >-
+        The bottom of the box melts, and hot beads roll across the work surface. You burn your hand and have to cool it at once under running water.
+      lehre: >-
+        Baking weights hold a lot of heat. Have the metal bowl ready before you open the oven.
+    - id: warm-gefuellt
+      text: >-
+        At 17.00 the cases are soft. The custard stood unchilled on warm pastry for more than two and a half hours. You cannot offer the tartlets like this.
+      lehre: >-
+        Moist filling makes the case soggy. Custard is stored at 5 °C at most [Q10]. On a warm case it also melts.
+    - id: aussortiert
+      text: >-
+        Eighteen cases can be used, six are too dark. You fill them cold and shortly before 17.00. The buffet is six tartlets short.
+      lehre: >-
+        Under the weights the base stays moist and pale. Remove them as soon as the dough no longer looks wet [Q22].
+    - id: nachgebacken
+      text: >-
+        The cases turn golden yellow. Two broke as they cooled, and several are slightly domed. You fill them cold and shortly before 17.00.
+      lehre: >-
+        Good that you checked. Finish baking the case in one go: weights out and straight back into the oven.
+    - id: teigig
+      text: >-
+        The guests bite into raw, sticky dough. The tartlets are sent back.
+      lehre: >-
+        Custard does not hide a raw case. Raw flour is also not free of germs [Q26]. The case must be baked through in the middle too.
+- id: butter-in-der-warmen-kueche
+  titel: >-
+    Butter leaks out
+  szenen:
+    - id: start
+      text: >-
+        Friday, 10.00, a hotel kitchen in Arosa. For 18.30 you are planning 30 vol-au-vents made of puff pastry with butter inside. The kitchen is warm. During the second turn, butter is squeezed out at the edge. What do you do?
+      wahl:
+        - text: >-
+            Stop, dust the spot thinly with flour and chill the dough
+        - text: >-
+            Carry on rolling quickly before it gets even softer
+        - text: >-
+            Scrape off the butter and knead everything through again
+    - id: kuehl
+      text: >-
+        After 30 min the dough is cool. A colleague advises: “Put it in the freezer for another two hours, then this will never happen again.” What do you do?
+      wahl:
+        - text: >-
+            Check with your finger and carry on rolling if both are equally firm
+        - text: >-
+            Put it in the freezer and roll it out straight afterwards
+    - id: weiter
+      text: >-
+        The butter sticks to the roller, and the dough has holes. It is 10.10. What now?
+      wahl:
+        - text: >-
+            Stop, chill it and plan flat cheese pastries from it
+        - text: >-
+            Finish all the turns and cut vol-au-vents from it
+    - id: geknetet
+      text: >-
+        The layers are gone. In front of you lies a soft, greasy dough. It is 10.15. What do you do?
+      wahl:
+        - text: >-
+            Start again and chill after every turn
+        - text: >-
+            Roll it out and cut vol-au-vents, the butter is still in there after all
+    - id: gut
+      text: >-
+        You work in smaller blocks and chill after every turn. The vol-au-vents rise straight. You keep your distance when you open the oven, because hot steam comes out.
+      lehre: >-
+        Butter and dough must be equally firm. If butter leaks out, only cold helps. Equal firmness counts for more than a particular number.
+    - id: gebrochen
+      text: >-
+        The hard butter breaks during rolling. The vol-au-vents rise unevenly, and some are too low. You sort them out and serve fewer pieces.
+      lehre: >-
+        Too cold is wrong too: hard butter breaks or tears the dough [Q21, Q29]. Check the firmness before every turn.
+    - id: flach
+      text: >-
+        The dough makes good, flat cheese pastries. For the vol-au-vents you have to make a new dough. It is only ready just before service.
+      lehre: >-
+        Smeared layers do not come back. Flat pastries are a good use for them. Next time, stop as soon as the first butter leaks out.
+    - id: neu-begonnen
+      text: >-
+        With four turns, all the chilling breaks and the baking, you finish in the late afternoon. The first dough is used for pastries that do not have to rise.
+      lehre: >-
+        Kneading destroys all the layers. Leaking butter is no reason to start from the beginning: dust with flour, chill, carry on.
+    - id: niedrig
+      text: >-
+        The vol-au-vents stay low and greasy. The filling does not fit in, and there is no dough for new ones.
+      lehre: >-
+        Steam only lifts layers that are separated by unbroken fat layers [Q29]. Without them, even the hottest oven does not help.
+- id: hefeteig-wartet-auf-den-ofen
+  titel: >-
+    The oven is in use
+  szenen:
+    - id: start
+      text: >-
+        Sunday, a mountain hotel in Pontresina. Brunch starts at 10.00. At 6.20 you mixed a sweet yeast dough with egg. At 7.30 it is twice the size. The oven is full of bread until 8.45. What do you do?
+      wahl:
+        - text: >-
+            Press the dough flat, cover it and put it in the fridge
+        - text: >-
+            Leave it standing, a long rise gives more flavour
+        - text: >-
+            Shape the pieces and place them next to the warm oven
+    - id: kalt
+      text: >-
+        At 8.00 you take the dough out, shape pieces and prove them at 26 to 27 °C. At 9.10 the finger dent closes only slowly. The oven is free and hot. What do you do?
+      wahl:
+        - text: >-
+            Brush thinly with egg and bake at once
+        - text: >-
+            Wait another 30 min so that they get bigger
+    - id: stehen
+      text: >-
+        At 8.45 the dough has collapsed and is sticky. Since mixing, it has been warm for 2 hours and 25 min. What do you do?
+      wahl:
+        - text: >-
+            Throw it away and serve the fresh bread for brunch
+        - text: >-
+            Knead it together, shape it and prove it for another hour
+    - id: warm
+      text: >-
+        At 8.00 the pieces look shiny and greasy and are spreading out. What do you do?
+      wahl:
+        - text: >-
+            Put them in the fridge at once until the oven is free
+        - text: >-
+            Leave them standing until the oven is free
+    - id: gut
+      text: >-
+        At 9.30 the buns are golden brown and 92 °C in the core. They cool on the wire rack and are on time for brunch.
+      lehre: >-
+        From mixing to the oven took 2 hours and 50 min, including the time in the fridge. This is below our cautious limit of 3 hours, based on [Q10]. Dough cools only slowly in the fridge, so we include that time. But cold slows the yeast down and gives you more room to plan. The 92 °C are our own choice.
+    - id: uebergart
+      text: >-
+        The pieces are overproved and collapse when you glaze them. The buns are flat and coarse. In addition, 3 hours and 20 min have passed since mixing.
+      lehre: >-
+        Ready pieces cannot wait. The poke test tells you when they belong in the oven [Q27].
+    - id: ersatz
+      text: >-
+        Brunch starts with fresh bread, butter and jam. The sweet buns are missing.
+      lehre: >-
+        The decision was right. By the time of baking, the dough with egg would have been warm for over 3 hours. At 7.30 the fridge would have saved it.
+    - id: zu-lange
+      text: >-
+        Only at 10.15 do dense, sour buns come out of the oven. The dough with raw egg was warm for more than three and a half hours.
+      lehre: >-
+        None of our sources documents how long dough with egg may rise in the warm. This is why we stay under 3 hours, based on [Q10]. Kneading again does not reset the time.
+    - id: flach-gebacken
+      text: >-
+        At 8.45 you bake the pieces. They taste good but are flat and uneven.
+      lehre: >-
+        Next to the oven the butter softens and the yeast gets too fast. Chilling saved the pieces, but not their shape.
+    - id: zusammengefallen
+      text: >-
+        At 8.45 the pieces have run together into a flat, greasy mass. Once baked, they are dense and heavy.
+      lehre: >-
+        More heat does not solve a problem of time. Overproved dough loses its gas. Slow it down early, in the cold.
+- id: croissants-noch-straff
+  titel: >-
+    Tight croissants in the morning
+  szenen:
+    - id: start
+      text: >-
+        Saturday, a hotel in Davos. The croissants have been in the proving cabinet at 26 °C since 4.30. Breakfast is from 7.30. At 6.00 the pieces are still tight and do not wobble. What do you do?
+      wahl:
+        - text: >-
+            Carry on proving at 26 °C and time the oven to match
+        - text: >-
+            Set the proving cabinet to 35 °C to speed things up
+        - text: >-
+            Bake now, so that everything is sure to be ready on time
+    - id: warten
+      text: >-
+        At 6.50 the pieces wobble, and the layers are visible at the edge. The oven is hot. Your colleague wants to put on plenty of egg, on the edges too. What do you say?
+      wahl:
+        - text: >-
+            Brush only the surface thinly and bake at once
+        - text: >-
+            Agreed, more egg gives more shine
+    - id: heiss
+      text: >-
+        At 6.30 the baking paper has an oily shine. What do you do?
+      wahl:
+        - text: >-
+            Chill them, bake them through and offer them as simple yeast buns
+        - text: >-
+            Carry on proving, the pieces are not big enough yet
+    - id: frueh
+      text: >-
+        The oven is hot. The pieces are still tight. How do you go on?
+      wahl:
+        - text: >-
+            Bake one piece as a test and carry on proving the others
+        - text: >-
+            Load all the trays at once
+    - id: gut
+      text: >-
+        At 7.05 the croissants come out of the oven golden brown. You open it just a crack first, because of the steam. They are still slightly warm at breakfast.
+      lehre: >-
+        The proof took 2 hours and 20 min. This is within the range of 2 to 3 hours given by one trade source [Q7]. What you saw decided, not the clock.
+    - id: verklebt
+      text: >-
+        The croissants are very shiny. The layers stick together at the edges, and the pieces are flatter than usual.
+      lehre: >-
+        The proof and the timing were right. But egg on the cut edges glues the layers together [Q19].
+    - id: umgeplant
+      text: >-
+        You offer soft yeast buns and tell the service team that there are no croissants today. The guests take it well.
+      lehre: >-
+        Melted butter no longer forms layers. With butter, set the proving cabinet to 26 to 27 °C [Q7]. Heat does not replace time.
+    - id: oelig
+      text: >-
+        The croissants are lying in fat and have no flakes. Breakfast starts without them.
+      lehre: >-
+        Depending on the source, butter melts between 32 and 38 °C [Q2, Q7]. This is why the proof must never get that warm.
+    - id: probe
+      text: >-
+        The test piece is sticky inside. The others carry on proving and are ready at 7.10. They are served only shortly after breakfast has started.
+      lehre: >-
+        One test shows more than any guess. Shaking the tray would have told you the same, without waste.
+    - id: klebrig
+      text: >-
+        Outside the croissants are brown, inside dense and sticky. You cannot serve them.
+      lehre: >-
+        According to Jimmy Griffin, too little proving is the most common fault [Q7]. You cannot make up for it in the oven.
+- id: plunder-am-markt
+  titel: >-
+    Danish pastries at the weekly market
+  szenen:
+    - id: start
+      text: >-
+        Saturday, 8.30, a bakery in Chur. 48 Danish pastries with crème pâtissière are baked; the dough under the custard is done, and the custard reached over 70 °C in the core. They cooled quickly and are now in the fridge. Your market stall is open from 9.00 to 12.30 and has no refrigeration. Your food safety plan allows 3 hours at most without chilling (assumed example). How do you plan?
+      wahl:
+        - text: >-
+            Deliver in small amounts, the rest stays chilled at the bakery
+        - text: >-
+            Take all the pastries to the stall at 9.00
+    - id: klein
+      text: >-
+        At 12.30 there are still 10 pastries left at the bakery. They were chilled the whole time. What do you do with them?
+      wahl:
+        - text: >-
+            Sell them chilled in the shop today and throw away the rest in the evening
+        - text: >-
+            Keep them chilled and warm them briefly in the oven tomorrow
+    - id: alle
+      text: >-
+        At 12.30 there are still 14 pastries at the stall. They have been unchilled since 9.00. They look good. What do you do?
+      wahl:
+        - text: >-
+            Throw them away and note the number for the next plan
+        - text: >-
+            Put them in the fridge and serve them as dessert in the evening
+    - id: gut
+      text: >-
+        By the evening eight pastries are sold, and you throw two away. The figures are on the record sheet. Next week you will bake a few less.
+      lehre: >-
+        Danish pastries with custard are a same-day product [Q10]. The Canton of Graubünden requires custard fillings to be stored chilled or supplied only for a limited time [Q17].
+    - id: vortag
+      text: >-
+        On Sunday the reheated pastries go to guests. The custard is from the day before. You have broken the rule for same-day products.
+      lehre: >-
+        Reheating does not turn a same-day product into a fresh pastry. Danish pastries with custard are used on the day they are made [Q10].
+    - id: entsorgt
+      text: >-
+        You lose 14 pieces, but no guest gets custard that was unchilled for too long. For the next market you plan smaller deliveries.
+      lehre: >-
+        Three and a half hours are more than your plan allows. The decision was right. It is better to keep the stock chilled and deliver more as needed.
+    - id: abend
+      text: >-
+        In the evening the pastries are served. Nobody can see that they were unchilled for so long.
+      lehre: >-
+        Chilling does not undo the time in the warm. The Canton of Graubünden requires chilled storage or supply only for a limited time [Q17]. The limit in the food safety plan applies.

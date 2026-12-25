@@ -1,0 +1,225 @@
+- id: karte-gluten-entsteht
+  vorderseite: >-
+    How does gluten form?
+  rueckseite: >-
+    Flour gets wet and is moved. The proteins gliadin and glutenin then join to form a stretchy network [Q2].
+- id: karte-kleber-bremsen
+  vorderseite: >-
+    How do you hold gluten back?
+  rueckseite: >-
+    With fat to the flour first, little water, short mixing and sugar [Q2, Q20, Q31].
+- id: karte-kleber-ruhe
+  vorderseite: >-
+    What happens during the resting time?
+  rueckseite: >-
+    The gluten relaxes, and the butter turns firm again [Q22].
+- id: karte-butter-umhuellt
+  vorderseite: >-
+    Why does butter make a bake tender?
+  rueckseite: >-
+    It coats starch and protein [Q20]. So less gluten forms.
+- id: karte-ei-im-teig
+  vorderseite: >-
+    What does egg do in dough?
+  rueckseite: >-
+    It binds, colours and gives structure, because its protein sets during baking [Q2].
+- id: karte-salz-im-teig
+  vorderseite: >-
+    What does salt do besides seasoning?
+  rueckseite: >-
+    It strengthens gluten and slows yeast down [Q2].
+- id: karte-typenzahl
+  vorderseite: >-
+    What does the type number of a flour tell you?
+  rueckseite: >-
+    It gives the mineral content [Q27]. It says nothing about gluten.
+- id: karte-rohes-mehl
+  vorderseite: >-
+    Why do you never taste raw dough, even without egg?
+  rueckseite: >-
+    Raw flour is not free of germs. It can contain harmful E. coli bacteria [Q26].
+- id: karte-sandmethode
+  vorderseite: >-
+    In the rubbing-in method, what comes together before any liquid goes in?
+  rueckseite: >-
+    Flour and cold butter, rubbed until crumbly like coarse sand.
+- id: karte-creme-methode
+  vorderseite: >-
+    Why does the flour go in last in the creaming method?
+  rueckseite: >-
+    This way little water meets the flour. Little gluten forms [Q31].
+- id: karte-butterstuecke-groesse
+  vorderseite: >-
+    Butter rubbed in finely or left in large pieces: what is the base like?
+  rueckseite: >-
+    Rubbed in finely, it turns short and sandy; left in large pieces, rather flaky [Q20].
+- id: karte-gerieben-verhaeltnis
+  vorderseite: >-
+    What is the ratio of rubbed-in pastry?
+  rueckseite: >-
+    4 to 2 to 1: flour, butter, water [Q19].
+- id: karte-gerieben-nie-kneten
+  vorderseite: >-
+    How do you recognise good rubbed-in pastry?
+  rueckseite: >-
+    It holds together, is still slightly rough and shows small flecks of butter.
+- id: karte-gerieben-ruhe-im-blech
+  vorderseite: >-
+    Where does rubbed-in pastry rest?
+  rueckseite: >-
+    In the tin, freshly rolled out and lined. A cold sheet would break when you line the tin.
+- id: karte-zuckerteig-begriff
+  vorderseite: >-
+    What does this app mean by sweet almond pastry (Zuckerteig)?
+  rueckseite: >-
+    A sweet shortcrust pastry with a higher share of sugar, often with almonds. This is our own use of the word.
+- id: karte-muerbeteig-schmiert
+  vorderseite: >-
+    Sweet shortcrust pastry sticks and smears. What do you do?
+  rueckseite: >-
+    Chill it, because the butter is too warm. Do not work in extra flour.
+- id: karte-zuckerteig-flicken
+  vorderseite: >-
+    Sweet almond pastry breaks while you line the tin. What do you do?
+  rueckseite: >-
+    Patch it: press a piece of dough into the gap and smooth it over.
+- id: karte-auslegen-sinken
+  vorderseite: >-
+    How does the dough get into the corner of the tin?
+  rueckseite: >-
+    Let it sink in loosely and press it on with a piece of leftover dough. Never pull it, or it springs back in the oven.
+- id: karte-auswallen
+  vorderseite: >-
+    What does “auswallen” mean?
+  rueckseite: >-
+    It is the Swiss word for rolling out. The rolling pin is also called Wallholz.
+- id: karte-blind-gewicht
+  vorderseite: >-
+    What are the weights for in blind baking?
+  rueckseite: >-
+    They keep the base flat and support the sides [Q22].
+- id: karte-blind-gewicht-heiss
+  vorderseite: >-
+    Where do the hot baking weights go?
+  rueckseite: >-
+    Into a metal bowl, with dry gloves, never into plastic. Let them cool completely there.
+- id: karte-boden-schuetzen
+  vorderseite: >-
+    How do you stop a pastry case going soggy?
+  rueckseite: >-
+    With a thin layer of egg white that is baked again [Q19], or with cocoa butter [Q7].
+- id: karte-blaetterteig-dampf
+  vorderseite: >-
+    What lifts puff pastry?
+  rueckseite: >-
+    Steam. The fat layers hold it back and separate the dough layers [Q21, Q29].
+- id: karte-tour-faktoren
+  vorderseite: >-
+    Which factor do you use for each turn?
+  rueckseite: >-
+    Single turn times 3, double turn times 4 [Q19, Q30].
+- id: karte-schichten-81
+  vorderseite: >-
+    How many fat layers do four single turns give?
+  rueckseite: >-
+    3 times 3 times 3 times 3 gives 81 (calculated).
+- id: karte-blaetterteig-arten
+  vorderseite: >-
+    Where is the butter in classic, inverted and rough puff pastry?
+  rueckseite: >-
+    Classic: inside. Inverted: outside. Rough puff: in pieces throughout the dough.
+- id: karte-gleich-fest
+  vorderseite: >-
+    When you enclose the butter, what matters more than the exact temperature?
+  rueckseite: >-
+    Butter and dough must be equally firm. Check both with your finger.
+- id: karte-butterplatte-klopfen
+  vorderseite: >-
+    Why do you beat the laminating butter?
+  rueckseite: >-
+    It becomes pliable without getting warm [Q29]. So it bends instead of breaking.
+- id: karte-touren-markieren
+  vorderseite: >-
+    How do you keep track of the number of turns?
+  rueckseite: >-
+    With finger dents at the edge: one for the first turn, two for the second.
+- id: karte-hefe-temperatur
+  vorderseite: >-
+    What is the highest temperature for liquid that goes to yeast?
+  rueckseite: >-
+    37 °C [Q19]. At 59 °C yeast is dead [Q2].
+- id: karte-fenstertest
+  vorderseite: >-
+    What does the windowpane test show?
+  rueckseite: >-
+    Whether the dough is kneaded enough. You can stretch it to a thin film without a tear [Q20].
+- id: karte-stockgare-stueckgare
+  vorderseite: >-
+    What is the difference between bulk fermentation and the final proof?
+  rueckseite: >-
+    Bulk fermentation: the whole dough rises. Final proof: the shaped pieces rise.
+- id: karte-hefe-reif
+  vorderseite: >-
+    When is a piece of yeast dough ready for the oven?
+  rueckseite: >-
+    When a light finger dent closes only slowly [Q27].
+- id: karte-strudel-kleber
+  vorderseite: >-
+    Why do you knead strudel dough hard?
+  rueckseite: >-
+    Only a strong, stretchy gluten network can be pulled paper-thin.
+- id: karte-strudel-broesel
+  vorderseite: >-
+    What are the breadcrumbs in a strudel for?
+  rueckseite: >-
+    They soak up the juice from the filling.
+- id: karte-croissant-konflikt
+  vorderseite: >-
+    What is the conflict in croissant dough?
+  rueckseite: >-
+    Yeast loves warmth, butter needs cold.
+- id: karte-croissant-gare
+  vorderseite: >-
+    At what temperature do you prove croissants made with butter?
+  rueckseite: >-
+    The guide value is 26 to 27 °C [Q7]. Any higher, and the butter gets too soft.
+- id: karte-croissant-wackeln
+  vorderseite: >-
+    How do you recognise croissants that are ready to bake?
+  rueckseite: >-
+    They wobble when you shake the tray, and you can see the layers at the edge.
+- id: karte-plunder-tagesprodukt
+  vorderseite: >-
+    How long may you offer Danish pastries with custard?
+  rueckseite: >-
+    Only on the day they are made [Q10].
+- id: karte-wasser-formel
+  vorderseite: >-
+    How do you calculate the water temperature?
+  rueckseite: >-
+    3 times the target temperature, minus room, minus flour, minus friction heat [Q22].
+- id: karte-baeckerprozent
+  vorderseite: >-
+    What do baker's percentages refer to?
+  rueckseite: >-
+    The flour. It is always 100% [Q20].
+- id: karte-mehl-aus-teiggewicht
+  vorderseite: >-
+    How do you get from the dough weight to the flour quantity?
+  rueckseite: >-
+    Dough weight divided by the sum of all percentages, times 100 [Q20].
+- id: karte-poolish
+  vorderseite: >-
+    What is a poolish?
+  rueckseite: >-
+    A runny pre-ferment with as much water as flour [Q20].
+- id: karte-biga
+  vorderseite: >-
+    How does a biga differ from a poolish?
+  rueckseite: >-
+    It contains less water, 50 to 60% [Q20]. So it is firm and crumbly.
+- id: karte-eine-aenderung
+  vorderseite: >-
+    Why do you change only one thing in a test batch?
+  rueckseite: >-
+    Otherwise you do not know what made the difference.

@@ -1,0 +1,1008 @@
+- id: teig-zu-viel-wasser
+  frage: >-
+    Far too much liquid has gone into the bowl with your sweet shortcrust pastry. You carry on mixing until everything is smooth. What will the base be like?
+  antworten:
+    - text: >-
+        Rather tough, because water and movement form gluten
+      begruendung: >-
+        Gluten only forms when flour gets wet and you move it [Q2]. More of both makes the base tougher.
+    - text: >-
+        Especially short, because water makes the flour soft
+      begruendung: >-
+        Water is what makes gluten possible [Q2]. Butter and sugar make pastry tender.
+    - text: >-
+        Unchanged, because all the water evaporates in the oven
+      begruendung: >-
+        The gluten already formed during mixing. It does not disappear again in the oven.
+- id: teig-mehr-zucker
+  frage: >-
+    You use clearly more sugar than usual for your tartlet cases and bake them as normal. What do you watch for?
+  antworten:
+    - text: >-
+        The cases darken faster and break more easily
+      begruendung: >-
+        Sugar helps browning and holds back gluten [Q2, Q20, Q31]. Check the colour earlier.
+    - text: >-
+        The cases stay paler and need more time in the oven
+      begruendung: >-
+        The other way round: sugar helps browning [Q20].
+    - text: >-
+        The cases turn elastic and shrink back a lot
+      begruendung: >-
+        That is what gluten does. Sugar holds it back [Q2, Q31].
+- id: teig-typenzahl
+  frage: >-
+    One flour sack says type 400, the other type 1100. What does the higher number tell you?
+  antworten:
+    - text: >-
+        The flour contains more minerals and is darker
+      begruendung: >-
+        The type number gives the mineral content [Q27]. More bran makes a darker flour.
+    - text: >-
+        The flour forms more gluten and suits yeast dough better
+      begruendung: >-
+        The type number says nothing about gluten. Read the protein content on the packet.
+    - text: >-
+        The flour is ground more finely and takes up less water
+      begruendung: >-
+        The number describes neither how fine the flour is nor how much water it takes up.
+- id: teig-warme-butter
+  frage: >-
+    The kitchen is hot and the butter softens while you rub it in. What happens in the rubbed-in pastry?
+  antworten:
+    - text: >-
+        It smears instead of lying in pieces between the flour
+      begruendung: >-
+        Cold pieces only melt in the oven and leave fine flakes behind. Chill everything, then carry on.
+    - text: >-
+        It forms gluten with the flour at once and makes the dough tough
+      begruendung: >-
+        Gluten comes from flour, water and movement [Q2], not from butter.
+    - text: >-
+        It spreads better, and the base turns out much flakier
+      begruendung: >-
+        Finely spread fat makes pastry short and sandy. Large pieces make it flaky [Q20].
+- id: kleber-teig-federt
+  frage: >-
+    You are rolling out sweet shortcrust pastry. It keeps shrinking back. What helps?
+  antworten:
+    - text: >-
+        Cover it, chill it and carry on rolling later
+      begruendung: >-
+        During the rest the gluten relaxes [Q22]. After that the dough gives way.
+    - text: >-
+        Press harder until it stays at the right size
+      begruendung: >-
+        More pressure tightens the dough further. In the oven it springs back.
+    - text: >-
+        Knead it hard once more so that it loosens up
+      begruendung: >-
+        Kneading builds even more gluten. The dough gets tougher.
+- id: kleber-butter-im-hefeteig
+  frage: >-
+    In shortcrust pastry the butter goes to the flour first, in yeast dough only after kneading. Why?
+  antworten:
+    - text: >-
+        Added early, it keeps gluten low; added late, it disturbs the finished network less
+      begruendung: >-
+        Fat coats the flour and keeps water away [Q20]. It shortens the gluten [Q2]. But for yeast dough you want strong gluten.
+    - text: >-
+        Added early, it protects the egg; added late, it protects the yeast from too much salt
+      begruendung: >-
+        Butter protects neither egg nor yeast. This is about gluten.
+    - text: >-
+        Added early, it gives flavour to the flour; added late, it only gives colour and shine
+      begruendung: >-
+        The timing decides the structure, not the flavour or colour.
+- id: kleber-dinkel
+  frage: >-
+    A person with coeliac disease asks for a tartlet. Your colleague suggests using spelt flour. What do you say?
+  antworten:
+    - text: >-
+        No, spelt contains gluten as well
+      begruendung: >-
+        Spelt is not a substitute for people with coeliac disease [Q25, Q27]. Always declare the allergen gluten.
+    - text: >-
+        Yes, spelt is a different grain from wheat
+      begruendung: >-
+        Both contain gluten [Q25, Q27]. For this person, spelt is dangerous.
+    - text: >-
+        Yes, if the dough is mixed only very briefly
+      begruendung: >-
+        Short mixing keeps the gluten network small. The proteins are still in the flour.
+- id: mischen-sandmethode-butter
+  frage: >-
+    You want to use the rubbing-in method, but only soft butter is ready. What do you do?
+  antworten:
+    - text: >-
+        Cut the butter into cubes, chill it and only then rub it in
+      begruendung: >-
+        Cold butter can be rubbed into crumbs. Soft butter smears into lumps.
+    - text: >-
+        Use the butter as it is and add more flour to balance it
+      begruendung: >-
+        More flour changes the recipe. The dough gets dry, and the butter stays soft.
+    - text: >-
+        Melt the butter so that it spreads evenly through the flour
+      begruendung: >-
+        Liquid butter cannot be rubbed into crumbs.
+- id: mischen-griesige-masse
+  frage: >-
+    In the creaming method you tip all the cold egg into the soft butter at once. The mixture turns grainy. What has happened?
+  antworten:
+    - text: >-
+        Butter and egg have split because the egg went in too fast and too cold
+      begruendung: >-
+        Butter and egg form an emulsion. Add the egg in small portions.
+    - text: >-
+        The egg has curdled because the sugar in the mixture has become too hot
+      begruendung: >-
+        Nothing gets hot in this mixture. Egg only curdles with heat.
+    - text: >-
+        Gluten has formed because the mixture was stirred for far too long
+      begruendung: >-
+        The flour is not in there yet. Without flour, no gluten forms.
+- id: mischen-alles-auf-einmal
+  frage: >-
+    Time is short. A colleague throws all the ingredients for the sweet almond pastry into the machine at once. What is the drawback?
+  antworten:
+    - text: >-
+        The dough gets more elastic and is harder to roll out
+      begruendung: >-
+        The flour meets the water from the egg straight away. This forms more gluten [Q31].
+    - text: >-
+        The dough gets too short and falls to sand in the oven
+      begruendung: >-
+        Expect the opposite: more gluten, so the pastry is less short [Q31].
+    - text: >-
+        There is no drawback as long as all the quantities are right
+      begruendung: >-
+        The order counts too. It decides how much water the flour takes up.
+- id: gerieben-glatt
+  frage: >-
+    Your rubbed-in pastry is completely smooth and springs back like rubber. What has happened?
+  antworten:
+    - text: >-
+        It was kneaded and has too much gluten
+      begruendung: >-
+        Good rubbed-in pastry still looks slightly rough and shows small flecks of butter. It is never kneaded [Q19].
+    - text: >-
+        It is just right and can go into the tin
+      begruendung: >-
+        Smooth and elastic is right for yeast dough. This base will be tough.
+    - text: >-
+        It contains too much butter for the flour
+      begruendung: >-
+        Plenty of butter makes dough soft and short, not elastic.
+- id: gerieben-verhaeltnis
+  frage: >-
+    You have 600 g flour for rubbed-in pastry. The ratio is 4 to 2 to 1. How much butter and water do you need?
+  antworten:
+    - text: >-
+        300 g butter and 150 g water
+      begruendung: >-
+        600 divided by 4 gives 150 g for one part. Two parts butter are 300 g, one part water is 150 g [Q19].
+    - text: >-
+        300 g butter and 300 g water
+      begruendung: >-
+        Water is only one part. With twice as much, the dough gets sticky and tough.
+    - text: >-
+        150 g butter and 300 g water
+      begruendung: >-
+        Butter and water are the wrong way round. It is two parts butter and one part water.
+- id: gerieben-kalte-platte
+  frage: >-
+    You rolled out your rubbed-in pastry and chilled it flat. It breaks when you line the tin. What do you do differently next time?
+  antworten:
+    - text: >-
+        Line the tin with it freshly rolled and only then chill it
+      begruendung: >-
+        Fresh dough is flexible. It also relaxes in its final shape in the tin.
+    - text: >-
+        Add more water so that the sheet of dough becomes elastic
+      begruendung: >-
+        More water gives more gluten. The base turns tough.
+    - text: >-
+        Knead the cold sheet through and then roll it out again
+      begruendung: >-
+        Rubbed-in pastry is never kneaded [Q19].
+- id: muerbe-klebt
+  frage: >-
+    Your sweet shortcrust pastry sticks and smears as you roll it. What is the best next step?
+  antworten:
+    - text: >-
+        Put the dough back in the fridge
+      begruendung: >-
+        The butter is too warm. In the cold it turns firm again.
+    - text: >-
+        Work in flour until nothing sticks
+      begruendung: >-
+        This changes the ratio and builds gluten. The base turns dry and tough.
+    - text: >-
+        Roll faster before it gets warmer
+      begruendung: >-
+        Soft butter tears and keeps sticking. Friction makes it even warmer.
+- id: muerbe-oder-zuckerteig
+  frage: >-
+    You need a stable case that is easy to shape for a juicy tart. What do you choose in this app?
+  antworten:
+    - text: >-
+        Sweet shortcrust pastry, because it has less sugar and breaks less easily
+      begruendung: >-
+        More sugar makes the case more fragile. This is why sweet shortcrust pastry suits juicy fillings.
+    - text: >-
+        Sweet almond pastry, because the extra sugar makes the case more stable
+      begruendung: >-
+        Sweet almond pastry breaks more easily. It suits fine tartlets and biscuits.
+    - text: >-
+        Rubbed-in pastry with egg, because only egg can make a pastry case sweet
+      begruendung: >-
+        Egg binds and gives structure. It is sugar that makes pastry sweet.
+- id: muerbe-bricht-am-rand
+  frage: >-
+    Your sweet shortcrust pastry comes out of the fridge hard and cracks at the edge when you roll it. What do you do?
+  antworten:
+    - text: >-
+        Wait a little and knead it gently, just once
+      begruendung: >-
+        Cold butter breaks. For biscuit dough, Swissmilk gives 15 to 30 min and kneading once [Q19].
+    - text: >-
+        Brush cold water into the cracks and carry on rolling
+      begruendung: >-
+        Extra water makes these spots sticky and tough.
+    - text: >-
+        Throw the dough away, because cracked dough is spoiled
+      begruendung: >-
+        Cracks only show that the butter is too hard.
+- id: auslegen-gezogen
+  frage: >-
+    Your rolled-out dough is slightly too small. You pull it over the rim of the tin. What happens in the oven?
+  antworten:
+    - text: >-
+        It springs back, and the sides slide down
+      begruendung: >-
+        Stretched dough is under tension. Let it sink loosely into the tin.
+    - text: >-
+        It stays up, because the heat sets it at once
+      begruendung: >-
+        First the butter softens. The tight dough shrinks before it can set.
+    - text: >-
+        It rises more, because it is now thinner
+      begruendung: >-
+        Thin spots only brown faster. The sides still slide down.
+- id: ausrollen-drehen
+  frage: >-
+    Your sheet of dough is turning oval, and it is thicker in the middle than at the edge. What do you change?
+  antworten:
+    - text: >-
+        Roll from the centre outwards and often turn the dough by 90°
+      begruendung: >-
+        This spreads the pressure. Two sticks of the same thickness make it even more exact.
+    - text: >-
+        Roll only over the edge until it is as thick as the middle
+      begruendung: >-
+        The edge is already thinner. It would get thinner still and tear.
+    - text: >-
+        Put more dusting flour under the dough and roll in one direction
+      begruendung: >-
+        A lot of dusting flour dries the dough out. Rolled in one direction, it gets even longer.
+- id: auslegen-rand-schneiden
+  frage: >-
+    When do you trim the overhanging edge of sweet shortcrust pastry flush?
+  antworten:
+    - text: >-
+        After chilling, when the dough is firm
+      begruendung: >-
+        Firm dough cuts cleanly and keeps its shape.
+    - text: >-
+        Straight after lining, while it is soft
+      begruendung: >-
+        Soft dough pulls out of shape under the knife.
+    - text: >-
+        After baking, when the tin leaves the oven
+      begruendung: >-
+        The hot case is very fragile. You can also burn yourself.
+- id: blind-mitte-hell
+  frage: >-
+    You take out the paper and weights. The dough is set, but still pale and moist in the middle. The filling will not be baked. What now?
+  antworten:
+    - text: >-
+        Carry on baking without weights until the middle is golden yellow too
+      begruendung: >-
+        Under the weights the base stays moist. Without them it turns dry and crisp.
+    - text: >-
+        Fill it straight away, because the custard will cover the pale middle
+      begruendung: >-
+        The base stays doughy. Raw flour is also not free of germs [Q26].
+    - text: >-
+        Leave it to cool, because it finishes baking while it is cooling down
+      begruendung: >-
+        As it cools it gets firmer, but it is not baked through.
+- id: blind-lauwarmer-ofen
+  frage: >-
+    You put the lined tins into the oven before it is hot. What do you expect?
+  antworten:
+    - text: >-
+        The butter melts before the dough sets, and the sides slide down
+      begruendung: >-
+        Preheat in good time. The tin stays chilled until the oven is hot.
+    - text: >-
+        The case bakes more evenly, because it warms up slowly
+      begruendung: >-
+        Slow heat softens the butter. The sides lose their support.
+    - text: >-
+        The case gets darker, because it spends more time in the oven
+      begruendung: >-
+        The bigger problem is the shape. It is lost before the dough browns.
+- id: blind-heisses-gewicht
+  frage: >-
+    You lift the paper and ceramic beads out of the tins. Where do you put them?
+  antworten:
+    - text: >-
+        In a metal bowl, wearing dry gloves
+      begruendung: >-
+        The weights hold a lot of heat. They can cool safely there.
+    - text: >-
+        In the plastic box where they are kept
+      begruendung: >-
+        Plastic can melt. Only weights that are completely cold belong in the box.
+    - text: >-
+        In cold water, so they are ready again
+      begruendung: >-
+        It spits and gives off hot steam. Let them cool in the air.
+- id: blaetterteig-ohne-hefe
+  frage: >-
+    Why does puff pastry rise without yeast?
+  antworten:
+    - text: >-
+        Water turns to steam and pushes the layers apart
+      begruendung: >-
+        The water is in the dough and butter. The fat layers hold the steam back [Q21, Q29].
+    - text: >-
+        Butter swells up as it melts and lifts the dough
+      begruendung: >-
+        The butter melts and separates the layers. It is steam that creates the pressure [Q21].
+    - text: >-
+        Folding traps air, which then ferments in the oven
+      begruendung: >-
+        Only yeast can ferment. In puff pastry, steam lifts the layers [Q21].
+- id: blaetterteig-loecher
+  frage: >-
+    While you were rolling, the butter layer tore in many places. What will the pastry look like?
+  antworten:
+    - text: >-
+        It stays low, because the steam escapes through the holes
+      begruendung: >-
+        Only unbroken fat layers hold the steam back [Q29].
+    - text: >-
+        It rises higher, because the steam can move freely everywhere
+      begruendung: >-
+        The steam should lift the layers. If it escapes, there is no pressure [Q29].
+    - text: >-
+        It gets sweeter, because more butter blends with the dough
+      begruendung: >-
+        Butter brings no sugar with it. What changes is the height.
+- id: blaetterteig-zu-viele-touren
+  frage: >-
+    An apprentice wants to make twice as many turns so that the puff pastry rises higher. What do you answer?
+  antworten:
+    - text: >-
+        Too many turns do harm: the butter mixes with the dough.
+      begruendung: >-
+        If the fat layers are too thin, nothing keeps the layers apart. The pastry rises less well [Q21].
+    - text: >-
+        A good idea: with every extra turn the pastry rises higher.
+      begruendung: >-
+        This does not go on without limit. The good range lies in the middle.
+    - text: >-
+        It makes no difference: the number of turns only changes the colour.
+      begruendung: >-
+        The turns decide the number and thickness of the layers, and so the height too.
+- id: blaetterteig-schichten-rechnen
+  frage: >-
+    You make three single turns and one double turn. How many fat layers does that give on paper?
+  antworten:
+    - text: >-
+        108
+      begruendung: >-
+        3 times 3 times 3 times 4 gives 108. A single turn has factor 3, a double turn factor 4 [Q19, Q30].
+    - text: >-
+        13
+      begruendung: >-
+        Here the factors were added up. But the layers multiply with every turn.
+    - text: >-
+        81
+      begruendung: >-
+        That would be four single turns. The double turn has factor 4.
+- id: tourieren-butter-bricht
+  frage: >-
+    You roll out the dough with the butter enclosed. Under the surface you see yellow patches with gaps. What was wrong?
+  antworten:
+    - text: >-
+        The butter was too cold or not worked enough
+      begruendung: >-
+        Hard butter breaks or tears the dough [Q21, Q29]. Beat it until pliable before you enclose it.
+    - text: >-
+        The butter was too warm and softened the dough
+      begruendung: >-
+        Butter that is too warm smears and leaks out. Here it has broken.
+    - text: >-
+        The dough had too much water and dissolved the butter
+      begruendung: >-
+        Butter does not dissolve in water. The gaps show broken butter.
+- id: tourieren-butter-tritt-aus
+  frage: >-
+    As you roll, butter is squeezed out at the side of the dough. What do you do?
+  antworten:
+    - text: >-
+        Stop, dust the spot thinly with flour and chill the dough
+      begruendung: >-
+        The butter is too soft [Q21, Q29]. Only carry on rolling when both are equally firm.
+    - text: >-
+        Carry on rolling so that the butter spreads out evenly
+      begruendung: >-
+        This tears even more layers, and the pastry rises less well.
+    - text: >-
+        Scrape off the butter and knead the dough well once more
+      begruendung: >-
+        Kneading destroys all the layers you have already made.
+- id: tourieren-lage-nennen
+  frage: >-
+    The recipe only says “French puff pastry”. What do you find out before you start?
+  antworten:
+    - text: >-
+        Whether the butter is inside or outside
+      begruendung: >-
+        The name is not used in the same way everywhere. Only the position of the butter tells you how to enclose it.
+    - text: >-
+        Whether the flour really comes from France
+      begruendung: >-
+        Where the flour comes from says nothing about how to enclose the butter.
+    - text: >-
+        Whether yeast has to go into the dough
+      begruendung: >-
+        Puff pastry contains no yeast. What is unclear is the position of the butter.
+- id: tourieren-drehen
+  frage: >-
+    Why do you rotate the dough by 90° before each new turn?
+  antworten:
+    - text: >-
+        So that it is stretched in both directions and distorts less
+      begruendung: >-
+        If you always roll the same way, the pastry easily gets crooked. Rotate after every turn [Q21].
+    - text: >-
+        So that the butter moves from the underside to the top side
+      begruendung: >-
+        When you rotate it on the table, the top stays on top. Only the rolling direction changes.
+    - text: >-
+        So that the number of layers doubles each time you rotate it
+      begruendung: >-
+        Layers come from folding, not from rotating.
+- id: hefe-heisse-milch
+  frage: >-
+    You pour milk at 60 °C directly onto the yeast. What do you expect?
+  antworten:
+    - text: >-
+        The dough hardly rises, because the yeast has been killed
+      begruendung: >-
+        At 59 °C yeast is dead [Q2]. Liquid should be no hotter than 37 °C [Q19].
+    - text: >-
+        The dough rises especially fast, because yeast loves heat
+      begruendung: >-
+        Yeast likes it lukewarm. Too much heat kills it [Q2].
+    - text: >-
+        The dough rises as normal, because the flour cools the milk
+      begruendung: >-
+        The yeast has already been in contact with the hot milk. The cooling comes too late.
+- id: hefe-fingerprobe
+  frage: >-
+    You press lightly into a shaped bun. The dent closes only slowly. What does that mean?
+  antworten:
+    - text: >-
+        It is ready and belongs in the hot oven
+      begruendung: >-
+        This is the sign of enough proving [Q27]. Ready pieces cannot wait.
+    - text: >-
+        It is still too young and needs far more time
+      begruendung: >-
+        Dough that is too young is still tight and springs back quickly.
+    - text: >-
+        It is spoiled and has to be thrown away
+      begruendung: >-
+        The test shows how far the dough has proved, not whether it is spoiled.
+- id: hefe-fenstertest
+  frage: >-
+    In the windowpane test the yeast dough tears at once. It is cool and still rough. What do you do?
+  antworten:
+    - text: >-
+        Carry on kneading and test again after a short time
+      begruendung: >-
+        The gluten network is not finished yet. It is kneaded enough when you get a thin film without a tear [Q20].
+    - text: >-
+        Shape the dough, because the tear closes in the oven
+      begruendung: >-
+        A weak network does not hold the gas. The bake stays dense.
+    - text: >-
+        Knead in more yeast so that the dough gets stretchier
+      begruendung: >-
+        Yeast makes gas. It is gluten that makes dough stretchy.
+- id: hefe-langsam-suess
+  frage: >-
+    Your very sweet yeast dough rises much more slowly than bread dough. What is the likely reason?
+  antworten:
+    - text: >-
+        The sugar draws water out of the yeast and slows it down
+      begruendung: >-
+        From only about 5% sugar in the dough, the yeast is slowed down [Q20]. Give it time.
+    - text: >-
+        The sugar feeds the gluten, which then becomes too strong
+      begruendung: >-
+        Gluten is a protein network and needs no food. Sugar even holds it back [Q2].
+    - text: >-
+        The sugar makes the dough far too warm for the yeast
+      begruendung: >-
+        Sugar does not warm the dough.
+- id: strudel-reisst
+  frage: >-
+    Your freshly kneaded strudel dough springs back and tears when you stretch it. What is missing?
+  antworten:
+    - text: >-
+        The resting time, covered with a bowl
+      begruendung: >-
+        During the rest the gluten relaxes. Swissmilk gives 30 min [Q19].
+    - text: >-
+        Cold butter, rubbed into the dough in pieces
+      begruendung: >-
+        Pieces of butter disturb the network. Strudel dough should be stretchy.
+    - text: >-
+        Some of the flour, to make the dough firmer
+      begruendung: >-
+        Firmer dough is even harder to stretch.
+- id: strudel-handruecken
+  frage: >-
+    Why do you stretch strudel dough with the backs of your hands?
+  antworten:
+    - text: >-
+        They spread the pull, while fingertips poke holes
+      begruendung: >-
+        Stretch from the centre outwards and take off your jewellery first.
+    - text: >-
+        They are warmer, so the dough cooks through faster
+      begruendung: >-
+        The dough only cooks in the oven. This is about the shape of the hand.
+    - text: >-
+        They are cleaner, so there is no need to wash your hands
+      begruendung: >-
+        You always wash your hands, including the backs.
+- id: strudel-fuellung-fehlt
+  frage: >-
+    The strudel dough is stretched paper-thin, but the filling is still cooking. What is the problem?
+  antworten:
+    - text: >-
+        The dough dries out and breaks before you can fill it
+      begruendung: >-
+        Thin dough dries fast. Get the filling and oven ready before you stretch the dough.
+    - text: >-
+        The dough rises while it waits and gets thick again
+      begruendung: >-
+        Strudel dough contains no yeast. It does not rise.
+    - text: >-
+        There is none, because hot filling keeps the dough supple
+      begruendung: >-
+        Warm filling makes the thin dough soggy. It has to cool completely first.
+- id: croissant-gare-zu-warm
+  frage: >-
+    To save time, you prove croissants made with butter at 36 °C. What do you soon see on the tray?
+  antworten:
+    - text: >-
+        An oily film, because butter runs out and the layers go
+      begruendung: >-
+        Depending on the source, butter melts between 32 and 38 °C [Q2, Q7]. Stay at 26 to 27 °C [Q7].
+    - text: >-
+        Fine, tall pieces, because the yeast works quickly at 36 °C
+      begruendung: >-
+        The yeast works fast, but the butter cannot take it.
+    - text: >-
+        Small, hard pieces, because the yeast dies at once at 36 °C
+      begruendung: >-
+        Yeast only dies at a clearly higher temperature; it is dead at 59 °C [Q2].
+- id: croissant-innen-klebrig
+  frage: >-
+    The croissants are golden brown outside, but dense and sticky inside. The butter has not run out. What do you check first?
+  antworten:
+    - text: >-
+        Whether they were proved for long enough
+      begruendung: >-
+        According to Jimmy Griffin, too little proving is the most common fault [Q7]. Ready pieces wobble when you shake the tray.
+    - text: >-
+        Whether the proof was warm enough, at least 35 °C
+      begruendung: >-
+        At 35 °C butter melts [Q2, Q7]. Extend the time, not the heat.
+    - text: >-
+        Whether there was enough egg on the cut edges
+      begruendung: >-
+        Egg does not belong on the edges [Q19]. It glues the layers together.
+- id: croissant-ei-kante
+  frage: >-
+    A colleague brushes plenty of egg over the cut edges of the croissants. What is the result?
+  antworten:
+    - text: >-
+        The layers stick together and open less well
+      begruendung: >-
+        Brush only the surface, and thinly [Q19].
+    - text: >-
+        The layers get softer and rise much higher
+      begruendung: >-
+        When the egg sets, it holds the edges tight.
+    - text: >-
+        The butter stays in the dough and does not leak
+      begruendung: >-
+        The right temperature does that, not the egg.
+- id: croissant-flach-kuehlen
+  frage: >-
+    You put 4,000 g croissant dough in the fridge overnight as one thick ball. What do you find in the morning?
+  antworten:
+    - text: >-
+        The middle stayed warm for a long time and kept fermenting
+      begruendung: >-
+        Press the dough flat before you chill it. Then it gets cold quickly and evenly.
+    - text: >-
+        The middle is frozen, because the cold collects in that spot
+      begruendung: >-
+        Cold moves in from the outside. The middle is the last part to get cold.
+    - text: >-
+        All the dough is equally cold, because it stood for so long
+      begruendung: >-
+        In the first few hours the middle was warm. The yeast was working there.
+- id: berechnen-wasser-sommer
+  frage: >-
+    The target dough temperature is 24 °C. Room 26 °C, flour 23 °C, friction heat 11 °C. How warm does the water have to be?
+  antworten:
+    - text: >-
+        12 °C
+      begruendung: >-
+        3 times 24 gives 72. Subtract 26, 23 and 11: 12 °C (calculated from [Q22]).
+    - text: >-
+        23 °C
+      begruendung: >-
+        The friction heat is missing here. The machine would make the dough too warm.
+    - text: >-
+        24 °C
+      begruendung: >-
+        The water has to balance out room, flour and friction heat. The same temperature as the target is not enough.
+- id: berechnen-knetwaerme
+  frage: >-
+    After kneading, your dough is 26 °C. Room 22 °C, flour 20 °C, water 18 °C. How big is the friction heat of your machine?
+  antworten:
+    - text: >-
+        18 °C
+      begruendung: >-
+        3 times 26 gives 78. Subtract 22, 20 and 18: 18 °C. Note the figure with the machine and dough quantity.
+    - text: >-
+        6 °C
+      begruendung: >-
+        26 minus 20 compares the dough only with the flour. You need all three temperatures.
+    - text: >-
+        8 °C
+      begruendung: >-
+        26 minus 18 compares the dough only with the water. Room and flour are missing.
+- id: berechnen-mehl-aus-teig
+  frage: >-
+    You need 2,625 g rubbed-in pastry with 100% flour, 50% butter and 25% water. How much flour do you weigh out?
+  antworten:
+    - text: >-
+        1,500 g
+      begruendung: >-
+        The sum is 175%. 2,625 divided by 175 times 100 gives 1,500 g [Q20].
+    - text: >-
+        2,625 g
+      begruendung: >-
+        That is the weight of the whole dough. It includes the butter and water.
+    - text: >-
+        1,313 g
+      begruendung: >-
+        This is simply half. But flour makes up 100 of 175 parts.
+- id: berechnen-salz-prozent
+  frage: >-
+    The recipe says 500 g flour, 250 g water and 10 g salt. How much salt is that in baker's percentages?
+  antworten:
+    - text: >-
+        2%
+      begruendung: >-
+        10 divided by 500 times 100 gives 2%. The reference is always the flour [Q20].
+    - text: >-
+        1.3%
+      begruendung: >-
+        This was divided by the whole dough of 760 g. Baker's percentages only use the flour.
+    - text: >-
+        4%
+      begruendung: >-
+        This was divided by the water. The reference is the flour.
+- id: rezeptur-poolish-abziehen
+  frage: >-
+    Your recipe has 1,000 g flour and 600 g water. One fifth of the flour goes into the poolish. How much flour and water are left for the main dough?
+  antworten:
+    - text: >-
+        800 g flour and 400 g water
+      begruendung: >-
+        The poolish takes 200 g flour and the same weight of water [Q20]. You subtract both, and also the yeast in the poolish.
+    - text: >-
+        1,000 g flour and 600 g water
+      begruendung: >-
+        The flour and water of the poolish would then come on top. The recipe would be changed.
+    - text: >-
+        800 g flour and 480 g water
+      begruendung: >-
+        Here one fifth was taken off the water too. But poolish needs as much water as flour [Q20].
+- id: rezeptur-ausserhalb
+  frage: >-
+    In a recipe for sweet shortcrust pastry, the butter lies above the ranges of our collection. What do you do?
+  antworten:
+    - text: >-
+        Find the reason, estimate the effect and bake a small test batch
+      begruendung: >-
+        Outside the range does not mean wrong. But you must know why.
+    - text: >-
+        Set the butter to the average and bake the whole quantity at once
+      begruendung: >-
+        Perhaps the butter is intended. The test batch is missing too.
+    - text: >-
+        Reject the recipe, because no dough works outside the range
+      begruendung: >-
+        The ranges show what other recipes use. They are not the limit of what is possible.
+- id: rezeptur-vorteig-hefe
+  frage: >-
+    Your poolish should mature overnight instead of only a few hours. The temperature stays the same. What do you change?
+  antworten:
+    - text: >-
+        I use clearly less yeast
+      begruendung: >-
+        Less yeast takes longer. At 26 to 29 °C, BAKERpedia gives 12 to 15 hours with 0.25% fresh yeast [Q20].
+    - text: >-
+        I use clearly more yeast
+      begruendung: >-
+        More yeast shortens the maturing time: with 3% it takes 1 to 2 hours [Q20].
+    - text: >-
+        I use clearly more salt
+      begruendung: >-
+        Salt does slow yeast down [Q2]. But you control the maturing time with the amount of yeast.
+- id: teig-roh-probieren
+  frage: >-
+    An apprentice wants to nibble some shortcrust pastry made without egg. “Without egg it is no problem,” the apprentice says. What do you answer?
+  antworten:
+    - text: >-
+        Leave it, because raw flour can contain germs too
+      begruendung: >-
+        Samples from Swiss shops showed signs of harmful E. coli bacteria [Q26]. Only taste what has been baked.
+    - text: >-
+        That is fine, because only raw egg in dough is risky
+      begruendung: >-
+        Flour is not free of germs either [Q26].
+    - text: >-
+        That is fine if the dough was well chilled beforehand
+      begruendung: >-
+        Cold does not reliably kill germs in flour. Only food that is baked through is safe.
+- id: waehe-garprobe
+  frage: >-
+    You are baking a Wähe with an egg custard topping. The edge is a nice golden brown. What do you check before you take it out?
+  antworten:
+    - text: >-
+        Whether the topping is set and the base is browned underneath
+      begruendung: >-
+        A topping with egg needs at least 70 °C in the core [Q10]. Lift the base slightly with dry gloves.
+    - text: >-
+        Whether exactly 35 min have passed, because then it is surely done
+      begruendung: >-
+        The time applies to one particular recipe and tin. Decide by the base and topping.
+    - text: >-
+        Whether the edge gets darker still, because the base will follow
+      begruendung: >-
+        The edge browns faster than the moist base. It says nothing about the middle.
+- id: muerbe-prozente-lesen
+  frage: >-
+    For 500 g flour, dough A has 150 g sugar and dough B has 250 g. Both contain the same amount of butter and egg. Which statement is right?
+  antworten:
+    - text: >-
+        B is sweeter, browns faster and breaks more easily
+      begruendung: >-
+        Sugar helps browning and holds back gluten [Q2, Q20].
+    - text: >-
+        B is more stable and suits juicy fillings better
+      begruendung: >-
+        More sugar makes the case more fragile.
+    - text: >-
+        B browns more slowly, because sugar holds moisture
+      begruendung: >-
+        It does hold moisture, but it also helps browning [Q20, Q31].
+- id: blind-teilweise
+  frage: >-
+    A liquid filling is going to bake in the pastry case. How far do you bake the case first?
+  antworten:
+    - text: >-
+        Until it is set and no longer looks wet, but is still pale
+      begruendung: >-
+        It then finishes baking with the filling, without burning [Q22].
+    - text: >-
+        Until it is dark brown all over, so that it stays quite dry
+      begruendung: >-
+        It goes back into the oven and would burn.
+    - text: >-
+        Not at all, because the filling presses the base flat by itself
+      begruendung: >-
+        Under the moist filling the base easily stays doughy.
+- id: ausrollen-gerieben-suess
+  frage: >-
+    In the fridge there is some hard sweet almond pastry and a tin lined with rubbed-in pastry. Which one do you knead before baking?
+  antworten:
+    - text: >-
+        Only the sweet almond pastry, and only once
+      begruendung: >-
+        Gentle kneading makes hard sweet pastry easy to roll. You never knead rubbed-in pastry [Q19].
+    - text: >-
+        Both, so that the butter is spread evenly
+      begruendung: >-
+        In rubbed-in pastry you would destroy the pieces of butter and build gluten.
+    - text: >-
+        Only the rubbed-in pastry, as it has no egg
+      begruendung: >-
+        The egg does not matter. Rubbed-in pastry is never kneaded [Q19].
+- id: blitz-einsatz
+  frage: >-
+    You need flat tart bases in a short time, and tall vol-au-vents tomorrow. What is rough puff pastry good for?
+  antworten:
+    - text: >-
+        For the bases, because it is quick to make and rises less
+      begruendung: >-
+        The butter lies in pieces, and the layers are uneven [Q20].
+    - text: >-
+        For the vol-au-vents, because large pieces of butter lift it higher
+      begruendung: >-
+        It rises less than dough with a continuous butter layer [Q20].
+    - text: >-
+        For neither of them, because it does not rise without yeast
+      begruendung: >-
+        Rough puff pastry rises with steam too.
+- id: tourieren-doppelte-tour
+  frage: >-
+    You fold both ends of the dough strip to the centre and then close it like a book. What have you made?
+  antworten:
+    - text: >-
+        One double turn, which gives 4 layers
+      begruendung: >-
+        The double turn has factor 4 [Q19, Q30].
+    - text: >-
+        One single turn, which gives 3 layers
+      begruendung: >-
+        For that, you fold one third to the centre and the other on top.
+    - text: >-
+        Two single turns, which give 9 layers
+      begruendung: >-
+        Two single turns give factor 9. You would have to roll out in between.
+- id: hefe-umrechnen
+  frage: >-
+    The recipe says 30 g fresh yeast. You only have instant yeast. About how much do you use?
+  antworten:
+    - text: >-
+        10 g
+      begruendung: >-
+        1,000 g fresh yeast equals about 333 g instant yeast [Q2]. 30 times 0.333 gives about 10 g.
+    - text: >-
+        30 g
+      begruendung: >-
+        Instant yeast is much stronger. The dough would rise too fast.
+    - text: >-
+        90 g
+      begruendung: >-
+        This was multiplied by 3 instead of divided by 3.
+- id: hefe-zu-lange-warm
+  frage: >-
+    Your yeast dough with egg has been warm for only one hour and is already twice the size. The oven will be in use for a long time yet. What is the cautious solution?
+  antworten:
+    - text: >-
+        Press the dough flat, cover it and put it in the fridge
+      begruendung: >-
+        Cold slows down yeast and germs. We plan for all warm phases together to stay under 3 hours, based on [Q10]. The time for shaping and the final proof is added to this afterwards.
+    - text: >-
+        Leave the dough in the warm and knead it hard before baking
+      begruendung: >-
+        While it waits, the dough overproves. Kneading does not reset the time in the warm.
+    - text: >-
+        Knead in more salt and place the dough next to the oven
+      begruendung: >-
+        It gets even warmer there. Salt does not make it safe.
+- id: strudel-loch
+  frage: >-
+    While you are stretching the strudel dough, a small hole appears at the edge. What do you do?
+  antworten:
+    - text: >-
+        Stretch in another place and roll the hole up on the inside
+      begruendung: >-
+        Among the many layers nobody sees it.
+    - text: >-
+        Knead the dough together and stretch it out again at once
+      begruendung: >-
+        The gluten is tight straight after kneading. The dough would spring back and tear.
+    - text: >-
+        Fill the hole with plenty of flour and keep on pulling there
+      begruendung: >-
+        Flour does not close a hole. The pull tears it further.
+- id: croissant-touren-pause
+  frage: >-
+    Between two turns you leave the croissant dough in the warm kitchen for an hour. What is the danger?
+  antworten:
+    - text: >-
+        The yeast is already working, and the butter softens
+      begruendung: >-
+        Both harm the layers [Q7]. Chill the dough between the turns.
+    - text: >-
+        The gluten disappears, and the dough turns to liquid
+      begruendung: >-
+        Gluten does not break down in one hour. The problem is the yeast and butter.
+    - text: >-
+        None, because the next rolling spreads it all out again
+      begruendung: >-
+        Destroyed layers do not come back.
+- id: croissant-plunder-vortag
+  frage: >-
+    Four Danish pastries with crème pâtissière are left from yesterday; they were kept chilled. What do you do?
+  antworten:
+    - text: >-
+        Throw them away, because they are a same-day product
+      begruendung: >-
+        Danish pastries with custard are used on the day they are made [Q10].
+    - text: >-
+        Warm them briefly in the oven and serve them for breakfast
+      begruendung: >-
+        Reheating does not turn a same-day product into a fresh one.
+    - text: >-
+        Take off the raspberries and offer the pastries once more
+      begruendung: >-
+        The main risk is the custard. It stays in the pastry.
+- id: berechnen-mit-vorteig
+  frage: >-
+    Target 24 °C, room 22 °C, flour 20 °C, pre-ferment 21 °C, friction heat 11 °C. How warm does the water have to be?
+  antworten:
+    - text: >-
+        22 °C
+      begruendung: >-
+        With a pre-ferment you multiply by 4: 96 minus 22, 20, 21 and 11 gives 22 °C (calculated from [Q22]).
+    - text: >-
+        19 °C
+      begruendung: >-
+        That is the sum without a pre-ferment, with factor 3.
+    - text: >-
+        43 °C
+      begruendung: >-
+        The pre-ferment was not subtracted here. Above 37 °C, the liquid also harms the yeast [Q19].
+- id: berechnen-mehl-im-vorteig
+  frage: >-
+    Your dough has 800 g flour in the main dough, 200 g flour in the poolish and 20 g salt. What is the baker's percentage of salt?
+  antworten:
+    - text: >-
+        2%
+      begruendung: >-
+        All the flour counts: 20 divided by 1,000 times 100 gives 2%.
+    - text: >-
+        2.5%
+      begruendung: >-
+        The flour in the poolish is missing here. This makes the salt look too high.
+    - text: >-
+        10%
+      begruendung: >-
+        This only uses the flour in the poolish.
+- id: rezeptur-wenig-butter
+  frage: >-
+    Sweet shortcrust pastry with 400 g flour, 140 g butter, 120 g sugar and 80 g egg. In our collection the butter lies at 48 to 62.5%. What do you expect?
+  antworten:
+    - text: >-
+        With 35% butter it will be less tender than usual
+      begruendung: >-
+        140 divided by 400 gives 35%. Less fat allows more gluten to form [Q2, Q20].
+    - text: >-
+        With 35% butter it will be very soft and smear
+      begruendung: >-
+        It is dough with a lot of butter that gets soft and hard to roll out.
+    - text: >-
+        With 140% butter it will hardly be possible to roll
+      begruendung: >-
+        140 is the quantity in grams. As a percentage of the flour it is 35.

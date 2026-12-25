@@ -1,0 +1,187 @@
+- id: boden-zaeh
+  produkt: >-
+    Sweet shortcrust and sweet almond pastry
+  fehlerbild: >-
+    The baked pastry is tough instead of short.
+  ursache: >-
+    Too much gluten: the dough was mixed for too long, got too much liquid or contains a strong flour [Q2, Q31].
+  rettung: >-
+    Once baked, it stays tough. Sliced thinly and baked until dry, it still works as a garnish. Let raw, elastic dough rest in the fridge for a long time; it gets better, but not completely short.
+  vorbeugung: >-
+    Weigh the liquid exactly and stop as soon as you can see no more dry flour. Choose a flour with less protein and bake a test batch first.
+- id: boden-schrumpft
+  produkt: >-
+    All pastry cases
+  fehlerbild: >-
+    The case has got smaller, and the sides have slid down.
+  ursache: >-
+    The dough was stretched during lining, rested too little or went into the oven with soft butter [Q22]. A lukewarm oven can also be the reason.
+  rettung: >-
+    The sides do not come back. If the case is baked through, use it for a shallow, firm filling or as a base.
+  vorbeugung: >-
+    Line the tin loosely, allow extra at the edge [Q19] and chill the lined tin until the oven is hot. If the dough still shrinks back, let it rest for longer.
+- id: boden-woelbt-sich
+  produkt: >-
+    Blind-baked case
+  fehlerbild: >-
+    The base lifts in the middle and forms bubbles.
+  ursache: >-
+    Steam collects under the dough. The base was not pricked or had no weights on it [Q19, Q22].
+  rettung: >-
+    As long as the dough is still soft: take the tin out with dry gloves, prick the bubbles with a fork, let the steam escape and carefully press the base flat with the back of a spoon, not with your fingers. Put in paper and weights and carry on baking (kitchen experience, no source). Caution: hot steam comes out of the bubble. If the base is already hard, it breaks.
+  vorbeugung: >-
+    Prick the base closely, lay baking paper on it and fill with weights up to the rim.
+- id: boden-unten-teigig
+  produkt: >-
+    All pastry cases
+  fehlerbild: >-
+    The edge is brown, but the base is pale and doughy underneath.
+  ursache: >-
+    Too little heat came from below [Q22], or the weights were left in for too long.
+  rettung: >-
+    Without filling: carry on baking without paper and weights in the lower half of the oven until the middle is golden yellow too. Cover dark edges with foil (kitchen experience, no source). With a juicy filling, this often no longer works.
+  vorbeugung: >-
+    Bake in the lower half of the oven and check the base, not just the edge. Remove the weights as soon as the dough no longer looks wet.
+- id: boden-durchgeweicht
+  produkt: >-
+    Tartlets and tarts
+  fehlerbild: >-
+    The filled case is soft and soggy.
+  ursache: >-
+    Moisture from the filling has moved into the pastry. Often it was filled too early or while the case was warm.
+  rettung: >-
+    Once filled, the case does not get crisp again. If the tartlet was chilled the whole time, you can serve it on the same day as a dessert in a glass.
+  vorbeugung: >-
+    Bake the case through and let it cool completely. Bake a thin layer of egg white onto it [Q19] or brush it with cocoa butter [Q7]. Fill shortly before serving.
+- id: teig-bricht-beim-rollen
+  produkt: >-
+    Sweet shortcrust and sweet almond pastry
+  fehlerbild: >-
+    The cold dough cracks and breaks when you roll it out.
+  ursache: >-
+    The butter is still too hard.
+  rettung: >-
+    Swissmilk leaves biscuit dough to stand for 15 to 30 min and kneads it once [Q19]. This applies to sweet pastry, not to rubbed-in pastry. Patch small cracks.
+  vorbeugung: >-
+    Press the dough flat before chilling, or roll it out between paper straight away.
+- id: buttermasse-griesig
+  produkt: >-
+    Sweet almond pastry
+  fehlerbild: >-
+    Butter, sugar and egg separate, and the mixture looks grainy.
+  ursache: >-
+    The egg went into the butter too fast or too cold. The emulsion has split.
+  rettung: >-
+    Keep mixing for a moment. If the mixture stays grainy, stir in 10 g of the weighed flour, or 50 g for the production batch (kitchen experience, no source).
+  vorbeugung: >-
+    Bring the butter to 18 to 20 °C [Q2] and add the beaten egg in about 5 portions.
+- id: blaetterteig-steigt-nicht
+  produkt: >-
+    Puff pastry
+  fehlerbild: >-
+    The pastry stays low and dense.
+  ursache: >-
+    The fat layers have holes, and the steam escapes [Q29]. Or there were too few or too many turns [Q21].
+  rettung: >-
+    Once baked, it does not rise any more. If it is well baked through, you can crumble it and use it as a crunchy garnish.
+  vorbeugung: >-
+    Keep butter and dough equally firm, roll with light pressure and chill between the turns. Mark the turns on the dough.
+- id: tourierbutter-bricht
+  produkt: >-
+    Laminated doughs
+  fehlerbild: >-
+    Under the surface you can see yellow pieces of butter with gaps.
+  ursache: >-
+    The butter was too cold or not worked enough, and it broke [Q7, Q29].
+  rettung: >-
+    The layer does not become whole again. Let the dough warm up for a short time until butter and dough feel the same, and use it for flat pastries.
+  vorbeugung: >-
+    Beat the butter between paper until pliable. When you enclose it, it should be 13 to 15 °C [Q29] and as firm as the dough.
+- id: tourierbutter-tritt-aus
+  produkt: >-
+    Laminated doughs
+  fehlerbild: >-
+    Butter is squeezed out of the dough during rolling, and the surface smears.
+  ursache: >-
+    The butter is too soft [Q21, Q29], the pressure is too strong or the edge was not sealed.
+  rettung: >-
+    Stop at once. Dust the spot thinly with flour, cover the dough and chill it until butter and dough are equally firm again. If many layers are smeared, use the dough only for flat pastries.
+  vorbeugung: >-
+    Work quickly in a cool room, seal the edge well and chill after every turn.
+- id: blaetterteig-schief
+  produkt: >-
+    Puff pastry
+  fehlerbild: >-
+    The pastry rises higher on one side than on the other.
+  ursache: >-
+    The dough was rolled unevenly, or the corners were not square [Q21]. A blunt knife also squashes the edge.
+  rettung: >-
+    Once baked, it stays crooked. Cut it open horizontally and place the straight side on top.
+  vorbeugung: >-
+    Roll evenly, rotate by 90° after every turn and cut with a sharp knife.
+- id: hefeteig-geht-nicht
+  produkt: >-
+    Yeast dough
+  fehlerbild: >-
+    After the planned time the dough has hardly grown.
+  ursache: >-
+    The dough is too cool, or plenty of sugar and fat slow the yeast down [Q19, Q20]. If the liquid was above 37 °C, the yeast may be damaged [Q19].
+  rettung: >-
+    Measure the temperature. If the dough is cool, cover it and let it carry on rising at 26 to 29 °C [Q2]. Dough with egg stays warm for less than 3 hours in total (our own choice). If nothing happens after that, the yeast is probably dead: start again.
+  vorbeugung: >-
+    Measure the liquid, check the date on the yeast and do not put salt directly on the yeast [Q2]. Cover the dough.
+- id: hefeteig-zerfliesst
+  produkt: >-
+    Yeast dough
+  fehlerbild: >-
+    The dough is warm, very sticky and runs flat.
+  ursache: >-
+    It was kneaded for too long or got too warm [Q20].
+  rettung: >-
+    Only if it is just too warm: stop at once, press it flat and chill it until it is easy to handle again. If the gluten has broken down, the dough cannot be saved [Q20].
+  vorbeugung: >-
+    Use cold milk, egg and butter, measure the dough while kneading and check it with the windowpane test.
+- id: strudelteig-reisst
+  produkt: >-
+    Strudel dough
+  fehlerbild: >-
+    The dough tears when you stretch it, or it springs back.
+  ursache: >-
+    It was not kneaded enough, rested for too short a time or has started to dry out.
+  rettung: >-
+    Cover it and let it rest again, then carefully carry on stretching. Leave small holes alone and roll them up on the inside. Dough that has dried out and turned brittle cannot be stretched any more.
+  vorbeugung: >-
+    Knead until the dough is soft and elastic. Rest it under a bowl for 30 min [Q19] and take off your jewellery.
+- id: croissant-oelig
+  produkt: >-
+    Croissants and Danish pastries
+  fehlerbild: >-
+    There is fat on the tray, the layers have disappeared and the crumb looks like bread.
+  ursache: >-
+    The butter melted during proving, or it had already smeared into the dough during laminating [Q7, Q20].
+  rettung: >-
+    Lost layers do not come back. Baked right through, the pieces can be used as simple yeast buns.
+  vorbeugung: >-
+    With butter, prove at 26 to 27 °C [Q7]. Check the temperature in the proving cabinet with a thermometer of your own.
+- id: croissant-dichte-krume
+  produkt: >-
+    Croissants and Danish pastries
+  fehlerbild: >-
+    Golden brown outside, dense and sticky inside.
+  ursache: >-
+    Usually the proof was too short [Q7]. The baking time may also have been too short.
+  rettung: >-
+    Baked pieces do not become light any more. If shaped pieces are still raw, carry on proving them at 26 to 27 °C until they wobble [Q7]. If only the baking time was too short, put the pieces back in the oven at once and cover dark ones with foil (kitchen experience, no source).
+  vorbeugung: >-
+    Decide by what you see, not only by the clock. Bake one piece as a test and cut it open.
+- id: teig-zu-warm-geknetet
+  produkt: >-
+    Yeast dough and croissant dough
+  fehlerbild: >-
+    After kneading, the dough is warmer than planned.
+  ursache: >-
+    Room, flour, water and friction heat together brought in too much heat [Q22].
+  rettung: >-
+    Press the dough flat, cover it and chill it at once. Measure the temperature and move on to the next step earlier. Only laminate croissant dough when it is cold. For dough with egg, the time counts from mixing: all warm phases together stay under 3 hours (our own choice).
+  vorbeugung: >-
+    Measure the friction heat of your own machine and calculate the water temperature in advance [Q22].

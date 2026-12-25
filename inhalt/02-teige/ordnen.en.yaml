@@ -1,0 +1,196 @@
+- id: geriebener-teig-ordnen
+  titel: >-
+    Rubbed-in pastry for a Wähe
+  einleitung: >-
+    Put the steps in the right order. Butter and water are cold, and the oven will be hot in good time.
+  schritte:
+    - text: >-
+        Rub the butter into the flour and salt until crumbly
+      warum: >-
+        The fat coats the flour before any water is added [Q20]. This way less gluten forms.
+    - text: >-
+        Pour the water into a well and bring the dough together
+      warum: >-
+        Flour and butter are ready. Now only join them, do not knead [Q19].
+    - text: >-
+        Roll out in a circle between two sheets of baking paper
+      warum: >-
+        Fresh dough is flexible. Cold dough would break.
+    - text: >-
+        Lift into the tin with the lower sheet of paper and shape the sides
+      warum: >-
+        The sheet of dough is still soft and adapts to the tin.
+    - text: >-
+        Chill in the tin for 30 min
+      warum: >-
+        The dough relaxes in its final shape [Q19, Q22].
+    - text: >-
+        Peel off the top sheet of paper and prick the base
+      warum: >-
+        The base is cold and firm. Steam can escape through the holes.
+    - text: >-
+        Fill and bake in the lower half of the oven
+      warum: >-
+        Only fill shortly before baking, or the base goes soggy. Low in the oven it gets enough heat.
+- id: blind-backen-ordnen
+  titel: >-
+    Blind baking a pastry case
+  einleitung: >-
+    Put the steps in the right order. The dough is rolled out, the tin is greased with butter and the oven will be hot when you need it.
+  schritte:
+    - text: >-
+        Let the dough sink loosely into the tin and press it on
+      warum: >-
+        Lined without stretching, it does not spring back in the oven.
+    - text: >-
+        Prick the base and chill the lined tin
+      warum: >-
+        The dough relaxes, and the butter turns firm.
+    - text: >-
+        Add baking paper and weights up to the rim
+      warum: >-
+        Nothing presses into the cold dough. The weights support the base and sides [Q22].
+    - text: >-
+        Bake until the dough under the paper no longer looks wet
+      warum: >-
+        It is now firm enough to stand without support [Q22].
+    - text: >-
+        Lift the paper and weights into a metal bowl
+      warum: >-
+        Wear dry gloves. The weights are very hot.
+    - text: >-
+        Bake without weights until the middle is golden yellow
+      warum: >-
+        Under the weights the base stayed moist. Now it dries.
+    - text: >-
+        Leave to cool on the wire rack and remove from the tin
+      warum: >-
+        A warm case breaks easily.
+- id: blaetterteig-deutsch-ordnen
+  titel: >-
+    Enclosing the butter inside, first single turn
+  einleitung: >-
+    Put the steps in the right order. The butter block is shaped and has the right firmness.
+  schritte:
+    - text: >-
+        Knead the dough until smooth, press flat and chill
+      warum: >-
+        Before you enclose the butter, the dough must be relaxed and cool.
+    - text: >-
+        Roll the dough out to twice the size of the butter, plus a border
+      warum: >-
+        This leaves 2 cm free all round. You can then wrap the butter completely.
+    - text: >-
+        Lay the butter on, fold the dough over it, seal the edges
+      warum: >-
+        The sealed edge keeps the butter in.
+    - text: >-
+        Roll out with light pressure to a long rectangle
+      warum: >-
+        Butter and dough stretch together. Strong pressure tears the butter.
+    - text: >-
+        Brush off the dusting flour and fold the dough into three layers
+      warum: >-
+        Flour between the layers stops them joining. There are now 3 fat layers.
+    - text: >-
+        Cover and chill for 30 min
+      warum: >-
+        Rolling has made the butter softer. In the cold it turns firm again.
+    - text: >-
+        Rotate by 90° and start the second turn
+      warum: >-
+        The dough is relaxed and is now stretched in the other direction.
+- id: strudelteig-ordnen
+  titel: >-
+    Stretching and filling strudel dough
+  einleitung: >-
+    Put the steps in the right order. The filling and butter are ready, and the oven is hot.
+  schritte:
+    - text: >-
+        Mix the ingredients and knead to an elastic dough
+      warum: >-
+        Kneading builds gluten. Without it, the dough tears.
+    - text: >-
+        Rest the balls under a bowl for 30 min
+      warum: >-
+        The gluten relaxes, and the dough does not dry out [Q19].
+    - text: >-
+        Roll out as far as possible on the floured cloth
+      warum: >-
+        An even sheet of dough tears less when you stretch it.
+    - text: >-
+        Stretch from the centre outwards with the backs of your hands
+      warum: >-
+        The rolling pin is not enough for a paper-thin dough.
+    - text: >-
+        Cut off the thick edges
+      warum: >-
+        They form during stretching and would turn hard in the strudel.
+    - text: >-
+        Brush with butter, add breadcrumbs and filling
+      warum: >-
+        The butter separates the layers, the breadcrumbs soak up juice. The thin dough must not wait.
+    - text: >-
+        Roll up with the help of the cloth and place on the tray
+      warum: >-
+        The cloth protects the filled dough.
+- id: croissant-ordnen
+  titel: >-
+    Croissants in two days
+  einleitung: >-
+    Put the steps in the right order. You are working with butter inside.
+  schritte:
+    - text: >-
+        Knead the dough until smooth, target 22 to 24 °C
+      warum: >-
+        If it were warmer, the yeast would work hard too early [Q7, Q20, Q29].
+    - text: >-
+        Press flat and chill overnight
+      warum: >-
+        The yeast hardly works any more, and the gluten relaxes.
+    - text: >-
+        Enclose the butter block in the cold dough
+      warum: >-
+        Cold dough and worked butter are about equally firm.
+    - text: >-
+        Make one double and one single turn, each with a chilling break
+      warum: >-
+        Now 12 fat layers form (calculated). The cold keeps the butter and yeast quiet.
+    - text: >-
+        Roll out thinly, cut triangles and roll up
+      warum: >-
+        The layers are complete. After this there is no more folding.
+    - text: >-
+        Prove at 26 to 27 °C until the pieces wobble
+      warum: >-
+        The yeast makes the dough light, and the butter stays firm enough [Q7].
+    - text: >-
+        Brush the surface thinly with egg and bake
+      warum: >-
+        Ready pieces belong in the hot oven at once.
+- id: mehlmenge-ordnen
+  titel: >-
+    Converting a recipe to a dough weight
+  einleitung: >-
+    You have a recipe in grams and know how much dough you need. Put the steps of the calculation in the right order.
+  schritte:
+    - text: >-
+        Divide each ingredient of the recipe by its flour, times 100
+      warum: >-
+        This gives you baker's percentages [Q20].
+    - text: >-
+        Add up all the baker's percentages, including the flour
+      warum: >-
+        The sum shows how many parts the whole dough has.
+    - text: >-
+        Divide the dough weight you want by the sum, times 100
+      warum: >-
+        The result is the new flour quantity [Q20].
+    - text: >-
+        Use the new flour quantity and the percentages to work out the other ingredients
+      warum: >-
+        All quantities depend on the flour. So you have to know it.
+    - text: >-
+        Add up all the new quantities and compare them with the dough weight
+      warum: >-
+        If the sum is not right, there is a mistake somewhere in the calculation.

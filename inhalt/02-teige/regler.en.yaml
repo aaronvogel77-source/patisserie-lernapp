@@ -1,0 +1,146 @@
+- id: butter-creme-methode
+  titel: >-
+    Butter for the creaming method
+  einleitung: >-
+    Set the temperature of the butter. Find the range in which you can mix it with sugar and egg until smooth. The transitions are gradual.
+  bereiche:
+    - titel: >-
+        Too hard to mix
+      text: >-
+        At around 10 °C butter is almost too hard to work [Q2]. For the creaming method it stays in pieces. For the rubbing-in method, though, cold butter is right.
+    - titel: >-
+        Still firm
+      text: >-
+        The butter gives way but does not combine well with sugar and egg. Wait a little longer instead of mixing for longer.
+    - titel: >-
+        Easy to shape
+      text: >-
+        At around 18 to 20 °C butter is easy to shape [Q2]. Mix it with icing sugar until smooth, not fluffy. Add the egg in small portions.
+    - titel: >-
+        It gets very soft
+      text: >-
+        The dough turns greasy and needs longer in the fridge. Mix only briefly and chill early.
+    - titel: >-
+        Too soft
+      text: >-
+        At around 27 °C butter is too soft to work [Q2]. With even more heat it starts to melt. Chill it before you carry on.
+- id: butter-tourieren
+  titel: >-
+    Butter for laminating
+  einleitung: >-
+    Set the temperature of the laminating butter. It must bend and be just as firm as the dough. The transitions are gradual and depend on the butter.
+  bereiche:
+    - titel: >-
+        Hard and brittle
+      text: >-
+        At around 10 °C butter is almost too hard to work [Q2]. It breaks or tears the dough [Q21, Q29]. Beat it between sheets of paper until pliable.
+    - titel: >-
+        Still firm
+      text: >-
+        If it is well worked and the dough is very cold, it can work. For inverted puff pastry, Renan Zacchi gives 12 to 15 °C; there the butter is mixed with flour [Q7].
+    - titel: >-
+        Pliable
+      text: >-
+        For butter inside, the target is 13 to 15 °C [Q29]. Check with your finger: butter and dough should feel equally firm.
+    - titel: >-
+        It softens quickly
+      text: >-
+        BAKERpedia gives 16 °C in general [Q20]. But in a warm kitchen you have little time. Work quickly and chill earlier.
+    - titel: >-
+        Too soft
+      text: >-
+        The butter leaks out or smears into the dough [Q21, Q29]. Do not carry on rolling, chill it instead.
+    - titel: >-
+        It is melting
+      text: >-
+        Depending on the source, butter melts between 32 and 38 °C [Q2, Q7]. Without firm butter there are no layers.
+- id: hefe-temperatur
+  titel: >-
+    Yeast and temperature
+  einleitung: >-
+    Set the temperature of the dough and watch the yeast. The transitions are gradual.
+  bereiche:
+    - titel: >-
+        Almost asleep
+      text: >-
+        In the fridge the yeast hardly works any more. This is how croissant dough rests overnight at 2 to 4 °C [Q7].
+    - titel: >-
+        Slow
+      text: >-
+        At 15 to 20 °C the yeast works slowly [Q2]. Below that it gets even slower. Doughs that ferment slowly have more flavour [Q19, Q27].
+    - titel: >-
+        Normal
+      text: >-
+        At 26 to 29 °C the yeast works normally [Q2]. The dough rises steadily and is easy to control.
+    - titel: >-
+        Fast
+      text: >-
+        At 32 to 38 °C the yeast works fast, and the flavour is more likely to suffer [Q2]. In laminated doughs the butter also melts. Liquid for yeast should be no hotter than 37 °C [Q19].
+    - titel: >-
+        Above the limit
+      text: >-
+        You are above the 37 °C that Swissmilk gives for the liquid [Q19]. For all types of yeast, less is safe.
+    - titel: >-
+        The yeast gives up
+      text: >-
+        Between 45 and 60 °C the yeast stops working [Q27]. In the oven this is normal. In the bowl, the dough hardly rises after this.
+    - titel: >-
+        The yeast is dead
+      text: >-
+        At 59 °C yeast is dead [Q2]. This cannot be saved. Start again and measure the liquid.
+- id: hefeteig-im-ofen
+  titel: >-
+    Yeast bakes in the oven
+  einleitung: >-
+    Set the temperature in the middle of the bake. Watch how dough turns into a firm crumb. Many of the changes overlap.
+  bereiche:
+    - titel: >-
+        The dough grows
+      text: >-
+        The gas expands, and the yeast is still working. The dough is raw inside.
+    - titel: >-
+        The yeast stops
+      text: >-
+        At around 45 to 60 °C the yeast stops working. From about 55 °C the protein starts to set [Q27].
+    - titel: >-
+        The framework sets
+      text: >-
+        Up to about 70 °C the protein sets. At the same time the starch gelatinises [Q27]. Inside, the bake is still doughy.
+    - titel: >-
+        The crumb forms
+      text: >-
+        The starch gelatinises up to about 88 °C [Q27]. If you take the bake out now, it can collapse.
+    - titel: >-
+        Almost done
+      text: >-
+        The crumb is largely firm. Measure again in the middle of the largest piece. Wear dry gloves, the tray is hot.
+    - titel: >-
+        Done
+      text: >-
+        Our target for sweet yeast dough is 92 °C in the core (our own choice). For comparison: panettone is baked to 90 to 92 °C [Q7], and the inside of bread reaches 95 °C [Q27].
+- id: stueckgare-croissant
+  titel: >-
+    Final proof for croissants with butter
+  einleitung: >-
+    Set the temperature in the proving cabinet. The yeast wants warmth, the butter has to stay firm. The transitions are gradual.
+  bereiche:
+    - titel: >-
+        Safe for the butter, slow for the yeast
+      text: >-
+        The yeast works slowly. If you take the pieces out after the usual time, they are not proved enough and are dense inside. Give them more time.
+    - titel: >-
+        A little cooler than our target
+      text: >-
+        Sources give 24 to 29 °C for the final proof [Q7, Q20, Q29]. Here the butter stays nice and firm, and the proof tends to take longer.
+    - titel: >-
+        Our target range
+      text: >-
+        At 26 to 27 °C and 75 to 80% humidity, one trade source gives 2 to 3 hours [Q7]. Decide by what you see: ready pieces wobble.
+    - titel: >-
+        Risky for the butter
+      text: >-
+        Some sources go up to 29 °C [Q7]. But the butter is already soft, and any variation in the proving cabinet does harm. We do not go that high.
+    - titel: >-
+        The butter melts
+      text: >-
+        Depending on the source, butter melts between 32 and 38 °C [Q2, Q7]. Fat runs onto the tray, and the layers stick together. This cannot be saved.

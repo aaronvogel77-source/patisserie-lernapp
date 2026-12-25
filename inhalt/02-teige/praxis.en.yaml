@@ -1,0 +1,601 @@
+- id: geriebener-teig-ueben
+  titel: >-
+    Rubbed-in pastry, once coarse and once fine
+  ziel: >-
+    You rub in the butter once coarsely and once finely. After baking you can see how the size of the butter pieces changes the base.
+  mise_en_place:
+    - >-
+      Weigh all the ingredients of the practice batch in grams and divide them into two equal halves
+    - >-
+      Cut the butter into cubes and chill it with the water
+    - >-
+      Have two tins 24 cm in diameter and baking paper ready
+    - >-
+      Have baking paper, baking weights and a metal bowl for the hot weights ready, because here you bake without a filling. Read the lesson “Blind baking” for this; the higher temperature in the recipe is for filled Wähen
+    - >-
+      Note the allergens; the pastry contains gluten and milk
+    - >-
+      Have dry gloves and a wire rack ready
+  zeitplan:
+    - taetigkeit: >-
+        Get ready, weigh out and chill the butter
+    - taetigkeit: >-
+        Rub in the first half coarsely, to the size of peas, and bring together
+    - taetigkeit: >-
+        Rub in the second half finely, like sand, and bring together
+    - taetigkeit: >-
+        Roll out both and line the tins
+    - taetigkeit: >-
+        Chill in the tin, preheat the oven
+    - taetigkeit: >-
+        Bake in the lower half of the oven at 180 °C top and bottom heat or 160 °C fan [Q19]: about 10 to 15 min with paper and weights, then without, until the middle is golden yellow too
+    - taetigkeit: >-
+        Leave to cool
+    - taetigkeit: >-
+        Break open, compare and take notes
+    - taetigkeit: >-
+        Tidy up and clean
+  checkliste:
+    - >-
+      I rub with my fingertips, not with my palms.
+    - >-
+      I stop as soon as I can see no more dry flour.
+    - >-
+      I weigh out the same amount of dough for both bases.
+    - >-
+      I line the tins without stretching the dough and label both tins.
+    - >-
+      I prick the base before the paper and weights go on.
+    - >-
+      I lift the hot weights into the metal bowl with dry gloves.
+    - >-
+      I do not taste raw dough, because raw flour is not free of germs [Q26].
+  kriterien:
+    - >-
+      The raw dough holds together and is not smooth or elastic.
+    - >-
+      Small flecks of butter are visible in the coarsely rubbed dough.
+    - >-
+      Both bases are golden yellow and dry in the middle too.
+    - >-
+      I have compared the broken edges and noted the difference.
+    - >-
+      I can explain why neither dough was kneaded.
+- id: zwei-methoden-vergleichen
+  titel: >-
+    Comparing the rubbing-in method and the creaming method
+  ziel: >-
+    You make sweet shortcrust pastry with the rubbing-in method and sweet almond pastry with the creaming method. You compare the dough, the colour and how they break.
+  mise_en_place:
+    - >-
+      Weigh out the practice batch of both recipes. After chilling, use spare sheets of dough for the task “Lining tartlet rings and blind baking”: covered, dated, 5 °C at most; your food safety plan sets the time limit
+    - >-
+      Chill the butter for the sweet shortcrust pastry; bring the butter for the sweet almond pastry to 18 to 20 °C [Q2]
+    - >-
+      Take the eggs out of the fridge only just before use, stored at 5 °C at most [Q10]
+    - >-
+      Note the allergens: gluten, milk, eggs and almonds
+    - >-
+      Have baking paper, a ruler and labels ready
+  zeitplan:
+    - taetigkeit: >-
+        Get ready and weigh out
+    - taetigkeit: >-
+        Mix the sweet shortcrust pastry with the rubbing-in method
+    - taetigkeit: >-
+        Mix the sweet almond pastry with the creaming method
+    - taetigkeit: >-
+        Roll both flat between sheets of paper
+    - taetigkeit: >-
+        Chill
+    - taetigkeit: >-
+        Roll out to 3 mm and cut out ten equal biscuits from each
+    - taetigkeit: >-
+        Chill again, preheat the oven
+    - taetigkeit: >-
+        Bake and keep checking the colour
+    - taetigkeit: >-
+        Leave to cool
+    - taetigkeit: >-
+        Compare and take notes
+    - taetigkeit: >-
+        Tidy up and clean
+  checkliste:
+    - >-
+      I measure the temperature of the butter for both methods.
+    - >-
+      I add the egg to the butter in about 5 portions.
+    - >-
+      I stop the machine before I loosen dough from the side.
+    - >-
+      I bake both kinds on the same tray so that the comparison is fair.
+    - >-
+      I only touch the hot tray with dry gloves.
+    - >-
+      I do not taste raw dough, because raw flour is not free of germs [Q26].
+    - >-
+      I chill the dough covered.
+  kriterien:
+    - >-
+      After mixing, the sweet shortcrust pastry was crumbly to firm, and the sweet almond pastry soft and smooth.
+    - >-
+      Both doughs are 3 mm thick, measured in three places.
+    - >-
+      I have noted which kind browned faster.
+    - >-
+      I have broken both and can describe the difference.
+    - >-
+      I can explain how each method keeps the gluten low.
+- id: boden-blind-backen
+  titel: >-
+    Lining tartlet rings and blind baking
+  ziel: >-
+    You line rings without stretching the dough and blind bake the cases. One case without weights shows you what the weights do.
+  mise_en_place:
+    - >-
+      Make sweet shortcrust pastry from the recipe and chill it for at least 60 min; allow about 90 min extra for this. Or use a chilled sheet of dough
+    - >-
+      Grease seven rings 8 cm in diameter thinly with butter and place them on a tray lined with baking paper
+    - >-
+      Have pieces of paper, baking weights and a metal bowl ready
+    - >-
+      Note the allergens: gluten, eggs and milk
+    - >-
+      Have dry gloves and a wire rack ready
+  zeitplan:
+    - taetigkeit: >-
+        Get ready, grease the rings
+    - taetigkeit: >-
+        Roll the dough out to 3 mm and cut out discs
+    - taetigkeit: >-
+        Line the rings, press into the corner and prick
+    - taetigkeit: >-
+        Chill, preheat the oven, trim the edge flush
+    - taetigkeit: >-
+        Bake six cases with weights and one without
+    - taetigkeit: >-
+        Remove the weights and finish baking, checking all the time
+    - taetigkeit: >-
+        Cool and remove from the rings
+    - taetigkeit: >-
+        Assess and take notes
+    - taetigkeit: >-
+        Tidy up and clean
+  checkliste:
+    - >-
+      I let the dough sink into the ring and do not pull it.
+    - >-
+      The rings stay chilled until the oven is hot.
+    - >-
+      The weights reach up to the rim.
+    - >-
+      I lift the weights into the metal bowl with dry gloves and leave them there to cool.
+    - >-
+      I decide by the colour, not only by the clock.
+    - >-
+      I do not taste raw dough, because raw flour is not free of germs [Q26].
+  kriterien:
+    - >-
+      At least five of the six cases baked with weights are flat.
+    - >-
+      The sides stand up and are almost the same height all round.
+    - >-
+      The middle is golden yellow and looks dry.
+    - >-
+      I have compared the case baked without weights with the others and noted the difference.
+    - >-
+      The cases were only taken out of the rings when cold, and they stayed whole.
+- id: blaetterteig-ueben
+  titel: >-
+    Laminating puff pastry with butter inside
+  ziel: >-
+    You enclose the butter inside and make four single turns. You also bake a small sample that has had only two turns, and you see what more layers do.
+  mise_en_place:
+    - >-
+      Weigh all the ingredients of the practice batch in grams
+    - >-
+      Chill the laminating butter, have paper ready for beating it
+    - >-
+      Have a probe thermometer, ruler, flour brush and sharp knife ready
+    - >-
+      Note the allergens: gluten and milk
+    - >-
+      Prepare a sheet for notes on turns, times and temperatures
+    - >-
+      Have dry gloves ready
+  zeitplan:
+    - taetigkeit: >-
+        Get ready and weigh out
+    - taetigkeit: >-
+        Knead the dough and press it flat
+    - taetigkeit: >-
+        Chill the dough
+    - taetigkeit: >-
+        Shape the butter block and enclose it
+    - taetigkeit: >-
+        Make the first turn
+    - taetigkeit: >-
+        Chill
+    - taetigkeit: >-
+        Make the second turn, cut off about 60 g for the sample, as a straight strip from one short side, so that the block stays rectangular
+    - taetigkeit: >-
+        Chill
+    - taetigkeit: >-
+        Make the third turn
+    - taetigkeit: >-
+        Chill
+    - taetigkeit: >-
+        Make the fourth turn
+    - taetigkeit: >-
+        Chill
+    - taetigkeit: >-
+        Roll the dough and sample to 2.5 mm, cut, label
+    - taetigkeit: >-
+        Chill, preheat the oven
+    - taetigkeit: >-
+        Bake
+    - taetigkeit: >-
+        Cool, cut open and compare
+    - taetigkeit: >-
+        Tidy up and clean
+  checkliste:
+    - >-
+      I measure the butter and dough before I enclose the butter, and check both with my finger.
+    - >-
+      I roll with light pressure and keep the corners square.
+    - >-
+      I brush off the dusting flour before every fold.
+    - >-
+      I mark every turn with finger dents and note the time.
+    - >-
+      I rotate the dough by 90° before every turn.
+    - >-
+      I keep my distance when I open the oven, because hot steam comes out.
+    - >-
+      On the dough sheeter I only work with the safety guard in place.
+    - >-
+      I do not taste raw dough, because raw flour is not free of germs [Q26].
+  kriterien:
+    - >-
+      Fine yellow and white lines are visible on the raw cut edge.
+    - >-
+      No butter leaked out during rolling, or I have noted when and why.
+    - >-
+      The pieces have risen straight and are golden brown at the sides too.
+    - >-
+      I have compared the height and flakes of the sample with the finished pastry.
+    - >-
+      I can calculate the number of fat layers after two and after four turns.
+- id: hefeteig-ueben
+  titel: >-
+    Sweet yeast dough with windowpane test and poke test
+  ziel: >-
+    You knead until the windowpane test works, judge the proof with your finger and measure the core temperature. One piece that is baked too early serves as a comparison.
+  mise_en_place:
+    - >-
+      Weigh all the ingredients of the practice batch in grams; keep milk, egg and butter cold
+    - >-
+      Eggs at 5 °C at most, packaged whole egg at 4 °C at most [Q10]
+    - >-
+      Clean the probe thermometer
+    - >-
+      Set the proving cabinet to 26 to 27 °C
+    - >-
+      Note the allergens: gluten, eggs and milk
+    - >-
+      Prepare a sheet for notes on times and dough temperature
+  zeitplan:
+    - taetigkeit: >-
+        Get ready and weigh out
+    - taetigkeit: >-
+        Mix, knead, add the butter and do the windowpane test
+    - taetigkeit: >-
+        Bulk fermentation, covered
+    - taetigkeit: >-
+        Weigh out the pieces and shape into balls, preheat the oven
+    - taetigkeit: >-
+        Final proof; after 20 min, bake one piece for comparison
+    - taetigkeit: >-
+        Glaze and bake
+    - taetigkeit: >-
+        Leave to cool
+    - taetigkeit: >-
+        Cut open, compare and take notes
+    - taetigkeit: >-
+        Tidy up and clean
+  checkliste:
+    - >-
+      I switch the machine off before I take dough for the windowpane test.
+    - >-
+      I measure the dough temperature several times while kneading.
+    - >-
+      I note the time from mixing onwards. All warm phases together stay under 3 hours (our own choice).
+    - >-
+      I preheat the oven so that ready pieces do not have to wait.
+    - >-
+      I do the poke test on several pieces. After 70 min of final proof at most, I bake them, even if they are not quite ready (our own choice).
+    - >-
+      I wear dry gloves when I take out the hot tray and measure.
+    - >-
+      I do not taste raw dough, because raw flour is not free of germs [Q26].
+  kriterien:
+    - >-
+      The windowpane test gives a thin film without a tear [Q20].
+    - >-
+      After kneading, the dough was 24 to 26 °C, or I have noted the difference.
+    - >-
+      Before baking, the finger dent closed only slowly [Q27], or I have noted that the 70 min were not enough.
+    - >-
+      The core of the buns reached 92 °C (our own choice).
+    - >-
+      I have compared the piece baked early with the others and described the difference in the crumb.
+- id: strudelteig-ueben
+  titel: >-
+    Stretching strudel dough paper-thin
+  ziel: >-
+    You stretch one piece of dough after a short rest and one after the full resting time. This way you feel what the rest does to the gluten.
+  mise_en_place:
+    - >-
+      Weigh all the ingredients of the practice batch in grams
+    - >-
+      Spread out a large cloth, have dusting flour ready
+    - >-
+      Take off jewellery and wash your hands, including the backs
+    - >-
+      Cut 500 g apples into thin slices; have 25 g butter for brushing and 20 g toasted breadcrumbs ready, as in the recipe
+    - >-
+      Preheat the oven in good time
+    - >-
+      Note the allergens: gluten, eggs and milk
+  zeitplan:
+    - taetigkeit: >-
+        Get ready, weigh out and slice the apples
+    - taetigkeit: >-
+        Mix and knead
+    - taetigkeit: >-
+        Shape into two balls, rest under a bowl
+    - taetigkeit: >-
+        Stretch the first ball after a short rest and note how it behaves
+    - taetigkeit: >-
+        Let the second ball finish resting
+    - taetigkeit: >-
+        Roll out and stretch the second ball
+    - taetigkeit: >-
+        Brush with butter, spread breadcrumbs and apples on it, roll up
+    - taetigkeit: >-
+        Bake, checking from 25 min, until the strudel is golden brown
+    - taetigkeit: >-
+        Leave to cool, because the filling is very hot. Meanwhile, bake the first piece of dough and the edges as strips until golden brown. Then cut and assess
+    - taetigkeit: >-
+        Tidy up and clean
+  checkliste:
+    - >-
+      I knead until the dough is soft and elastic.
+    - >-
+      I cover each ball so that it does not dry out.
+    - >-
+      I stretch with the backs of my hands from the centre outwards.
+    - >-
+      I leave holes alone and carry on stretching in another place.
+    - >-
+      I cut off thick edges and bake them as strips with the first piece of dough, instead of throwing them away.
+    - >-
+      I only move the hot tray with dry gloves.
+    - >-
+      I do not taste raw dough, because raw flour is not free of germs [Q26].
+  kriterien:
+    - >-
+      You can read a newspaper through the second dough [Q19].
+    - >-
+      The second dough, about 275 g, measures about 75 × 100 cm.
+    - >-
+      I have noted how the two balls differ when stretched.
+    - >-
+      Several thin, separate layers are visible on the cut surface.
+    - >-
+      The pastry is crisp and not raw in the middle either.
+- id: croissant-ueben
+  titel: >-
+    Croissants in two days
+  ziel: >-
+    You take a croissant dough through two days. You measure every temperature and judge the proof by what you see.
+  mise_en_place:
+    - >-
+      Weigh all the ingredients of the practice batch in grams, water and milk cold
+    - >-
+      Check the protein content of the flour on the packet, target about 12% [Q7]
+    - >-
+      Prepare a record sheet for dough, butter, room, proving cabinet and times
+    - >-
+      Check the proving cabinet with a thermometer of your own
+    - >-
+      Note the allergens: gluten, milk and eggs
+    - >-
+      Have dry gloves and a wire rack ready
+  zeitplan:
+    - taetigkeit: >-
+        Day 1: get ready and knead
+    - taetigkeit: >-
+        Press flat, wrap, chill at 2 to 4 °C
+    - taetigkeit: >-
+        Day 2: shape the butter block and enclose it
+    - taetigkeit: >-
+        Make the double turn
+    - taetigkeit: >-
+        Chill
+    - taetigkeit: >-
+        Make the single turn
+    - taetigkeit: >-
+        Chill
+    - taetigkeit: >-
+        Cut the dough in half, chill one half, roll out, cut and roll up
+    - taetigkeit: >-
+        Prove, check from 120 min, preheat the oven in good time
+    - taetigkeit: >-
+        Glaze and bake, check from 10 min
+    - taetigkeit: >-
+        Cool and cut open
+    - taetigkeit: >-
+        Tidy up and clean
+  checkliste:
+    - >-
+      I measure the dough after kneading and chill it flat at once.
+    - >-
+      I only enclose the butter when butter and dough are equally firm.
+    - >-
+      I chill between the turns and stop if the butter is soft.
+    - >-
+      The proving cabinet stays at 26 to 27 °C [Q7].
+    - >-
+      I shake the tray and look at the edge before I bake.
+    - >-
+      I brush only the surface, not the cut edges [Q19].
+    - >-
+      I open the oven just a crack first, because hot steam comes out.
+    - >-
+      I do not taste raw dough, because raw flour is not free of germs [Q26].
+  kriterien:
+    - >-
+      After kneading, the dough was 22 to 24 °C, or the difference is on the record sheet.
+    - >-
+      After proving, there was no fat on the tray.
+    - >-
+      The croissants wobbled before baking, and the layers were visible.
+    - >-
+      Outside they are golden brown all over, including the sides.
+    - >-
+      On the cut surface I see an open honeycomb and no dense strip at the bottom. If not, I have noted the cause.
+- id: knetwaerme-messen
+  titel: >-
+    Measuring friction heat and calculating the water
+  ziel: >-
+    You find the friction heat of your machine and use it to calculate the water temperature for the next dough.
+  mise_en_place:
+    - >-
+      Weigh out twice 1,000 g white flour, twice 600 g water, twice 20 g salt and twice 10 g fresh yeast (our own choice, a simple bread dough)
+    - >-
+      Check the maximum load of the dough mixer; one dough weighs about 1,630 g. If the limit is lower, reduce both doughs by the same share
+    - >-
+      Have a probe thermometer, clock and calculator ready
+    - >-
+      Note the formula: water = 3 times target minus room minus flour minus friction heat [Q22]
+    - >-
+      Note the allergen; the dough contains gluten
+    - >-
+      Make space in the fridge
+  zeitplan:
+    - taetigkeit: >-
+        Weigh out, measure room, flour and water
+    - taetigkeit: >-
+        Knead the first dough and note the kneading time
+    - taetigkeit: >-
+        Measure the dough temperature, calculate the friction heat
+    - taetigkeit: >-
+        Calculate the water temperature for 24 °C and prepare the water
+    - taetigkeit: >-
+        Knead the second dough for the same time and measure it
+    - taetigkeit: >-
+        Assess the first dough, 60 min after its kneading ended
+    - taetigkeit: >-
+        Assess the second dough, 60 min after its kneading ended
+    - taetigkeit: >-
+        Divide each dough into two loaves of about 800 g, shape and leave to rise again, preheat the oven to 220 °C top and bottom heat
+    - taetigkeit: >-
+        Bake, measure the core from 35 min, target 95 °C (oven temperature and time: our own choice, not tested yet)
+    - taetigkeit: >-
+        Evaluate and write the figures up next to the machine
+    - taetigkeit: >-
+        Tidy up and clean
+  checkliste:
+    - >-
+      I measure room, flour and water right before kneading.
+    - >-
+      In the second dough I change only the water temperature.
+    - >-
+      I knead both doughs for the same time and at the same speed.
+    - >-
+      I switch the machine off before I measure.
+    - >-
+      I assess each dough 60 min after its own kneading ended. I only shape it when it is twice the size, not by the clock.
+    - >-
+      I do not use water above 37 °C [Q19].
+    - >-
+      I wear dry gloves for baking.
+    - >-
+      I do not taste raw dough, because raw flour is not free of germs [Q26].
+  kriterien:
+    - >-
+      All measurements are on the sheet, with the time.
+    - >-
+      The friction heat is calculated with the formula, and others can follow the steps.
+    - >-
+      The second dough is closer to 24 °C than the first, or I have noted an explanation.
+    - >-
+      I have written the machine, dough quantity and kneading time next to the figure.
+    - >-
+      The core of the bread reached 95 °C; this figure comes from Schweizer Brot [Q27].
+- id: rezeptur-pruefen
+  titel: >-
+    Checking and improving a recipe
+  ziel: >-
+    You convert someone else's recipe into baker's percentages, predict the result and bake two test batches that differ in only one point.
+  mise_en_place:
+    - >-
+      Weigh out for test batch A: 250 g flour, 200 g butter, 50 g icing sugar, 50 g egg and 2.5 g salt
+    - >-
+      Weigh out for test batch B: the same as A, but only 125 g butter
+    - >-
+      Have the checking table from the lesson “Pre-ferments and your own recipes” ready
+    - >-
+      Eggs stored at 5 °C at most [Q10]
+    - >-
+      Note the allergens: gluten, milk and eggs
+    - >-
+      Prepare neutral plates and hidden labels for the tasting
+  zeitplan:
+    - taetigkeit: >-
+        Calculate the percentages, compare them with the table and write down what you expect
+    - taetigkeit: >-
+        Weigh out and get ready
+    - taetigkeit: >-
+        Mix both doughs with the rubbing-in method
+    - taetigkeit: >-
+        Press flat and chill
+    - taetigkeit: >-
+        Roll out to 3 mm and cut out equal shapes
+    - taetigkeit: >-
+        Chill, preheat the oven
+    - taetigkeit: >-
+        Bake both on the same tray
+    - taetigkeit: >-
+        Leave to cool
+    - taetigkeit: >-
+        Have people taste without names, note the result
+    - taetigkeit: >-
+        Tidy up and clean
+  checkliste:
+    - >-
+      I write down what I expect before I bake.
+    - >-
+      I change only the butter, everything else stays the same.
+    - >-
+      I label the doughs and tray clearly.
+    - >-
+      I bake both test batches at the same time and at the same thickness.
+    - >-
+      I take the hot tray out with dry gloves.
+    - >-
+      I only taste what is baked through, and no raw dough [Q26].
+    - >-
+      I ask about allergies before the tasting.
+  kriterien:
+    - >-
+      The percentages are right: test batch A has 80% butter, test batch B 50%, both have 20% sugar.
+    - >-
+      I have recognised that the butter of A and the sugar of both test batches lie outside the ranges.
+    - >-
+      I have noted how both test batches rolled out, browned and broke.
+    - >-
+      At least two people have tasted without knowing which test batch was which.
+    - >-
+      I name one single next change and give a reason for it.
