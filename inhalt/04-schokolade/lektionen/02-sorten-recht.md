@@ -47,14 +47,17 @@ Anteile an der Masse, ohne beigemischte Zutaten, Aromen und Emulgatoren gerechne
 | Weisse Schokolade | keine Kakaomasse | Kakaobutter 20 % | keiner | Milchtrockenmasse 14 %, Milchfett 3.5 % |
 | Weisse Couverture | keine Kakaomasse | Fett 31 % | keiner | wie weisse Schokolade |
 
+![Einzelne Balken von 0 bis 30 % und mehr. Dunkle Couverture: Kakaobutter 31 %, fettfreier Kakao 16 %. Milchcouverture: Kakaotrockenmasse gesamt 25 %, Gesamtfett 31 %, fettfreier Kakao 2.5 %, Milchtrockenmasse 14 %, Milchfett 3.5 %. Weisse Couverture: Fett 31 %, Milchtrockenmasse 14 %, Milchfett 3.5 %, keine Kakaomasse. Die Werte überschneiden sich und werden nicht zusammengezählt.](schokolade-zusammensetzung.svg "Mindestwerte für Couverture nach Schweizer Recht [Q24]")
+
 Der Unterschied zwischen Schokolade und Couverture ist also vor allem das Fett: mindestens 31 % statt 18 % Kakaobutter bei dunkler Ware [Q24].
 
 ### Weitere Regeln
 - **Andere Pflanzenfette:** höchstens 5 %, nur zugelassene Sorten und mit deutlichem Hinweis auf der Packung [Q24].
 - **Beigemischte Zutaten** wie Nüsse: höchstens 40 % [Q24]. Das wird bei Bruchschokolade wichtig.
 - **Pralinen:** mundgerecht und mit mindestens 25 % Schokolade [Q24]. Wie du das berechnest, steht in der Lektion «Eigene Pralinen planen und rechnen».
-- **Kakaogehalt angeben:** «Kakao: … % mindestens» ist bei Schokolade Pflicht. Bei einzeln verkauften Stücken unter 50 g genügt ein Schild daneben [Q24].
-- **«In der Schweiz produziert»** gilt für dunkle und Milchschokolade nur, wenn sie ab Bohne oder Kakaomasse ganz in der Schweiz entstand [Q24]. Pralinen aus ausländischer Couverture darfst du also nicht ohne Abklärung so auszeichnen.
+- **Kakaogehalt angeben:** «Kakao: … % mindestens» ist bei dunkler und Milchschokolade Pflicht, bei weisser Schokolade und bei Pralinen nicht [Q24]. Bei einzeln verkauften Stücken unter 50 g genügt ein Schild daneben [Q24].
+- **«In der Schweiz produziert»** gilt für dunkle und Milchschokolade nur, wenn sie ab Bohne oder Kakaomasse ganz in der Schweiz entstand [Q24]. Weisse Schokolade muss ab der Kakaobutter ganz in der Schweiz entstehen [Q24].
+- **Herkunft bei Pralinen:** Verwendest du Couverture, die diese Regel nicht erfüllt, musst du zusätzlich das Land nennen, aus dem die Schokolade stammt [Q24]. Das gilt auch für gefüllte Schokolade.
 - **Allergene** sind anzugeben; die Liste steht in der Informationsverordnung [Q25].
 
 Fettglasur schmilzt bei rund 35 bis 37 °C und wird um 40 °C verarbeitet [Q2].

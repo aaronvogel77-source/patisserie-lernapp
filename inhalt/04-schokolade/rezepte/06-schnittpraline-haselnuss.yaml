@@ -87,7 +87,7 @@ schritte:
       Der Block kühlt und bringt die richtigen Kristalle mit. Ein fester Rest zeigt, dass genug Keime da sind.
   - titel: Temperprobe
     text: >-
-      Die Spitze eines Messers eintauchen und hinlegen. Bei 18 bis 20 °C muss sie fest werden und glänzen, ohne Schlieren; Milchcouverture braucht etwas länger als 7 min [Q7, Q60]. Bleibt sie weich, weiterrühren und impfen, nicht erwärmen. Dickt die Masse beim Arbeiten ein, kurz auf das warme Wasserbad stellen und rühren. Nie bis 32 °C erwärmen [Q7].
+      Die Spitze eines Messers eintauchen und hinlegen. Bei 18 bis 20 °C muss sie fest werden und glänzen, ohne Schlieren; Milchcouverture braucht etwas länger als die 7 min der dunklen [Q7, Q60], höchstens 10 min (eigene Festlegung). Bleibt sie weich, weiterrühren und impfen, nicht erwärmen. Dickt die Masse beim Arbeiten ein, kurz auf das warme Wasserbad stellen und rühren. Nie bis 32 °C erwärmen [Q7].
     warum: >-
       Das Thermometer zeigt nicht, ob gute Kristalle da sind. Nur die Probe zeigt es.
   - titel: Boden bestreichen
@@ -148,6 +148,6 @@ geschmack:
 allergene:
   - Hartschalenobst (Haselnuss; weitere Nüsse als Spuren möglich)
   - Milch
-  - Gluten (Feuilletine, Weizen)
+  - Gluten (Feuilletine aus Weizen, oft mit Gerstenmalz, Etikett prüfen)
   - Soja (möglich als Lecithin in der Couverture, Etikett prüfen)
 quellen: [Q7, Q22, Q24, Q60, Q61, Q62, Q65]

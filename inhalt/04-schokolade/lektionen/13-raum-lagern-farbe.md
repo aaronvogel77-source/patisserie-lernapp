@@ -48,7 +48,7 @@ Zu dicke Schichten blättern ab [Q60].
 | Bereich | Wert | Quelle |
 |---|---|---|
 | Arbeitsraum für die Temperprobe | 18 bis 20 °C | [Q60] |
-| Ganache im Rahmen | 16 bis 18 °C, 60 % Luftfeuchtigkeit, 24 bis 48 h | [Q62] |
+| Ganache im Rahmen | 16 bis 18 °C, 60 % Luftfeuchtigkeit, dunkel 24 bis 36 h, Milch und weiss 24 bis 48 h | [Q62] |
 | Rohe Couverture | 18 bis 20 °C, 60 % Luftfeuchtigkeit, bis 1 Jahr | [Q2] |
 | Fertige Pralinen | 16 bis 18 °C oder konstant 18 bis 20 °C | [Q61], [Q60] |
 | Gegen Fettreif allgemein | unter 18 °C | [Q64] |

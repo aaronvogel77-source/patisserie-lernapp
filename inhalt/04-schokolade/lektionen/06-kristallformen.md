@@ -22,6 +22,8 @@ In Kapitel 1 heisst Form V auch **Beta-V**. Es ist dieselbe Form.
 2. **Abkühlen:** Keime entstehen, vor allem Form IV und V [Q63]. Dabei rührst du ständig. *Warum?* Bewegung verteilt sie gleichmässig.
 3. **Leicht erwärmen:** Form IV schmilzt wieder, Form V bleibt [Q63]. *Warum nicht mehr?* Nur wenig wärmer, und auch Form V verschwindet.
 
+![Drei Kurven nebeneinander, Achse 20 bis 50 °C, je mit Schmelzen, Abkühlen und Arbeiten. Dunkel 55.5 %: 45 bis 50, 28 bis 29, 31 bis 32 °C. Milch 36.5 %: 40 bis 45, 27 bis 28, 30 bis 31 °C. Weiss 28 %: 40 bis 42, 25 bis 26, 28 bis 29 °C.](temperaturkurven.svg "Beispiele aus einem Fachartikel, Zeitachse schematisch [Q65]")
+
 Zwischen gut und verloren liegen am Schluss nur 1 bis 2 °C [Q7, Q65]. Darum brauchst du ein Thermometer, das genau misst. Prüfe es regelmässig in Eiswasser; es soll rund 0 °C zeigen (übliche Praxis, ohne Quelle).
 
 ### Impfen kürzt den Weg ab
@@ -40,6 +42,8 @@ Beim Tablieren machst du die Keime selbst und gehst durch alle drei Schritte. Be
 | IV | 21 bis 33 °C | halbstabil, bei schlechtem Temperieren |
 | **V** | **30 bis 34.5 °C** | **Ziel** |
 | VI | 33.5 bis 38.5 °C | stabilste Form |
+
+![Sechs waagrechte Balken steigen wie eine Treppe an, Achse von 10 bis 40 °C. Form I 13 bis 18 °C, Form II 17.1 bis 24 °C, Form III 22.4 bis 28 °C, Form IV 21 bis 33 °C, Form V 30 bis 34.5 °C, Form VI 33.5 bis 38.5 °C. Form V ist hervorgehoben: Sie ist das Ziel. Die Bereiche überlappen.](kristallformen-treppe.svg "Schmelzbereiche der sechs Kristallformen [Q63]")
 
 Die Bereiche überlappen. Sie hängen von Herkunft und Zusammensetzung der Kakaobutter ab [Q63]. Ein einzelner Grenzwert gilt darum nie für jede Couverture.
 

@@ -21,6 +21,8 @@ Beide Fehler machen die Oberfläche hell. Sie haben aber ganz verschiedene Ursac
 
 Die Fingerprobe ist übliches Fachwissen. In den gelesenen Quellen haben wir sie nicht gefunden.
 
+![Zwei Schnitte durch Schokolade. Links Fettreif: Kakaobutter wandert aus dem Innern an die Oberfläche und bildet einen Schleier. Ursache: schlecht temperiert, Wärme oder Öl aus der Füllung. Fühlt sich fettig an und verschwindet beim Reiben. Rechts Zuckerreif: Kondenswasser löst Zucker, nach dem Trocknen bleiben raue Zuckerkristalle. Ursache: Kondenswasser, zu kalte oder feuchte Lagerung. Bleibt rau.](fettreif-zuckerreif.svg "Fettreif und Zuckerreif im Schnitt, schematisch [Q60, Q63, Q64]")
+
 ### So entsteht Zuckerreif
 1. Die Praline kommt kalt aus dem Kühlschrank in die warme Küche.
 2. Feuchtigkeit aus der Luft schlägt sich auf ihr nieder.

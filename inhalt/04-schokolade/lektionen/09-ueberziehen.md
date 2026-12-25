@@ -39,7 +39,7 @@ Läuft Couverture unter dem Stück aus, entsteht ein breiter Rand, der **Fuss**.
 | Kühlen vor dem Schneiden | 15 bis 20 min im Kühlschrank | [Q61] |
 | Angleichen | 15 bis 20 min bei 16 bis 18 °C | [Q61] |
 | Schnittmass | 22.5 mm | [Q61] |
-| Ganacheplatte kristallisieren | 24 bis 48 h bei 16 bis 18 °C und 60 % Luftfeuchtigkeit | [Q62] |
+| Ganacheplatte kristallisieren | dunkel 24 bis 36 h, Milch und weiss 24 bis 48 h, bei 16 bis 18 °C und 60 % Luftfeuchtigkeit | [Q62] |
 | Praliné zum Schneiden | 24 bis 36 h | [Q62] |
 | Fertige Pralinen lagern | 16 bis 18 °C | [Q61] |
 

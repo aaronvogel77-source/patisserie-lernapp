@@ -18,7 +18,9 @@ Impfen mit fester Couverture kennst du aus Stufe 1. Drei weitere Wege gehören z
 2. Rund zwei Drittel auf die Platte giessen, ein Drittel in der warmen Schüssel lassen [Q60]. *Warum?* Das warme Drittel hebt später die Temperatur wieder an.
 3. Mit der Palette flach ausstreichen und mit der Spachtel zur Mitte zurückschieben. Ständig wiederholen. *Warum?* Dünne Schichten kühlen schnell, und die Bewegung verteilt die Kristalle.
 4. Sobald die Masse andickt und Spitzen zieht, ist sie 4 bis 5 °C unter der Arbeitstemperatur [Q60]. **Jetzt nicht warten**, sonst wird sie auf dem Stein fest.
-5. Zurück in die Schüssel geben und glatt rühren. Temperatur messen, Temperprobe machen.
+5. Zurück in die Schüssel geben und glatt rühren und messen. Ist die Masse noch zu warm, weiterrühren, bis sie die Arbeitstemperatur hat. Ist sie zu kalt, in kleinen Schritten erwärmen. Dann Temperprobe machen.
+
+![Schritt 1: Zwei Drittel der Couverture auf den Marmor giessen, ein Drittel bleibt warm in der Schüssel. Schritt 2: flach ausstreichen und zur Mitte schieben, ständig wiederholen, bis die Masse andickt und Spitzen zieht, 4 bis 5 °C unter der Arbeitstemperatur. Schritt 3: zurück in die Schüssel geben und glatt rühren, dann Temperprobe.](tablieren.svg "Tablieren in drei Schritten, schematisch [Q60]")
 
 ### Kakaobutter in Pulverform
 Dieses Pulver besteht aus reiner Kakaobutter mit vielen Kristallen der Form V. Ein bekanntes Produkt heisst Mycryo.

@@ -12,7 +12,9 @@ Beim Impfen gibst du feste, gute Couverture in geschmolzene. Sie bringt die rich
 Couverture aus der Packung ist bereits temperiert, wenn sie glänzt und sauber bricht. Ihre Kristalle benutzt du als Keime. Das ist die einfachste Methode für den Anfang, denn du brauchst keine Marmorplatte.
 
 ### Ohne Gerät: mit Block oder grossen Stücken
-Übe mit mindestens 1000 g Couverture (eigene Festlegung). *Warum so viel?* Kleine Mengen kühlen zu schnell ab.
+Übe am besten mit 1000 g Couverture, nie mit weniger als 600 g (eigene Festlegung). *Warum so viel?* Kleine Mengen kühlen zu schnell ab.
+
+Rühre die geschmolzene Couverture vor dem Impfen einmal um und schau, wie sie vom Schaber läuft. *Warum?* Du brauchst diesen Vergleich später, um zu erkennen, ob sie zu dick geworden ist [Q7].
 
 1. Rund drei Viertel der Couverture schmelzen, ein Viertel als Block oder in grossen Stücken bereitlegen [Q7].
 2. Dunkle Couverture auf 45 bis 50 °C bringen, Milchcouverture auf 40 bis 45 °C, weisse auf 40 bis 42 °C [Q60, Q65]. Schüssel vom Wasserbad nehmen und aussen abtrocknen.
@@ -29,15 +31,15 @@ Couverture aus der Packung ist bereits temperiert, wenn sie glänzt und sauber b
 
 Steht auf der Packung eine andere Temperatur, gilt die Packung.
 
-**Ist der Block ganz geschmolzen,** bevor die Arbeitstemperatur erreicht ist? Dann gib nochmals ein Stück dazu und rühre weiter.
+**Ist der Block ganz geschmolzen,** bevor die Arbeitstemperatur erreicht ist? Dann gib nochmals ein Stück dazu und rühre weiter. Halte dafür rund 100 g feste Couverture in Reserve (eigene Festlegung).
 
 ### Die Temperprobe
 Arbeite in einem Raum von 18 bis 20 °C [Q60].
 
-1. Die Spitze eines Messers oder einen Streifen Backpapier kurz eintauchen, abstreifen und hinlegen.
+1. Die Spitze eines trockenen Messers mit Raumtemperatur oder einen Streifen Backpapier kurz eintauchen, abstreifen und hinlegen.
 2. Timer stellen und warten, ohne zu blasen oder zu kühlen.
-3. Spätestens nach 7 min muss dunkle Couverture fest sein, Milch und weisse brauchen etwas länger [Q7].
-4. Ansehen und brechen: keine Schlieren, gleichmässiger Glanz, glatter Bruch.
+3. Spätestens nach 7 min muss dunkle Couverture fest sein, Milch und weisse brauchen etwas länger [Q7]. Für sie nehmen wir höchstens 10 min (eigene Festlegung).
+4. Leicht berühren: Sie klebt nicht und schmiert nicht. Dann ansehen und brechen: keine Schlieren, gleichmässiger Glanz, glatter Bruch.
 
 ### Was sagt die Probe?
 
@@ -47,10 +49,12 @@ Arbeite in einem Raum von 18 bis 20 °C [Q60].
 | weich, Schlieren, körnig | zu wenig Kristalle | weiter impfen und rühren, **nicht erwärmen** [Q7] |
 | Masse deutlich dicker als vorher | zu viele Kristalle | sehr vorsichtig erwärmen, neu prüfen [Q7] |
 
+![Entscheidungsbaum. Erste Frage: Ist die Probe fest, glänzend und bricht sie glatt? Nein: zu wenig Kristalle, weiter impfen und rühren, nicht erwärmen, neu prüfen. Ja: zweite Frage, ist die Masse deutlich dicker als vorher? Ja: zu viele Kristalle, sehr vorsichtig erwärmen, neu prüfen. Nein: gut temperiert, arbeiten.](temperprobe-entscheid.svg "Die Probe lesen und entscheiden [Q7]")
+
 > Tipp: Prüfe immer in dieser Reihenfolge: zuerst die Probe, dann das Fliessen, zuletzt die Temperatur [Q7]. Eine schöne Zahl auf dem Thermometer ersetzt die Probe nicht.
 
 ### Während der Arbeit
-Die Masse wird langsam dicker, weil die Kristalle weiterwachsen. Stelle sie kurz auf das warme Wasserbad, rühre gut und miss. Dunkle Couverture nie über 33 °C erwärmen [Q7]. Sonst schmelzen die Keime, und du beginnst von vorn.
+Die Masse wird langsam dicker, weil die Kristalle weiterwachsen. Stelle sie kurz auf das warme Wasserbad, rühre gut und miss. Dunkle Couverture nie über 33 °C erwärmen, Milch- und weisse Couverture immer unter 32 °C halten [Q7]. Sonst schmelzen die Keime, und du beginnst von vorn.
 
 ## Profiwissen
 ### Mit Temperaturregelung
@@ -64,9 +68,9 @@ Im Gerät genügt weniger Impfschokolade: 5 % Drops von 15 bis 20 °C in Schokol
 |---|---|---|
 | Callebaut [Q60] | Messer, Raum 18 bis 20 °C | 3 min |
 | Greweling [Q7] | Messer oder Papier | rund 7 min, dunkel |
-| Teets [Q7] | Plastiklöffel im Kühlschrank | 5 min |
+| Teets [Q7] | Plastiklöffel im Kühlschrank | 5 min dunkel, bis 10 min Milch und weiss |
 
-Die Zeit hängt von Schichtdicke und Raum ab. Als Grenze nehmen wir 7 min bei 18 bis 20 °C [Q7, Q60]. Beim Löffel achtest du darauf, dass die Schokolade hart ist und beim Biegen abspringt [Q7].
+Die Zeit hängt von Schichtdicke und Raum ab. Als Grenze nehmen wir bei 18 bis 20 °C 7 min für dunkle Couverture [Q7, Q60] und 10 min für Milch und weisse (eigene Festlegung). Beim Löffel achtest du darauf, dass die Schokolade hart ist und beim Biegen abspringt [Q7].
 
 ### Zu dick geworden
 Erwärme in kleinsten Schritten: zuerst um weniger als 0.5 °C, dann rühren und prüfen. Oder gib flüssige, nicht temperierte Couverture von 32 bis 34 °C dazu, rühre und warte 3 min [Q7].

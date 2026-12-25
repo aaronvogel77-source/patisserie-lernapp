@@ -226,7 +226,7 @@ Reihenfolge nach Greweling: 1. Probe, 2. Fliessen, 3. Temperatur. [Q7] (Q7-Grewe
 | Bereich | Wert | Fundstelle |
 |---|---|---|
 | Arbeitsraum für die Probe | 18 bis 20 °C | [Q60] (Q60-Tablieren) |
-| Ganache im Rahmen kristallisieren | 16 bis 18 °C, 60 % Luftfeuchtigkeit, 24 bis 48 h | [Q62] (S. 2) |
+| Ganache im Rahmen kristallisieren | 16 bis 18 °C, 60 % Luftfeuchtigkeit, dunkel 24 bis 36 h, Milch und weiss 24 bis 48 h | [Q62] (S. 2) |
 | Gefüllte Riegel über Nacht | 18 °C, 60 % | [Q7] (Q7-Harvey) |
 | Einlagen kurz kühlen | Kühlschrank 15 bis 20 min, danach 15 bis 20 min bei 16 bis 18 °C | [Q61] (Q61-Haselnuss) |
 | Rohschokolade lagern | 18 bis 20 °C, 60 %, bis 1 Jahr, luftdicht, fern von Gerüchen, nicht im Kühlschrank | [Q2] (S. 140) |
@@ -251,6 +251,7 @@ Reihenfolge nach Greweling: 1. Probe, 2. Fliessen, 3. Temperatur. [Q7] (Q7-Grewe
 - Wer günstige Fettglasur als Schokolade verkauft, verletzt das Bezeichnungsrecht: Die Namen in Anhang 6 sind geschützt. [Q24] (Art. 53)
 - Pralinés oder Pralinen: mundgerecht, mindestens 25 % Schokolade. Die Füllung zählt zum Gesamtgewicht. [Q24] (Anhang 6, Ziffer 13; Art. 52)
 - Angabe «Kakao: ... % mindestens» ist bei Schokolade Pflicht. Bei einzeln verkauften Stücken unter 50 g genügt ein Schild daneben. [Q24] (Art. 54)
+- Ergänzt vom fachpruefer, 25.12.2026: Die Pflichtangabe des Kakaogehalts nennt die Ziffern 6 bis 8, nicht weisse Schokolade (9) und nicht Pralinen (13). [Q24] (Art. 54 Abs. 1) Bei gefüllter Schokolade, Pralinen und Schokolade-Konfiseriewaren, die nicht nur aus in der Schweiz ab Bohne oder Kakaomasse hergestellter Schokolade bestehen, ist zusätzlich deren Herkunftsland anzugeben. Weisse Schokolade gilt ab Kakaobutter. [Q24] (Art. 54 Abs. 2)
 - «In der Schweiz produziert» gilt für dunkle und Milchschokolade nur, wenn sie ab Bohne oder Kakaomasse ganz in der Schweiz hergestellt wurde. [Q24] (Art. 54 Abs. 2)
 
 ## 18. Rechnen für den Betrieb

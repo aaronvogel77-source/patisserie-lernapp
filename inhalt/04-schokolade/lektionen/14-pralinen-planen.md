@@ -41,7 +41,7 @@ Im Beispiel (berechnet): 5 ÷ 12 × 100 = 42 %, mehr als die nötigen 25 % [Q24]
 - **Allergene** jeder Zutat zusammentragen, auch Spuren auf der Packung.
 - **Haltbarkeit:** Es gibt keine fertige Zahl. aw messen, prüfen lassen, dokumentieren.
 - **Bezeichnung:** Fettglasur nie Schokolade nennen.
-- **Kakaogehalt** bei der Ware angeben, siehe «Sorten und Schweizer Recht».
+- **Herkunft der Schokolade** angeben, wenn sie nicht als schweizerisch gilt, siehe «Sorten und Schweizer Recht». Der Kakaogehalt ist bei Pralinen nicht vorgeschrieben, bei Tafeln und Bruchschokolade schon, ausser bei weisser [Q24].
 
 > Hygiene: Übernimm keine Haltbarkeit von Herstellern oder aus Büchern auf dein Etikett. Sie gilt für das fremde Rezept, den fremden Betrieb und die fremde Verpackung. Ändere deine Rezeptur, und du musst neu prüfen.
 
@@ -66,8 +66,13 @@ Gerechnet wie in Kapitel 1, «Ganache bilanzieren», mit denselben Annahmen für
 | Milchfett | 14.9 % | 13.3 % | höchstens 15 % |
 | Gesamtfett | 33.6 % | 33.1 % | 25 bis 40 % |
 | Fettfreier Kakao | 13.8 % | 4.2 % | 10 bis 16 %, für dunkle Ganache |
+| Fettfreie Milchtrockenmasse | 1.7 % | 10.6 % | keine Angabe |
 
 Die Zielbereiche gelten für dunkle Ganache im Rahmen. Für gegossene Füllungen haben wir keine eigenen Bereiche gefunden, wir benutzen sie als Orientierung. Der tiefe Kakaowert der Milchfüllung ist normal: Milchcouverture enthält wenig fettfreien Kakao. Sie bekommt mehr Couverture, damit sie Stand hat [Q5a].
+
+Zur Kontrolle: Wasser, Zucker, Gesamtfett, fettfreier Kakao und fettfreie Milchtrockenmasse ergeben zusammen 100 %.
+
+**Knapp am Rand:** Die dunkle Füllung liegt beim Wasser und beim Milchfett dicht an der Obergrenze. Gerechnet ist sie mit Rahm zu 36 % Fett wie in Kapitel 1. Mit genau 35 % Fett sind es rund 20.2 % Wasser (berechnet, Rahmwerte angenommen) [Q9]. Nimm darum nicht mehr Rahm als angegeben. Die Kakaobutter liegt unter den 21 %, die Pastry Arts für Rahmenganache nennt [Q7]. Das ist gewollt: Die Füllung muss nicht schnittfest sein.
 
 Die Bilanz ersetzt keine Messung. Ein Wasseranteil unter 20 % sagt noch nichts über den aw-Wert [Q13].
 
@@ -78,7 +83,7 @@ Beim Wechsel der Sorte passt du die Menge an. École Valrhona rechnet auf 500 g 
 
 | Prüfpunkt | Ziel |
 |---|---|
-| Temperprobe | fest in höchstens 7 min, ohne Schlieren [Q7] |
+| Temperprobe | dunkel fest in höchstens 7 min [Q7], Milch und weiss in höchstens 10 min (eigene Festlegung), ohne Schlieren |
 | Füllung beim Einfüllen | höchstens 28 °C [Q60] |
 | Stückgewicht | 10 Pralinen einzeln wägen, Schwankung notieren |
 | Nach 1 Tag | Glanz, Bruch, dichter Boden |

@@ -32,6 +32,8 @@ Diese Handgriffe sind übliche Praxis. In den gelesenen Texten sind sie nicht be
 - Den Rand sauber halten. *Warum?* Auf verschmierten Rändern haftet der Deckel nicht, und die Praline läuft aus [Q60].
 - Die Form leicht rütteln, damit die Füllung eben liegt.
 
+![Oben die Pralinenform im Schnitt: Die Hülle kleidet die Mulde aus, die Füllung hat höchstens 28 °C und endet 1.5 mm unter dem Rand, damit der Deckel Platz hat. Die Form hat rund 20 °C. Unten die ausgeformte Praline: Hülle mit glänzender Oberseite, Füllung und Deckel als Unterseite.](praline-schnitt.svg "Gegossene Praline im Schnitt, schematisch [Q60]")
+
 ### Deckeln und ausformen
 1. Die Füllung zuerst fest werden lassen. Sie bildet eine feine Haut.
 2. Temperierte Couverture auf die Form geben und in einem Zug abziehen.

@@ -19,6 +19,8 @@ Beim Schmelzen sollen sich alle alten Fettkristalle auflösen [Q7]. Dann ist die
 5. Unter Rühren schmelzen und oft messen. Ziel für dunkle Couverture sind 45 bis 50 °C, für Milchcouverture 40 bis 45 °C und für weisse 40 bis 42 °C [Q60, Q65].
 6. Schüssel abheben und **sofort aussen und unten abtrocknen** [Q7]. *Warum?* Sonst tropft Wasser in die Masse, wenn du giesst.
 
+![Schnitt: Die Schüssel ist breiter als die Pfanne und sitzt auf ihrem Rand. Sie berührt das Wasser nicht, am Rand steigt kein Dampf hoch. Das Wasser dampft leicht und kocht nicht. Schmelzen: dunkel 45 bis 50 °C, Milch 40 bis 45 °C, weiss 40 bis 42 °C. Danach aussen und unten abtrocknen.](wasserbad-trocken.svg "Wasserbad im Schnitt, schematisch [Q19, Q60, Q65]")
+
 Einfacher geht es im Schmelzgerät: Temperatur einstellen, Couverture einfüllen, ab und zu rühren.
 
 ### In der Mikrowelle
@@ -28,7 +30,7 @@ Arbeite mit tiefer Leistung und kurzen Stössen. Rühre und miss nach jedem Stos
 Schokolade enthält fast kein Wasser. Kommt wenig dazu, wird der Zucker zu klebrigem Sirup, und die Kakaoteilchen haften daran [Q22]. Die Masse wird dick und klumpig. Mit mehr Rühren wird es nicht besser.
 
 ### Klumpig, was nun?
-- **Für Sauce oder Ganache:** Kochendes Wasser in kleinen Mengen kräftig einrühren, bis die Masse wieder glatt ist [Q22]. *Warum hilft das?* Jetzt ist genug Wasser da, um allen Zucker zu lösen.
+- **Für Sauce oder Ganache:** Kochendes Wasser in kleinen Mengen kräftig einrühren, bis die Masse wieder glatt ist [Q22]. Achtung, Verbrühungsgefahr. *Warum hilft das?* Jetzt ist genug Wasser da, um allen Zucker zu lösen.
 - **Zum Giessen oder Überziehen:** Diese Couverture ist verloren. Beginne neu.
 
 > Warnung: Heisser Dampf und heisse Schüsseln verbrennen die Haut. Schüssel mit trockenen Tüchern abheben, zuerst auf der Seite, die von dir weg zeigt.
